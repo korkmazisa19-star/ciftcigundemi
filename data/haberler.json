@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-28T20:13:00+03:00",
+  "guncelleme": "2026-11-28T23:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,44 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-11-28",
+      "eklenme": "2026-11-28T23:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Balıkesir'de eşini kaybeden üç çocuk annesi Şuheda Kırbıyık, hayvancılığı tek başına sürdürüyor",
+      "manset": "Sürüyü satmadı, \"tek başına\" büyüttü",
+      "ozet": "Balıkesir'in Altıeylül ilçesine bağlı Atköy Mahallesi'nde yaşayan Şuheda Kırbıyık, eşini üç yıl önce kaybettikten sonra çevresinin hayvanlarını satma tavsiyesine uymadı. Yaklaşık 60-70 koyun ve 5-6 inekten oluşan işletmesini tek başına yürüten Kırbıyık, güne sağımla başlıyor, ardından çocuklarını okula götürüp kalan zamanını hayvanların bakımına ayırıyor. Ortağı olduğu Atköy Kooperatifi üzerinden HAYKOOP'un \"Mücadeleci Kadın\" ödülüne layık görülen Kırbıyık, ödülünü Balıkesir Büyükşehir Belediye Başkanı Ahmet Akın'dan aldı. Yem fiyatlarının yüksekliği nedeniyle masrafları karşılamakta zorlandığını anlatan üretici, yem desteği ya da daha uygun fiyatlı yem beklediğini söyledi.",
+      "neYapmali": "Kadın üreticiler, köylerindeki tarımsal kalkınma kooperatifine ortak olarak kooperatif üzerinden yürütülen yem ve hayvancılık desteklerinden yararlanabilir; il ve ilçe tarım müdürlükleri ile büyükşehir belediyesinin kadın üretici programlarını takip etmek faydalı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/balikesir-haberleri/esini-kaybetti-3-cocugu-icin-hayvanciliktan-vazgecmedi-523117376"
+        }
+      ]
+    },
+    {
+      "id": "konya-emirgazi-ciftlige-giren-kurt-koyunu-telef-etti-kamera-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-11-28",
+      "eklenme": "2026-11-28T23:09:00+03:00",
+      "motif": "koyun",
+      "baslik": "Konya Emirgazi'de üç kurt çiftliğe girdi: Köpekleri oyalayıp bir koyunu telef ettiler",
+      "manset": "Köpekleri oyaladılar, \"tel örgüyü\" aştılar",
+      "ozet": "Konya'nın Emirgazi ilçesine bağlı Kepez mevkisindeki bir çiftlikte yaklaşık iki hafta önce sabaha karşı yaşanan kurt saldırısı güvenlik kamerasına yansıdı. Çiftlik sahibi Bekir Kaymak'ın anlattığına göre üç kurttan ikisi çiftlikteki iki köpeği koyunlardan uzaklaştırırken, üçüncüsü yaklaşık 2 metrelik tel örgüyü aşarak ağıla girdi. Saldırıda bir koyun telef oldu; köpeklerden birinin erken dönmesi zararın büyümesini önledi. Kaymak, bölgedeki diğer üreticileri de dikkatli olmaları konusunda uyardı.",
+      "neYapmali": "Kış aylarında ağıl çevresindeki tel örgünün yüksekliğini ve sağlamlığını kontrol edin, gece sürüyü kapalı alanda tutun ve çoban köpeği sayısını artırmayı düşünün; yaban hayvanı saldırısında jandarmaya ve ilçe tarım müdürlüğüne bilgi verin, sigortalı hayvanlar için TARSİM'e hasar ihbarında bulunun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/konya-haberleri/ciftlige-giren-kurt-koyunu-telef-etti-523169024"
+        },
+        {
+          "ad": "İHA (video)",
+          "url": "https://www.iha.com.tr/konya-haberleri/ciftlige-giren-kurt-koyunu-telef-etti-o-anlar-kamerada-523163944"
+        }
+      ]
+    },
     {
       "id": "gaziantep-araban-5-bin-donum-yaglik-zeytin-hasadi-basladi-2026",
       "kategori": "Bitkisel Üretim",
@@ -3593,46 +3631,6 @@
       "eklenme": "2026-11-09T05:30:00+03:00",
       "gorsel": "assets/envato/konya-huyuk-cilek-don-ortu-kasim-2026.jpg",
       "gorselKucuk": "assets/envato/konya-huyuk-cilek-don-ortu-kasim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "arsuz-72-bin-dekar-zeytin-352-ton-yag",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-08",
-      "motif": "zeytin",
-      "baslik": "Arsuz'da 72 bin dekarı aşan zeytinlikte hasat sürüyor: Yağlık üründen yaklaşık 353 ton yağ",
-      "manset": "Arsuz'da \"72 bin dekar\" zeytin",
-      "ozet": "Hatay'ın Arsuz ilçesinde Kaymakam Fatih Eroğlu, Akçalı Mahallesi'ndeki bir zeytin bahçesi ve yağhanede incelemelerde bulundu. Ziyarette İlçe Tarım ve Orman Müdürü Serkan Yılmaz da yer aldı; aktarılan bilgilere göre 72 bin dekarın üzerindeki alanda zeytin yetiştiriliyor, yağlık üründen yaklaşık 352,91 ton yağ elde ediliyor ve ilçede beş yağhane bulunuyor. Halhalı ile Topak Aşı sofralık, Gemlik ve Kargaburnu yağlık çeşitler olarak öne çıkıyor. Eylülde başlayan hasat aralığa kadar sürüyor.",
-      "neYapmali": "Üreticiler yağın kalitesini korumak için zeytini bekletmeden sıkımhaneye ulaştırmalı. Üretim ve markalaşma destekleri için ilçe tarım müdürlüğüne danışılabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA / Son Dakika",
-          "url": "https://www.sondakika.com/ekonomi/haber-arsuz-da-72-bin-dekari-asan-zeytin-alaninda-hasat--20407300/"
-        }
-      ],
-      "eklenme": "2026-11-09T05:29:00+03:00",
-      "gorsel": "assets/envato/arsuz-72-bin-dekar-zeytin-352-ton-yag.jpg",
-      "gorselKucuk": "assets/envato/arsuz-72-bin-dekar-zeytin-352-ton-yag-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "edremit-korfezi-pirina-yag-sabun-biyokutle",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-08",
-      "motif": "zeytin",
-      "baslik": "Edremit Körfezi'nde zeytinin atığı değerleniyor: Pirinadan yağ, sabun hammaddesi ve yakıt elde ediliyor",
-      "manset": "Pirinadan yağ, sabun ve \"yakıt\"",
-      "ozet": "Yaklaşık 13 milyon zeytin ağacının bulunduğu Edremit Körfezi'nde sıkım sonrası kalan pirina tesislerde ekonomiye kazandırılıyor. İşletme müdürü Keskin Aral'ın anlattığına göre yüzde 70-80 nemli 100 kilo pirinadan yaklaşık 2 kilo ham pirina yağı ile 7-8 kilo biyokütle çıkıyor. Rafine edilen yağ yemeklik olarak, asidi yüksek olan sabunda değerlendiriliyor; kalan posa ise yakıt olarak kullanılıyor. Balıkesir Üniversitesi'nden Dr. Mücahit Kıvrak, zeytinin her kısmı kullanıldığı için çevre dostu bir ürün olduğunu belirtti. Ürünler ağırlıklı olarak ABD ve Kanada'ya ihraç ediliyor.",
-      "neYapmali": "Zeytinyağı işletmeleri pirinayı değerlendiren tesislerle teslim koşullarını ve bedeli sezon başında netleştirmeli; atık bertarafında yerel kurumların kurallarına uymalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA / Son Dakika",
-          "url": "https://www.sondakika.com/ekonomi/haber-edremit-korfezi-nde-13-milyon-zeytin-agacinin-urun-20406487/"
-        }
-      ],
-      "eklenme": "2026-11-09T05:28:00+03:00",
-      "gorsel": "assets/envato/edremit-korfezi-pirina-yag-sabun-biyokutle.jpg",
-      "gorselKucuk": "assets/envato/edremit-korfezi-pirina-yag-sabun-biyokutle-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
