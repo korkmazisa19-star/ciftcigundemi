@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-28T15:09:00+03:00",
+  "guncelleme": "2026-11-28T20:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,44 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "gaziantep-araban-5-bin-donum-yaglik-zeytin-hasadi-basladi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-28",
+      "eklenme": "2026-11-28T20:13:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Buğdayı ve sarımsağıyla bilinen Araban'da 5 bin dönümlük zeytinlikte hasat başladı",
+      "manset": "Araban'da \"5 bin dönüm\" zeytinlik",
+      "ozet": "Gaziantep'in Araban ilçesinde yaklaşık 5 bin dönüme ulaşan yağlık zeytin bahçelerinde 2026 hasadı başladı. Araban Ziraat Odası ve Sarımsak Üretici Birliği Başkanı Hasan Altun, ilçede son yıllarda Ayvalık ve Nizip cinsi yağlık zeytin fidanlarının dikilmesiyle zeytin üretiminin geliştiğini anlattı. Makarnalık sert buğday ve sarımsakla öne çıkan ilçede zeytinciliğin, Antep fıstığı yetiştirilen kırsal alanlarda da yayıldığı belirtildi. Toplanan ürün ilçedeki fabrikada soğuk sıkma yöntemiyle zeytinyağına dönüştürülüyor.",
+      "neYapmali": "Zeytin üreticileri hasat ettikleri daneyi bekletmeden sıkıma götürmeli; yeni bahçe kurmayı düşünenler çeşit seçimi için ziraat odası ya da ilçe tarım müdürlüğüne danışmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/gaziantep-haberleri/arabanda-yaglik-zeytin-hasadi-basladi-523074263"
+        }
+      ]
+    },
+    {
+      "id": "elazig-tardip-ortak-makine-parki-hibe-cagrisi-uretici-orgutleri-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-11-28",
+      "eklenme": "2026-11-28T20:12:00+03:00",
+      "motif": "traktor",
+      "baslik": "Elazığ'da kooperatiflere TARDİP kapsamında ortak makine parkı hibesi anlatıldı",
+      "manset": "Kooperatiflere \"ortak makine parkı\" hibesi",
+      "ozet": "Tarım Reformu Genel Müdürlüğünün yürüttüğü, depremden etkilenen illerde tarım sektörünü iyileştirmeyi amaçlayan TARDİP projesi kapsamında ortak makine parkları için hibe çağrısı yayımlandı. Elazığ İl Tarım ve Orman Müdürlüğü, bu çağrıyla ilgili tarımsal amaçlı kooperatif ve birlik temsilcilerine yönelik bir bilgilendirme toplantısı düzenledi. Toplantıda desteğin kapsamı, başvuru şartları ve değerlendirme süreci anlatıldı. Değerlendirme sonunda destek almaya hak kazanan örgütlerin ortak makine parkları için yapacağı makine ve ekipman alımlarına hibe verilecek.",
+      "neYapmali": "Tarımsal amaçlı kooperatif ve birlik yöneticileri başvuru şartlarını ve son tarihi öğrenmek için il tarım ve orman müdürlüğüne ya da Bakanlığın TARDİP duyurularına başvurmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-tarimsal-orgutlere-hibe-destegi-anlatildi-523048303"
+        },
+        {
+          "ad": "Tarım ve Orman Bakanlığı (TARDİP duyurusu)",
+          "url": "https://www.tarimorman.gov.tr/TRGM/Duyuru/698/Turkiyede-Depremden-Etkilenen-Illerde-Tarim-Sektorunun-Iyilesmesi-Projesi-_tardip_"
+        }
+      ]
+    },
     {
       "id": "canakkale-zirai-don-uyarisi-sicaklik-6-8-derece-dusecek-2026",
       "kategori": "Zirai Don",
@@ -143,26 +181,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "mersin-mut-kurt-saldirisi-kaybolan-90-keciden-40i-sag-bulundu-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-27",
-      "eklenme": "2026-11-28T08:12:00+03:00",
-      "motif": "sut",
-      "baslik": "Mut'ta kurt saldırısının ardından dağılan 90 keçiden 40'ı beş gün sonra sağ bulundu",
-      "manset": "Kaybolan 90 keçiden \"40\"ı bulundu",
-      "ozet": "Mersin'in Mut ilçesinde Serkan ve Furkan Altıkat kardeşlere ait ağıla 22 Kasım'da kurt girmesinin ardından 90 keçi kayboldu. İlk aramalarda 8 keçinin birbirinden yaklaşık birer kilometre uzaklıkta telef olmuş halde bulunduğu bildirildi. AFAD, jandarma, dron ekipleri ve köylülerin katıldığı geniş çaplı aramada 40 keçi Damlaçamı mevkiinde sağ olarak bulundu. Kalan hayvanlar için arama çalışmalarının sürdüğü açıklandı.",
-      "neYapmali": "Yaban hayvanı saldırısı riski olan bölgelerde ağıl kapı ve çitlerini güçlendirin, sürüyü geceleri kapalı alanda tutun; kayıp ya da telef olan hayvanları muhtarlığa, jandarmaya ve ilçe tarım ve orman müdürlüğüne bildirin, TARSİM poliçeniz varsa sigorta şirketine de haber verin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/mutta-kaybolan-90-kecinin-40i-sag-bulundu-522695623"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-mut-kurt-saldirisi-kaybolan-90-keciden-40i-sag-bulundu-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-mut-kurt-saldirisi-kaybolan-90-keciden-40i-sag-bulundu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "adana-yuregir-sulama-kanali-suyu-kesildi-yuzlerce-balik-telef-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-11-27",
@@ -182,6 +200,26 @@
       "gorselKucuk": "assets/iha/adana-yuregir-sulama-kanali-suyu-kesildi-yuzlerce-balik-telef-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/adana-yuregir-sulama-kanali-suyu-kesildi-yuzlerce-balik-telef-2026.mp4"
+    },
+    {
+      "id": "mersin-mut-kurt-saldirisi-kaybolan-90-keciden-40i-sag-bulundu-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-11-27",
+      "eklenme": "2026-11-28T08:12:00+03:00",
+      "motif": "sut",
+      "baslik": "Mut'ta kurt saldırısının ardından dağılan 90 keçiden 40'ı beş gün sonra sağ bulundu",
+      "manset": "Kaybolan 90 keçiden \"40\"ı bulundu",
+      "ozet": "Mersin'in Mut ilçesinde Serkan ve Furkan Altıkat kardeşlere ait ağıla 22 Kasım'da kurt girmesinin ardından 90 keçi kayboldu. İlk aramalarda 8 keçinin birbirinden yaklaşık birer kilometre uzaklıkta telef olmuş halde bulunduğu bildirildi. AFAD, jandarma, dron ekipleri ve köylülerin katıldığı geniş çaplı aramada 40 keçi Damlaçamı mevkiinde sağ olarak bulundu. Kalan hayvanlar için arama çalışmalarının sürdüğü açıklandı.",
+      "neYapmali": "Yaban hayvanı saldırısı riski olan bölgelerde ağıl kapı ve çitlerini güçlendirin, sürüyü geceleri kapalı alanda tutun; kayıp ya da telef olan hayvanları muhtarlığa, jandarmaya ve ilçe tarım ve orman müdürlüğüne bildirin, TARSİM poliçeniz varsa sigorta şirketine de haber verin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mersin-haberleri/mutta-kaybolan-90-kecinin-40i-sag-bulundu-522695623"
+        }
+      ],
+      "gorsel": "assets/iha/mersin-mut-kurt-saldirisi-kaybolan-90-keciden-40i-sag-bulundu-2026.jpg",
+      "gorselKucuk": "assets/iha/mersin-mut-kurt-saldirisi-kaybolan-90-keciden-40i-sag-bulundu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "denizli-bereketli-suruler-309-kadin-ureticiye-arpa-flake-yem-2026",
@@ -3595,46 +3633,6 @@
       "eklenme": "2026-11-09T05:28:00+03:00",
       "gorsel": "assets/envato/edremit-korfezi-pirina-yag-sabun-biyokutle.jpg",
       "gorselKucuk": "assets/envato/edremit-korfezi-pirina-yag-sabun-biyokutle-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "tarsus-cagbasi-hurma-hasadi-70-ton",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-07",
-      "motif": "tohum",
-      "baslik": "Tarsus Çağbaşı'nda hurma hasadı başladı: 35 dönümden yaklaşık 70 ton ürün bekleniyor",
-      "manset": "Dönümden \"2 ton\" hurma bekliyor",
-      "ozet": "Mersin'in Tarsus ilçesine bağlı Çağbaşı Mahallesi'nde hurma üreticisi Mustafa Teke yaklaşık bir hafta önce hasada başladı. Teke, 35 dönümlük bahçesinde dönüm başına yaklaşık 2 ton, toplamda 70 ton civarında ürün beklediğini söyledi. Üretici bu yılki ürünün kaliteli olduğunu dile getirdi; haberde satış fiyatına ilişkin bilgi yer almıyor.",
-      "neYapmali": "Hasat dönemindeki üreticiler ürünü kalite sınıfına göre ayırarak satış öncesinde birkaç alıcıdan fiyat almalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA / Son Dakika",
-          "url": "https://www.sondakika.com/yerel/haber-tarsus-ta-hurma-hasadi-basladi-mustafa-teke-35-don-20406009/"
-        }
-      ],
-      "eklenme": "2026-11-09T05:27:00+03:00",
-      "gorsel": "assets/envato/tarsus-cagbasi-hurma-hasadi-70-ton.jpg",
-      "gorselKucuk": "assets/envato/tarsus-cagbasi-hurma-hasadi-70-ton-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "karadeniz-palamut-125-150-tl-sezon-sonu-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-08",
-      "motif": "balik",
-      "baslik": "Karadeniz'de palamut azalınca fiyatı arttı: Tezgâhta 125-150 liradan satılıyor",
-      "manset": "Palamut tezgâhta \"150 liraya\" çıktı",
-      "ozet": "Karadeniz'de sezon boyunca bol çıkan palamut, havaların soğumasıyla göçe başlayınca tezgâhlarda azalmaya başladı. Olumsuz hava koşulları da avı düşürdü; 75-100 lira bandındaki fiyat 125-150 liraya yükseldi. Balıkçı Emin Avcı sezonun yaklaşık bir ay daha süreceğini ama balığın eskisi kadar bol olmayacağını söyledi. Balıkçılara göre müşteri artık hamsi, mezgit ve istavrite yöneliyor.",
-      "neYapmali": "Avcılar ve tezgâh sahipleri, sezonun son haftalarında hava durumunu izleyerek av planı yapmalı; alım ve satış kararlarında günlük hal fiyatlarını takip etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA / Haberler.com",
-          "url": "https://www.haberler.com/ekonomi/karadeniz-de-palamut-tezgahlardan-cekilirken-20406999-haberi/"
-        }
-      ],
-      "eklenme": "2026-11-09T01:32:00+03:00",
-      "gorsel": "assets/envato/karadeniz-palamut-125-150-tl-sezon-sonu-2026.jpg",
-      "gorselKucuk": "assets/envato/karadeniz-palamut-125-150-tl-sezon-sonu-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
