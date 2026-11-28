@@ -77,7 +77,10 @@
           "ad": "Meteoroloji Genel Müdürlüğü",
           "url": "https://www.mgm.gov.tr/"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/canakkale-zirai-don-uyarisi-sicaklik-6-8-derece-dusecek-2026.jpg",
+      "gorselKucuk": "assets/iha/canakkale-zirai-don-uyarisi-sicaklik-6-8-derece-dusecek-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "antalya-mersin-muz-ureticileri-ortak-hareket-karari-matso-2026",
@@ -94,7 +97,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/antalya-haberleri/matsoda-antalya-ve-mersindeki-muz-uretici-birlikleri-ortak-hareket-etme-karari-aldi-523098628"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/antalya-mersin-muz-ureticileri-ortak-hareket-karari-matso-2026.jpg",
+      "gorselKucuk": "assets/iha/antalya-mersin-muz-ureticileri-ortak-hareket-karari-matso-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "aydin-nazilli-kestane-uretimi-yuzde-45-dokek-kuyusu-2026",
