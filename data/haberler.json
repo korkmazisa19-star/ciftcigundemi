@@ -73,7 +73,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/balikesir-haberleri/esini-kaybetti-3-cocugu-icin-hayvanciliktan-vazgecmedi-523117376"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026.jpg",
+      "gorselKucuk": "assets/iha/balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026.mp4"
     },
     {
       "id": "konya-emirgazi-ciftlige-giren-kurt-koyunu-telef-etti-kamera-2026",
@@ -94,7 +98,10 @@
           "ad": "İHA (video)",
           "url": "https://www.iha.com.tr/konya-haberleri/ciftlige-giren-kurt-koyunu-telef-etti-o-anlar-kamerada-523163944"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/konya-emirgazi-ciftlige-giren-kurt-koyunu-telef-etti-kamera-2026.jpg",
+      "gorselKucuk": "assets/iha/konya-emirgazi-ciftlige-giren-kurt-koyunu-telef-etti-kamera-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "gaziantep-araban-5-bin-donum-yaglik-zeytin-hasadi-basladi-2026",
@@ -111,7 +118,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/gaziantep-haberleri/arabanda-yaglik-zeytin-hasadi-basladi-523074263"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/gaziantep-araban-5-bin-donum-yaglik-zeytin-hasadi-basladi-2026.jpg",
+      "gorselKucuk": "assets/iha/gaziantep-araban-5-bin-donum-yaglik-zeytin-hasadi-basladi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "elazig-tardip-ortak-makine-parki-hibe-cagrisi-uretici-orgutleri-2026",
@@ -132,7 +142,10 @@
           "ad": "Tarım ve Orman Bakanlığı (TARDİP duyurusu)",
           "url": "https://www.tarimorman.gov.tr/TRGM/Duyuru/698/Turkiyede-Depremden-Etkilenen-Illerde-Tarim-Sektorunun-Iyilesmesi-Projesi-_tardip_"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/elazig-tardip-ortak-makine-parki-hibe-cagrisi-uretici-orgutleri-2026.jpg",
+      "gorselKucuk": "assets/iha/elazig-tardip-ortak-makine-parki-hibe-cagrisi-uretici-orgutleri-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "canakkale-zirai-don-uyarisi-sicaklik-6-8-derece-dusecek-2026",
