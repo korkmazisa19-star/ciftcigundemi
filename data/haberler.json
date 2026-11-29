@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-29T15:10:00+03:00",
+  "guncelleme": "2026-11-29T20:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "gaziantep-buyuksehir-yuzde-50-hibeli-20-bin-sumak-fidani-nizip-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-11-29",
+      "eklenme": "2026-11-29T20:13:00+03:00",
+      "motif": "tohum",
+      "baslik": "Gaziantep Büyükşehir çiftçilere yüzde 50 hibeyle 20 bin sumak fidanı dağıttı",
+      "manset": "Kıraç araziye \"20 bin\" sumak fidanı",
+      "ozet": "Gaziantep Büyükşehir Belediyesi, üretimi çeşitlendirmek amacıyla çiftçilere yüzde 50 hibeli toplam 20 bin sumak fidanı verdi. Dağıtım töreni Nizip'in Uluyatır köyünde, belediye başkanı ve ziraat odası temsilcilerinin katılımıyla yapıldı. Coğrafi işaretli bir ürün olan sumak, kurağa dayanıklı olması nedeniyle sulama imkânı kısıtlı, kıraç ve engebeli arazilerde alternatif gelir kaynağı olarak görülüyor. Fidanlar dikimden sonraki ikinci yılda meyve vermeye başlıyor, beşinci-altıncı yılda tam verime ulaşıyor ve 20-25 yıl ürün verebiliyor.",
+      "neYapmali": "Sumak dikmek isteyen Gaziantepli üreticiler, sonraki dağıtımlar ve hibe şartları için Gaziantep Büyükşehir Belediyesi'nin tarım birimine ya da bağlı oldukları ziraat odasına başvurabilir; tam verim 5-6 yıl sürdüğünden arazi planlaması buna göre yapılmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/gaziantep-haberleri/gaziantep-buyuksehirden-ciftcilere-20-bin-sumak-fidani-destegi-523659182"
+        }
+      ]
+    },
+    {
+      "id": "balikesir-burhaniye-zeytin-hasadi-makine-kullanimi-artti-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-29",
+      "eklenme": "2026-11-29T20:12:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Burhaniye'de zeytin hasadında makine dönemi: Üreticiler maliyeti makineyle düşürmeye çalışıyor",
+      "manset": "Zeytinde çare \"makine\" oldu",
+      "ozet": "Edremit Körfezi'nde bereketli bir zeytin yılı yaşanırken Balıkesir'in Burhaniye ilçesinde hasat sürüyor ve dal silkeleyen makineleri kullananların sayısı artıyor. Bahçelerde çalışan üreticiler, makinelerin işi hızlandırdığını ve yüksek hasat maliyetini aşağı çektiğini anlatıyor. Öte yandan zeytinyağı fiyatlarının düşük kalması nedeniyle hem bahçe sahiplerinin hem de işçilerin kazançtan memnun olmadığı belirtiliyor. Üreticiler, düşük yağ fiyatı karşısında işçilik giderlerini makineleşmeyle dengelemeye çalıştıklarını söylüyor.",
+      "neYapmali": "Hasatta makine kullanmayı düşünen üreticiler, ziraat odalarının ortak kullanım makinelerini ve ilçe tarım müdürlüğünün makine-ekipman hibe çağrılarını takip edebilir; makineyle hasatta dal ve kabuk yaralanmalarına karşı bakır içerikli koruyucu uygulamalar için teknik personele danışmak faydalı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/balikesir-haberleri/zeytinde-maliyeti-dusurmenin-yolu-makinelesmekten-geciyor-523691667"
+        }
+      ]
+    },
     {
       "id": "hatay-karakilcik-bugdayi-35-dekar-tarim-lisesi-1-ton-tohum-2026",
       "kategori": "Bitkisel Üretim",
@@ -3585,46 +3619,6 @@
       "eklenme": "2026-11-09T22:29:00+03:00",
       "gorsel": "assets/iha/balikesir-savastepe-traktor-romork-reflektor-2026.jpg",
       "gorselKucuk": "assets/iha/balikesir-savastepe-traktor-romork-reflektor-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "canik-salep-tohumu-destegi-toprak-analizi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-09",
-      "motif": "tohum",
-      "baslik": "Canik'te toprak analizi salebe yeşil ışık yaktı: Belediye üreticiye tohum verecek",
-      "manset": "Canik'te yeni destek \"salep\" tohumu",
-      "ozet": "Samsun'un Canik ilçesinde belediye, gübre ve buğday tohumu yardımının ardından çiftçilere salep tohumu dağıtmaya hazırlanıyor. Başkan İbrahim Sandıkçı, ilgili kurumlarla yapılan toprak analizinde ilçe arazilerinin salep yetiştirmeye elverişli çıktığını söyledi. Belediye daha önce üreticilere 25,5 ton gübre ve 35 ton sertifikalı buğday tohumu sağlamıştı. Amaç ilçedeki ürün çeşitliliğini artırmak.",
-      "neYapmali": "Salep yetiştirmek isteyen Canikli üreticiler dağıtım şartları ve takvim için belediyenin tarım birimiyle görüşebilir. Ekimden önce kendi parselinin toprak analizini yaptırmak faydalı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/canik-belediyesinden-ureticiye-gubre-ve-tohum-destegi-513436288"
-        }
-      ],
-      "eklenme": "2026-11-09T22:28:00+03:00",
-      "gorsel": "assets/iha/canik-salep-tohumu-destegi-toprak-analizi-2026.jpg",
-      "gorselKucuk": "assets/iha/canik-salep-tohumu-destegi-toprak-analizi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "batman-sason-karakovan-bal-hasadi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-09",
-      "motif": "kovan",
-      "baslik": "Sason'un yaylalarında karakovan balı hasadı başladı: Uçar ailesi dünya pazarını hedefliyor",
-      "manset": "Festivalde kilosu \"400 bin\" lira görmüştü",
-      "ozet": "Batman'ın Sason ilçesine bağlı Boğazkapı köyünün yaylalarında, tezek ve toprakla yapılan karakovanlarda 2026'nın ilk bal hasadı yapılıyor. Uçar ailesi, arıların geven ve dağ kekiği gibi yöre bitkilerinden ürettiği balı Türkiye'de ve yurt dışında tanıtmayı amaçlıyor. İlkbaharda yerleştirilen kovanlar havaların soğuduğu kasımda açılıyor. Sason karakovan balı, daha önceki bir bal festivalinde kilosu 400 bin liradan alıcı bulmuştu.",
-      "neYapmali": "Yüksek fiyatlı yöresel bal satan üreticiler analiz raporu ve üretim belgelerini hazır bulundurmalı. Karakovan arıcılığı yapanlar, hasatta kolonilere kış için yeterli bal bırakmayı ihmal etmemeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/batman-haberleri/batmanli-ureticiler-dunyanin-en-kaliteli-balini-elde-etmeyi-hedefliyor-513364096"
-        }
-      ],
-      "eklenme": "2026-11-09T22:27:00+03:00",
-      "gorsel": "assets/iha/batman-sason-karakovan-bal-hasadi-2026.jpg",
-      "gorselKucuk": "assets/iha/batman-sason-karakovan-bal-hasadi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
