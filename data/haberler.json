@@ -77,7 +77,10 @@
           "ad": "Meteoroloji Genel Müdürlüğü",
           "url": "https://www.mgm.gov.tr/"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026.jpg",
+      "gorselKucuk": "assets/envato/aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026-k.jpg",
+      "gorselKaynak": "Temsili fotoğraf"
     },
     {
       "id": "nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026",
@@ -94,7 +97,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-tarimda-kuraklikla-mucadele-ele-alindi-523130591"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026.jpg",
+      "gorselKucuk": "assets/envato/nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026-k.jpg",
+      "gorselKaynak": "Temsili fotoğraf"
     },
     {
       "id": "balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026",
@@ -4631,9 +4637,7 @@
         "balik-4.jpg"
       ],
       "bugday": [],
-      "don": [
-        "don-8.jpg"
-      ],
+      "don": [],
       "findik": [
         "findik-5.jpg",
         "findik-6.jpg",
@@ -4644,9 +4648,7 @@
       "para": [],
       "sera": [],
       "sut": [],
-      "tohum": [
-        "tohum-8.jpg"
-      ],
+      "tohum": [],
       "traktor": [],
       "zeytin": [],
       "ayva": [
