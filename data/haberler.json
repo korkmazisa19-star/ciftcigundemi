@@ -4448,25 +4448,22 @@
     }
   ],
   "hava": {
-    "donem": "29 Kasım-3 Aralık",
-    "genel": "MGM tahminine göre önümüzdeki 5 günde izlenen 36 ilin 21'inde il merkezinde sıcaklık 0°C ve altına inecek; en soğuk il −6°C ile Ardahan, Trakya'da Edirne −5°C, İç Anadolu'da Yozgat −4°C ile en düşük değerleri görecek.",
-    "kaynak": "MGM 5 günlük il merkezi tahmini (29 Kasım 2026 08:30 itibarıyla)",
-    "haber": "aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026",
+    "donem": "30 Kasım-4 Aralık",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -2,
-        "not": "en soğuk 29 Kasım, −2°C"
+        "min": -4,
+        "not": "en soğuk 3 Aralık, −4°C"
       },
       {
         "il": "Kars",
-        "min": -3,
-        "not": "en soğuk 29 Kasım, −3°C"
+        "min": -4,
+        "not": "en soğuk 3 Aralık, −4°C"
       },
       {
         "il": "Ardahan",
-        "min": -6,
-        "not": "en soğuk 29 Kasım, −6°C"
+        "min": -5,
+        "not": "en soğuk 3 Aralık, −5°C"
       },
       {
         "il": "Van",
@@ -4474,26 +4471,27 @@
       },
       {
         "il": "Sivas",
+        "min": -3,
+        "not": "en soğuk 4 Aralık, −3°C"
+      },
+      {
+        "il": "Erzincan",
+        "min": 0
+      },
+      {
+        "il": "Kayseri",
+        "min": -3,
+        "not": "en soğuk 2 Aralık, −3°C"
+      },
+      {
+        "il": "Konya",
         "min": -1,
         "not": "en soğuk 2 Aralık, −1°C"
       },
       {
-        "il": "Erzincan",
-        "min": 2
-      },
-      {
-        "il": "Kayseri",
-        "min": -2,
-        "not": "en soğuk 2 Aralık, −2°C"
-      },
-      {
-        "il": "Konya",
-        "min": -2,
-        "not": "en soğuk 3 Aralık, −2°C"
-      },
-      {
         "il": "Ankara",
-        "min": 0
+        "min": -3,
+        "not": "en soğuk 4 Aralık, −3°C"
       },
       {
         "il": "Afyonkarahisar",
@@ -4508,40 +4506,41 @@
       {
         "il": "Kütahya",
         "min": -2,
-        "not": "en soğuk 2 Aralık, −2°C"
+        "not": "en soğuk 1 Aralık, −2°C"
       },
       {
         "il": "Uşak",
-        "min": -1,
-        "not": "en soğuk 2 Aralık, −1°C"
+        "min": -3,
+        "not": "en soğuk 4 Aralık, −3°C"
       },
       {
         "il": "Isparta",
-        "min": -1,
-        "not": "en soğuk 3 Aralık, −1°C"
+        "min": -4,
+        "not": "en soğuk 3 Aralık, −4°C"
       },
       {
         "il": "Malatya",
-        "min": 3
+        "min": 2
       },
       {
         "il": "Yozgat",
-        "min": -4,
-        "not": "en soğuk 1 Aralık, −4°C"
+        "min": -5,
+        "not": "en soğuk 1 Aralık, −5°C"
       },
       {
         "il": "Çorum",
-        "min": 0
-      },
-      {
-        "il": "Bolu",
         "min": -1,
         "not": "en soğuk 1 Aralık, −1°C"
       },
       {
+        "il": "Bolu",
+        "min": -3,
+        "not": "en soğuk 2 Aralık, −3°C"
+      },
+      {
         "il": "Edirne",
-        "min": -5,
-        "not": "en soğuk 2 Aralık, −5°C"
+        "min": -3,
+        "not": "en soğuk 2 Aralık, −3°C"
       },
       {
         "il": "Kırklareli",
@@ -4550,17 +4549,17 @@
       },
       {
         "il": "Tekirdağ",
-        "min": -2,
-        "not": "en soğuk 2 Aralık, −2°C"
-      },
-      {
-        "il": "Çanakkale",
         "min": -1,
         "not": "en soğuk 2 Aralık, −1°C"
       },
       {
+        "il": "Çanakkale",
+        "min": -1,
+        "not": "en soğuk 4 Aralık, −1°C"
+      },
+      {
         "il": "Balıkesir",
-        "min": 0
+        "min": 1
       },
       {
         "il": "Bursa",
@@ -4572,7 +4571,7 @@
       },
       {
         "il": "İzmir",
-        "min": 5
+        "min": 6
       },
       {
         "il": "Aydın",
@@ -4580,15 +4579,15 @@
       },
       {
         "il": "Denizli",
-        "min": 2
+        "min": 1
       },
       {
         "il": "Kocaeli",
-        "min": 4
+        "min": 5
       },
       {
         "il": "Sakarya",
-        "min": 6
+        "min": 5
       },
       {
         "il": "Samsun",
@@ -4596,7 +4595,7 @@
       },
       {
         "il": "Trabzon",
-        "min": 9
+        "min": 8
       },
       {
         "il": "Antalya",
@@ -4604,17 +4603,20 @@
       },
       {
         "il": "Adana",
-        "min": 9
+        "min": 7
       },
       {
         "il": "Şanlıurfa",
-        "min": 10
+        "min": 9
       },
       {
         "il": "İstanbul",
         "min": 4
       }
-    ]
+    ],
+    "genel": "MGM tahminine göre 30 Kasım-4 Aralık arasında izlenen 36 ilin 21'inde il merkezinde sıcaklık 0°C ve altına inecek; en soğuk değerler Ardahan ve Yozgat'ta −5°C, Erzurum ve Kars'ta −4°C olarak bekleniyor, Trakya'da Edirne ve Kırklareli −3°C'yi görecek.",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (29 Kasım 2026 20:13 itibarıyla)",
+    "haber": "aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026"
   },
   "fotograflar": {
     "klasor": "assets/foto/",
