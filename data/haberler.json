@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-29T20:13:00+03:00",
+  "guncelleme": "2026-11-29T23:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,43 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-28",
+      "eklenme": "2026-11-29T23:11:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Ordu Perşembe'de narenciye hasadı başladı: 80 ton mandalina bekleniyor, kilosu pazarda 25-30 lira",
+      "manset": "Karadeniz'de mandalina \"300 rakıma\" çıktı",
+      "ozet": "Fındığıyla bilinen Ordu'nun Perşembe ilçesinde mandalina, portakal ve limon hasadı başladı. İlçede bu sezon yaklaşık 80 ton mandalina, 40 ton portakal ve 20 ton limon rekoltesi bekleniyor. TZOB Yönetim Kurulu Üyesi Arslan Soydan, başta hobi olarak dikilen ağaçların ziraat odası ve tarım müdürlüğünün fidan dağıtımlarıyla yaygınlaştığını ve üretimin sahilden 300 rakıma kadar çıktığını anlattı. İnce kabuklu mandalina yerel pazarlarda kilosu 25-30 liradan alıcı buluyor. Soydan, üretim arttıkça pazarın yetmeyeceğini, marketler ve meyve suyu fabrikalarının da devreye girmesi gerektiğini söyledi.",
+      "neYapmali": "Bahçesine narenciye dikmek isteyen Ordulu üreticiler fidan dağıtımları ve uygun rakım bilgisi için ilçe tarım ve orman müdürlüğüne ya da ziraat odasına başvurabilir; ürünü pazar dışında değerlendirmek isteyenler market ve meyve suyu tesisleriyle önceden görüşmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ordu-haberleri/orduda-narenciye-hasadi-basladi-523029291"
+        }
+      ],
+      "gorsel": "assets/envato/ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026.jpg",
+      "gorselKucuk": "assets/envato/ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026-k.jpg",
+      "gorselKaynak": "Temsili fotoğraf"
+    },
+    {
+      "id": "elazig-sivrice-ilincak-8-zeytin-agacindan-250-kilo-hasat-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-29",
+      "eklenme": "2026-11-29T23:10:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Elazığ Sivrice'de \"burada yetişmez\" denilen zeytin 8 ağaçtan 250 kilo ürün verdi",
+      "manset": "\"Yetişmez\" dediler, 8 ağaçtan 250 kilo!",
+      "ozet": "Elazığ'ın Sivrice ilçesine bağlı Ilıncak köyünde çiftçi Erhan İnan, alternatif ürün olarak diktiği zeytin ağaçlarında hasadı sürdürüyor. İnan, yıllar önce Muğla'dan getirdiği 8 zeytin ağacını köylülerin zeytinin bölgede yetişmeyeceği yorumlarına rağmen bahçesine dikti. Ağaçların altına naylon serip sırıkla silkerek yaptığı hasatta 8 ağaçtan 250 kilogram zeytin topladı. Çiftçi, sonuçtan memnun kalarak ağaç sayısını artırmayı hedefliyor.",
+      "neYapmali": "Zeytin gibi alternatif ürünleri denemek isteyen Doğu Anadolu'daki üreticiler, çeşit seçimi ve don riskine karşı önlemler için önce ilçe tarım ve orman müdürlüğünden danışmanlık almalı ve küçük bir deneme bahçesiyle başlamalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-zeytin-hasadi-suruyor-523554657"
+        }
+      ]
+    },
     {
       "id": "gaziantep-buyuksehir-yuzde-50-hibeli-20-bin-sumak-fidani-nizip-2026",
       "kategori": "Hibe",
@@ -3582,46 +3619,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "erzincan-kirsal-kalkinma-169-milyon-hibe-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-09",
-      "motif": "para",
-      "baslik": "Erzincan'da kırsal kalkınma hibesi 169,6 milyon liraya ulaştı: Sera, besi ve arıcılık projeleri destek aldı",
-      "manset": "Erzincan'a \"169 milyon\" lira hibe",
-      "ozet": "Tarım ve Orman Bakanlığının 2026 Kırsal Kalkınma Yatırım Programı kapsamında Erzincan'daki tarımsal yatırımlara toplam 169 milyon 633 bin 109 lira hibe ayrıldı. Tarıma dayalı ekonomik yatırımlar için verilen 71 projeden 22'si onay alırken bu projelere 160 milyon lira tahsis edildi. Tasarruflu sulama başlığında onaylanan 16 projeye ise 9 milyon lira destek verildi. Listede modern sera, süt ve besi sığırcılığı, küçükbaş hayvancılık, süt toplama merkezleri ve arıcılık yatırımları bulunuyor; yatırımcılarla hibe sözleşmeleri imzalandı.",
-      "neYapmali": "Sonraki etaplara hazırlanmak isteyen üreticiler proje dosyası şartlarını il tarım müdürlüğünden öğrenebilir. Sözleşme imzalayan yatırımcıların takvime ve hibe koşullarına uyması önem taşıyor.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincan-tarimina-169-milyon-633-bin-liralik-hibe-destegi-513425739"
-        }
-      ],
-      "eklenme": "2026-11-09T22:30:00+03:00",
-      "gorsel": "assets/iha/erzincan-kirsal-kalkinma-169-milyon-hibe-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-kirsal-kalkinma-169-milyon-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "balikesir-savastepe-traktor-romork-reflektor-2026",
-      "kategori": "Makine",
-      "tarih": "2026-11-09",
-      "motif": "traktor",
-      "baslik": "Balıkesir'de traktör kazalarına karşı reflektör uygulaması Savaştepe'ye ulaştı",
-      "manset": "Traktör kazasına \"reflektör\" önlemi",
-      "ozet": "Balıkesir Büyükşehir Belediyesi, tarım araçlarının gece daha görünür olması için 20 ilçede yürüttüğü reflektör çalışmasını Savaştepe'de sürdürdü. Ulaşım Dairesi ekipleri Karacalar, Kurudere ve Çiftlikdere mahallelerinde traktör sahiplerinin römorklarına reflektif uyarı levhaları taktı. Uygulamayla kırsal yollarda yaşanan kazaların azaltılması ve can ile mal güvenliğinin korunması hedefleniyor.",
-      "neYapmali": "Balıkesir'deki çiftçiler uygulamanın kendi mahallelerine ne zaman geleceğini Büyükşehir Belediyesinden sorabilir. Akşam saatlerinde yola çıkacak traktör ve römorkların reflektör ile ışıklarının çalışır ve temiz olduğu kontrol edilmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/buyuksehir-belediyesinden-ciftcilere-reflektor-destegi-513497552"
-        }
-      ],
-      "eklenme": "2026-11-09T22:29:00+03:00",
-      "gorsel": "assets/iha/balikesir-savastepe-traktor-romork-reflektor-2026.jpg",
-      "gorselKucuk": "assets/iha/balikesir-savastepe-traktor-romork-reflektor-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "usak-kkyp-17-etap-yedek-liste-20-kasim-evrak",
       "kategori": "Hibe",
       "tarih": "2026-11-07",
@@ -4651,9 +4648,7 @@
       "elma": [
         "elma-7.jpg"
       ],
-      "narenciye": [
-        "narenciye-7.jpg"
-      ],
+      "narenciye": [],
       "pamuk": [
         "pamuk-3.jpg"
       ],
