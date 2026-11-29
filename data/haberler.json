@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-29T12:13:00+03:00",
+  "guncelleme": "2026-11-29T15:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "hatay-karakilcik-bugdayi-35-dekar-tarim-lisesi-1-ton-tohum-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-29",
+      "eklenme": "2026-11-29T15:10:00+03:00",
+      "motif": "bugday",
+      "baslik": "Hatay'da atalık karakılçık buğdayı yeniden toprakla buluşuyor: 35 dekarda ekim başladı",
+      "manset": "Atalık buğday \"35 dekarda\" yeniden",
+      "ozet": "Hatay Büyükşehir Belediyesi, kentin yerel tohumlarından karakılçık buğdayını korumak ve yaygınlaştırmak için bir üretim ve eğitim projesi başlattı. Proje için 1 ton tohumluk karakılçık buğdayı sağlandı; ekim, Saadet-Yusuf Mıstıkoğlu Tarım Lisesi ile birlikte 35 dekarlık alanda yapılacak. Öğrenciler ekimden hasada kadar her aşamada sahada yer alacak. Belediye daha önce aynı okulun 52 dekarlık arazisinde buğday üretimini desteklemiş, elde edilen ürün una dönüştürülerek 15 ilçedeki ihtiyaç sahibi ailelere dağıtılmıştı.",
+      "neYapmali": "Yerel tohumla üretim yapmak isteyen Hataylı çiftçiler, atalık tohum projeleri ve tohum temini için Hatay Büyükşehir Belediyesi'nin tarım birimine ya da ilçe tarım müdürlüğüne başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/hatay-haberleri/hatayda-35-dekarlik-alanda-karakilcik-bugdayi-uretilecek-523642759"
+        }
+      ],
+      "gorsel": "assets/iha/hatay-karakilcik-bugdayi-35-dekar-tarim-lisesi-1-ton-tohum-2026.jpg",
+      "gorselKucuk": "assets/iha/hatay-karakilcik-bugdayi-35-dekar-tarim-lisesi-1-ton-tohum-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "aydin-17-ilcede-cuma-bulusmalari-2027-cks-kayit-incir-depolama-2026",
+      "kategori": "Destek",
+      "tarih": "2026-11-29",
+      "eklenme": "2026-11-29T15:09:00+03:00",
+      "motif": "para",
+      "baslik": "Aydın'da tarım ekipleri 17 ilçede çiftçiyle buluştu: gündemde 2027 ÇKS kaydı ve incir depolama",
+      "manset": "17 ilçede aynı gün \"çiftçi buluşması\"",
+      "ozet": "Aydın Tarım ve Orman İl Müdürlüğü, Cuma Buluşmaları kapsamında 17 ilçede eş zamanlı olarak üreticilerle toplantı yaptı. Bozdoğan'dan Yenipazar'a kadar her ilçede belirlenen bir mahallede kurulan masalarda 2027 yılı Çiftçi Kayıt Sistemi (ÇKS) işlemleri anlatıldı. İncirin kurutulması ve depolanması, zeytin, kestane ve pamuk üretimi ile B-Reçete uygulaması da konuşulan başlıklar arasındaydı. Üreticiler yaşadıkları sorunları ve taleplerini doğrudan teknik personele iletti.",
+      "neYapmali": "Aydınlı üreticiler 2027 ÇKS kaydı ve B-Reçete uygulamasıyla ilgili sorularını bağlı oldukları ilçe tarım ve orman müdürlüğüne iletebilir; destek başvurularının ön koşulu olan ÇKS kaydını zamanında yenilemeleri önemli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/aydin-haberleri/aydinda-17-ilcede-ureticilerle-tarim-bulusmasi-523569192"
+        }
+      ],
+      "gorsel": "assets/iha/aydin-17-ilcede-cuma-bulusmalari-2027-cks-kayit-incir-depolama-2026.jpg",
+      "gorselKucuk": "assets/iha/aydin-17-ilcede-cuma-bulusmalari-2027-cks-kayit-incir-depolama-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "artvin-ardanuc-yesil-bal-kilosu-60-bin-lira-2026",
       "kategori": "Hayvancılık",
@@ -3585,50 +3625,6 @@
       "eklenme": "2026-11-09T22:27:00+03:00",
       "gorsel": "assets/iha/batman-sason-karakovan-bal-hasadi-2026.jpg",
       "gorselKucuk": "assets/iha/batman-sason-karakovan-bal-hasadi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "elazig-kar-zirai-don-uyarisi-8-11-kasim",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-08",
-      "motif": "don",
-      "baslik": "Elazığ'da kar başladı: Meteoroloji zirai don riskine karşı 11 Kasım'a kadar uyardı",
-      "manset": "Elazığ'da don uyarısı \"11 Kasım\" dek",
-      "ozet": "Elazığ merkezi ile bazı ilçeler 8 Kasım'da kar yağışıyla karşılaştı, kimi yollar ve park halindeki araçlar kısmen beyaza büründü. Meteoroloji 13. Bölge Müdürlüğü yağıştan önce yaptığı uyarıda kuzeyli yönlerden kuvvetli rüzgâr ve yer yer kısa süreli fırtına beklendiğini bildirmişti. Aynı uyarı, 8-11 Kasım arasını zirai don riski açısından kapsıyor. Meteoroloji 4. Bölge Müdürlüğü de Antalya'nın iç ve yüksek kesimleri için 10 Kasım saat 08.00'e kadar yer yer hafif don öngörüyor.",
-      "neYapmali": "Bölgedeki üreticiler örtü altı ürünleri ve açıkta kalan fideleri gece ve sabah saatleri için korumaya alıp sulama hatlarını donmaya karşı boşaltmalı. Ürünü TARSİM güvencesinde olanlar olası zararı poliçe koşullarına göre süresi içinde bildirmeli.",
-      "kaynaklar": [
-        {
-          "ad": "Son Dakika (DHA)",
-          "url": "https://sondakika.com/guncel/haber-meteoroloji-8-11-kasim-icin-elazig-a-zirai-don-uya-20407673"
-        },
-        {
-          "ad": "Son Alanya",
-          "url": "https://www.sonalanya.com/haber-antalyada-zirai-don-alarmi-51152.html"
-        }
-      ],
-      "eklenme": "2026-11-09T07:32:00+03:00",
-      "gorsel": "assets/envato/elazig-kar-zirai-don-uyarisi-8-11-kasim.jpg",
-      "gorselKucuk": "assets/envato/elazig-kar-zirai-don-uyarisi-8-11-kasim-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
-    },
-    {
-      "id": "sarigol-sofralik-uzum-yuzde-70-bagda-alici-yok-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-08",
-      "motif": "para",
-      "baslik": "Sarıgöl'de sofralık üzüm alıcı bekliyor: Ürünün yaklaşık yüzde 70'i hâlâ asmada",
-      "manset": "Bağda bekleyen üzüm \"yüzde 70\"",
-      "ozet": "Manisa'nın Sarıgöl ilçesinde üreticiler, 2026 sezonunda satışların tıkanması üzerine çekirdeksiz sofralık sultaniyi örtü altında tutarak kasımda piyasanın açılmasını umuyor. Normalde bu dönemde kesimin yaklaşık yüzde 80'i tamamlanırken bu yıl ürünün yaklaşık yüzde 70'i bağda satılmayı bekliyor. Pazara uygun üzümün yalnızca belirli günlerde ve 10-15 liradan alıcı bulduğu aktarılıyor. Üretici Mücahit Saraç, yüksek maliyet ve az sayıdaki alıcı nedeniyle iç piyasanın dar kaldığını, ıskartaya ayrılan üzümün de bağda durduğunu söylüyor.",
-      "neYapmali": "Üreticiler örtü altındaki üründe çürüme kontrolünü sıklaştırmalı, satış imkânları için ziraat odası ve kooperatiflerle görüşmeli. Fiyat ve satış kararını kendi maliyetini hesaplayarak vermeli.",
-      "kaynaklar": [
-        {
-          "ad": "Herkes Duysun",
-          "url": "https://herkesduysun.com/ekonomi/sarigol-uzum-baglarinda-tonlarca-uzum-ortu-altinda-081126247/"
-        }
-      ],
-      "eklenme": "2026-11-09T07:31:00+03:00",
-      "gorsel": "assets/iha/sarigol-sofralik-uzum-yuzde-70-bagda-alici-yok-2026.jpg",
-      "gorselKucuk": "assets/iha/sarigol-sofralik-uzum-yuzde-70-bagda-alici-yok-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
