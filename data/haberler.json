@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-29T08:13:00+03:00",
+  "guncelleme": "2026-11-29T12:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -59,6 +59,47 @@
   ],
   "haberler": [
     {
+      "id": "artvin-ardanuc-yesil-bal-kilosu-60-bin-lira-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-11-29",
+      "eklenme": "2026-11-29T12:13:00+03:00",
+      "motif": "kovan",
+      "baslik": "Artvin'in yeşil balı yılda 5-10 kiloyla sınırlı, kilosu 60 bin liradan alıcı buluyor",
+      "manset": "Yeşil balın kilosu \"60 bin lira\"!",
+      "ozet": "Artvin'in Ardanuç ilçesine bağlı Zekeriya köyü ile 2 bin 800 rakımlı Aksu Yaylası'nda üretilen yeşil bal, alışılmış bal renklerinden ayrılan açık ve koyu yeşil tonlarıyla dikkat çekiyor. Yılda yalnızca 5 ila 10 kilogram elde edilen bal kilosu 60 bin liradan satılıyor; müşteriler aylar önceden sıraya giriyor ve yurt dışından da talep geliyor. Arıcılar, eylülde yapılan sağımda petekleri tek tek inceleyip yeşil gözleri ayırıyor. 25 yıllık arıcı Ahmet Pehlivan, yörede eskiden tüketilmeyen balın değerinin 2017'deki bilimsel analizlerle anlaşıldığını anlatıyor.",
+      "neYapmali": "Yöresel ve nadir bal üreten arıcılar, ürünlerini laboratuvar analiziyle belgeleyip coğrafi işaret ve izlenebilirlik için il tarım ve orman müdürlüğüne danışabilir; alıcılar analiz raporu olmayan ürüne yüksek fiyat ödememeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/artvin-haberleri/artvinde-yilda-5-ila-10-kilogram-arasinda-elde-edilen-yesil-bal-kilosu-60-bin-tlden-satiliyor-523532163"
+        }
+      ],
+      "gorsel": "assets/iha/artvin-ardanuc-yesil-bal-kilosu-60-bin-lira-2026.jpg",
+      "gorselKucuk": "assets/iha/artvin-ardanuc-yesil-bal-kilosu-60-bin-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/artvin-ardanuc-yesil-bal-kilosu-60-bin-lira-2026.mp4"
+    },
+    {
+      "id": "yalova-balik-hali-hamsi-300-palamut-200-lira-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-11-29",
+      "eklenme": "2026-11-29T12:12:00+03:00",
+      "motif": "balik",
+      "baslik": "Yalova Balık Hali'nde hava etkisi: hamsi 300, iri palamudun tanesi 200 lira",
+      "manset": "Palamudun tanesi \"200 lira\"",
+      "ozet": "Olumsuz hava koşulları Yalova'da balıkçı tezgâhlarına zam olarak yansıdı. Yalova Balık Hali'nde hamsinin kilogramı 300 liradan, istavrit 200 liradan, levrek 550 liradan, çinekop ise 600-700 lira aralığında satılıyor. Hal esnafı, avlanan palamut miktarının azaldığını ve daha önce 80-100 lira olan iri palamudun tanesinin 200 liraya çıktığını anlattı. Esnafa göre palamut sezonu birkaç ay içinde kapanacak ve tezgâhlarda yerini çinekop gibi türler alacak.",
+      "neYapmali": "Balıkçılar av planını Meteoroloji'nin deniz ve rüzgâr uyarılarına göre yapmalı; tüketiciler ise fiyatları hal ve semt tezgâhları arasında karşılaştırarak alışveriş yapabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/yalova-haberleri/yalovada-hava-kosullari-balik-fiyatlarini-etkiledi-523586605"
+        }
+      ],
+      "gorsel": "assets/iha/yalova-balik-hali-hamsi-300-palamut-200-lira-2026.jpg",
+      "gorselKucuk": "assets/iha/yalova-balik-hali-hamsi-300-palamut-200-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
       "id": "aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026",
       "kategori": "Zirai Don",
       "tarih": "2026-11-28",
@@ -78,9 +119,9 @@
           "url": "https://www.mgm.gov.tr/"
         }
       ],
-      "gorsel": "assets/envato/aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026.jpg",
-      "gorselKucuk": "assets/envato/aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
+      "gorsel": "assets/iha/aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026.jpg",
+      "gorselKucuk": "assets/iha/aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026",
@@ -98,9 +139,9 @@
           "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-tarimda-kuraklikla-mucadele-ele-alindi-523130591"
         }
       ],
-      "gorsel": "assets/envato/nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026.jpg",
-      "gorselKucuk": "assets/envato/nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
+      "gorsel": "assets/iha/nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026.jpg",
+      "gorselKucuk": "assets/iha/nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026",
@@ -3588,46 +3629,6 @@
       "eklenme": "2026-11-09T07:31:00+03:00",
       "gorsel": "assets/iha/sarigol-sofralik-uzum-yuzde-70-bagda-alici-yok-2026.jpg",
       "gorselKucuk": "assets/iha/sarigol-sofralik-uzum-yuzde-70-bagda-alici-yok-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bati-karadeniz-26-bin-ton-balik-aksu-hamsi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-08",
-      "motif": "balik",
-      "baslik": "Batı Karadeniz'de bu sezon yaklaşık 26 bin ton balık avlandı: Kooperatif temsilcisi hamsiden umutlu değil",
-      "manset": "Batı Karadeniz'de \"26 bin ton\" av",
-      "ozet": "Su Ürünleri Kooperatifler Birliği Batı Karadeniz Temsilcisi Bülent Aksu, bölgede sezon içinde yaklaşık 26 bin ton balık avlandığını aktardı. Aksu, hava koşullarının avı zayıflattığını, artan masraflar yüzünden balıkçının beklediğini kazanamadığını belirtti; palamudun bolluğunu zayıf bir hamsi sezonunun işareti olarak yorumlayıp denizde çok az hamsi bulunduğunu söyledi. Palamut 125, hamsi 250 liradan satılıyor; istavrit ve mezgit avının ise süreceği ifade ediliyor.",
-      "neYapmali": "Balıkçılar av planını hava tahminlerine göre yapmalı, istavrit ve mezgit avında geçerli av yasaklarını ve boy sınırlarını il müdürlüğünden teyit etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "Herkes Duysun",
-          "url": "https://herkesduysun.com/ekonomi/bati-karadeniz-de-26-bin-ton-balik-avlandi-081126237/"
-        }
-      ],
-      "eklenme": "2026-11-09T07:30:00+03:00",
-      "gorsel": "assets/envato/bati-karadeniz-26-bin-ton-balik-aksu-hamsi-2026.jpg",
-      "gorselKucuk": "assets/envato/bati-karadeniz-26-bin-ton-balik-aksu-hamsi-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf: Envato"
-    },
-    {
-      "id": "ayvalik-ziraat-odasi-bandirma-traktor-fabrikasi-gezisi",
-      "kategori": "Makine",
-      "tarih": "2026-11-08",
-      "motif": "traktor",
-      "baslik": "Ayvalıklı çiftçiler Bandırma'da traktör üretimini yerinde inceledi",
-      "manset": "Çiftçiler \"traktör fabrikasında\"",
-      "ozet": "Ayvalık Ziraat Odası Meclis Başkanı Ersan Adli öncülüğündeki çiftçiler, Bandırma'daki bir traktör fabrikasında üretim aşamalarını ve yeni tarım makinesi teknolojilerini gördü. Adli, bu gezilerin her ay düzenlendiğini ve Bergama, Dikili, Ayvalık, Gömeç, Burhaniye ile Edremit'ten çiftçilerin sırayla katıldığını anlattı. Amaçlarının üreticinin gelişen teknolojiyi takip etmesini sağlayarak verim ve kaliteyi artırmak olduğunu dile getirdi.",
-      "neYapmali": "Bölgedeki üreticiler bir sonraki gezi için bağlı oldukları ziraat odasına danışabilir. Makine alımından önce birkaç bayiden teknik özellik ve fiyat karşılaştırması yapmak faydalı olur.",
-      "kaynaklar": [
-        {
-          "ad": "Herkes Duysun",
-          "url": "https://herkesduysun.com/ekonomi/ayvalikli-ciftciler-traktor-fabrikasini-gezdi-081126446/"
-        }
-      ],
-      "eklenme": "2026-11-09T07:29:00+03:00",
-      "gorsel": "assets/iha/ayvalik-ziraat-odasi-bandirma-traktor-fabrikasi-gezisi.jpg",
-      "gorselKucuk": "assets/iha/ayvalik-ziraat-odasi-bandirma-traktor-fabrikasi-gezisi-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
