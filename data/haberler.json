@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-28T23:10:00+03:00",
+  "guncelleme": "2026-11-29T08:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,44 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "aydin-zirai-don-uyarisi-29-kasim-4-aralik-il-merkezi-4-derece-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-11-28",
+      "eklenme": "2026-11-29T08:13:00+03:00",
+      "motif": "don",
+      "baslik": "Aydın'da 29 Kasım-4 Aralık arası zirai don uyarısı: İç ve yüksek kesimlerde risk var",
+      "manset": "Aydın'da uyarı \"4 Aralık\"a kadar sürecek",
+      "ozet": "Aydın İl Tarım ve Orman Müdürlüğü, Meteoroloji 2. Bölge Müdürlüğü verilerine dayanarak üreticilere zirai don uyarısı yaptı. Buna göre 29 Kasım Pazar gününden itibaren ilde hava sıcaklıklarının 6 ila 8 derece düşmesi, il merkezinde ise sıcaklığın 4 dereceye kadar inmesi bekleniyor. Özellikle iç kesimler ile yüksek rakımlı bölgelerde hafif zirai don görülebileceği belirtildi. Uyarı 29 Kasım saat 10.00'da başlayıp 4 Aralık Cuma günü 23.59'a kadar geçerli olacak.",
+      "neYapmali": "Hassas sebze, fide ve narenciye alanlarında örtü ve sulama gibi dona karşı önlemleri gece saatlerinden önce alın. Güncel tahminleri MGM'den ve Aydın İl Tarım ve Orman Müdürlüğü duyurularından takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/aydin-haberleri/aydinda-zirai-don-uyarisi-523227573"
+        },
+        {
+          "ad": "Meteoroloji Genel Müdürlüğü",
+          "url": "https://www.mgm.gov.tr/"
+        }
+      ]
+    },
+    {
+      "id": "nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-28",
+      "eklenme": "2026-11-29T08:12:00+03:00",
+      "motif": "tohum",
+      "baslik": "Niğde'de akademisyenler kuraklığa karşı yem bitkisi seçimi ve toprak yönetimini konuştu",
+      "manset": "Yoncaya alternatif \"silajlık soya\" mı?",
+      "ozet": "Niğde Ömer Halisdemir Üniversitesi Tarım Bilimleri ve Teknolojileri Fakültesi'nde iklim krizi ve kuraklıkla mücadelede sürdürülebilir tarım konulu bir panel düzenlendi. Panelde su yetersizliği karşısında silajlık soya ve mısır üretimi ele alınırken soyanın yoncanın yerini tutup tutamayacağı tartışıldı. Konuşmacılar yem bitkisi seçiminde bölgenin iklimi ve su kaynaklarının dikkate alınması gerektiğini vurguladı. Tarım arazilerinin planlı kullanılması, toprak sağlığının korunması ve düzensiz yağışların verim ile kaliteye etkisi de panelin başlıkları arasındaydı.",
+      "neYapmali": "Gelecek sezon yem bitkisi planlarken tarlanızın su durumunu ve bölgenizin yağış düzenini hesaba katın. Tür ve çeşit seçimi için il ya da ilçe tarım müdürlüğünden ve ziraat fakültelerinden görüş alabilirsiniz.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-tarimda-kuraklikla-mucadele-ele-alindi-523130591"
+        }
+      ]
+    },
     {
       "id": "balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026",
       "kategori": "Hayvancılık",
@@ -3587,26 +3625,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "zeytin-maliyet-50-tl-akhisar-20-tl-uzzk-tarim-sen",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-09",
-      "motif": "zeytin",
-      "baslik": "Rekor zeytin rekoltesinde maliyet tartışması: Üretici kilosu 50 liraya çıkan ürünü 20 liradan satıyor",
-      "manset": "Maliyet 50, satış \"20 lira\"!",
-      "ozet": "2026-2027 sezonunda toplam zeytin rekoltesi 4 milyon 30 bin ton, zeytinyağı üretimi 588 bin ton, sofralık üretim ise 1 milyon 163 bin ton olarak tahmin ediliyor. Habere göre yalnızca toplama maliyeti kilo başına 25 lirayı, bakımla birlikte toplam maliyet 50 lirayı buluyor; Akhisar'da toptan fiyat ise 20 lira. Zeytinyağında en az 250 lira olarak hesaplanan maliyete karşılık piyasa 170-180 lira düzeyinde. Ulusal Zeytin ve Zeytinyağı Konseyi Başkanı Mustafa Tan, sektörde karamsarlık olduğunu, yere dökülen tanelerin toplanmaması nedeniyle rekoltenin düşebileceğini söyledi. Tarım-Sen Genel Başkanı Umut Kocagöz ise Tarım Kredi, Marmarabirlik ve Tariş'in üretici lehine piyasaya girmesini istedi.",
-      "neYapmali": "Üreticiler satış öncesinde kooperatif ve borsa fiyatlarını karşılaştırmalı, toplama işçiliğini kendi maliyetine göre hesaplamalı. Kooperatif alım duyurularını yakın takip etmekte fayda var.",
-      "kaynaklar": [
-        {
-          "ad": "Cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/tarihi-rekolteye-karsin-uretici-zarar-ediyor-zeytin-dalda-kalma-tehlikesiyle-karsi-karsiya-2554567"
-        }
-      ],
-      "eklenme": "2026-11-09T05:32:00+03:00",
-      "gorsel": "assets/envato/zeytin-maliyet-50-tl-akhisar-20-tl-uzzk-tarim-sen.jpg",
-      "gorselKucuk": "assets/envato/zeytin-maliyet-50-tl-akhisar-20-tl-uzzk-tarim-sen-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
-    },
-    {
       "id": "usak-kkyp-17-etap-yedek-liste-20-kasim-evrak",
       "kategori": "Hibe",
       "tarih": "2026-11-07",
@@ -3625,26 +3643,6 @@
       "gorsel": "assets/envato/usak-kkyp-17-etap-yedek-liste-20-kasim-evrak.jpg",
       "gorselKucuk": "assets/envato/usak-kkyp-17-etap-yedek-liste-20-kasim-evrak-k.jpg",
       "gorselKaynak": "Temsili fotoğraf"
-    },
-    {
-      "id": "konya-huyuk-cilek-don-ortu-kasim-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-07",
-      "motif": "don",
-      "baslik": "Konya Hüyük'te çilek üreticileri don uyarısı üzerine tarlaları özel örtüyle kapattı",
-      "manset": "Çilek tarlaları \"örtü\" altında",
-      "ozet": "Çilek üretim merkezlerinden Konya'nın Hüyük ilçesinde üreticiler, Meteoroloji'nin hafta sonu için yaptığı zirai don uyarısının ardından önlem aldı. Gece sıcaklıklarının sıfırın altına düşme ihtimaline karşı tarlalar, ısıyı tutan özel tarım örtüleriyle kaplandı. Üretici Mehmet Kanat, beklenen gece donuna karşı kendilerinin ve bölgedeki diğer çiftçilerin örtülerini hazırladığını söyledi.",
-      "neYapmali": "Don riski bulunan bölgelerde üreticiler MGM'nin güncel uyarılarını izlemeli, örtüleri akşam saatlerinden önce sererek rüzgârla açılmayacak şekilde sabitlemeli. Olası zarar için TARSİM poliçe şartlarını kontrol etmek faydalı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA / Son Dakika",
-          "url": "https://www.sondakika.com/cevre/haber-konya-huyuk-te-cilek-ureticileri-don-tehlikesine-k-20405979/"
-        }
-      ],
-      "eklenme": "2026-11-09T05:30:00+03:00",
-      "gorsel": "assets/envato/konya-huyuk-cilek-don-ortu-kasim-2026.jpg",
-      "gorselKucuk": "assets/envato/konya-huyuk-cilek-don-ortu-kasim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "turuncgil-sezonu-7-milyon-ton-2-milyar-dolar-2026",
