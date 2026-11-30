@@ -74,9 +74,9 @@
           "url": "https://www.iha.com.tr/ordu-haberleri/orduda-narenciye-hasadi-basladi-523029291"
         }
       ],
-      "gorsel": "assets/envato/ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026.jpg",
-      "gorselKucuk": "assets/envato/ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
+      "gorsel": "assets/iha/ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026.jpg",
+      "gorselKucuk": "assets/iha/ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "elazig-sivrice-ilincak-8-zeytin-agacindan-250-kilo-hasat-2026",
@@ -93,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-zeytin-hasadi-suruyor-523554657"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/elazig-sivrice-ilincak-8-zeytin-agacindan-250-kilo-hasat-2026.jpg",
+      "gorselKucuk": "assets/iha/elazig-sivrice-ilincak-8-zeytin-agacindan-250-kilo-hasat-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "gaziantep-buyuksehir-yuzde-50-hibeli-20-bin-sumak-fidani-nizip-2026",
@@ -110,7 +113,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/gaziantep-haberleri/gaziantep-buyuksehirden-ciftcilere-20-bin-sumak-fidani-destegi-523659182"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/gaziantep-buyuksehir-yuzde-50-hibeli-20-bin-sumak-fidani-nizip-2026.jpg",
+      "gorselKucuk": "assets/iha/gaziantep-buyuksehir-yuzde-50-hibeli-20-bin-sumak-fidani-nizip-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "balikesir-burhaniye-zeytin-hasadi-makine-kullanimi-artti-2026",
@@ -127,7 +133,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/balikesir-haberleri/zeytinde-maliyeti-dusurmenin-yolu-makinelesmekten-geciyor-523691667"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/balikesir-burhaniye-zeytin-hasadi-makine-kullanimi-artti-2026.jpg",
+      "gorselKucuk": "assets/iha/balikesir-burhaniye-zeytin-hasadi-makine-kullanimi-artti-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "hatay-karakilcik-bugdayi-35-dekar-tarim-lisesi-1-ton-tohum-2026",
@@ -4648,7 +4657,9 @@
       "elma": [
         "elma-7.jpg"
       ],
-      "narenciye": [],
+      "narenciye": [
+        "narenciye-7.jpg"
+      ],
       "pamuk": [
         "pamuk-3.jpg"
       ],
