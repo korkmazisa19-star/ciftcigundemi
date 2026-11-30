@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-30T07:50:00+03:00",
+  "guncelleme": "2026-11-30T12:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "antalya-gazipasa-zeytin-fabrikalari-24-saat-yaglik-zeytin-10-15-lira-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-11-30T12:09:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Gazipaşa'da zeytin fabrikaları 24 saat çalışıyor: Yağlık zeytin 10-15 liraya kadar düştü",
+      "manset": "Yağlık zeytin 40'tan \"10-15 liraya\"",
+      "ozet": "Antalya'nın Gazipaşa ilçesinde zeytin hasadı kasımın son günlerinde zirveye ulaştı; ürün girişine yetişmek için yağ fabrikaları gece gündüz çalışıyor ve bazı işletmelerin önünde uzun traktör kuyrukları oluşuyor. Antalya Ticaret Borsası meslek komitesi yöneticisi Zafer Tan, Türkiye'de geçen yıl 300 bin ton civarında olan zeytinyağı üretiminin bu sezon 600 bin ile 900 bin ton arasında olmasının beklendiğini söyledi. Sektör temsilcilerine göre geçen yıl 80 liranın altına inmeyen salamuralık zeytin bu sezon 50 lira dolayında, 40 liranın altına inmeyen yağlık zeytin ise 10-15 lira bandında alıcı buluyor. Üreticiler, kilogram maliyetinin 180 liraya yaklaştığını belirttikleri zeytinyağında taban fiyat ve destek talep ediyor.",
+      "neYapmali": "Toplanan zeytini dalda ya da çuvalda bekletmeden sıkıma götürün; bekleme kaliteyi düşürür. Satıştan önce birden fazla fabrika ve alıcıdan fiyat alın, kooperatif ya da birlik üzerinden satış seçeneklerini sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/antalya-haberleri/zeytin-hasadi-rekor-kiriyor-fabrikalar-24-saat-araliksiz-calismaya-basladi-524086230"
+        }
+      ]
+    },
+    {
+      "id": "kayseri-buyuksehir-12-mahallede-ges-hayvan-icme-suyu-41-milyon-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-11-30T12:08:00+03:00",
+      "motif": "sut",
+      "baslik": "Kayseri'de 12 mahalleye güneş enerjili hayvan içme suyu tesisi: Yatırım 41 milyon lira",
+      "manset": "Hayvanın suyu artık \"güneşten\"",
+      "ozet": "Kayseri Büyükşehir Belediyesi, Develi, Yeşilhisar, Tomarza, Sarıoğlan, Kocasinan ve Melikgazi ilçelerindeki 12 mahallede güneş enerjisiyle çalışan sondaj tesisleri kurdu. Yaklaşık 41 milyon liraya mal olan projede 7,5 ile 15 kW arası güç üreten sistemler, suyu çıkarmak için gereken elektriği kendisi üretiyor. Böylece büyükbaş ve küçükbaş hayvanların yanında yaban hayvanlarının da içme suyu sağlanırken üreticinin elektrik ve su gideri ortadan kalkıyor. Develi Çayırözü'ndeki sondajdan çıkan suyun bir kısmı da Sultan Sazlığı'na aktarılıyor.",
+      "neYapmali": "Mahallenizde hayvan içme suyu sorunu varsa muhtarlık aracılığıyla Kayseri Büyükşehir Belediyesi Kırsal Hizmetler Daire Başkanlığı'na başvurup projenin kapsamını sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kayseri-haberleri/buyuksehirden-hayvanciliga-41-milyon-tllik-ges-destekli-su-yatirimi-524082746"
+        }
+      ]
+    },
     {
       "id": "erzincan-caglayan-camurlu-tarlada-pancar-hasadi-232-bin-ton-2026",
       "kategori": "Bitkisel Üretim",
@@ -3540,50 +3574,6 @@
       "eklenme": "2026-11-09T23:13:00+03:00",
       "gorsel": "assets/iha/cankiri-akoren-kurt-saldirisi-20-kucukbas-telef-2026.jpg",
       "gorselKucuk": "assets/iha/cankiri-akoren-kurt-saldirisi-20-kucukbas-telef-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adana-kozan-4-6-deprem-afad-9-kasim-2026",
-      "kategori": "Gündem",
-      "tarih": "2026-11-09",
-      "motif": "para",
-      "baslik": "Adana Kozan'da 4,6 büyüklüğünde deprem: Sarsıntı kent merkezi ve çevre ilçelerde hissedildi",
-      "manset": "Kozan'da \"4,6\" büyüklüğünde deprem",
-      "ozet": "AFAD, 9 Kasım günü saat 15.28'de Adana'nın Kozan ilçesinde 4,6 büyüklüğünde deprem kaydedildiğini duyurdu. Yerin 15 kilometre derinliğinde oluşan sarsıntı, Adana merkezde ve çevre ilçelerde hissedildi. Kozan'daki iş yerlerinin güvenlik kameraları, depremi hissedenlerin dışarı çıktığı anları kaydetti.",
-      "neYapmali": "Artçı sarsıntılar ve resmî bilgiler için AFAD duyuruları takip edilmeli; çiftlik, ahır ve depolarda hasar gören yapılara kontrol edilmeden girilmemelidir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/kozanda-4-6-buyuklugunde-deprem-513478879"
-        },
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/kozanda-depremi-hissedenler-boyle-kacisti-513503558"
-        }
-      ],
-      "eklenme": "2026-11-09T23:12:00+03:00",
-      "gorsel": "assets/iha/adana-kozan-4-6-deprem-afad-9-kasim-2026.jpg",
-      "gorselKucuk": "assets/iha/adana-kozan-4-6-deprem-afad-9-kasim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "ordu-akkus-harman-yangini-5-ton-findik-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-09",
-      "motif": "findik",
-      "baslik": "Ordu Akkuş'ta fındık harmanında yangın: Yaklaşık 5 ton ürün zarar gördü",
-      "manset": "Harman yangını \"5 ton\" fındığı vurdu",
-      "ozet": "Ordu'nun Akkuş ilçesi Gürgenliyatak Mahallesi'nde bir üreticiye ait yaklaşık 100 metrekarelik fındık harmanında 8 Kasım akşamı yangın çıktı. İtfaiyenin müdahalesiyle söndürülen yangında harmanda bulunan yaklaşık 5 ton fındık zarar gördü. Yangının nedeni henüz bilinmiyor, inceleme başlatıldı.",
-      "neYapmali": "Harman ve depolarda elektrik tesisatı ile ısı kaynaklarını kontrol etmek, kurutma alanlarının çevresini yanıcı atıklardan arındırmak önem taşıyor.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ordu-haberleri/orduda-yaklasik-5-ton-findik-yanginda-zarar-gordu-513455846"
-        }
-      ],
-      "eklenme": "2026-11-09T23:11:00+03:00",
-      "gorsel": "assets/iha/ordu-akkus-harman-yangini-5-ton-findik-2026.jpg",
-      "gorselKucuk": "assets/iha/ordu-akkus-harman-yangini-5-ton-findik-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
