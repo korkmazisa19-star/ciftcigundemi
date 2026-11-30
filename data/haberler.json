@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-30T12:09:00+03:00",
+  "guncelleme": "2026-11-30T15:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "diyarbakir-cermik-uzum-ureticileri-pestil-pekmez-satis-cagrisi-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-11-30T15:11:00+03:00",
+      "motif": "para",
+      "baslik": "Çermikli üzüm üreticileri elde kalan pestil ve pekmez için tüketiciden destek istedi",
+      "manset": "Üzüm bol, pestil \"elde kaldı\"",
+      "ozet": "Diyarbakır'ın Çermik ilçesine bağlı Kuyu Mahallesi'nde bu yıl bol yağış nedeniyle üzüm üretimi arttı. Sonbaharda yağmurların erken başlaması yüzünden üreticiler üzümün önemli bir kısmını taze olarak satamadı. Ürünü pekmez, pestil, cevizli sucuk ve üzüm helvasına işleyen üreticiler, üretim fazlası nedeniyle bu ürünleri de pazarlamakta zorlanıyor. Üreticiler vatandaşları hazır içecek ve atıştırmalıklar yerine kendi doğal ürünlerini almaya çağırdı.",
+      "neYapmali": "Elinde işlenmiş üzüm ürünü kalan üreticiler kooperatif, belediye üretici pazarları ve yerel satış noktalarını sorabilir. Ürünleri etiketleyip saklama koşullarına dikkat etmek satış süresini uzatır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/diyarbakir-haberleri/diyarbakirda-uzum-ureticilerinden-vatandaslara-cagri-524131681"
+        }
+      ]
+    },
+    {
+      "id": "kutahya-344-ureticiye-yem-bitkisi-tohumu-3320-dekar-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-11-30T15:10:00+03:00",
+      "motif": "tohum",
+      "baslik": "Kütahya'da 344 üreticiye yarı yarıya destekle yem bitkisi tohumu: 3 bin 320 dekarda ekim yapılacak",
+      "manset": "Yem tohumunun \"yarısı\" il özel idareden",
+      "ozet": "Kütahya'da kaba yem üretimini artırmak ve hayvancılıkta yem giderlerini düşürmek amacıyla 344 üreticiye yem bitkisi tohumu verildi. Merkez ve Tavşanlı'da 85 üretici 1.000 dekarda ekilecek yem bezelyesi tohumu aldı. Emet, Hisarcık, Çavdarhisar, Dumlupınar ve Merkez'de ise 259 üretici 2 bin 320 dekar için Macar fiği tohumu teslim aldı. Tohum bedelinin yüzde 50'sini İl Özel İdaresi, yüzde 50'sini üretici karşıladı. İl Tarım ve Orman Müdürlüğü desteklerin süreceğini bildirdi.",
+      "neYapmali": "Tohumu alan üreticiler ekimi zamanında yapıp ekim alanını müdürlük kayıtlarıyla uyumlu tutmalı. Yeni dönem yem bitkisi desteklerine katılmak isteyenler ilçe tarım ve orman müdürlüğünden başvuru takvimini sormalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-344-ureticiye-yem-bitkisi-tohumu-destegi-524096374"
+        }
+      ]
+    },
     {
       "id": "antalya-gazipasa-zeytin-fabrikalari-24-saat-yaglik-zeytin-10-15-lira-2026",
       "kategori": "Piyasa",
@@ -3534,46 +3568,6 @@
       "eklenme": "2026-11-09T23:30:00+03:00",
       "gorsel": "assets/iha/burhaniye-bahcelikoy-zeytinyagi-marka-genc-girisimci-2026.jpg",
       "gorselKucuk": "assets/iha/burhaniye-bahcelikoy-zeytinyagi-marka-genc-girisimci-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "ahlat-yuvadami-kar-tipi-126-kucukbas-bulundu-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-09",
-      "motif": "koyun",
-      "baslik": "Ahlat'ta kar ve tipide kaybolan 126 küçükbaş, jandarma ve köylülerin aramasıyla bulundu",
-      "manset": "Tipide kaybolan \"126 küçükbaş\" bulundu!",
-      "ozet": "Bitlis'in Ahlat ilçesine bağlı Yuvadamı köyünde kar ve tipi nedeniyle kaybolan 126 küçükbaş hayvan bulunarak sahiplerine teslim edildi. Köylülerin 112 Acil Çağrı Merkezi'ne yaptığı ihbarın ardından Ahlat Merkez Jandarma Karakol Komutanlığı timleri arazide arama başlattı. Köylülerle birlikte yürütülen çalışmada kayıp hayvanların tamamına ulaşıldı.",
-      "neYapmali": "Kar ve tipi uyarılarında hayvanları meraya çıkarmamak ve kaybolma durumunda vakit kaybetmeden 112'ye haber vermek gerekiyor.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bitlis-haberleri/ahlatta-kaybolan-126-kucukbas-hayvan-bulundu-513349734"
-        }
-      ],
-      "eklenme": "2026-11-09T23:14:00+03:00",
-      "gorsel": "assets/iha/ahlat-yuvadami-kar-tipi-126-kucukbas-bulundu-2026.jpg",
-      "gorselKucuk": "assets/iha/ahlat-yuvadami-kar-tipi-126-kucukbas-bulundu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "cankiri-akoren-kurt-saldirisi-20-kucukbas-telef-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-09",
-      "motif": "koyun",
-      "baslik": "Çankırı Akören'de kurt saldırısı: 20 küçükbaş telef oldu, 9 hayvan yaralandı",
-      "manset": "Kurt saldırısında \"20 küçükbaş\" telef oldu",
-      "ozet": "Çankırı'nın Merkez ilçesine bağlı Akören köyünde bir vatandaşa ait küçükbaş hayvanlar otladıkları alanda ölü bulundu. İncelemede 20 hayvanın kurtlar tarafından parçalandığı, 9 hayvanın da yaralandığı belirlendi. Olay kırsal alanda otlatma sırasında yaşandı.",
-      "neYapmali": "Otlatmada sürüyü çoban ve koruma köpeğiyle gözetmek, hayvan kaybını muhtarlık ve il/ilçe tarım müdürlüğüne bildirmek, TARSİM poliçesi varsa hasarı sigortaya iletmek faydalı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/cankiri-haberleri/cankirida-kurtlarin-saldirdigi-20-hayvan-telef-olurken-9u-da-yaralandi-513506194"
-        }
-      ],
-      "eklenme": "2026-11-09T23:13:00+03:00",
-      "gorsel": "assets/iha/cankiri-akoren-kurt-saldirisi-20-kucukbas-telef-2026.jpg",
-      "gorselKucuk": "assets/iha/cankiri-akoren-kurt-saldirisi-20-kucukbas-telef-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
