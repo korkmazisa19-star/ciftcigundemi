@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-30T15:11:00+03:00",
+  "guncelleme": "2026-11-30T20:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -59,6 +59,47 @@
   ],
   "haberler": [
     {
+      "id": "istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-11-30T20:13:00+03:00",
+      "motif": "misir",
+      "baslik": "Çatalca'da dere taştı: çeltik ve mısır tarlaları sel suyuyla kaplandı",
+      "manset": "Çatalca'da tarlalar \"sular altında\"",
+      "ozet": "İstanbul'un Çatalca ilçesinde 29 Kasım'da gün boyu süren sağanak, bölgedeki derenin taşmasına yol açtı. Genellikle çeltik ve mısır ekilen tarım arazileri sel sularıyla kaplandı; havadan çekilen görüntülerde tarlaların tamamen suya gömüldüğü görüldü. Bölge sakinlerinin anlattığına göre tarlalarda mahsur kalan 30-40 kişi AFAD ekiplerince kayıklarla kurtarıldı. Tarlalarda şu an ekili ürün bulunmaması zararı sınırlarken, arazilerdeki konteynerler su altında kaldı.",
+      "neYapmali": "Sel zararı gören üreticiler hasar tespiti için ilçe tarım ve orman müdürlüğüne başvurmalı, TARSİM poliçesi varsa hasarı vakit kaybetmeden bildirmeli. Sular çekilene kadar tarlalara araçla girilmemeli, MGM uyarıları takip edilmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/istanbul-haberleri/catalcada-sel-nedeniyle-su-altinda-kalan-tarim-arazileri-goruntulendi-524091483"
+        }
+      ],
+      "gorsel": "assets/iha/istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026.jpg",
+      "gorselKucuk": "assets/iha/istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026.mp4"
+    },
+    {
+      "id": "gaziantep-islahiye-nurdagi-yer-fistigi-hasadi-5350-ton-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-11-30T20:12:00+03:00",
+      "motif": "tohum",
+      "baslik": "İslahiye ve Nurdağı'nda yer fıstığı hasadı sürüyor: 5 bin 350 ton rekolte bekleniyor",
+      "manset": "Yer fıstığında \"5.350 ton\" beklentisi",
+      "ozet": "Gaziantep'in İslahiye ve Nurdağı ilçelerinde toplam 8 bin 915 dekar alana ekilen yer fıstığının hasadı devam ediyor. Mevsimlik tarım işçileri sabahın erken saatlerinde tarlaya girip akşama kadar çalışıyor. Özellikle İslahiye'ye bağlı Elbistanhöyüğü Mahallesi'ndeki hasatla birlikte iki ilçede 5 bin 350 ton ürün alınması öngörülüyor. Toplanan fıstıklar Gaziantep, Adana ve Osmaniye'deki alıcılara gönderiliyor.",
+      "neYapmali": "Hasat edilen yer fıstığı küf ve aflatoksin riskine karşı nemi düşene kadar iyi havalanan ortamda kurutulmalı. Satış öncesi birkaç alıcıdan fiyat alınması ve sözleşmeli satışların yazılı yapılması önerilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/gaziantep-haberleri/islahiye-ve-nurdaginda-yer-fistigi-hasadi-devam-ediyor-524158302"
+        }
+      ],
+      "gorsel": "assets/iha/gaziantep-islahiye-nurdagi-yer-fistigi-hasadi-5350-ton-2026.jpg",
+      "gorselKucuk": "assets/iha/gaziantep-islahiye-nurdagi-yer-fistigi-hasadi-5350-ton-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
       "id": "diyarbakir-cermik-uzum-ureticileri-pestil-pekmez-satis-cagrisi-2026",
       "kategori": "Piyasa",
       "tarih": "2026-11-30",
@@ -73,7 +114,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/diyarbakir-haberleri/diyarbakirda-uzum-ureticilerinden-vatandaslara-cagri-524131681"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/diyarbakir-cermik-uzum-ureticileri-pestil-pekmez-satis-cagrisi-2026.jpg",
+      "gorselKucuk": "assets/iha/diyarbakir-cermik-uzum-ureticileri-pestil-pekmez-satis-cagrisi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kutahya-344-ureticiye-yem-bitkisi-tohumu-3320-dekar-2026",
@@ -90,7 +134,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-344-ureticiye-yem-bitkisi-tohumu-destegi-524096374"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kutahya-344-ureticiye-yem-bitkisi-tohumu-3320-dekar-2026.jpg",
+      "gorselKucuk": "assets/iha/kutahya-344-ureticiye-yem-bitkisi-tohumu-3320-dekar-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "antalya-gazipasa-zeytin-fabrikalari-24-saat-yaglik-zeytin-10-15-lira-2026",
@@ -107,7 +154,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/antalya-haberleri/zeytin-hasadi-rekor-kiriyor-fabrikalar-24-saat-araliksiz-calismaya-basladi-524086230"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/antalya-gazipasa-zeytin-fabrikalari-24-saat-yaglik-zeytin-10-15-lira-2026.jpg",
+      "gorselKucuk": "assets/iha/antalya-gazipasa-zeytin-fabrikalari-24-saat-yaglik-zeytin-10-15-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kayseri-buyuksehir-12-mahallede-ges-hayvan-icme-suyu-41-milyon-2026",
@@ -124,7 +174,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/kayseri-haberleri/buyuksehirden-hayvanciliga-41-milyon-tllik-ges-destekli-su-yatirimi-524082746"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kayseri-buyuksehir-12-mahallede-ges-hayvan-icme-suyu-41-milyon-2026.jpg",
+      "gorselKucuk": "assets/iha/kayseri-buyuksehir-12-mahallede-ges-hayvan-icme-suyu-41-milyon-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "erzincan-caglayan-camurlu-tarlada-pancar-hasadi-232-bin-ton-2026",
@@ -3528,46 +3581,6 @@
       "eklenme": "2026-11-09T23:32:00+03:00",
       "gorsel": "assets/iha/bursa-yenisehir-ciftlik-yangini-3-buyukbas-2026.jpg",
       "gorselKucuk": "assets/iha/bursa-yenisehir-ciftlik-yangini-3-buyukbas-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kirikhan-karadurmuslu-circir-yangin-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-09",
-      "motif": "pamuk",
-      "baslik": "Hatay Kırıkhan'daki çırçır fabrikasında çıkan yangın can kaybı olmadan söndürüldü",
-      "manset": "Çırçır fabrikasında \"yangın\" söndürüldü",
-      "ozet": "Hatay'ın Kırıkhan ilçesi Karadurmuşlu Mahallesi'ndeki bir çırçır fabrikasında nedeni henüz bilinmeyen bir yangın çıktı. Bölgeye gelen itfaiye ekipleri alevleri kısa sürede kontrol altına aldı. Olayda can kaybı ya da yaralanma yaşanmadı; soğutma çalışması yapılıp güvenlik önlemleri alındı.",
-      "neYapmali": "Ürününü çırçıra teslim eden pamuk üreticileri fabrikayla görüşerek kendi partilerinin durumunu ve kantar belgelerini teyit etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/hatay-haberleri/kirikhanda-circir-fabrikasinda-yangin-kontrol-altina-alindi-513427542"
-        }
-      ],
-      "eklenme": "2026-11-09T23:31:00+03:00",
-      "gorsel": "assets/iha/kirikhan-karadurmuslu-circir-yangin-2026.jpg",
-      "gorselKucuk": "assets/iha/kirikhan-karadurmuslu-circir-yangin-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "burhaniye-bahcelikoy-zeytinyagi-marka-genc-girisimci-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-09",
-      "motif": "zeytin",
-      "baslik": "Burhaniye'de 20 yaşındaki girişimci, anneannesinin köyünün adını zeytinyağına marka yaptı",
-      "manset": "Köyün adı \"zeytinyağı\" markası oldu",
-      "ozet": "Balıkesir'in Burhaniye ilçesinde 20 yaşındaki girişimci Kaan Ulusoy, belediye önünde açtığı stantta zeytin ve zeytinyağı ürünlerini tanıttı. Ulusoy, Çanakkale Ezine'ye bağlı olan anneannesinin köyü Bahçeliköy'ün adını markası olarak kullandığını anlattı. Genç üretici, markalı yağa ilginin iyi olduğunu söyledi.",
-      "neYapmali": "Ürününü kendi adıyla satmak isteyen üreticiler Türk Patent ve Marka Kurumu'ndan marka tescili için bilgi almalı, yağlarını izlenebilir etiket ve analiz belgesiyle pazarlamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/koyun-adini-zeytinyagina-marka-yapti-513496056"
-        }
-      ],
-      "eklenme": "2026-11-09T23:30:00+03:00",
-      "gorsel": "assets/iha/burhaniye-bahcelikoy-zeytinyagi-marka-genc-girisimci-2026.jpg",
-      "gorselKucuk": "assets/iha/burhaniye-bahcelikoy-zeytinyagi-marka-genc-girisimci-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
