@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-29T23:11:00+03:00",
+  "guncelleme": "2026-11-30T07:50:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "erzincan-caglayan-camurlu-tarlada-pancar-hasadi-232-bin-ton-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-11-30T07:50:00+03:00",
+      "motif": "pancar",
+      "baslik": "Erzincan'da yağış tarlaları çamura çevirdi: Pancar hasadı makine yerine dirgen ve kürekle sürüyor",
+      "manset": "Makine saplandı, pancar \"kürekle\" çıkıyor",
+      "ozet": "Erzincan'da son günlerdeki yağış ve soğuk hava, şeker pancarı tarlalarını çamurla kapladı. Ağırlaşan toprakta traktörler ve söküm makineleri ilerlemekte zorlanınca hasat yavaşladı. Özellikle Çağlayan beldesindeki üreticiler, makinenin giremediği yerlerde dirgen, çatal ve kürekle toprakta kalan pancarları topluyor. Kentte 44 bin 762 dekarda yapılan şeker pancarı üretiminin 232 bin 974 tona ulaştığı belirtiliyor. Çiftçiler sabahın erken saatlerinden geceye kadar çalışarak hasadı tamamlamaya çalışıyor.",
+      "neYapmali": "Hasadı geciken üreticiler, kantar ve teslim takvimindeki olası değişiklikler için bağlı oldukları pancar kooperatifi ya da şeker fabrikasıyla görüşmeli; zarar oluşursa TARSİM poliçesi varsa hasarı vakit kaybetmeden bildirmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzincan-haberleri/camura-bata-cika-pancar-hasadi-523983832"
+        }
+      ],
+      "gorsel": "assets/iha/erzincan-caglayan-camurlu-tarlada-pancar-hasadi-232-bin-ton-2026.jpg",
+      "gorselKucuk": "assets/iha/erzincan-caglayan-camurlu-tarlada-pancar-hasadi-232-bin-ton-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "ordu-persembe-7-hamsi-festivali-5-ton-palamut-bollugu-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-11-29",
+      "eklenme": "2026-11-30T07:49:00+03:00",
+      "motif": "balik",
+      "baslik": "Perşembe Hamsi Festivali'nde 5 ton hamsi ikram edildi: Palamut bolluğu hamsi bulmayı zorlaştırdı",
+      "manset": "Palamut bol, hamsi \"yarıya\" indi",
+      "ozet": "Ordu'nun sakin şehir unvanlı Perşembe ilçesinde bu yıl yedincisi düzenlenen Hamsi Festivali'nde yaklaşık 5 ton hamsi ikram edildi. Belediye Başkanı Cihat Albayrak, bu sezon palamut bolluğu nedeniyle hamsi temininde zorlandıklarını, açığı ilçedeki balık esnafının desteğiyle kapattıklarını söyledi. Geçen yılki festivalde 10 ton hamsi ikram edildiği hatırlatıldı. Festivalde hamsinin yanında pancar çorbası, mısır ekmeği ve ilçenin coğrafi işaretli cevizli helvası da sunuldu.",
+      "neYapmali": "Hamsi avına çıkan balıkçılar ve balık satıcıları, sezonun seyrine göre av ve satış planlamasını yaparken il tarım ve orman müdürlüğünün av yasakları ile boy sınırı duyurularını takip etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ordu-haberleri/sakin-sehirde-hamsi-festivali-5-ton-hamsi-saatler-icerisinde-tuketildi-523669825"
+        }
+      ],
+      "gorsel": "assets/iha/ordu-persembe-7-hamsi-festivali-5-ton-palamut-bollugu-2026.jpg",
+      "gorselKucuk": "assets/iha/ordu-persembe-7-hamsi-festivali-5-ton-palamut-bollugu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026",
       "kategori": "Bitkisel Üretim",
@@ -3547,26 +3587,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "nigde-bozkoy-alic-sirke-meyve-suyu-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-09",
-      "motif": "tohum",
-      "baslik": "Niğde'de dağlardan toplanan alıç, sirke ve meyve suyuna dönüşüyor",
-      "manset": "\"Yaban elması\" sirkeye dönüşüyor",
-      "ozet": "Niğde'nin dağlık alanlarında ve vadilerinde kendiliğinden yetişen alıç, sonbaharda toplanmaya başladı. Yörede yaban elması olarak bilinen meyve, Çiftlik ilçesine bağlı Bozköy beldesinde vatandaşlar tarafından ağaç altlarından toplanıyor. Mayhoş tadıyla bilinen alıç taze tüketildiği gibi meyve suyu ve sirke yapımında da değerlendiriliyor.",
-      "neYapmali": "Doğadan toplanan ürünlerin kendi köy ve belde sınırlarında, ağaçlara zarar vermeden toplanması; satış yapılacaksa ilçe tarım müdürlüğünden bilgi alınması önerilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/nigde-haberleri/daglardan-toplaniyor-sirke-ve-meyve-suyuna-donusuyor-513354768"
-        }
-      ],
-      "eklenme": "2026-11-09T23:10:00+03:00",
-      "gorsel": "assets/iha/nigde-bozkoy-alic-sirke-meyve-suyu-2026.jpg",
-      "gorselKucuk": "assets/iha/nigde-bozkoy-alic-sirke-meyve-suyu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "artvin-kemalpasa-sultanselim-coban-300-koyun-kar-kurtarma-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-11-09",
@@ -3586,26 +3606,6 @@
       "gorselKucuk": "assets/iha/artvin-kemalpasa-sultanselim-coban-300-koyun-kar-kurtarma-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/artvin-kemalpasa-sultanselim-coban-300-koyun-kar-kurtarma-2026.mp4"
-    },
-    {
-      "id": "nilkoop-marmarabirlik-toprak-analizi-protokol-3-yil-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-09",
-      "motif": "zeytin",
-      "baslik": "Marmarabirlik üyeleri toprak ve bitki analizini NİLKOOP laboratuvarında indirimli yaptırabilecek",
-      "manset": "Zeytin üreticisine \"indirimli\" analiz",
-      "ozet": "Nilüfer Tarımsal Kalkınma Kooperatifi (NİLKOOP) ile Marmara Zeytin Tarım Satış Kooperatifleri Birliği arasında toprak yönetimi ve verimlilik odaklı bir protokol imzalandı. Bursa'da Nilüfer Belediyesi Halk Evi'ndeki törende imzaları NİLKOOP Başkanı Resul Tarman ile Marmarabirlik Başkanı Ali Yıldız attı. Üç yıl geçerli anlaşmayla Nilüfer Tarımsal Analiz Laboratuvarı toprak, bitki ve diğer tarımsal numuneleri yürürlükteki tarifeden indirimli inceleyecek. Taraflar zeytinde kaliteyi artırmayı ve girdi maliyetini azaltmayı amaçlıyor.",
-      "neYapmali": "Marmarabirlik üyesi üreticiler indirim koşullarını ve numune alma yöntemini bağlı oldukları kooperatiften öğrenebilir. Gübreleme planından önce yaptırılacak toprak analizi gereksiz girdi harcamasını azaltmaya yardımcı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bursa-haberleri/nilkooptan-zeytin-ureticileri-ile-isbirligi-513483336"
-        }
-      ],
-      "eklenme": "2026-11-09T22:37:00+03:00",
-      "gorsel": "assets/iha/nilkoop-marmarabirlik-toprak-analizi-protokol-3-yil-2026.jpg",
-      "gorselKucuk": "assets/iha/nilkoop-marmarabirlik-toprak-analizi-protokol-3-yil-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "erzincan-buzagi-malak-kuzu-oglak-destek-1-aralik-2026",
