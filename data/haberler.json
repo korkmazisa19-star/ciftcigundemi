@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-30T20:13:00+03:00",
+  "guncelleme": "2026-11-30T23:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "ordu-mesudiye-3-mahallede-sulama-havuzu-ve-hatlari-yenileniyor-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-11-30T23:10:00+03:00",
+      "motif": "tohum",
+      "baslik": "Ordu Mesudiye'de 3 mahallede sulama havuzları ve hatları yenileniyor: Atıl araziler üretime dönecek",
+      "manset": "Atıl tarlalara \"sulama\" müjdesi",
+      "ozet": "Ordu Büyükşehir Belediyesi, DOKAP ve ilçe belediyesi iş birliğiyle Mesudiye'nin Çavdar, Kale ve Konacık mahallelerinde sulama altyapısı yenileniyor. Proje kapsamında mevcut sulama havuzları onarılıyor, yeni havuzlar ve su alma yapıları inşa ediliyor, eski hatlar yenilenip yeni hatlar çekiliyor. Sulama yetersizliği nedeniyle ilçede yüzlerce dekar arazi boş kalıyordu. Çalışmayla sulu tarım alanlarının genişlemesi ve özellikle yem bitkisi üretiminin artarak hayvancılığa katkı sağlaması hedefleniyor.",
+      "neYapmali": "Proje mahallelerindeki üreticiler, sulamaya açılacak parseller ve su kullanım düzeni için muhtarlıklar ve Ordu Büyükşehir Belediyesi ile görüşmeli. Sulu tarıma geçecek arazilerde yem bitkisi ekimi için ilçe tarım müdürlüğünden destek ve tohum programları sorulabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ordu-haberleri/ordunun-tarimsal-sulama-altyapisi-guclendiriliyor-524121478"
+        }
+      ]
+    },
+    {
+      "id": "eskisehir-sarikaya-zeytin-hasadi-aralikta-20-bin-fidan-dagitilacak-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-11-30T23:09:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Eskişehir'de zeytin hasadı şenliği: Aralık ayında 20 bin fidan daha dağıtılacak",
+      "manset": "Aralıkta \"20 bin\" zeytin fidanı",
+      "ozet": "Eskişehir Büyükşehir Belediyesi, Osmangazi Üniversitesi (ESOGÜ) ve Kent Konseyi iş birliğiyle Sarıcakaya'daki ESOGÜ Mayıslar Yerleşkesi'nde zeytin hasadı etkinliği düzenlendi. Belediye Başkanı Ayşe Ünlüce, kentte bugüne kadar 42 bin zeytin fidanı dağıtıldığını ve aralık ayında 20 bin fidanın daha üreticilere ulaştırılacağını açıkladı. Yerleşkede yetişen zeytinlerden elde edilen yağ, şişe ve teneke ambalajlarda belediyenin üretici marketlerinde satılıyor. Belediye ayrıca Laçin bölgesinde de bir zeytin bahçesi kurdu.",
+      "neYapmali": "Aralık ayındaki fidan dağıtımından yararlanmak isteyen Eskişehirli üreticiler başvuru koşulları ve tarihleri için Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi'ni takip etmeli. Fidan dikilecek arazinin don riski ve drenaj durumu önceden değerlendirilmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/eskisehir-haberleri/eskisehirin-altin-damlasi-zeytinyagi-icin-hasat-heyecani-524194818"
+        }
+      ]
+    },
     {
       "id": "istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026",
       "kategori": "Zirai Don",
@@ -3523,26 +3557,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "manisa-yunusemre-ucpinar-zeytin-receli-patent-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-09",
-      "eklenme": "2026-11-10T00:33:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Manisa'da 56 yaşındaki üretici zeytinden reçel yaptı, patent için başvuruya hazırlanıyor",
-      "manset": "Zeytinden \"reçel\" oldu, patent yolda",
-      "ozet": "Manisa Yunusemre'deki Üçpınar Zeytin Festivali'nde kurulan Kadın El Emeği Pazarı'nda en çok ilgi gören ürünlerden biri zeytin reçeli oldu. Reçeli hazırlayan 56 yaşındaki Naciye Gürbulut, tadına bakanların ürünü beğendiğini ifade etti. Yunusemre Belediyesi ile kent konseyinin iş birliğiyle düzenlenen iki günlük pazarda kadın üreticiler yöresel ürünlerini satışa sundu. Gürbulut, ürünü için patent başvurusu yapmayı planladığını söyledi.",
-      "neYapmali": "Yöresel ürünlerini markalaştırmak isteyen üreticiler, patent ve marka tescili konusunda Türk Patent ve Marka Kurumu ile il tarım müdürlüklerinden bilgi alabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/manisa-haberleri/zeytinden-recel-yapti-festivalin-ilgi-odagi-oldu-513465888"
-        }
-      ],
-      "gorsel": "assets/iha/manisa-yunusemre-ucpinar-zeytin-receli-patent-2026.jpg",
-      "gorselKucuk": "assets/iha/manisa-yunusemre-ucpinar-zeytin-receli-patent-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "erzincan-dereyurt-103-koyun-motosiklet-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-11-09",
@@ -3562,26 +3576,6 @@
       "gorselKucuk": "assets/iha/erzincan-dereyurt-103-koyun-motosiklet-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/erzincan-dereyurt-103-koyun-motosiklet-2026.mp4"
-    },
-    {
-      "id": "bursa-yenisehir-ciftlik-yangini-3-buyukbas-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-09",
-      "motif": "sut",
-      "baslik": "Bursa Yenişehir'de büyükbaş çiftliği yandı: 50 hayvan kurtarıldı, 3'ü telef oldu",
-      "manset": "Çiftlik yandı, \"50 hayvan\" kurtarıldı",
-      "ozet": "Bursa'nın Yenişehir ilçesindeki bir büyükbaş çiftliğinde saat 15.00 sıralarında yangın çıktı ve alevler kısa sürede işletmeyi sardı. İtfaiye ekipleri yaklaşık 50 hayvanı kurtarırken 3 büyükbaş telef oldu. Söndürülen yangında çiftlik kullanılamaz hale geldi. Yangının nedeni için inceleme başlatıldı.",
-      "neYapmali": "Üreticiler ahırdaki elektrik tesisatını ve yem-saman depolarını gözden geçirmeli, yangın tüpü bulundurmalı; hasar durumunda itfaiye raporu alıp varsa sigorta şirketine başvurmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bursa-haberleri/bursada-ciftlik-yangini-3-buyukbas-hayvan-telef-oldu-513502433"
-        }
-      ],
-      "eklenme": "2026-11-09T23:32:00+03:00",
-      "gorsel": "assets/iha/bursa-yenisehir-ciftlik-yangini-3-buyukbas-2026.jpg",
-      "gorselKucuk": "assets/iha/bursa-yenisehir-ciftlik-yangini-3-buyukbas-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "artvin-kemalpasa-sultanselim-coban-300-koyun-kar-kurtarma-2026",
