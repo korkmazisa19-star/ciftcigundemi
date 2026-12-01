@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-01T12:09:00+03:00",
+  "guncelleme": "2026-12-01T15:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "adana-kozan-10-donum-serada-muz-uretimi-kesim-fiyati-47-lira-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-01",
+      "eklenme": "2026-12-01T15:11:00+03:00",
+      "motif": "sera",
+      "baslik": "Kozan'da buğday ve ayçiçeğini bırakan üretici 10 dönüm serada muz yetiştiriyor",
+      "manset": "Çukurova'da buğday yerine \"muz\"",
+      "ozet": "Adana'nın Kozan ilçesinde çiftçi Fatih Kara, getirisi düşen buğday, arpa ve ayçiçeği yerine 10 dönümlük bir serada muz üretimine geçti. Ekim ayında başlayan hasat ocak ayına kadar sürecek; meyvenin olgunluğuna göre üç günde bir kesim yapılıyor ve günlük hasat 5 ile 10 ton arasında değişiyor. Kara, kesim fiyatının sezon başında 60 lira olduğunu, şu anda kilogram başına 47 liraya gerilediğini söyledi. Hasat edilen muzlar Mersin'e gönderiliyor; üretici ayrıca bir kiraz bahçesi de kurduğunu belirtti.",
+      "neYapmali": "Alternatif ürüne geçmeyi düşünen üreticiler, sera kurulumu ve muz gibi bakım isteyen türler için önce il ve ilçe tarım müdürlüklerinden iklim, su ve pazar uygunluğu konusunda danışmanlık almalı. Yatırım öncesinde nem, sulama ve gübreleme maliyetleri ile alıcı bağlantıları netleştirilmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adana-haberleri/cukurovada-alisilmis-tarimin-disina-cikan-uretici-10-donum-serada-muz-uretmeye-basladi-524571372"
+        }
+      ]
+    },
+    {
+      "id": "diyarbakir-17-ilcede-150-bin-meyve-fidani-dagitimi-basladi-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-01",
+      "eklenme": "2026-12-01T15:10:00+03:00",
+      "motif": "tohum",
+      "baslik": "Diyarbakır Büyükşehir 17 ilçede çiftçilere 150 bin meyve fidanı dağıtıyor",
+      "manset": "17 ilçeye \"150 bin\" meyve fidanı",
+      "ozet": "Diyarbakır Büyükşehir Belediyesi Kırsal Hizmetler Dairesi, kırsal hanelerin gelirini artırmak için 17 ilçede çiftçilere meyve fidanı dağıtımına başladı. Dağıtılacak fidanların 65 bini fıstık, 50 bini badem, 15 bini ceviz, 7 bini cennet hurması, 5 bini zeytin, 4'er bini de üzüm ve erik. Başvurularda en az 3, en fazla 15 dönümlük bahçe kurulması şartı aranıyor. Belediye, önümüzdeki dönemde dağıtacağı fidanları kendi sahasında yetiştirmeyi planlıyor.",
+      "neYapmali": "Diyarbakır'da bahçe kurmak isteyen çiftçiler başvuru koşullarını Büyükşehir Belediyesi Kırsal Hizmetler Dairesi'nden öğrenmeli; 3-15 dönüm arası uygun arazi şartını önceden belgelemek gerekir. Fidanlar teslim alındıktan sonra bekletilmeden, toprak tavında dikilmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/diyarbakir-haberleri/diyarbakirin-17-ilcesinde-ciftcilere-150-bin-meyve-fidani-dagitilmaya-baslandi-524576916"
+        }
+      ]
+    },
     {
       "id": "samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026",
       "kategori": "Hayvancılık",
@@ -3522,46 +3556,6 @@
       ],
       "gorsel": "assets/iha/tokat-basciftlik-erken-kar-elma-dalinda-dondu-2026.jpg",
       "gorselKucuk": "assets/iha/tokat-basciftlik-erken-kar-elma-dalinda-dondu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "ankara-elmadag-edige-ciftlik-yangini-4-bin-balya-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-10",
-      "eklenme": "2026-11-10T08:10:00+03:00",
-      "motif": "sut",
-      "baslik": "Ankara Elmadağ'da hayvan çiftliğinde yangın: 4 bin balya kül oldu",
-      "manset": "Kışlık yem bir gecede \"kül\" oldu",
-      "ozet": "Ankara'nın Elmadağ ilçesine bağlı Edige köyündeki bir hayvan çiftliğinde gece saatlerinde yangın çıktı. Nedeni henüz belirlenemeyen alevler, çiftlikte balyaların istiflendiği bölüme sıçrayınca büyüdü. Vatandaşların haber vermesiyle bölgeye gelen itfaiye ekipleri yangını kontrol altına aldı. Olayda can kaybı yaşanmadı ancak yaklaşık 4 bin balya yandı.",
-      "neYapmali": "Saman ve kuru ot balyalarını ahırdan, elektrik panolarından ve ısıtıcılardan uzakta, bölümlere ayırarak istifleyin. Çiftlik yapıları ve yem stoku için sigorta kapsamınızı acentenizle ya da TARSİM ile kontrol edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ankara-haberleri/ankarada-bir-ciftlikte-yangin-panigi-513828224"
-        }
-      ],
-      "gorsel": "assets/envato/ankara-elmadag-edige-ciftlik-yangini-4-bin-balya-2026.jpg",
-      "gorselKucuk": "assets/envato/ankara-elmadag-edige-ciftlik-yangini-4-bin-balya-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
-    },
-    {
-      "id": "denizli-cardak-cintar-mantari-100-lira-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-09",
-      "eklenme": "2026-11-10T08:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Denizli'de yağışların ardından çıntar mantarı bolluğu: Kilosu 100 liradan alıcı buluyor",
-      "manset": "Dağdan topluyor, kilosu \"100 lira\"",
-      "ozet": "Denizli'de sonbahar yağmurlarının ardından dağlık ve ormanlık alanlarda çıntar mantarı bu yıl bol çıktı. Çardak ilçesinde Beylerli ve Söğüt mahalleleri çevresindeki dağlara giden vatandaşlar, birkaç saatlik yürüyüşle sepetlerini doldurdu. Toplayıcılara göre bazı köylüler ürünün kilogramını 100 liradan satarak mevsimlik ek gelir elde ediyor. Kendiliğinden yetişen çıntar, yörede kavurma başta olmak üzere farklı yemeklerde kullanılıyor.",
-      "neYapmali": "Yalnızca tanıdığınız mantarları toplayın; emin olmadığınız türü tüketmeyin ve satışa sunmayın. Zehirlenme şüphesinde 112'yi ya da 114 Ulusal Zehir Danışma Merkezi'ni arayın; orman alanlarında toplama için orman işletme şefliğinin kurallarını sorun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/denizli-haberleri/denizlinin-daglarinda-cintar-bereketi-yasaniyor-513479995"
-        }
-      ],
-      "gorsel": "assets/iha/denizli-cardak-cintar-mantari-100-lira-2026.jpg",
-      "gorselKucuk": "assets/iha/denizli-cardak-cintar-mantari-100-lira-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
