@@ -4351,79 +4351,79 @@
     {
       "grup": "Girdi",
       "urun": "Motorin (Ankara)",
-      "deger": "85,70",
+      "deger": "89,40",
       "birim": "TL/lt",
       "not": "Pompa fiyatı",
-      "kaynak": "Petrol Ofisi · 26 Kasım 2026",
-      "yon": "asagi",
-      "degisim": "-%4,8",
-      "onceki": "23 Kasım: 90,00"
+      "kaynak": "Petrol Ofisi · 1 Aralık 2026",
+      "yon": "yukari",
+      "degisim": "+%4,3",
+      "onceki": "26 Kasım: 85,70"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (İstanbul)",
-      "deger": "84,60",
+      "deger": "88,30",
       "birim": "TL/lt",
       "not": "Pompa fiyatı, Avrupa Yakası · Marmara",
-      "kaynak": "Petrol Ofisi · 26 Kasım 2026",
-      "onceki": "23 Kasım: 88,90",
-      "yon": "asagi",
-      "degisim": "-%4,8"
+      "kaynak": "Petrol Ofisi · 1 Aralık 2026",
+      "onceki": "26 Kasım: 84,60",
+      "yon": "yukari",
+      "degisim": "+%4,4"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (İzmir)",
-      "deger": "86,00",
+      "deger": "89,70",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Ege",
-      "kaynak": "Petrol Ofisi · 26 Kasım 2026",
-      "onceki": "20 Kasım: 90,20",
-      "yon": "asagi",
-      "degisim": "-%4,7"
+      "kaynak": "Petrol Ofisi · 1 Aralık 2026",
+      "onceki": "26 Kasım: 86,00",
+      "yon": "yukari",
+      "degisim": "+%4,3"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (Adana)",
-      "deger": "86,60",
+      "deger": "90,30",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Akdeniz",
-      "kaynak": "Petrol Ofisi · 26 Kasım 2026",
-      "onceki": "20 Kasım: 90,80",
-      "yon": "asagi",
-      "degisim": "-%4,6"
+      "kaynak": "Petrol Ofisi · 1 Aralık 2026",
+      "onceki": "26 Kasım: 86,60",
+      "yon": "yukari",
+      "degisim": "+%4,3"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (Samsun)",
-      "deger": "86,30",
+      "deger": "90,00",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Karadeniz",
-      "kaynak": "Petrol Ofisi · 26 Kasım 2026",
-      "onceki": "20 Kasım: 90,50",
-      "yon": "asagi",
-      "degisim": "-%4,6"
+      "kaynak": "Petrol Ofisi · 1 Aralık 2026",
+      "onceki": "26 Kasım: 86,30",
+      "yon": "yukari",
+      "degisim": "+%4,3"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (Erzurum)",
-      "deger": "86,80",
+      "deger": "90,50",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Doğu Anadolu",
-      "kaynak": "Petrol Ofisi · 26 Kasım 2026",
-      "onceki": "20 Kasım: 91,00",
-      "yon": "asagi",
-      "degisim": "-%4,6"
+      "kaynak": "Petrol Ofisi · 1 Aralık 2026",
+      "onceki": "26 Kasım: 86,80",
+      "yon": "yukari",
+      "degisim": "+%4,3"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (Diyarbakır)",
-      "deger": "87,30",
+      "deger": "91,00",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Güneydoğu Anadolu",
-      "kaynak": "Petrol Ofisi · 26 Kasım 2026",
-      "onceki": "20 Kasım: 91,50",
-      "yon": "asagi",
-      "degisim": "-%4,6"
+      "kaynak": "Petrol Ofisi · 1 Aralık 2026",
+      "onceki": "26 Kasım: 87,30",
+      "yon": "yukari",
+      "degisim": "+%4,2"
     }
   ],
   "hava": {
