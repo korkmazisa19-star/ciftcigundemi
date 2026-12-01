@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-01T08:11:00+03:00",
+  "guncelleme": "2026-12-01T12:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-01",
+      "eklenme": "2026-12-01T12:09:00+03:00",
+      "motif": "sut",
+      "baslik": "Bafra'da süt üreticilerine 21 soğutma ve 2 araç üstü toplama tankı teslim edildi",
+      "manset": "Süt artık yolda bozulmayacak: \"21 tank\"",
+      "ozet": "Samsun'un Bafra ilçesinde süt üreticilerine 300, 400 ve 500 litrelik 21 süt soğutma tankı ile 1.000 ve 1.500 litrelik 2 araç üstü toplama tankı verildi. Proje Tarım ve Orman Bakanlığı, Samsun Büyükşehir Belediyesi ve Samsun Damızlık Sığır Yetiştiricileri Birliği ortaklığıyla yürütüldü ve toplam maliyeti 3 milyon 650 bin lira oldu. Birlik Başkanı Ömer Baykuş, amacın sütün soğutularak hijyenik biçimde saklanması ve depoya bozulmadan ulaşması olduğunu söyledi. Birliğe Bafra'da 309 işletme kayıtlı bulunuyor.",
+      "neYapmali": "Soğutma ve toplama tankı desteklerinden yararlanmak isteyen süt üreticileri Samsun Damızlık Sığır Yetiştiricileri Birliği'ne ve ilçe tarım müdürlüğüne başvurarak sonraki dağıtım dönemlerini sorabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/bafrada-sut-ureticilerine-sogutma-ve-toplama-tanki-destegi-524587685"
+        }
+      ]
+    },
+    {
+      "id": "tzob-kasim-2026-uretici-market-fiyat-farki-limon-yuzde-517",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-01",
+      "eklenme": "2026-12-01T12:08:00+03:00",
+      "motif": "para",
+      "baslik": "TZOB kasım raporu: Üreticide 6,80 lira olan limon markette 41,99 liraya satıldı",
+      "manset": "Tarlada 6,80, markette \"41,99 lira\"!",
+      "ozet": "Türkiye Ziraat Odaları Birliği, kasım ayına ait üretici ve market fiyatları raporunu açıkladı. Rapora göre iki fiyat arasındaki en büyük açık yüzde 517,5 ile limonda oluştu; limonu kuru incir, maydanoz, pırasa ve havuç izledi. Markette takip edilen 35 üründen 24'ü zamlanırken en çok artış yüzde 87,1 ile salatalıkta görüldü. Üretici tarafında ise sivri biber yüzde 21,4 ile en çok değer kaybeden ürün oldu; zeytinyağının üretici fiyatı da yüksek rekolte ve stoklar nedeniyle yüzde 17,2 geriledi.",
+      "neYapmali": "Ürününü satmadan önce borsa ve hal fiyatlarını karşılaştırın; aracı zincirini kısaltmak için kooperatif, üretici pazarı ya da doğrudan satış kanallarını il tarım müdürlüğü ve ziraat odanızla birlikte değerlendirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/kasim-ayinda-uretici-ve-market-arasindaki-fiyat-farki-en-fazla-yuzde-517-5-ile-limonda-goruldu-524567555"
+        }
+      ]
+    },
     {
       "id": "duzce-cilimli-buyukbas-isletmesine-12-milyon-tl-kkyp-hibesi-2026",
       "kategori": "Hibe",
@@ -3528,46 +3562,6 @@
       ],
       "gorsel": "assets/iha/denizli-cardak-cintar-mantari-100-lira-2026.jpg",
       "gorselKucuk": "assets/iha/denizli-cardak-cintar-mantari-100-lira-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "ardahan-damal-seyitoren-yaylaci-kar-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-09",
-      "eklenme": "2026-11-10T00:36:00+03:00",
-      "motif": "sut",
-      "baslik": "Ardahan'da kar yağışı yaylacıları ikiye ayırdı: Kimi sürüyü köye indiriyor, kimi yaylada direniyor",
-      "manset": "Kar geldi, yaylacı \"ikiye\" bölündü",
-      "ozet": "Ardahan'ın yüksek kesimlerinde sıcaklığın düşüp karın bastırmasıyla büyükbaş yetiştiricileri farklı yollar izlemeye başladı. Bir bölüm üretici hayvanlarını köylerdeki ahır ve kışlaklara taşıyor. Damal'a bağlı Seyitören'de ise bazı hayvancılar, bakım ve beslenme koşullarının yeterli olduğunu belirterek yaylada kalmayı sürdürüyor. Önümüzdeki günlerde yayladan köylere hayvan göçünün artması bekleniyor.",
-      "neYapmali": "Yaylada kalan üreticilerin kapalı barınak, kuru yem ve içme suyunu önceden hazırlaması, sürü göçünü de meteoroloji uyarılarını izleyerek planlaması gerekir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ardahan-haberleri/ardahanda-kar-yagisi-yaylacilari-ikiye-boldu-kimi-koye-indi-kimi-yaylada-kaldi-513398578"
-        }
-      ],
-      "gorsel": "assets/iha/ardahan-damal-seyitoren-yaylaci-kar-2026.jpg",
-      "gorselKucuk": "assets/iha/ardahan-damal-seyitoren-yaylaci-kar-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "giresun-eynesil-sis-dagi-coban-surusu-kar-kurtarma-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-09",
-      "eklenme": "2026-11-10T00:35:00+03:00",
-      "motif": "koyun",
-      "baslik": "Sis Dağı'nda kara yakalanan çoban ve yüzü aşkın koyunu belediye ekipleri kurtardı",
-      "manset": "Karda mahsur sürüye \"yol\" açıldı",
-      "ozet": "Gümüşhane Kürtün'deki Taşdibi Yaylası'ndan 3 Kasım'da yola çıkan çoban İbrahim Topal, Giresun Eynesil'e dönerken yolculuğun son gününde Sis Dağı Yaylası'nda kara yakalandı. Kar kalınlığının yer yer 50 santimetreyi aştığı bölgede yüzün üzerindeki koyunuyla mahsur kaldı. Yardım çağrısı üzerine Eynesil Belediyesi ekipleri akşam saatlerinde bölgeye ulaşıp yolu açtı, çoban ve sürüsü İnişdibi mevkiine götürüldü.",
-      "neYapmali": "Yayladan dönüş yapacak sürü sahipleri yola çıkmadan il meteoroloji tahminine bakmalı, mahsur kalma durumunda 112'yi ya da belediye ekiplerini aramalıdır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/giresun-haberleri/giresunda-kar-ve-tipi-nedeniyle-yaylada-mahsur-kalan-coban-ve-surusu-kurtarildi-513347724"
-        }
-      ],
-      "gorsel": "assets/iha/giresun-eynesil-sis-dagi-coban-surusu-kar-kurtarma-2026.jpg",
-      "gorselKucuk": "assets/iha/giresun-eynesil-sis-dagi-coban-surusu-kar-kurtarma-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
