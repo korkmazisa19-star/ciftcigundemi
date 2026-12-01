@@ -4409,8 +4409,8 @@
     }
   ],
   "hava": {
-    "donem": "1-5 Aralık",
-    "genel": "MGM tahminine göre 1-5 Aralık arasında izlenen 36 ilin 22'sinde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk Ardahan'da −13°C, Kars'ta −10°C, Erzurum'da −9°C ve Yozgat'ta −8°C olarak bekleniyor, Trakya'da Edirne −5°C'yi görecek.",
+    "donem": "2-6 Aralık",
+    "genel": "MGM tahminine göre 2-6 Aralık arasında izlenen 36 ilin 22'sinde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk Ardahan'da −14°C, Kars'ta −10°C, Erzurum ve Kayseri'de −9°C bekleniyor, Trakya'da Edirne −4°C'yi görecek.",
     "iller": [
       {
         "il": "Erzurum",
@@ -4424,48 +4424,48 @@
       },
       {
         "il": "Ardahan",
-        "min": -13,
-        "not": "en soğuk 5 Aralık, −13°C"
+        "min": -14,
+        "not": "en soğuk 5 Aralık, −14°C"
       },
       {
         "il": "Van",
         "min": -2,
-        "not": "en soğuk 5 Aralık, −2°C"
+        "not": "en soğuk 6 Aralık, −2°C"
       },
       {
         "il": "Sivas",
-        "min": -5,
-        "not": "en soğuk 5 Aralık, −5°C"
+        "min": -4,
+        "not": "en soğuk 5 Aralık, −4°C"
       },
       {
         "il": "Erzincan",
-        "min": -4,
-        "not": "en soğuk 5 Aralık, −4°C"
+        "min": -2,
+        "not": "en soğuk 5 Aralık, −2°C"
       },
       {
         "il": "Kayseri",
-        "min": -6,
-        "not": "en soğuk 5 Aralık, −6°C"
+        "min": -9,
+        "not": "en soğuk 5 Aralık, −9°C"
       },
       {
         "il": "Konya",
+        "min": -3,
+        "not": "en soğuk 5 Aralık, −3°C"
+      },
+      {
+        "il": "Ankara",
+        "min": -1,
+        "not": "en soğuk 4 Aralık, −1°C"
+      },
+      {
+        "il": "Afyonkarahisar",
         "min": -4,
         "not": "en soğuk 5 Aralık, −4°C"
       },
       {
-        "il": "Ankara",
-        "min": -3,
-        "not": "en soğuk 4 Aralık, −3°C"
-      },
-      {
-        "il": "Afyonkarahisar",
-        "min": -5,
-        "not": "en soğuk 5 Aralık, −5°C"
-      },
-      {
         "il": "Eskişehir",
-        "min": -3,
-        "not": "en soğuk 5 Aralık, −3°C"
+        "min": -2,
+        "not": "en soğuk 5 Aralık, −2°C"
       },
       {
         "il": "Kütahya",
@@ -4479,46 +4479,47 @@
       },
       {
         "il": "Isparta",
-        "min": -4,
-        "not": "en soğuk 3 Aralık, −4°C"
+        "min": -2,
+        "not": "en soğuk 5 Aralık, −2°C"
       },
       {
         "il": "Malatya",
-        "min": -3,
-        "not": "en soğuk 5 Aralık, −3°C"
+        "min": -2,
+        "not": "en soğuk 5 Aralık, −2°C"
       },
       {
         "il": "Yozgat",
-        "min": -8,
-        "not": "en soğuk 5 Aralık, −8°C"
+        "min": -6,
+        "not": "en soğuk 5 Aralık, −6°C"
       },
       {
         "il": "Çorum",
-        "min": -3,
-        "not": "en soğuk 4 Aralık, −3°C"
+        "min": -2,
+        "not": "en soğuk 5 Aralık, −2°C"
       },
       {
         "il": "Bolu",
-        "min": -3,
-        "not": "en soğuk 1 Aralık, −3°C"
+        "min": -1,
+        "not": "en soğuk 2 Aralık, −1°C"
       },
       {
         "il": "Edirne",
-        "min": -5,
-        "not": "en soğuk 4 Aralık, −5°C"
+        "min": -4,
+        "not": "en soğuk 5 Aralık, −4°C"
       },
       {
         "il": "Kırklareli",
         "min": -3,
-        "not": "en soğuk 1 Aralık, −3°C"
+        "not": "en soğuk 2 Aralık, −3°C"
       },
       {
         "il": "Tekirdağ",
-        "min": 0
+        "min": -1,
+        "not": "en soğuk 2 Aralık, −1°C"
       },
       {
         "il": "Çanakkale",
-        "min": 1
+        "min": 0
       },
       {
         "il": "Balıkesir",
@@ -4526,7 +4527,7 @@
       },
       {
         "il": "Bursa",
-        "min": 0
+        "min": 1
       },
       {
         "il": "Manisa",
@@ -4538,7 +4539,7 @@
       },
       {
         "il": "Aydın",
-        "min": 3
+        "min": 2
       },
       {
         "il": "Denizli",
@@ -4546,7 +4547,7 @@
       },
       {
         "il": "Kocaeli",
-        "min": 6
+        "min": 4
       },
       {
         "il": "Sakarya",
@@ -4558,7 +4559,7 @@
       },
       {
         "il": "Trabzon",
-        "min": 8
+        "min": 7
       },
       {
         "il": "Antalya",
@@ -4566,7 +4567,7 @@
       },
       {
         "il": "Adana",
-        "min": 4
+        "min": 6
       },
       {
         "il": "Şanlıurfa",
@@ -4574,10 +4575,10 @@
       },
       {
         "il": "İstanbul",
-        "min": 4
+        "min": 3
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (30 Kasım 2026 20:13 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (1 Aralık 2026 20:20 itibarıyla)",
     "haber": "istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026"
   },
   "fotograflar": {
