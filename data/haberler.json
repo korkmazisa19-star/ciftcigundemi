@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-30T23:10:00+03:00",
+  "guncelleme": "2026-12-01T08:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "duzce-cilimli-buyukbas-isletmesine-12-milyon-tl-kkyp-hibesi-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-12-01T08:11:00+03:00",
+      "motif": "sut",
+      "baslik": "Düzce Çilimli'de 609 başlık büyükbaş işletmesine 12 milyon liralık makine hibesi",
+      "manset": "Ahıra \"12 milyon lira\" hibe",
+      "ozet": "Düzce İl Tarım ve Orman Müdürlüğü, Kırsal Kalkınma Yatırım Programı'nın 17. etabı kapsamında Çilimli ilçesi Alacamescit köyündeki bir büyükbaş işletmesiyle hibe sözleşmesi imzaladı. 2008'den beri faaliyette olan ve başvuru tarihinde 609 büyükbaş hayvanı bulunan işletmenin makine ve ekipman modernizasyonu projesinin ihale sonrası toplam tutarı yaklaşık 20 milyon 28 bin lira olarak belirlendi. Bu yatırımın 12 milyon lirası hibe olarak karşılanacak. Yeni ekipmanlarla hayvan refahının artırılması, bakım ve besleme işlerinin kolaylaşması ve üretim maliyetlerinin düşürülmesi hedefleniyor.",
+      "neYapmali": "Makine ve ekipman yatırımı planlayan hayvancılık işletmeleri, Kırsal Kalkınma Yatırım Programı'nın yeni etap duyurularını il tarım ve orman müdürlüklerinden takip etmeli. Başvuru öncesinde proje bütçesi, hayvan varlığı belgeleri ve teklifleri hazır tutmak süreci hızlandırır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/duzce-haberleri/hayvancilik-tesisinin-modernizasyonu-icin-hibe-sozlesmesi-imzalandi-524055872"
+        }
+      ]
+    },
+    {
+      "id": "antalya-kumluca-kurutma-tesisi-aronya-ejder-meyvesi-gunluk-3-ton-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-11-30",
+      "eklenme": "2026-12-01T08:10:00+03:00",
+      "motif": "tohum",
+      "baslik": "Kumluca'daki kurutma tesisi satılamayan meyveyi değerlendiriyor: Aronya ve ejder meyvesi öne çıktı",
+      "manset": "Satılamayan meyve \"kurutmaya\" gidiyor",
+      "ozet": "Antalya Büyükşehir Belediyesine ait ve Kumluca Tarımsal Kalkınma Kooperatifi tarafından işletilen yaş sebze meyve kurutma ve paketleme tesisi, Mavikent Toptancı Hali içinde çalışıyor. Günde 3 ton kurutma ve 130 ton paketleme kapasitesi bulunan tesiste narenciye, tropikal meyveler ve sebzelerin yanı sıra son dönemde aronya ve ejder meyvesi de sıkça kurutuluyor. Tesis, pazara çıkamayan ürünleri katma değerli ürüne dönüştürerek üreticinin kaybını azaltmayı amaçlıyor. Kooperatif yöneticileri, batı Antalya'nın tek kurutma tesisinin diğer ilçelerden gelen ürünlere de hizmet verdiğini belirtiyor.",
+      "neYapmali": "Elinde satılamayan ya da kalibre dışı meyve-sebze kalan Batı Antalya üreticileri, kurutma imkânı için Kumluca Tarımsal Kalkınma Kooperatifi ve Antalya Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi ile görüşebilir. Kooperatif aracılığıyla toplu ürün getirmek maliyeti düşürebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/antalya-haberleri/kumluca-yas-sebze-meyve-kurutma-tesisi-ile-uretici-kazaniyor-524103002"
+        }
+      ]
+    },
     {
       "id": "ordu-mesudiye-3-mahallede-sulama-havuzu-ve-hatlari-yenileniyor-2026",
       "kategori": "Bitkisel Üretim",
@@ -3537,26 +3571,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "elazig-kovancilar-gokcebel-buzagi-ekskavator-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-09",
-      "eklenme": "2026-11-10T00:34:00+03:00",
-      "motif": "sut",
-      "baslik": "Elazığ'da yeni doğan buzağı, arazi şartları nedeniyle ekskavatör kepçesiyle köye taşındı",
-      "manset": "Yeni doğan buzağıya \"kepçe\" ambulans",
-      "ozet": "Elazığ'ın Kovancılar ilçesine bağlı Gökçebel köyü mevkiinde çalışan İl Özel İdaresi ekipleri, doğum yapan bir ineği fark edince yardıma koştu. Arazinin zorlu olması nedeniyle yeni doğan buzağı paletli ekskavatörün kepçesine yerleştirildi. Hayvanın sahibi de kepçede buzağının yanında oturarak köye kadar eşlik etti. O anlar kameraya yansıdı.",
-      "neYapmali": "Soğukta doğan buzağının hızla kurutulup kuru ve korunaklı bir alana alınması ve ağız sütünü erken saatlerde alması önemlidir; sorun görülürse veteriner hekime başvurulmalıdır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/elazig-haberleri/yeni-dogan-buzagi-ekskavatorun-kepcesi-ile-tasindi-513481106"
-        }
-      ],
-      "gorsel": "assets/iha/elazig-kovancilar-gokcebel-buzagi-ekskavator-2026.jpg",
-      "gorselKucuk": "assets/iha/elazig-kovancilar-gokcebel-buzagi-ekskavator-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "erzincan-dereyurt-103-koyun-motosiklet-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-11-09",
@@ -3617,26 +3631,6 @@
       "gorsel": "assets/iha/erzincan-buzagi-malak-kuzu-oglak-destek-1-aralik-2026.jpg",
       "gorselKucuk": "assets/iha/erzincan-buzagi-malak-kuzu-oglak-destek-1-aralik-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "usak-kkyp-17-etap-yedek-liste-20-kasim-evrak",
-      "kategori": "Hibe",
-      "tarih": "2026-11-07",
-      "motif": "para",
-      "baslik": "Uşak'ta kırsal kalkınma hibesinde yedek liste açıklandı: Sözleşme için son tarih 30 Kasım",
-      "manset": "Evrak için son gün \"20 Kasım\"",
-      "ozet": "Kırsal Kalkınma Yatırımları Programı'nın 17. etabına ait Uşak yedek listesi, 6 Kasım'dan itibaren Tarım ve Orman İl Müdürlüğü'nün ilan panosunda ve internet sitesinde yayımlandı. Liste 15 Kasım'a kadar askıda kalacak ve bu ilan tebligat sayılacağı için başvuru sahiplerine ayrıca bildirim yapılmayacak. Hak kazananların sözleşme evraklarını 20 Kasım'a kadar il müdürlüğüne teslim etmesi, sözleşmeyi de 30 Kasım'a kadar imzalaması gerekiyor. Şartları yerine getirmeyenlerin başvurusu ve değerlendirme sonucu iptal edilecek.",
-      "neYapmali": "Başvuru sahipleri listeyi il müdürlüğünün sitesinden kendileri kontrol etmeli, adı çıkanlar evraklarını 20 Kasım'ı beklemeden teslim etmeli. Reddedilenler yazılı talep ederek geri bildirim belgesi isteyebilir.",
-      "kaynaklar": [
-        {
-          "ad": "Yeşil Sivaslı Gazetesi (Tarım ve Orman Bakanlığı duyurusu)",
-          "url": "https://www.yesilsivasligazetesi.com/usakta-hibe-destegi-kazananlar-aciklandi-son-tarihe-dikkat"
-        }
-      ],
-      "eklenme": "2026-11-09T05:31:00+03:00",
-      "gorsel": "assets/envato/usak-kkyp-17-etap-yedek-liste-20-kasim-evrak.jpg",
-      "gorselKucuk": "assets/envato/usak-kkyp-17-etap-yedek-liste-20-kasim-evrak-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
     },
     {
       "id": "turuncgil-sezonu-7-milyon-ton-2-milyar-dolar-2026",
@@ -4150,18 +4144,6 @@
     }
   ],
   "takvim": [
-    {
-      "tarih": "2026-11-30",
-      "baslik": "Uşak KKYP yedek liste: Son sözleşme imzası",
-      "kapsam": "Uşak",
-      "haber": "usak-kkyp-17-etap-yedek-liste-20-kasim-evrak"
-    },
-    {
-      "tarih": "2026-11-30",
-      "baslik": "Çivril'de pancar kantarı kapanıyor (Uşak Şeker)",
-      "kapsam": "Denizli (Çivril)",
-      "haber": "denizli-civril-pancar-rekoltesi-140-bin-ton-kantar-30-kasim-2026"
-    },
     {
       "tarih": "2026-12-01",
       "baslik": "Buzağı, malak, kuzu ve oğlak desteği",
