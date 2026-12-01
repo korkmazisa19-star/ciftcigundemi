@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-01T20:09:00+03:00",
+  "guncelleme": "2026-12-01T23:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "tarim-sektoru-ucuncu-ceyrekte-yuzde-19-buyudu-yumakli-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-01",
+      "eklenme": "2026-12-01T23:10:00+03:00",
+      "motif": "para",
+      "baslik": "Tarım üçüncü çeyrekte yüzde 19 büyüdü: Son 24 yılın en yüksek çeyreklik artışı",
+      "manset": "Tarımda büyüme \"yüzde 19\"!",
+      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, yılın üçüncü çeyreğine ait milli gelir verilerine göre tarım sektörünün yüzde 19 büyüdüğünü açıkladı. Bakanlığa göre bu, çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesi. Yumaklı, geçen yıl zirai don ve kuraklık nedeniyle yaşanan küçülmenin telafi edildiğini, bu yıl bitkisel üretimin 143 milyon tonu aşmasının ve tarımsal hasılanın 90 milyar doları geçmesinin beklendiğini söyledi. Bakan, tarım ihracatının 32 milyar doların üzerine çıktığını ve sözleşmeli üretim ile üretim planlamasının sürdürüleceğini belirtti.",
+      "neYapmali": "Gelecek sezon desteklerinden yararlanmak isteyen üreticiler, üretim planlaması ve sözleşmeli üretim uygulamalarını il ve ilçe tarım müdürlüklerinden takip edebilir; ÇKS kayıtlarını zamanında güncellemeyi unutmamalı.",
+      "kaynaklar": [
+        {
+          "ad": "Tarım ve Orman Bakanlığı",
+          "url": "https://www.tarimorman.gov.tr/Haber/7413/Bakan-Yumakli-Yilin-Ucuncu-Ceyregine-Iliskin-Buyume-Verilerini-Degerlendirdi"
+        }
+      ]
+    },
+    {
+      "id": "osmaniye-dalinda-kalan-mandalina-meyve-suyu-ogrencilere-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-01",
+      "eklenme": "2026-12-01T23:09:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Osmaniye Belediyesi dalda kalan mandalinayı toplayıp okullarda meyve suyu yapıyor",
+      "manset": "Dalda kalan mandalina \"okula\" gitti",
+      "ozet": "Osmaniye Belediyesi, Sağlıklı Beslenme Günleri adıyla yürüttüğü etkinlikte üreticilerden temin ettiği portakal ve mandalinayı taze meyve suyuna çeviriyor. Son olarak Toprakkale ilçesinde hasat edilmeden dalda kalmış mandalinalar, belediye çalışanları ve izci öğrencilerce toplandı. Sıkılan meyve suyu İstiklal İlkokulu, Şehit Barış Göl İlkokulu ve Mevlana Ortaokulu'nda öğrencilere, kent merkezindeki stantlarda da vatandaşlara ikram edildi. Belediye, uygulamanın hem narenciye üreticisine destek hem de çocuklara doğal ürün alışkanlığı kazandırmak amacıyla süreceğini açıkladı.",
+      "neYapmali": "Ürünü dalda kalan Osmaniye'deki narenciye üreticileri, alım ve toplama çalışmasına katılmak için Osmaniye Belediyesi Kültür ve Sosyal İşler Müdürlüğü ile görüşebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/osmaniye-haberleri/osmaniyede-ureticiye-destek-cocuklara-dogal-meyve-suyu-524590128"
+        }
+      ]
+    },
     {
       "id": "kutahya-111-ureticiye-6-ton-corek-otu-tohumu-4-bin-dekar-2026",
       "kategori": "Destek",
@@ -3510,46 +3544,6 @@
       ],
       "gorsel": "assets/iha/yalova-90-kilo-et-1-ton-bal-imha-2026.jpg",
       "gorselKucuk": "assets/iha/yalova-90-kilo-et-1-ton-bal-imha-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kars-hayvan-pazarlari-11-kasim-sap-yeniden-acilis-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-10",
-      "eklenme": "2026-11-10T15:12:00+03:00",
-      "motif": "sut",
-      "baslik": "Kars'ta şap nedeniyle kapanan hayvan pazarları 11 Kasım'da yeniden açılıyor",
-      "manset": "Kars'ta pazarlar \"çarşamba\" açılıyor",
-      "ozet": "Kars İl Tarım ve Orman Müdürlüğü, şap hastalığı nedeniyle bir süredir kapalı tutulan hayvan pazarlarının 11 Kasım 2026 Çarşamba günü yeniden faaliyete geçeceğini duyurdu. Müdürlük, kapanma döneminde karantina, yoğun aşılama, dezenfeksiyon ve saha kontrolleri yürüttüğünü bildirdi. Açıklamaya göre bu çalışmalar sonucunda hastalığın il genelindeki yayılımı önemli ölçüde sınırlandı ve belirli bölgelerde kaldı. Pazarların açılmasıyla Kars ve ilçelerindeki yetiştiricilerin yeniden alım satım yapabilmesi bekleniyor.",
-      "neYapmali": "Pazara hayvan götürecek yetiştiriciler, şap aşısı ve kulak küpesi kayıtlarının eksiksiz olduğunu önceden kontrol etmeli; güncel giriş şartlarını İl Tarım ve Orman Müdürlüğünden teyit etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kars-haberleri/karsta-hayvan-pazarlari-11-kasimda-yeniden-aciliyor-513938993"
-        }
-      ],
-      "gorsel": "assets/envato/kars-hayvan-pazarlari-11-kasim-sap-yeniden-acilis-2026.jpg",
-      "gorselKucuk": "assets/envato/kars-hayvan-pazarlari-11-kasim-sap-yeniden-acilis-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
-    },
-    {
-      "id": "kahramanmaras-zeytin-26-bin-ton-rekolte-112-bin-dekar-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-10",
-      "eklenme": "2026-11-10T15:11:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Kahramanmaraş'ta zeytin hasadı sürüyor: 112 bin dekardan 26 bin ton ürün bekleniyor",
-      "manset": "Maraş zeytininde \"26 bin ton\" beklenti",
-      "ozet": "Kahramanmaraş'ta zeytin hasadı devam ediyor ve il genelinde 112 bin dekar alandan yaklaşık 26 bin ton rekolte bekleniyor. İl Tarım ve Orman Müdürü Ramazan Bilir, kentin zeytinyağının kendine özgü kokusuyla öne çıktığını söyledi. Bir üretici, ilde 6 milyonu aşkın dikili zeytin ağacı bulunduğunu, her yıl 150-200 bin yeni fidan dikildiğini aktardı. Üreticiye göre ürün tam olgunlaşmadığı için şu an 7 kilo zeytinden 1 kilo yağ alınıyor; teneke sızma zeytinyağı 5 bin, natürel yağ 4 bin 500 liradan satılıyor.",
-      "neYapmali": "Yağlık hasatta randımanı izlemek için zeytini bekletmeden fabrikaya götürün; satış öncesi sızma ve natürel ayrımı için yağınızı akredite laboratuvarda analiz ettirmeyi değerlendirin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kahramanmaras-haberleri/kahramanmaras-zeytininde-26-bin-ton-rekolte-beklentisi-513945142"
-        }
-      ],
-      "gorsel": "assets/iha/kahramanmaras-zeytin-26-bin-ton-rekolte-112-bin-dekar-2026.jpg",
-      "gorselKucuk": "assets/iha/kahramanmaras-zeytin-26-bin-ton-rekolte-112-bin-dekar-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
