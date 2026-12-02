@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-<url><loc>https://ciftcigundemi.com/</loc><lastmod>2026-12-02T15:10:00+03:00</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+<url><loc>https://ciftcigundemi.com/</loc><lastmod>2026-12-02T20:10:00+03:00</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
 <url><loc>https://ciftcigundemi.com/hakkimizda/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://ciftcigundemi.com/gizlilik-politikasi/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://ciftcigundemi.com/kvkk-aydinlatma-metni/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://ciftcigundemi.com/cerez-politikasi/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://ciftcigundemi.com/iletisim/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+<url><loc>https://ciftcigundemi.com/haber/tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026/</loc><lastmod>2026-12-02T20:10:00+03:00</lastmod><news:news><news:publication><news:name>Çiftçi Gündemi</news:name><news:language>tr</news:language></news:publication><news:publication_date>2026-12-02T20:10:00+03:00</news:publication_date><news:title>Muratlı&#x27;da koyun-keçi vebası: Bir işletmede 160 kuzu ve 26 koyunun telef olduğu bildirildi</news:title></news:news></url>
+<url><loc>https://ciftcigundemi.com/haber/adana-yuregir-ziraat-odasi-narenciye-kilo-basina-5-tl-destek-cagrisi-2026/</loc><lastmod>2026-12-02T20:09:00+03:00</lastmod><news:news><news:publication><news:name>Çiftçi Gündemi</news:name><news:language>tr</news:language></news:publication><news:publication_date>2026-12-02T20:09:00+03:00</news:publication_date><news:title>Yüreğir Ziraat Odası: Narenciye üreticisine kilogram başına en az 5 lira destek verilmeli</news:title></news:news></url>
 <url><loc>https://ciftcigundemi.com/haber/erzincan-pancar-ureticisi-sokum-avansi-ve-taban-fiyat-tepkisi-2026/</loc><lastmod>2026-12-02T15:10:00+03:00</lastmod><news:news><news:publication><news:name>Çiftçi Gündemi</news:name><news:language>tr</news:language></news:publication><news:publication_date>2026-12-02T15:10:00+03:00</news:publication_date><news:title>Erzincan&#x27;da pancar üreticisi söküm avansını bekliyor, fiyatın yeniden ele alınmasını istiyor</news:title></news:news></url>
 <url><loc>https://ciftcigundemi.com/haber/kutahya-aslanapa-uc-ekmeklik-bugday-cesidi-demonstrasyon-ekimi-2026/</loc><lastmod>2026-12-02T15:09:00+03:00</lastmod><news:news><news:publication><news:name>Çiftçi Gündemi</news:name><news:language>tr</news:language></news:publication><news:publication_date>2026-12-02T15:09:00+03:00</news:publication_date><news:title>Aslanapa&#x27;da üç ekmeklik buğday çeşidi deneme amaçlı aynı tarlaya ekildi</news:title></news:news></url>
 <url><loc>https://ciftcigundemi.com/haber/antalya-hal-kasim-domates-miktari-yuzde-166-artti-fiyat-endeksi-dustu-2026/</loc><lastmod>2026-12-02T12:12:00+03:00</lastmod><news:news><news:publication><news:name>Çiftçi Gündemi</news:name><news:language>tr</news:language></news:publication><news:publication_date>2026-12-02T12:12:00+03:00</news:publication_date><news:title>Antalya hallerinde kasımda domates arzı yüzde 166 arttı, fiyat endeksi aylık yüzde 24 geriledi</news:title></news:news></url>
@@ -180,8 +182,6 @@
 <url><loc>https://ciftcigundemi.com/haber/aydin-soke-ata-tohumu-kislik-fide-dagitimi-2026/</loc><lastmod>2026-11-11T15:13:00+03:00</lastmod></url>
 <url><loc>https://ciftcigundemi.com/haber/peynir-tebligi-koy-peyniri-yasak-30-nisan-2027/</loc><lastmod>2026-11-11T12:13:00+03:00</lastmod></url>
 <url><loc>https://ciftcigundemi.com/haber/yumakli-cop31-iklime-dayanikli-tohum-su-mesaji-2026/</loc><lastmod>2026-11-11T12:12:00+03:00</lastmod></url>
-<url><loc>https://ciftcigundemi.com/haber/mugla-tarimsal-kuraklik-il-kriz-merkezi-toplanti-2026/</loc><lastmod>2026-11-11T08:10:00+03:00</lastmod></url>
-<url><loc>https://ciftcigundemi.com/haber/kastamonu-kure-19-ariciya-210-strafor-kovan-2026/</loc><lastmod>2026-11-11T08:09:00+03:00</lastmod></url>
 <url><loc>https://ciftcigundemi.com/haber/erzincan-dereyurt-103-koyun-motosiklet-2026/</loc><lastmod>2026-11-09T23:33:00+03:00</lastmod></url>
 <url><loc>https://ciftcigundemi.com/haber/artvin-kemalpasa-sultanselim-coban-300-koyun-kar-kurtarma-2026/</loc><lastmod>2026-11-09T22:38:00+03:00</lastmod></url>
 <url><loc>https://ciftcigundemi.com/haber/turuncgil-sezonu-7-milyon-ton-2-milyar-dolar-2026/</loc><lastmod>2026-11-07T11:58:55+03:00</lastmod></url>
