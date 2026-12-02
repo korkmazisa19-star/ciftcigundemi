@@ -4414,7 +4414,7 @@
   ],
   "hava": {
     "donem": "2-6 Aralık",
-    "genel": "MGM tahminine göre 2-6 Aralık arasında izlenen 36 ilin 22'sinde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk Ardahan'da −14°C, Kars'ta −10°C, Erzurum ve Kayseri'de −9°C bekleniyor, Trakya'da Edirne −4°C'yi görecek.",
+    "genel": "MGM tahminine göre 2-6 Aralık arasında izlenen 36 ilin 22'sinde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk Ardahan'da −14°C, Kars'ta −10°C, Erzurum ve Kayseri'de −9°C bekleniyor, Yozgat'ta −6°C, Trakya'da Edirne −4°C görülecek.",
     "iller": [
       {
         "il": "Erzurum",
@@ -4582,8 +4582,8 @@
         "min": 3
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (1 Aralık 2026 20:20 itibarıyla)",
-    "haber": "istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026"
+    "kaynak": "MGM 5 günlük il merkezi tahmini (2 Aralık 2026 08:16 itibarıyla)",
+    "haber": "konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026"
   },
   "fotograflar": {
     "klasor": "assets/foto/",
