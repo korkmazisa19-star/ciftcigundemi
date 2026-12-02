@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-02T20:10:00+03:00",
+  "guncelleme": "2026-12-02T23:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "mersin-mut-zeytin-hasadina-1-hafta-ara-cagrisi-fabrika-yogunlugu-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-02T23:09:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Mut'ta fabrikalar doldu, bekleyen zeytin kızıştı: Üreticiye hasada 1 hafta ara çağrısı",
+      "manset": "Zeytini dalda tutun, \"1 hafta\" bekleyin",
+      "ozet": "Mersin'in Mut ilçesinde yağlık zeytin hasadı yoğun geçince zeytinyağı fabrikalarında sıkım kapasitesi aşıldı ve fabrika önlerinde uzun sıralar oluştu. Sırada çuvallarda ya da yığın halinde bekleyen zeytinlerde kızışma ve çürüme görüldü; bu durum yağın asitliğini yükseltip kalitesini düşürüyor. Mut İlçe Tarım ve Orman Müdürlüğü, coğrafi işaretli Mut zeytinyağının kalitesini korumak için üreticilerden yağlık zeytin hasadına 1 hafta ara vermelerini istedi.",
+      "neYapmali": "Hasattan önce fabrikadan sıkım randevusu alın; zeytini naylon çuval yerine hava alan plastik kasalarla taşıyın ve topladığınız ürünü en geç 24 saat içinde sıkıma götürün.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mersin-haberleri/mutta-zeytin-ureticilerine-hasada-1-hafta-ara-verme-cagrisi-525200364"
+        }
+      ]
+    },
+    {
+      "id": "aydin-kocarli-cam-fistigi-hasadi-basladi-kilosu-4-bin-lira-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-02T23:08:00+03:00",
+      "motif": "tohum",
+      "baslik": "Aydın'da çam fıstığı hasadı başladı: Üreticide kilosu 4 bin liraya kadar çıktı",
+      "manset": "Çam fıstığının kilosu \"4 bin lira\"",
+      "ozet": "Türkiye'deki çam fıstığı üretiminin yaklaşık yüzde 60'ının karşılandığı Aydın'da yeni hasat sezonu Koçarlı'nın Çallı Mahallesi'nde açıldı. Ürünün üretici satışlarında kilogram fiyatı 4 bin liraya kadar yükseldi, hasadın yüzde 80'i ise yurt dışına satılıyor. Büyük kısmı orman alanında olmak üzere yaklaşık 100 bin dekarda yetiştirilen ve menşe adıyla tescilli Aydın çam fıstığı, AB Resmi Gazetesi'nde de yayımlanarak tescil sürecinde ilerledi. Açılışa katılan Vali Osman Varol, ürünün toplanması ve işlenmesinin oldukça zahmetli olduğuna dikkat çekti.",
+      "neYapmali": "Kozalak toplamada iş güvenliği önlemlerini ihmal etmeyin; satış öncesinde güncel fiyatı Aydın Ticaret Borsası'ndan takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/aydin-haberleri/kocarlida-cam-fistigi-hasadi-basladi-vali-varol-ureticilerle-bulustu-525200365"
+        }
+      ]
+    },
     {
       "id": "tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026",
       "kategori": "Hayvancılık",
@@ -3554,30 +3588,6 @@
       ]
     },
     {
-      "id": "aydin-soke-ata-tohumu-kislik-fide-dagitimi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-11",
-      "eklenme": "2026-11-11T15:13:00+03:00",
-      "motif": "tohum",
-      "baslik": "Söke'de ata tohumundan yetiştirilen kışlık sebze fideleri ücretsiz dağıtıldı",
-      "manset": "Ata tohumundan kışlık fide \"ücretsiz\"",
-      "ozet": "Aydın Büyükşehir Belediyesi'nin kendi fidanlıklarında yerel ata tohumlarından ürettiği kışlık sebze fideleri 11 Kasım'da Söke'de vatandaşlara ücretsiz verildi. Dağıtımda marul, lahana, karnabahar ve brokoli fideleri yer aldı. Söke Belediye Başkanı Mustafa İberya Arıkan da dağıtıma katılarak fideleri ilçe sakinlerine teslim etti. Uygulama, yerel tohumların korunması ve yeniden üretime kazandırılması amacıyla yürütülüyor; dağıtılan fide sayısı açıklanmadı.",
-      "neYapmali": "Kışlık sebze dikimi için fide almak isteyen Aydınlılar, sonraki dağıtım tarihlerini Aydın Büyükşehir Belediyesi'nin tarım hizmetleri biriminden ya da ilçe belediyesinden öğrenebilir; fideler dikimden sonra don gecelerinde örtüyle korunmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA (Mersin Haber)",
-          "url": "https://www.mersinhaber.com/haber-sokede-vatandaslara-ata-tohumlarindan-uretilen-kislik-fideler-dagitildi-aydin/847200"
-        },
-        {
-          "ad": "İHA (Herkes Duysun)",
-          "url": "https://herkesduysun.com/gundem/soke-de-vatandaslara-ata-tohumlari-ndan-uretilen-kislik-fideler-dagitildi-111126466/"
-        }
-      ],
-      "gorsel": "assets/envato/aydin-soke-ata-tohumu-kislik-fide-dagitimi-2026.jpg",
-      "gorselKucuk": "assets/envato/aydin-soke-ata-tohumu-kislik-fide-dagitimi-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
-    },
-    {
       "id": "peynir-tebligi-koy-peyniri-yasak-30-nisan-2027",
       "kategori": "Hayvancılık",
       "tarih": "2026-11-10",
@@ -3599,26 +3609,6 @@
       ],
       "gorsel": "assets/envato/peynir-tebligi-koy-peyniri-yasak-30-nisan-2027.jpg",
       "gorselKucuk": "assets/envato/peynir-tebligi-koy-peyniri-yasak-30-nisan-2027-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
-    },
-    {
-      "id": "yumakli-cop31-iklime-dayanikli-tohum-su-mesaji-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-10",
-      "eklenme": "2026-11-11T12:12:00+03:00",
-      "motif": "tohum",
-      "baslik": "Bakan Yumaklı COP31'de: Kuraklığa ve sıcağa dayanıklı tohumlar üretime girmeli",
-      "manset": "Eski tohumlar \"artık yetmiyor\"",
-      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, Antalya'da süren BM İklim Değişikliği Konferansı COP31'de yaptığı açıklamalarda, iklim kaynaklı olağan dışı hava olaylarının tarımda yeni normal haline geldiğini söyledi. Yumaklı, kuraklığın yanı sıra şiddetli yağış ve selin de üretime ciddi zarar verdiğini belirterek krizi değil riski yönetmeyi hedeflediklerini vurguladı. Bakan, şimdiye kadar kullanılan tohumların yeterli olmadığını, kuraklığa ve sıcağa dayanıklı çeşitlerin üretime kazandırılması için Ar-Ge çalışmalarının sürdüğünü aktardı. Bakanlığın COP31'de tarım ve gıda başlıklarında 46 etkinlik düzenleyeceği, su verimliliğinin ve kadın ile genç çiftçilerin üretimde tutulmasının öncelikler arasında olduğu belirtildi.",
-      "neYapmali": "Çiftçiler ekim planı yaparken bölgelerine uygun, kuraklığa dayanıklı sertifikalı çeşitler hakkında il ve ilçe tarım müdürlüklerinden bilgi alabilir; sulamada damla ve yağmurlama gibi su tasarruflu yöntemlere ilişkin destekleri takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "Takvim",
-          "url": "https://www.takvim.com.tr/guncel/2026/11/10/bakan-yumaklidan-cop31de-gida-guvenligi-mesaji"
-        }
-      ],
-      "gorsel": "assets/envato/yumakli-cop31-iklime-dayanikli-tohum-su-mesaji-2026.jpg",
-      "gorselKucuk": "assets/envato/yumakli-cop31-iklime-dayanikli-tohum-su-mesaji-2026-k.jpg",
       "gorselKaynak": "Temsili fotoğraf"
     },
     {
