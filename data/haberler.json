@@ -73,7 +73,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/konya-haberleri/konyaya-kar-geldi-ulasim-aksadi-okullar-tatil-oldu-524982581"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026.jpg",
+      "gorselKucuk": "assets/iha/konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026.mp4"
     },
     {
       "id": "antalya-manavgat-inegini-kaybeden-hapa-teyzeye-buyuksehirden-inek-hediyesi-2026",
@@ -90,7 +94,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/antalya-haberleri/tek-gecim-kaynagini-inegini-kaybedince-yaktigi-agit-herkesi-duygulandirdi-hapa-teyzeye-inek-ustune-inek-hediyesi-524625428"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/antalya-manavgat-inegini-kaybeden-hapa-teyzeye-buyuksehirden-inek-hediyesi-2026.jpg",
+      "gorselKucuk": "assets/iha/antalya-manavgat-inegini-kaybeden-hapa-teyzeye-buyuksehirden-inek-hediyesi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "tarim-sektoru-ucuncu-ceyrekte-yuzde-19-buyudu-yumakli-2026",
@@ -144,7 +151,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-111-ureticiye-6-ton-corek-otu-tohumu-destegi-524585591"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kutahya-111-ureticiye-6-ton-corek-otu-tohumu-4-bin-dekar-2026.jpg",
+      "gorselKucuk": "assets/iha/kutahya-111-ureticiye-6-ton-corek-otu-tohumu-4-bin-dekar-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "mus-karabey-kamis-mezrasi-besiciler-hayvanlarini-karda-besliyor-2026",
@@ -161,7 +171,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mus-haberleri/musta-besiciler-hayvanlarini-kar-uzerinde-besliyor-524686715"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mus-karabey-kamis-mezrasi-besiciler-hayvanlarini-karda-besliyor-2026.jpg",
+      "gorselKucuk": "assets/iha/mus-karabey-kamis-mezrasi-besiciler-hayvanlarini-karda-besliyor-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "adana-kozan-10-donum-serada-muz-uretimi-kesim-fiyati-47-lira-2026",
@@ -178,7 +191,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/adana-haberleri/cukurovada-alisilmis-tarimin-disina-cikan-uretici-10-donum-serada-muz-uretmeye-basladi-524571372"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/adana-kozan-10-donum-serada-muz-uretimi-kesim-fiyati-47-lira-2026.jpg",
+      "gorselKucuk": "assets/iha/adana-kozan-10-donum-serada-muz-uretimi-kesim-fiyati-47-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "diyarbakir-17-ilcede-150-bin-meyve-fidani-dagitimi-basladi-2026",
@@ -195,7 +211,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/diyarbakir-haberleri/diyarbakirin-17-ilcesinde-ciftcilere-150-bin-meyve-fidani-dagitilmaya-baslandi-524576916"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/diyarbakir-17-ilcede-150-bin-meyve-fidani-dagitimi-basladi-2026.jpg",
+      "gorselKucuk": "assets/iha/diyarbakir-17-ilcede-150-bin-meyve-fidani-dagitimi-basladi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026",
@@ -212,7 +231,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/samsun-haberleri/bafrada-sut-ureticilerine-sogutma-ve-toplama-tanki-destegi-524587685"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026.jpg",
+      "gorselKucuk": "assets/iha/samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "tzob-kasim-2026-uretici-market-fiyat-farki-limon-yuzde-517",
@@ -246,7 +268,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/duzce-haberleri/hayvancilik-tesisinin-modernizasyonu-icin-hibe-sozlesmesi-imzalandi-524055872"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/duzce-cilimli-buyukbas-isletmesine-12-milyon-tl-kkyp-hibesi-2026.jpg",
+      "gorselKucuk": "assets/iha/duzce-cilimli-buyukbas-isletmesine-12-milyon-tl-kkyp-hibesi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "antalya-kumluca-kurutma-tesisi-aronya-ejder-meyvesi-gunluk-3-ton-2026",
@@ -263,7 +288,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/antalya-haberleri/kumluca-yas-sebze-meyve-kurutma-tesisi-ile-uretici-kazaniyor-524103002"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/antalya-kumluca-kurutma-tesisi-aronya-ejder-meyvesi-gunluk-3-ton-2026.jpg",
+      "gorselKucuk": "assets/iha/antalya-kumluca-kurutma-tesisi-aronya-ejder-meyvesi-gunluk-3-ton-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "ordu-mesudiye-3-mahallede-sulama-havuzu-ve-hatlari-yenileniyor-2026",
@@ -280,7 +308,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/ordu-haberleri/ordunun-tarimsal-sulama-altyapisi-guclendiriliyor-524121478"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/ordu-mesudiye-3-mahallede-sulama-havuzu-ve-hatlari-yenileniyor-2026.jpg",
+      "gorselKucuk": "assets/iha/ordu-mesudiye-3-mahallede-sulama-havuzu-ve-hatlari-yenileniyor-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "eskisehir-sarikaya-zeytin-hasadi-aralikta-20-bin-fidan-dagitilacak-2026",
