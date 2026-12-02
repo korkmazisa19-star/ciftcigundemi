@@ -4416,13 +4416,13 @@
     }
   ],
   "hava": {
-    "donem": "2-6 Aralık",
-    "genel": "MGM tahminine göre 2-6 Aralık arasında izlenen 36 ilin 22'sinde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk Ardahan'da −14°C, Kars'ta −10°C, Erzurum ve Kayseri'de −9°C bekleniyor, Yozgat'ta −6°C, Trakya'da Edirne −4°C görülecek.",
+    "donem": "3-7 Aralık",
+    "genel": "MGM tahminine göre 3-7 Aralık arasında izlenen 36 ilin 27'inde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk 5 Aralık'ta Ardahan'da −13°C, Erzurum ve Kars'ta −10°C bekleniyor, Yozgat'ta −6°C, Kayseri, Afyonkarahisar ve Kırklareli'nde −5°C görülecek.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -9,
-        "not": "en soğuk 5 Aralık, −9°C"
+        "min": -10,
+        "not": "en soğuk 5 Aralık, −10°C"
       },
       {
         "il": "Kars",
@@ -4431,13 +4431,13 @@
       },
       {
         "il": "Ardahan",
-        "min": -14,
-        "not": "en soğuk 5 Aralık, −14°C"
+        "min": -13,
+        "not": "en soğuk 5 Aralık, −13°C"
       },
       {
         "il": "Van",
-        "min": -2,
-        "not": "en soğuk 6 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 7 Aralık, −3°C"
       },
       {
         "il": "Sivas",
@@ -4446,13 +4446,13 @@
       },
       {
         "il": "Erzincan",
-        "min": -2,
-        "not": "en soğuk 5 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 5 Aralık, −3°C"
       },
       {
         "il": "Kayseri",
-        "min": -9,
-        "not": "en soğuk 5 Aralık, −9°C"
+        "min": -5,
+        "not": "en soğuk 5 Aralık, −5°C"
       },
       {
         "il": "Konya",
@@ -4461,13 +4461,13 @@
       },
       {
         "il": "Ankara",
-        "min": -1,
-        "not": "en soğuk 4 Aralık, −1°C"
+        "min": -4,
+        "not": "en soğuk 7 Aralık, −4°C"
       },
       {
         "il": "Afyonkarahisar",
-        "min": -4,
-        "not": "en soğuk 5 Aralık, −4°C"
+        "min": -5,
+        "not": "en soğuk 7 Aralık, −5°C"
       },
       {
         "il": "Eskişehir",
@@ -4477,7 +4477,7 @@
       {
         "il": "Kütahya",
         "min": -3,
-        "not": "en soğuk 5 Aralık, −3°C"
+        "not": "en soğuk 7 Aralık, −3°C"
       },
       {
         "il": "Uşak",
@@ -4486,8 +4486,8 @@
       },
       {
         "il": "Isparta",
-        "min": -2,
-        "not": "en soğuk 5 Aralık, −2°C"
+        "min": -4,
+        "not": "en soğuk 7 Aralık, −4°C"
       },
       {
         "il": "Malatya",
@@ -4501,72 +4501,77 @@
       },
       {
         "il": "Çorum",
-        "min": -2,
-        "not": "en soğuk 5 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 7 Aralık, −3°C"
       },
       {
         "il": "Bolu",
-        "min": -1,
-        "not": "en soğuk 2 Aralık, −1°C"
+        "min": -4,
+        "not": "en soğuk 7 Aralık, −4°C"
       },
       {
         "il": "Edirne",
-        "min": -4,
-        "not": "en soğuk 5 Aralık, −4°C"
+        "min": -3,
+        "not": "en soğuk 5 Aralık, −3°C"
       },
       {
         "il": "Kırklareli",
-        "min": -3,
-        "not": "en soğuk 2 Aralık, −3°C"
+        "min": -5,
+        "not": "en soğuk 7 Aralık, −5°C"
       },
       {
         "il": "Tekirdağ",
-        "min": -1,
-        "not": "en soğuk 2 Aralık, −1°C"
+        "min": -4,
+        "not": "en soğuk 7 Aralık, −4°C"
       },
       {
         "il": "Çanakkale",
-        "min": 0
+        "min": -3,
+        "not": "en soğuk 7 Aralık, −3°C"
       },
       {
         "il": "Balıkesir",
-        "min": 1
+        "min": -2,
+        "not": "en soğuk 7 Aralık, −2°C"
       },
       {
         "il": "Bursa",
-        "min": 1
+        "min": -1,
+        "not": "en soğuk 7 Aralık, −1°C"
       },
       {
         "il": "Manisa",
-        "min": 2
-      },
-      {
-        "il": "İzmir",
-        "min": 5
-      },
-      {
-        "il": "Aydın",
-        "min": 2
-      },
-      {
-        "il": "Denizli",
         "min": 1
       },
       {
+        "il": "İzmir",
+        "min": 3
+      },
+      {
+        "il": "Aydın",
+        "min": -1,
+        "not": "en soğuk 7 Aralık, −1°C"
+      },
+      {
+        "il": "Denizli",
+        "min": -1,
+        "not": "en soğuk 7 Aralık, −1°C"
+      },
+      {
         "il": "Kocaeli",
-        "min": 4
+        "min": 1
       },
       {
         "il": "Sakarya",
-        "min": 4
+        "min": 2
       },
       {
         "il": "Samsun",
-        "min": 5
+        "min": 4
       },
       {
         "il": "Trabzon",
-        "min": 7
+        "min": 6
       },
       {
         "il": "Antalya",
@@ -4574,7 +4579,7 @@
       },
       {
         "il": "Adana",
-        "min": 6
+        "min": 5
       },
       {
         "il": "Şanlıurfa",
@@ -4582,10 +4587,10 @@
       },
       {
         "il": "İstanbul",
-        "min": 3
+        "min": 0
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (2 Aralık 2026 08:16 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (2 Aralık 2026 20:15 itibarıyla)",
     "haber": "konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026"
   },
   "fotograflar": {
