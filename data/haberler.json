@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/tekirdag-haberleri/tekirdagda-bir-isletmede-hastalanan-160-kuzu-ve-26-koyun-telef-oldu-525203028"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026.jpg",
+      "gorselKucuk": "assets/iha/tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "adana-yuregir-ziraat-odasi-narenciye-kilo-basina-5-tl-destek-cagrisi-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/adana-haberleri/ziraat-odasi-baskani-dogandan-narenciye-ureticisi-icin-destek-cagrisi-525239659"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/adana-yuregir-ziraat-odasi-narenciye-kilo-basina-5-tl-destek-cagrisi-2026.jpg",
+      "gorselKucuk": "assets/iha/adana-yuregir-ziraat-odasi-narenciye-kilo-basina-5-tl-destek-cagrisi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "erzincan-pancar-ureticisi-sokum-avansi-ve-taban-fiyat-tepkisi-2026",
