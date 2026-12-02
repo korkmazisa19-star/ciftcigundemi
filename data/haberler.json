@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-02T12:12:00+03:00",
+  "guncelleme": "2026-12-02T15:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,44 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "erzincan-pancar-ureticisi-sokum-avansi-ve-taban-fiyat-tepkisi-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-02T15:10:00+03:00",
+      "motif": "pancar",
+      "baslik": "Erzincan'da pancar üreticisi söküm avansını bekliyor, fiyatın yeniden ele alınmasını istiyor",
+      "manset": "Pancarcı \"avans\" bekliyor",
+      "ozet": "Erzincan Ziraat Odası eski Başkanı Tamer Geyik, şeker pancarı için açıklanan alım fiyatının üretim maliyetini ancak karşıladığını ve çiftçiye kazanç bırakmadığını söyledi. Geyik, üreticilerin henüz ödenmeyen söküm avanslarını beklediğini, ödemenin fabrika işleme dönemi bitince yapılmasının geç kalacağını belirtti. Talepleri Erzincan Valisi Hamza Aydoğdu'ya ve Erzincan ile Erzurum şeker fabrikalarını işleten ŞUKKAR Şeker'e ilettiklerini, ancak henüz yanıt alamadıklarını aktardı. TÜRKŞEKER ise 2026-2027 üretim yılı için alım fiyatını 13 Ekim'de kota tamamlama primi dahil ton başına 3 bin 720 lira olarak açıklamış, bu geçen yılın 3 bin 100 lirasına göre yüzde 20'lik artış anlamına geliyordu.",
+      "neYapmali": "Söküm avansı bekleyen üreticiler, teslim fişlerini ve sözleşmelerini saklayarak bağlı oldukları fabrika bölge şefliğinden ve pancar ekicileri kooperatifinden ödeme takvimini sorabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzincan-haberleri/ciftcinin-emegi-tarlada-gozu-odemelerde-525123393"
+        },
+        {
+          "ad": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/turkseker-seker-pancari-alim-fiyatini-acikladi-3791252"
+        }
+      ]
+    },
+    {
+      "id": "kutahya-aslanapa-uc-ekmeklik-bugday-cesidi-demonstrasyon-ekimi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-02T15:09:00+03:00",
+      "motif": "bugday",
+      "baslik": "Aslanapa'da üç ekmeklik buğday çeşidi deneme amaçlı aynı tarlaya ekildi",
+      "manset": "Üç buğday \"aynı tarlada\" yarışacak",
+      "ozet": "Kütahya'nın Aslanapa ilçesinde İlçe Tarım ve Orman Müdürlüğü ekipleri, Cumhuriyet Mahallesi'ndeki bir arazide demonstrasyon ekimi yaptı. Gelibolu, Albaşak ve Değirmen adlı üç ekmeklik buğday çeşidi aynı bölgede toprağa verildi. Çalışmayla bu çeşitlerin ilçenin iklim ve toprak koşullarında nasıl geliştiği izlenecek. Amaç, verim ve kaliteyi artırabilecek alternatif çeşitleri yöre üreticisine yerinde tanıtmak.",
+      "neYapmali": "Aslanapa ve çevresindeki üreticiler, deneme parselinin gelişimini ve hasat sonuçlarını İlçe Tarım ve Orman Müdürlüğü'nden takip ederek gelecek sezon tohum seçiminde bu verileri kullanabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/aslanapada-uc-farkli-bugday-cesidi-icin-demonstrasyon-ekimi-yapildi-525082470"
+        }
+      ]
+    },
     {
       "id": "antalya-hal-kasim-domates-miktari-yuzde-166-artti-fiyat-endeksi-dustu-2026",
       "kategori": "Piyasa",
@@ -3575,46 +3613,6 @@
       ],
       "gorsel": "assets/iha/kastamonu-kure-19-ariciya-210-strafor-kovan-2026.jpg",
       "gorselKucuk": "assets/iha/kastamonu-kure-19-ariciya-210-strafor-kovan-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mersin-mut-125-kucukbas-20-ton-yem-solar-kamera-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-10",
-      "eklenme": "2026-11-10T23:10:00+03:00",
-      "motif": "koyun",
-      "baslik": "Mersin Büyükşehir Mut'ta 5 yetiştiriciye 125 küçükbaş ve 20 ton yem verdi",
-      "manset": "Mut'ta 5 üreticiye \"125 küçükbaş\"",
-      "ozet": "Mersin Büyükşehir Belediyesi, Mut ilçesinde düzenlediği törenle \"Hadi Gel Köyümüze Destek Verelim\" projesi kapsamındaki destekleri dağıttı. Beş yetiştiriciye toplam 125 küçükbaş hayvan, 20 ton yem ve bir yıllık aşı desteği verildi. Arı hırsızlığına karşı yürütülen Solar Kamera Projesi'nden Mut-Gülnar Bal Üreticileri Birliği'ne kayıtlı 33 arıcı yararlandı. Bitkisel üretim için de 21 üreticiye 630 badem, 69 üreticiye 2 bin 70 Gemlik zeytini ve 4 üreticiye 100 alıç fidanı dağıtıldı. Belediye, proje ile 2026 sonuna kadar 420 yetiştiriciye 10 bin 500 küçükbaş ve 1.680 ton yem ulaştırmayı hedeflediğini açıkladı.",
-      "neYapmali": "Mersin'de projeden yararlanmak isteyen yetiştiriciler başvuru koşullarını Mersin Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi Başkanlığı'ndan öğrenebilir; arıcılar kamera desteği için bağlı oldukları bal üreticileri birliğine danışabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/mutta-ureticilere-kucukbas-hayvan-fidan-ve-solar-kamera-destegi-513892270"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-mut-125-kucukbas-20-ton-yem-solar-kamera-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-mut-125-kucukbas-20-ton-yem-solar-kamera-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "duzce-genc-aricilar-ciftci-okulu-fao-egitim-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-10",
-      "eklenme": "2026-11-10T23:09:00+03:00",
-      "motif": "kovan",
-      "baslik": "Düzce'de genç arıcılara Çiftçi Okulu eğitimi: Üretimden markalaşmaya iki günlük program",
-      "manset": "Genç arıcılara \"markalaşma\" dersi",
-      "ozet": "Düzce'de genç arıcılara yönelik iki günlük uygulamalı Çiftçi Okulu eğitimi tamamlandı. Program, Tarım ve Orman Bakanlığı, Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO) ve Düzce İl Tarım ve Orman Müdürlüğü'nün kırsaldaki kadın ve gençlere yönelik ortak projesi kapsamında düzenlendi. Katılımcılara modern arıcılık teknikleri, kaliteli bal üretimi, arı ürünlerinde kalite standartları ile markalaşma ve pazarlama konularında teorik ve uygulamalı bilgi verildi. İl Tarım ve Orman Müdürü Esra Uzun, arıcılığın ilin kırsal ekonomisi için önemli bir üretim alanı olduğunu vurguladı.",
-      "neYapmali": "Düzce'de benzer eğitimlere katılmak isteyen genç ve kadın üreticiler, proje takvimini ve başvuru koşullarını Düzce İl Tarım ve Orman Müdürlüğü'nden öğrenebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/duzce-haberleri/genc-aricilara-yonelik-uygulamali-ciftci-okulu-egitimleri-tamamlandi-513986481"
-        }
-      ],
-      "gorsel": "assets/iha/duzce-genc-aricilar-ciftci-okulu-fao-egitim-2026.jpg",
-      "gorselKucuk": "assets/iha/duzce-genc-aricilar-ciftci-okulu-fao-egitim-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
