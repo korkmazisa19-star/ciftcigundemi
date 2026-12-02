@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-02T15:10:00+03:00",
+  "guncelleme": "2026-12-02T20:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-02T20:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Muratlı'da koyun-keçi vebası: Bir işletmede 160 kuzu ve 26 koyunun telef olduğu bildirildi",
+      "manset": "Sürüde veba: \"160 kuzu\" telef",
+      "ozet": "Tekirdağ'ın Muratlı ilçesine bağlı Ballıhoca Mahallesi'ndeki bir hayvancılık işletmesinde koyun-keçi vebası (PPR) görüldü. İşletme sahibi İsa Can Yıldırım, ilk iki kuzunun ölmesi üzerine İlçe Tarım ve Orman Müdürlüğü'ne haber verdiklerini, alınan örneklerin 10 Kasım'da pozitif çıktığını anlattı. Aynı gün hayvanların aşılandığı, işletmenin üç haftadır karantinada tutulduğu ve günlük kontrollerin sürdüğü bildirildi. Şimdiye kadar yaklaşık 150-160 merinos kuzusu ile 26 anaç koyunun telef olduğu, ardından 15 kuzunun daha öldüğü belirtildi. Köy yolları dezenfekte edilirken 2 Aralık'ta ölen 10 hayvanın leşi jandarma ve belediye ekiplerince kireçlenerek gömüldü.",
+      "neYapmali": "Sürüsünde ateş, ağız ve burunda yara, ishal ya da ani kuzu ölümü gören yetiştiriciler hayvan hareketini durdurup vakit kaybetmeden il/ilçe tarım ve orman müdürlüğüne ya da ALO 180 hattına bildirmeli; aşı takvimini resmî veteriner hekimle kontrol etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/tekirdag-haberleri/tekirdagda-bir-isletmede-hastalanan-160-kuzu-ve-26-koyun-telef-oldu-525203028"
+        }
+      ]
+    },
+    {
+      "id": "adana-yuregir-ziraat-odasi-narenciye-kilo-basina-5-tl-destek-cagrisi-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-02T20:09:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Yüreğir Ziraat Odası: Narenciye üreticisine kilogram başına en az 5 lira destek verilmeli",
+      "manset": "Narenciyeye kiloda \"5 lira\" destek çağrısı",
+      "ozet": "Adana Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan, narenciye üreticilerinin kredi taksitlerini ve tedarikçi borçlarını ödemekte zorlandığını söyledi. Doğan'a göre mazot, gübre, ilaç, elektrik ve işçilik giderleri artınca üreticilerin çoğu borçla üretim yaptı; erkenci limon ve mandalinanın önemli kısmı ise satılamayıp dalda kaldı. İhracattaki navlun sorunlarının da sektörü sıkıştırdığını belirten Doğan, destek gelmezse bahçe bakımının aksayacağını ve ağaçların sökülebileceğini savundu. Başta Tarım ve Orman Bakanlığı olmak üzere yetkili kurumlardan kilogram başına en az 5 lira destek ve borç yükünü hafifletecek adımlar istedi. Bakanlıktan bu çağrıya ilişkin bir açıklama henüz yapılmadı.",
+      "neYapmali": "Narenciye üreticileri ürün ve borç durumlarını belgeleyerek bağlı oldukları ziraat odasına bildirebilir; kredi taksidinde zorlananlar yapılandırma imkânları için Ziraat Bankası ya da Tarım Kredi şubesine başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adana-haberleri/ziraat-odasi-baskani-dogandan-narenciye-ureticisi-icin-destek-cagrisi-525239659"
+        }
+      ]
+    },
     {
       "id": "erzincan-pancar-ureticisi-sokum-avansi-ve-taban-fiyat-tepkisi-2026",
       "kategori": "Piyasa",
@@ -3580,46 +3614,6 @@
       "gorsel": "assets/envato/yumakli-cop31-iklime-dayanikli-tohum-su-mesaji-2026.jpg",
       "gorselKucuk": "assets/envato/yumakli-cop31-iklime-dayanikli-tohum-su-mesaji-2026-k.jpg",
       "gorselKaynak": "Temsili fotoğraf"
-    },
-    {
-      "id": "mugla-tarimsal-kuraklik-il-kriz-merkezi-toplanti-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-11",
-      "eklenme": "2026-11-11T08:10:00+03:00",
-      "motif": "sera",
-      "baslik": "Muğla'da Tarımsal Kuraklık Kriz Merkezi toplandı: Su kaynakları ve üretim riski masaya yatırıldı",
-      "manset": "Muğla'da \"kuraklık\" alarmı masada",
-      "ozet": "Muğla'da Tarımsal Kuraklık İl Kriz Merkezi, Vali Yardımcısı Ahmet Ferhat Özen başkanlığında toplandı. Toplantıda Meteoroloji, DSİ 213. Şube ve İl Tarım ve Orman Müdürlüğü uzmanları meteorolojik veriler, su kaynaklarının durumu ve tarımsal üretime etkiler üzerine sunum yaptı. Kuraklık riskine karşı alınacak tedbirler ve kurumlar arası iş birliği görüşülerek kararlar imza altına alındı. Kriz merkezi, riskleri önceden belirleme ve suyu verimli kullanma hedefiyle çalışmalarını sürdürecek.",
-      "neYapmali": "Muğlalı üreticiler sulamada damla ve yağmurlama gibi tasarruflu yöntemleri tercih etmeli, kuraklıkla ilgili tedbir ve destek duyuruları için il ve ilçe tarım müdürlüklerini takip etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mugla-haberleri/muglada-tarimsal-kuraklik-riskine-karsi-onlemler-degerlendirildi-514208103"
-        }
-      ],
-      "gorsel": "assets/iha/mugla-tarimsal-kuraklik-il-kriz-merkezi-toplanti-2026.jpg",
-      "gorselKucuk": "assets/iha/mugla-tarimsal-kuraklik-il-kriz-merkezi-toplanti-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kastamonu-kure-19-ariciya-210-strafor-kovan-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-10",
-      "eklenme": "2026-11-11T08:09:00+03:00",
-      "motif": "kovan",
-      "baslik": "Küre'de 19 arıcıya yüzde 75 hibeyle 210 strafor kovan dağıtıldı",
-      "manset": "Arıcıya \"yüzde 75\" hibeli kovan",
-      "ozet": "Kastamonu İl Tarım ve Orman Müdürlüğü'nün Strafor Arı Kovanı Projesi kapsamında Küre ilçesindeki 19 arıcıya toplam 210 kovan teslim edildi. Bütçesi 730 bin lira olan projede kovanların bedelinin yüzde 75'i hibe olarak karşılandı. Strafor kovanlarla arı kolonilerinin sert kış koşullarından daha az etkilenmesi ve kış kayıplarının azaltılması amaçlanıyor. Teslim töreni 10 Kasım'da ilçede düzenlendi; törene İl Tarım ve Orman Müdürü Ahmet Kılıç ile ilçe protokolü ve arıcılar birliği temsilcisi katıldı.",
-      "neYapmali": "Benzer hibeli kovan projelerinden yararlanmak isteyen arıcılar, il ve ilçe tarım ve orman müdürlüklerinin duyurularını takip edip arıcılık kayıt sistemindeki bilgilerini güncel tutmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kastamonu-haberleri/kurede-19-ariciya-210-yeni-kovan-teslim-edildi-513856357"
-        }
-      ],
-      "gorsel": "assets/iha/kastamonu-kure-19-ariciya-210-strafor-kovan-2026.jpg",
-      "gorselKucuk": "assets/iha/kastamonu-kure-19-ariciya-210-strafor-kovan-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "erzincan-dereyurt-103-koyun-motosiklet-2026",
