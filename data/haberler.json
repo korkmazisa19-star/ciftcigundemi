@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-02T08:10:00+03:00",
+  "guncelleme": "2026-12-02T12:12:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "antalya-hal-kasim-domates-miktari-yuzde-166-artti-fiyat-endeksi-dustu-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-02T12:12:00+03:00",
+      "motif": "domates",
+      "baslik": "Antalya hallerinde kasımda domates arzı yüzde 166 arttı, fiyat endeksi aylık yüzde 24 geriledi",
+      "manset": "Domates bollaştı, fiyat \"yüzde 24\" indi",
+      "ozet": "Antalya hallerinde işlem gören ürünlere ait kasım endekslerine göre domatesin işlem miktarı bir önceki aya kıyasla yüzde 165,93 artarken fiyat endeksi yüzde 23,87 geriledi. Yıllık karşılaştırmada ise tablo tersine dönüyor: domates işlem miktarı geçen yılın kasımına göre yüzde 27,38 azalırken fiyat endeksi yüzde 121,52 yükseldi. Sebzede yıllık fiyat endeksi yüzde 118,15 artarken meyvede yüzde 10,86 düştü. Aylık bazda sebze işlem miktarı yüzde 70,88, meyve işlem miktarı ise yüzde 3,84 arttı.",
+      "neYapmali": "Örtü altı üreticileri arzın arttığı dönemde fiyat baskısını hesaba katarak hasat ve hal sevkiyatını kademeli planlayabilir; güncel fiyatları hal müdürlüklerinin günlük listelerinden takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/antalya-haberleri/antalyada-kasim-ayinda-domates-miktari-artti-fiyati-dustu-525073723"
+        }
+      ],
+      "gorsel": "assets/iha/antalya-hal-kasim-domates-miktari-yuzde-166-artti-fiyat-endeksi-dustu-2026.jpg",
+      "gorselKucuk": "assets/iha/antalya-hal-kasim-domates-miktari-yuzde-166-artti-fiyat-endeksi-dustu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "balikesir-kazdaglari-fao-22-ariciya-100-katli-kovan-hibesi-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-02T12:11:00+03:00",
+      "motif": "kovan",
+      "baslik": "FAO'dan Kazdağları'nda 22 arıcıya 100 katlı kovan hibesi: Yararlananların 12'si kadın",
+      "manset": "Kazdağları arıcısına \"100 kovan\" hibe",
+      "ozet": "Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO) Türkiye Temsilciliği, Kazdağları'nda biyoçeşitliliği ve orman ekosistemlerini korumaya yönelik yürüttüğü proje kapsamında 100 katlı arı kovanını S.S. Kazdağları Dereli Tarımsal Kalkınma Kooperatifi'ne hibe etti. Kooperatifin yaptığı planlamaya göre kovanlar, 12'si kadın toplam 22 ortak arı yetiştiricisine dağıtılmaya başlandı. Kooperatif, desteğin kırsal kalkınmaya ve bölgenin korunarak geliştirilmesine katkı sunacağını açıkladı.",
+      "neYapmali": "Benzer proje desteklerinden haberdar olmak için üyesi olduğunuz tarımsal kalkınma kooperatifine ve ilçe tarım ve orman müdürlüğüne danışın; yeni kovanları kış öncesi besleme ve nem kontrolüne dikkat ederek yerleştirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/balikesir-haberleri/fao-turkiyeden-kazdaglarindaki-aricilara-100-adet-ari-kovani-hibesi-525057974"
+        }
+      ],
+      "gorsel": "assets/iha/balikesir-kazdaglari-fao-22-ariciya-100-katli-kovan-hibesi-2026.jpg",
+      "gorselKucuk": "assets/iha/balikesir-kazdaglari-fao-22-ariciya-100-katli-kovan-hibesi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026",
       "kategori": "Zirai Don",
@@ -132,9 +172,9 @@
           "url": "https://www.iha.com.tr/osmaniye-haberleri/osmaniyede-ureticiye-destek-cocuklara-dogal-meyve-suyu-524590128"
         }
       ],
-      "gorsel": "assets/envato/osmaniye-dalinda-kalan-mandalina-meyve-suyu-ogrencilere-2026.jpg",
-      "gorselKucuk": "assets/envato/osmaniye-dalinda-kalan-mandalina-meyve-suyu-ogrencilere-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
+      "gorsel": "assets/iha/osmaniye-dalinda-kalan-mandalina-meyve-suyu-ogrencilere-2026.jpg",
+      "gorselKucuk": "assets/iha/osmaniye-dalinda-kalan-mandalina-meyve-suyu-ogrencilere-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kutahya-111-ureticiye-6-ton-corek-otu-tohumu-4-bin-dekar-2026",
@@ -328,7 +368,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/eskisehir-haberleri/eskisehirin-altin-damlasi-zeytinyagi-icin-hasat-heyecani-524194818"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/eskisehir-sarikaya-zeytin-hasadi-aralikta-20-bin-fidan-dagitilacak-2026.jpg",
+      "gorselKucuk": "assets/iha/eskisehir-sarikaya-zeytin-hasadi-aralikta-20-bin-fidan-dagitilacak-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026",
@@ -3617,26 +3660,6 @@
       "video": "assets/video/artvin-kemalpasa-sultanselim-coban-300-koyun-kar-kurtarma-2026.mp4"
     },
     {
-      "id": "erzincan-buzagi-malak-kuzu-oglak-destek-1-aralik-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-09",
-      "motif": "para",
-      "baslik": "Erzincan'da yavru hayvan desteğinde takvim işliyor: Başvurular 1 Aralık'ta kapanıyor",
-      "manset": "Buzağı desteğinde son \"1 Aralık\"!",
-      "ozet": "Erzincan İl Tarım ve Orman Müdürlüğü, 2026 yılının birinci dönem buzağı, malak, kuzu ve oğlak desteklemeleri için başvuruların 1 Aralık 2026'da biteceğini açıkladı. Henüz başvurmamış yetiştiricilerin işlemlerini bu tarihe kadar tamamlaması isteniyor. Bir üretici ya da yetiştirici birliğine üye olanlar kendi birliklerine, üye olmayanlar ise il veya ilçe tarım müdürlüklerine başvurabilecek.",
-      "neYapmali": "Erzincan'daki yetiştiriciler 1 Aralık'ı beklemeden üyesi oldukları birliğe ya da il/ilçe tarım müdürlüğüne giderek başvurularını tamamlamalı. Diğer illerdeki üreticiler de kendi il müdürlüklerinden güncel takvimi öğrenebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-buzagi-malak-kuzu-ve-oglak-destekleme-basvurulari-1-aralikta-sona-erecek-513430084"
-        }
-      ],
-      "eklenme": "2026-11-09T22:31:00+03:00",
-      "gorsel": "assets/iha/erzincan-buzagi-malak-kuzu-oglak-destek-1-aralik-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-buzagi-malak-kuzu-oglak-destek-1-aralik-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "turuncgil-sezonu-7-milyon-ton-2-milyar-dolar-2026",
       "kategori": "Piyasa",
       "tarih": "2026-11-06",
@@ -3891,30 +3914,6 @@
       "gorselKucuk": "assets/iha/zirai-don-uyarisi-4-9-kasim-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA (temsili)",
       "manset": "İç kesimlere \"zirai don\" uyarısı!"
-    },
-    {
-      "id": "bayburt-buzagi-kuzu-1-aralik",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-03",
-      "motif": "koyun",
-      "baslik": "Bayburt'ta buzağı, kuzu ve oğlak desteğine başvuru 1 Aralık'ta bitiyor",
-      "ozet": "Bayburt İl Tarım ve Orman Müdürlüğü, buzağı, malak, kuzu ve oğlak desteklemeleri için son başvuru gününü duyurdu. Başvurular 1 Aralık 2026 Salı günü mesai bitiminde kapanacak. Yetiştirici birliğine üye olanlar başvurusunu birliği üzerinden yapıyor. Üye olmayan üreticiler ise il veya ilçe müdürlüklerine gidiyor.",
-      "neYapmali": "Bayburt'ta yetiştiriciyseniz başvurunuzu son güne bırakmadan birliğinize ya da ilçe müdürlüğünüze iletin. Başka illerdeki tarihleri kendi il veya ilçe müdürlüğünüzden öğrenin.",
-      "kaynaklar": [
-        {
-          "ad": "Son Dakika (İHA)",
-          "url": "https://www.sondakika.com/yerel/haber-bayburtlu-ureticiler-buzagi-ve-oglak-desteklerine--20390282/"
-        },
-        {
-          "ad": "Haber61",
-          "url": "https://www.haber61.net/bayburt/bayburt-ta-hayvancilik-destekleri-icin-son-basvuru-tarihi-aciklandi/648288"
-        }
-      ],
-      "eklenme": "2026-11-04T07:49:00+03:00",
-      "gorsel": "assets/envato/bayburt-buzagi-kuzu-1-aralik.jpg",
-      "gorselKucuk": "assets/envato/bayburt-buzagi-kuzu-1-aralik-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf: Envato",
-      "manset": "Buzağı desteğinde \"son gün 1 Aralık\""
     },
     {
       "id": "fethiye-sel",
