@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-01T23:10:00+03:00",
+  "guncelleme": "2026-12-02T08:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-02T08:10:00+03:00",
+      "motif": "don",
+      "baslik": "Konya'da kar yağışı: Ana yollar gece kapandı, 12 ilçede okullar tatil edildi",
+      "manset": "Konya'da kar \"yolları kapattı\"",
+      "ozet": "Konya'da 1 Aralık akşamı başlayan kar yağışı kent merkezinde ve ilçelerde etkili oldu. Gece saatlerinde Konya-Beyşehir ve Konya-Afyon kara yolları tedbir amacıyla bir süre kontrollü olarak trafiğe kapatıldı; Karayolları ve belediye ekipleri yolları açmak için tuzlama yaptı. Konya Valiliği, buzlanma ve don riskine karşı Selçuklu, Meram ve Karatay ile Doğanhisar, Derebucak, Ilgın, Beyşehir, Seydişehir, Kadınhanı, Derbent, Bozkır ve Sarayönü'nde 2 Aralık'ta okulları tatil etti. Cihanbeyli'de ise yalnızca taşımalı eğitim kapsamındaki okullarda eğitime ara verildi.",
+      "neYapmali": "Buzlanma ve don riskine karşı ahır ve ağılların kapı-pencerelerini kapatın, hayvanların suyunun donmamasına dikkat edin, sulama hatlarını boşaltın. Yola çıkmadan önce Karayolları ve valilik duyurularını takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/konya-haberleri/konyaya-kar-geldi-ulasim-aksadi-okullar-tatil-oldu-524982581"
+        }
+      ]
+    },
+    {
+      "id": "antalya-manavgat-inegini-kaybeden-hapa-teyzeye-buyuksehirden-inek-hediyesi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-01",
+      "eklenme": "2026-12-02T08:09:00+03:00",
+      "motif": "sut",
+      "baslik": "İneğini kaybedip ağıt yakan 79 yaşındaki Hapa Teyze'ye yeni inek hediye edildi",
+      "manset": "Hapa Teyze'nin \"yeni arkadaşı\" geldi",
+      "ozet": "Manavgat'ın Altınkaya Mahallesi'nde yaşayan 79 yaşındaki Hapa Dönek, altı yıldır baktığı ineğini hastalık nedeniyle kaybetmiş, ardından yaktığı ağıt geniş kitlelerce izlenmişti. Antalya Büyükşehir Belediyesi Başkan Vekili Büşra Özdemir'in verdiği söz üzerine Tarımsal Hizmetler Dairesi ekipleri yaşlı kadına yeni bir inek teslim etti. Hapa Teyze'ye daha önce Afyonkarahisar'dan bazı vatandaşlar da inek hediye etmişti. Yeni ineğine kavuşan Dönek, ona güzel bir isim koyacağını söyledi.",
+      "neYapmali": "Küçük aile işletmelerinde hayvan kayıplarını azaltmak için hastalık belirtisi görüldüğünde gecikmeden veteriner hekime başvurun; aşı takvimini ilçe tarım ve orman müdürlüğüyle birlikte takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/antalya-haberleri/tek-gecim-kaynagini-inegini-kaybedince-yaktigi-agit-herkesi-duygulandirdi-hapa-teyzeye-inek-ustune-inek-hediyesi-524625428"
+        }
+      ]
+    },
     {
       "id": "tarim-sektoru-ucuncu-ceyrekte-yuzde-19-buyudu-yumakli-2026",
       "kategori": "Piyasa",
@@ -3510,46 +3544,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "mugla-tarimsal-plastik-atik-urun-destegi-16-kasim-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-10",
-      "eklenme": "2026-11-10T20:12:00+03:00",
-      "motif": "sera",
-      "baslik": "Muğla'da sera naylonu ve damla borusu getiren üreticiye ürün desteği",
-      "manset": "Atığını getirene \"ürün desteği\"",
-      "ozet": "Muğla Büyükşehir Belediyesi, sera naylonu ve damla sulama borusu gibi tarımsal plastik atıkları toplayıp geri dönüşüme kazandırmak için yeni bir uygulama başlattı. İlk toplama 16 Kasım'da Fethiye Karaçulha Toptancı Hali'nde yapılacak. 250 kilogram tarımsal plastik atık teslim eden üreticiler tarımsal ürün desteğinden yararlanabilecek. Belediye, ikinci aşamada toplanan atıkları işleyerek yeniden hammaddeye dönüştürmeyi hedefliyor.",
-      "neYapmali": "Fethiye'deki üreticiler 16 Kasım'da atıklarını Karaçulha Toptancı Hali'ne götürürken ÇKS belgesinin fotokopisini yanında bulundurmalı; ayrıntı için 444 48 01 aranabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mugla-haberleri/mugla-buyuksehir-sera-atiklarini-uretime-kazandiracak-513952039"
-        }
-      ],
-      "gorsel": "assets/iha/mugla-tarimsal-plastik-atik-urun-destegi-16-kasim-2026.jpg",
-      "gorselKucuk": "assets/iha/mugla-tarimsal-plastik-atik-urun-destegi-16-kasim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "yalova-90-kilo-et-1-ton-bal-imha-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-10",
-      "eklenme": "2026-11-10T20:11:00+03:00",
-      "motif": "kovan",
-      "baslik": "Yalova'da denetimde 1,1 ton bal ve 90 kilo kırmızı et imha edildi",
-      "manset": "Denetimde \"1,1 ton\" bal imha edildi",
-      "ozet": "Yalova İl Tarım ve Orman Müdürlüğü'nün kent genelinde sürdürdüğü gıda denetimlerinde, Türk Gıda Kodeksi'ne uymadığı belirlenen ürünlere el konuldu. Kontrol görevlilerinin tespitiyle 1 ton 100 kilogram bal ile 90 kilogram kırmızı et ekiplerin gözetiminde imha edildi. Ürünlerden sorumlu olanlara idari yaptırım uygulandı. İl Tarım ve Orman Müdürü Mustafa İlmeç, halk sağlığı için denetimlerin aralıksız süreceğini açıkladı.",
-      "neYapmali": "Arıcılar ve et satıcıları ürünlerini etiket, kayıt ve Türk Gıda Kodeksi kurallarına uygun satmalı; tüketiciler şüpheli ürünleri ALO 174 Gıda Hattı'na bildirebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/yalova-haberleri/yalovada-90-kilo-et-ve-1-1-ton-bal-imha-edildi-513991330"
-        }
-      ],
-      "gorsel": "assets/iha/yalova-90-kilo-et-1-ton-bal-imha-2026.jpg",
-      "gorselKucuk": "assets/iha/yalova-90-kilo-et-1-ton-bal-imha-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "erzincan-dereyurt-103-koyun-motosiklet-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-11-09",
@@ -4123,24 +4117,6 @@
     }
   ],
   "takvim": [
-    {
-      "tarih": "2026-12-01",
-      "baslik": "Buzağı, malak, kuzu ve oğlak desteği",
-      "kapsam": "Bayburt",
-      "haber": "bayburt-buzagi-kuzu-1-aralik"
-    },
-    {
-      "tarih": "2026-12-01",
-      "baslik": "Erzincan buzağı, malak, kuzu ve oğlak desteği başvuru sonu",
-      "kapsam": "Erzincan",
-      "haber": "erzincan-buzagi-malak-kuzu-oglak-destek-1-aralik-2026"
-    },
-    {
-      "tarih": "2026-12-01",
-      "baslik": "Büyükbaş ve küçükbaş 1. dönem hayvancılık desteği başvuru sonu (TÜRKYED hatırlatması)",
-      "kapsam": "Türkiye geneli",
-      "haber": "turkyed-hayvancilik-destek-basvuru-1-aralik-son-gun-2026"
-    },
     {
       "tarih": "2026-12-15",
       "baslik": "MARKA Yenilikçi Tarım Faizsiz Kredi başvurusu son gün",
