@@ -63,7 +63,7 @@
       "kategori": "Bitkisel Üretim",
       "tarih": "2026-12-03",
       "eklenme": "2026-12-03T12:09:00+03:00",
-      "motif": "sera",
+      "motif": "tohum",
       "baslik": "Kayseri'nin jeotermal sera bölgesinde 15. kuyuda sıcak suya ulaşıldı, sera inşaatları yıl sonunda başlıyor",
       "manset": "\"15. kuyuda\" sıcak su çıktı!",
       "ozet": "Kayseri Ticaret Borsası Başkanı Recep Bağlamış, Kocasinan Jeotermal Kaynaklı Sera Organize Tarım Bölgesi'nde açılan 15. kuyuda sıcak suya ulaşıldığını duyurdu. Elmalı'daki sahada ısı merkezi imalatlarının yüzde 95'i tamamlandı. Kuyuları ısı merkezine, ısı merkezini de sera parsellerine bağlayacak hatların yapımı sürüyor. Bağlamış, bazı yatırımcıların yıl bitmeden sera inşaatına başlayacağını söyledi.",
@@ -90,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/gumushane-haberleri/denize-120-kilometre-uzakliktaki-gumushaneden-dunyaya-balik-ihracati-525580839"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026.jpg",
+      "gorselKucuk": "assets/envato/gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026-k.jpg",
+      "gorselKaynak": "Temsili fotoğraf"
     },
     {
       "id": "mus-varto-siste-kaybolan-11-buyukbas-drone-ile-bulundu-2026",
@@ -4568,7 +4571,6 @@
     "kaynak": "Envato",
     "havuz": {
       "balik": [
-        "balik-2.jpg",
         "balik-3.jpg",
         "balik-5.jpg",
         "balik-4.jpg"
