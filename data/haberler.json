@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/bursa-haberleri/karacabeyde-karadere-tasti-tarim-arazileri-sular-altinda-kaldi-525711715"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/bursa-karacabey-karadere-tasti-tarim-arazileri-su-altinda-2026.jpg",
+      "gorselKucuk": "assets/iha/bursa-karacabey-karadere-tasti-tarim-arazileri-su-altinda-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "mersin-mtb-organize-besi-bolgesi-arazi-arayisi-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mersin-haberleri/mtb-mersine-organize-besi-bolgesi-kazandirmak-icin-harekete-gecti-525740609"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mersin-mtb-organize-besi-bolgesi-arazi-arayisi-2026.jpg",
+      "gorselKucuk": "assets/iha/mersin-mtb-organize-besi-bolgesi-arazi-arayisi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "corum-iskilip-5-5-deprem-7-ilde-hissedildi-2026",
