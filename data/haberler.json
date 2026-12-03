@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-03T08:10:00+03:00",
+  "guncelleme": "2026-12-03T12:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "kayseri-kocasinan-jeotermal-sera-otb-15-kuyu-sicak-su-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-03",
+      "eklenme": "2026-12-03T12:09:00+03:00",
+      "motif": "sera",
+      "baslik": "Kayseri'nin jeotermal sera bölgesinde 15. kuyuda sıcak suya ulaşıldı, sera inşaatları yıl sonunda başlıyor",
+      "manset": "\"15. kuyuda\" sıcak su çıktı!",
+      "ozet": "Kayseri Ticaret Borsası Başkanı Recep Bağlamış, Kocasinan Jeotermal Kaynaklı Sera Organize Tarım Bölgesi'nde açılan 15. kuyuda sıcak suya ulaşıldığını duyurdu. Elmalı'daki sahada ısı merkezi imalatlarının yüzde 95'i tamamlandı. Kuyuları ısı merkezine, ısı merkezini de sera parsellerine bağlayacak hatların yapımı sürüyor. Bağlamış, bazı yatırımcıların yıl bitmeden sera inşaatına başlayacağını söyledi.",
+      "neYapmali": "Bölgede sera yatırımı düşünen girişimciler parsel ve altyapı bilgisi için Kayseri Ticaret Borsası ile il tarım ve orman müdürlüğüne başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kayseri-haberleri/kocasinanda-15-kuyuda-sicak-suya-ulasildi-sera-yatirimlari-basliyor-525621383"
+        }
+      ]
+    },
+    {
+      "id": "gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-03",
+      "eklenme": "2026-12-03T12:08:00+03:00",
+      "motif": "balik",
+      "baslik": "Gümüşhane'nin Torul Baraj Gölü'nde üretilen alabalık Rusya'dan Japonya'ya ihraç ediliyor",
+      "manset": "Denize uzak ilden \"830 ton\" balık",
+      "ozet": "Gümüşhane'nin Torul ilçesindeki baraj gölünde kurulu 12 kafes tesisinde gökkuşağı alabalığı yetiştiriliyor. Tesislerde geçen yıl 763 ton üretim yapıldı, bu yıl üretimin 830 tona çıkması bekleniyor. Balıkların bir kısmı porsiyonluk olarak çevre illerdeki otel, restoran ve hallere satılıyor. Diğer kısmı Karadeniz kıyısındaki kafeslerde 4-5 kiloya kadar büyütülüp Türk somonu adıyla Rusya, Japonya, Vietnam, Avrupa ve Amerika'ya gönderiliyor.",
+      "neYapmali": "Baraj göllerinde kafes yetiştiriciliği yapmak isteyen üreticiler kiralama ve proje şartları için il tarım ve orman müdürlüğünün su ürünleri birimine başvurabilir; alabalık yetiştiriciliği bakanlık destekleri kapsamındaki türler arasında yer alıyor.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/gumushane-haberleri/denize-120-kilometre-uzakliktaki-gumushaneden-dunyaya-balik-ihracati-525580839"
+        }
+      ]
+    },
     {
       "id": "mus-varto-siste-kaybolan-11-buyukbas-drone-ile-bulundu-2026",
       "kategori": "Hayvancılık",
@@ -3530,46 +3564,6 @@
       ],
       "gorsel": "assets/envato/kilis-510-ton-sertifikali-tohum-dagitimi-2026.jpg",
       "gorselKucuk": "assets/envato/kilis-510-ton-sertifikali-tohum-dagitimi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "edremit-zeytinyagi-cografi-isaret-basvuru-12-23-kasim-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-11",
-      "eklenme": "2026-11-11T23:08:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Edremit Zeytinyağı coğrafi işareti için 2026-2027 başvuruları 12 Kasım'da açılıyor",
-      "manset": "Coğrafi işarette son gün \"23 Kasım\"",
-      "ozet": "Edremit Ticaret Odası, 2026-2027 üretim sezonunda \"Edremit Zeytinyağı\" coğrafi işaretini kullanmak isteyenler için başvuru sürecini başlattı. Üreticiler ve marka sahibi firmalar, istenen belgeleri eksiksiz hazırlayarak 12-23 Kasım 2026 tarihleri arasında odaya teslim edebilecek. Başvuru dilekçesi ile taahhütname başvuru sırasında oda tarafından düzenlenecek. Coğrafi işaret, Körfez zeytinyağının menşeini belgelediği için markalı satışta üreticiye avantaj sağlıyor.",
-      "neYapmali": "Edremit Zeytinyağı etiketini bu sezon kullanmak istiyorsanız gerekli belgeleri hazırlayıp 12-23 Kasım arasında Edremit Ticaret Odası'na başvurun; eksik evrak listesini önceden odadan teyit edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/edremit-zeytinyagi-icin-cografi-isaret-basvurulari-basladi-514517178"
-        }
-      ],
-      "gorsel": "assets/envato/edremit-zeytinyagi-cografi-isaret-basvuru-12-23-kasim-2026.jpg",
-      "gorselKucuk": "assets/envato/edremit-zeytinyagi-cografi-isaret-basvuru-12-23-kasim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "eskisehir-mavi-sertifikali-zeytin-fidani-basvuru-15-kasim-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-11",
-      "eklenme": "2026-11-11T20:11:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Eskişehir'de Sakarya Vadisi üreticisine sertifikalı zeytin fidanı: Başvuru 15 Kasım'da bitiyor",
-      "manset": "Zeytin fidanında son gün \"15 Kasım\"",
-      "ozet": "Eskişehir Büyükşehir Belediyesi, Orta Sakarya Vadisi'nde zeytinciliği yaygınlaştırmak için yürüttüğü proje kapsamında mavi sertifikalı zeytin fidanı dağıtacak. Başvurular 9 Kasım'da açıldı ve 15 Kasım 2026'da kapanıyor. Üreticiler belediyenin internet sitesinden çevrim içi ya da Sarıcakaya, Mihalgazi, Alpu ve Mihalıççık'taki başvuru noktalarıyla Tarımsal Hizmetler Dairesi Başkanlığına giderek başvurabiliyor. Değerlendirmede fidanların dikileceği arazinin iklim açısından uygun olup olmadığına da bakılacak.",
-      "neYapmali": "ÇKS ya da çiftçi belgenizi, tarlanın tapu fotokopisini (kiralıksa kira sözleşmesini) ve KVKK açık rıza formunu hazırlayıp 15 Kasım'a kadar başvurun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/eskisehir-haberleri/zeytin-fidani-destegi-icin-basvurular-basladi-514410545"
-        }
-      ],
-      "gorsel": "assets/iha/eskisehir-mavi-sertifikali-zeytin-fidani-basvuru-15-kasim-2026.jpg",
-      "gorselKucuk": "assets/iha/eskisehir-mavi-sertifikali-zeytin-fidani-basvuru-15-kasim-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
