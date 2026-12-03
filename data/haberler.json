@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-03T20:10:00+03:00",
+  "guncelleme": "2026-12-03T23:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "duzce-ab-ulkelerine-11-ayda-14-bin-848-ton-findik-ihracati-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-03",
+      "eklenme": "2026-12-03T23:09:00+03:00",
+      "motif": "findik",
+      "baslik": "Düzce'den AB ülkelerine 11 ayda 14 bin 848 ton iç fındık gönderildi; en yüksek satış kasımda",
+      "manset": "11 ayda AB'ye \"14 bin ton\"!",
+      "ozet": "Düzce İl Tarım ve Orman Müdürlüğü verilerine göre kentten Avrupa Birliği ülkelerine ocak-kasım döneminde toplam 14 bin 848,81 ton iç fındık ihraç edildi. Aylık rakamlarda yeni sezonun etkisi belirgin: ekimde 3 bin 285,8 ton, kasımda ise 3 bin 599 ton ile yılın en yüksek ihracatı yapıldı. Yılın ilk dokuz ayında aylık ihracat 525 ile 1.668 ton arasında kalmıştı. Düzce'den AB'ye 2025 yılının tamamında 16 bin 455 ton fındık satılmıştı.",
+      "neYapmali": "Düzceli üreticiler ihracattaki hareketliliği satış zamanlamasında göz önünde bulundurabilir; güncel fiyatları ticaret borsası ve TMO alım duyurularından takip etmek faydalı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/duzce-haberleri/duzceden-ab-ulkelerine-14-bin-848-ton-findik-ihrac-edildi-525665387"
+        }
+      ],
+      "gorsel": "assets/iha/duzce-ab-ulkelerine-11-ayda-14-bin-848-ton-findik-ihracati-2026.jpg",
+      "gorselKucuk": "assets/iha/duzce-ab-ulkelerine-11-ayda-14-bin-848-ton-findik-ihracati-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "ordu-kabatas-aralikta-karla-birlikte-findik-patozu-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-03",
+      "eklenme": "2026-12-03T23:08:00+03:00",
+      "motif": "findik",
+      "baslik": "Ordu Kabataş'ta kar yağarken fındık patoza verildi: Hasattan aylar sonra patoz mesaisi sürüyor",
+      "manset": "Kar yağarken fındık \"patozda\"",
+      "ozet": "Ordu'nun Kabataş ilçesine bağlı Eceli Mahallesi'nde, karın etkili olduğu 2 Aralık'ta bir üreticinin fındığını patoza verdiği görüntülendi. Ordu'da bu yılın fındık hasadı sahilde 10 Ağustos, orta kesimde 17 Ağustos, yüksek kesimlerde 24 Ağustos'ta başlamıştı. Üreticilerin bir bölümü yaz sonunda kuruttuğu ürünü satarken bir bölümü fındığı depoda bekletmeyi seçti. Bölgede patozculuk yapan Akkiraz ailesi, kış girmesine rağmen makinelerini hazır tutup üreticilere hizmet vermeyi sürdürdüklerini anlattı.",
+      "neYapmali": "Fındığını kışa bırakan üreticiler patozdan geçen ürünü nemli havada bekletmeden iyice kurutmalı ve kuru, havadar depoda saklamalı; küflenme ve aflatoksin riski satış değerini düşürür.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ordu-haberleri/orduda-findik-kisin-da-patoza-girdi-525676702"
+        }
+      ],
+      "gorsel": "assets/iha/ordu-kabatas-aralikta-karla-birlikte-findik-patozu-2026.jpg",
+      "gorselKucuk": "assets/iha/ordu-kabatas-aralikta-karla-birlikte-findik-patozu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "bursa-karacabey-karadere-tasti-tarim-arazileri-su-altinda-2026",
       "kategori": "Zirai Don",
@@ -3546,46 +3586,6 @@
       ],
       "gorsel": "assets/iha/manisa-buyuksehir-144-tarim-makinesi-21-milyon-ziraat-odalari-2026.jpg",
       "gorselKucuk": "assets/iha/manisa-buyuksehir-144-tarim-makinesi-21-milyon-ziraat-odalari-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "eskisehir-seyitgazi-252-ureticiye-sivi-gubre-destegi-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T15:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Eskişehir'de 252 üreticiye 7 bin 560 litre sıvı gübre dağıtıldı",
-      "manset": "Seyitgazi'de \"7 bin 560 litre\" gübre",
-      "ozet": "Eskişehir Büyükşehir Belediyesi, Seyitgazi Belediyesi ile birlikte ilçedeki Çiftçi Destekleme Eğitim Merkezi'nde (ÇİDEM) 252 üreticiye toplam 7 bin 560 litre sıvı gübre verdi. Dağıtım, yükselen girdi maliyetleri karşısında üreticinin yükünü hafifletmek ve verimi artırmak amacıyla yapıldı. Programda üreticilere doğru gübreleme teknikleri üzerine eğitim de verildi. Etkinliğe belediye yöneticileri, Ziraat Mühendisleri Odası Eskişehir Şubesi temsilcileri ve üreticiler katıldı.",
-      "neYapmali": "Eskişehir'deki üreticiler sonraki girdi desteklerini öğrenmek için Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi Başkanlığı'na ve ilçe belediyelerine başvurabilir. Sıvı gübreyi toprak analizine göre ve önerilen dozda kullanmak gereksiz masrafı önler.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/eskisehir-haberleri/buyuksehir-belediyesinden-ureticilere-sivi-gubre-destegi-514991065"
-        }
-      ],
-      "gorsel": "assets/iha/eskisehir-seyitgazi-252-ureticiye-sivi-gubre-destegi-2026.jpg",
-      "gorselKucuk": "assets/iha/eskisehir-seyitgazi-252-ureticiye-sivi-gubre-destegi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kahramanmaras-ayva-hasadi-6-bin-ton-rekolte-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T12:12:00+03:00",
-      "motif": "ayva",
-      "baslik": "Kahramanmaraş'ta ayva hasadı başladı: Bahçede 20-40 lira, rafta 70 liraya kadar",
-      "manset": "Bahçede 20, markette \"70 lira\"!",
-      "ozet": "Kahramanmaraş'ın Onikişubat ilçesine bağlı kırsal mahallelerde ayva hasadı başladı. Geçen yıl yaşanan don nedeniyle ürün alamayan üreticiler bu sezon yeniden hasat yapıyor; il genelinde 6 bin ton rekolte bekleniyor. Ayvanın kilosu bahçede 20 ile 40 lira arasında alıcı bulurken pazar ve marketlerde 60-70 liraya kadar çıkıyor. Bölgede yetişen ayvalar İstanbul, Ankara, Malatya ve Hatay başta olmak üzere birçok ile ve yurt dışına gönderiliyor; bir üretici geçen yıl 8 ton olan ürününün bu yıl 50 tona yaklaştığını anlattı.",
-      "neYapmali": "Hasat edilen ayvayı darbe almadan, serin ve havadar ortamda kasalayın; satış öncesi tüccar fiyatlarını birkaç alıcıdan karşılaştırın ve gelecek sezon için don riskine karşı TARSİM sigortasını değerlendirin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kahramanmaras-haberleri/kahramanmarasta-ayva-hasadi-basladi-6-bin-ton-rekolte-bekleniyor-514917264"
-        }
-      ],
-      "gorsel": "assets/iha/kahramanmaras-ayva-hasadi-6-bin-ton-rekolte-2026.jpg",
-      "gorselKucuk": "assets/iha/kahramanmaras-ayva-hasadi-6-bin-ton-rekolte-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
