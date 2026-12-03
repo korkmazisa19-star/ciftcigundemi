@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-03T12:09:00+03:00",
+  "guncelleme": "2026-12-03T18:33:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,48 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "corum-iskilip-5-5-deprem-7-ilde-hissedildi-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-03",
+      "eklenme": "2026-12-03T18:33:00+03:00",
+      "motif": "para",
+      "baslik": "Çorum'un İskilip ilçesinde 5,5 büyüklüğünde deprem: Can kaybı ya da olumsuz durum bildirilmedi",
+      "manset": "İskilip'te \"5,5\" büyüklüğünde deprem",
+      "ozet": "AFAD'ın açıklamasına göre Çorum'un İskilip ilçesinde bugün saat 15.01'de 5,5 büyüklüğünde bir deprem kaydedildi. Sarsıntı Çankırı, Amasya, Yozgat, Kastamonu, Ankara ve Kırıkkale'de de hissedildi. İçişleri Bakanı Mustafa Çiftçi, saha taramaları ve 112'ye ulaşan ihbarlar değerlendirildiğinde can kaybı ya da olumsuz bir durum bulunmadığını açıkladı. Çorum Valiliği de ilk belirlemelerde sorun tespit edilmediğini, AFAD başta olmak üzere ekiplerin taramayı sürdürdüğünü bildirdi. İskilip'te bir binanın duvarlarında çatlaklar oluştuğu, bazı iş yerlerinin camlarının çatladığı görüldü.",
+      "neYapmali": "Hasar gören binalara, ahır ve depolara inceleme yapılmadan girilmemeli; artçı sarsıntılara karşı dikkatli olunmalı. Hasar ve acil durumlar 112'ye bildirilmeli, resmî bilgiler AFAD ile Çorum Valiliği duyurularından takip edilmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/corumda-55-buyuklugunde-deprem-525695660"
+        },
+        {
+          "ad": "İHA (Çorum Valiliği açıklaması)",
+          "url": "https://www.iha.com.tr/corum-haberleri/corum-valiligi-ilk-belirlemelere-gore-deprem-nedeniyle-herhangi-bir-olumsuzluk-tespit-edilmemistir-525719408"
+        },
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/corum-haberleri/iskilipteki-depremde-bir-binanin-duvarinda-catlaklar-olustu-525725602"
+        }
+      ]
+    },
+    {
+      "id": "erzincan-cilek-iyi-tarim-3-ureticiye-32-dekar-yuzde-100-hibe-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-03",
+      "eklenme": "2026-12-03T18:32:00+03:00",
+      "motif": "tohum",
+      "baslik": "Erzincan'da çilek üreticilerine iyi tarım projesiyle tam hibeli damla sulama ve gübre desteği",
+      "manset": "Çilek üreticisine \"yüzde 100\" hibe",
+      "ozet": "Erzincan İl Tarım ve Orman Müdürlüğü, çilekte kaliteyi yükseltmek için yürüttüğü Çilek Üretiminde İyi Tarım Uygulamaları Projesi'nde 3 üreticiye tam hibeli destek verdi. Proje, Tatlısu köyünde iki ve Elmaköy'de bir üreticinin toplam 32 dekarlık çilek alanında uygulanıyor. Üreticilerin kontrol ve sertifikasyon ücretleri, damla sulama boruları ve kimyevi gübre ihtiyacı hibeyle karşılandı, malzemeler üreticilere dağıtıldı. Müdürlük, amacın girdi maliyetlerini azaltmak ve iyi tarım uygulamalarını yaygınlaştırmak olduğunu bildirdi.",
+      "neYapmali": "Benzer projelere katılmak isteyen Erzincanlı çilek üreticileri il ya da ilçe tarım ve orman müdürlüğüne başvurarak yeni dönem proje başvurularını sorabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-cilek-ureticilerine-yuzde-100-hibe-destegi-525719409"
+        }
+      ]
+    },
     {
       "id": "kayseri-kocasinan-jeotermal-sera-otb-15-kuyu-sicak-su-2026",
       "kategori": "Bitkisel Üretim",
@@ -3546,43 +3588,6 @@
       "gorsel": "assets/envato/aydin-cuma-bulusmalari-13-kasim-17-ilce-2026.jpg",
       "gorselKucuk": "assets/envato/aydin-cuma-bulusmalari-13-kasim-17-ilce-2026-k.jpg",
       "gorselKaynak": "Temsili fotoğraf"
-    },
-    {
-      "id": "aydin-cine-yer-fistigi-hasadi-2658-dekar-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T09:59:00+03:00",
-      "motif": "tohum",
-      "baslik": "Aydın'da yer fıstığı hasadı başladı: İldeki ekim alanının neredeyse tamamı Çine'de",
-      "manset": "Ekim alanının \"yüzde 97\"si tek ilçede",
-      "ozet": "Aydın'ın Çine ilçesinde yer fıstığı hasadına başlandı. 2026 ÇKS kayıtlarına göre ilde 188 yer fıstığı üreticisi bulunuyor ve bunların 168'i Çine'de üretim yapıyor. Aydın genelinde 2 bin 751 dekar olan yer fıstığı alanının 2 bin 658 dekarı bu ilçede yer alıyor. Hasatla birlikte ürünün işlenmesine yönelik çalışmalar da hız kazandı; işleme tesisleriyle üretime katma değer kazandırılması hedefleniyor.",
-      "neYapmali": "Yer fıstığı üreticileri hasat sonrası kurutma ve depolamada küflenmeye karşı nem kontrolüne dikkat etmeli; işleme ve alım imkânları için Çine İlçe Tarım ve Orman Müdürlüğü ile görüşebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA (Son Dakika)",
-          "url": "https://www.sondakika.com/yerel/haber-aydin-da-yer-fistigi-hasadi-basladi-2-bin-658-deka-20419243/"
-        }
-      ]
-    },
-    {
-      "id": "kilis-510-ton-sertifikali-tohum-dagitimi-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-11",
-      "eklenme": "2026-11-11T23:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kilis'te üreticilere 20 milyon liralık destekle 510 ton sertifikalı tohum dağıtıldı",
-      "manset": "Kilisli çiftçiye \"510 ton\" tohum",
-      "ozet": "Kilis'te düzenlenen sertifikalı tohum dağıtım programında üreticilere toplam 510 ton tohum verildi; destek tutarı 20 milyon lira. Tarım ve Orman Bakanlığının yüzde 75 hibesiyle 110 ton mercimek ve nohut tohumu dağıtıldı. Valilik, İl Özel İdaresi ve Kilis Belediyesinin yüzde 50 hibesiyle de 325 ton buğday ve 75 ton arpa tohumu çiftçiye ulaştı. Açıklamaya göre 2022'den bu yana 6 bin 340 üretici 82 milyon liralık tohum ve fide projelerinden yararlandı, 2026'da ile sağlanan tarımsal destek 326,67 milyon liraya ulaştı.",
-      "neYapmali": "Sonraki hibeli tohum ve fide dağıtımlarından yararlanmak için ÇKS kaydınızı güncel tutun ve duyuruları Kilis İl Tarım ve Orman Müdürlüğü ile valilikten takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kilis-haberleri/kiliste-510-ton-sertifikali-tohum-ciftcilere-dagitildi-514619490"
-        }
-      ],
-      "gorsel": "assets/envato/kilis-510-ton-sertifikali-tohum-dagitimi-2026.jpg",
-      "gorselKucuk": "assets/envato/kilis-510-ton-sertifikali-tohum-dagitimi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "peynir-tebligi-koy-peyniri-yasak-30-nisan-2027",
