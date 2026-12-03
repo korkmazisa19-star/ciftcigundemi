@@ -63,7 +63,7 @@
       "kategori": "Bitkisel Üretim",
       "tarih": "2026-12-03",
       "eklenme": "2026-12-03T12:09:00+03:00",
-      "motif": "tohum",
+      "motif": "sera",
       "baslik": "Kayseri'nin jeotermal sera bölgesinde 15. kuyuda sıcak suya ulaşıldı, sera inşaatları yıl sonunda başlıyor",
       "manset": "\"15. kuyuda\" sıcak su çıktı!",
       "ozet": "Kayseri Ticaret Borsası Başkanı Recep Bağlamış, Kocasinan Jeotermal Kaynaklı Sera Organize Tarım Bölgesi'nde açılan 15. kuyuda sıcak suya ulaşıldığını duyurdu. Elmalı'daki sahada ısı merkezi imalatlarının yüzde 95'i tamamlandı. Kuyuları ısı merkezine, ısı merkezini de sera parsellerine bağlayacak hatların yapımı sürüyor. Bağlamış, bazı yatırımcıların yıl bitmeden sera inşaatına başlayacağını söyledi.",
@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/kayseri-haberleri/kocasinanda-15-kuyuda-sicak-suya-ulasildi-sera-yatirimlari-basliyor-525621383"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/kayseri-kocasinan-jeotermal-sera-otb-15-kuyu-sicak-su-2026.jpg",
+      "gorselKucuk": "assets/envato/kayseri-kocasinan-jeotermal-sera-otb-15-kuyu-sicak-su-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026",
@@ -93,7 +96,7 @@
       ],
       "gorsel": "assets/envato/gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026.jpg",
       "gorselKucuk": "assets/envato/gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "mus-varto-siste-kaybolan-11-buyukbas-drone-ile-bulundu-2026",
@@ -110,7 +113,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mus-haberleri/musta-kaybolan-11-buyukbas-hayvan-drone-destekli-calismayla-bulundu-525184081"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/mus-varto-siste-kaybolan-11-buyukbas-drone-ile-bulundu-2026.jpg",
+      "gorselKucuk": "assets/envato/mus-varto-siste-kaybolan-11-buyukbas-drone-ile-bulundu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "konya-beysehir-kar-altinda-serada-cilek-hasadi-2026",
@@ -127,7 +133,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/konya-haberleri/beysehirde-kar-altinda-cilek-bereketi-525223430"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/konya-beysehir-kar-altinda-serada-cilek-hasadi-2026.jpg",
+      "gorselKucuk": "assets/envato/konya-beysehir-kar-altinda-serada-cilek-hasadi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "mersin-mut-zeytin-hasadina-1-hafta-ara-cagrisi-fabrika-yogunlugu-2026",
@@ -144,7 +153,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mersin-haberleri/mutta-zeytin-ureticilerine-hasada-1-hafta-ara-verme-cagrisi-525200364"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/mersin-mut-zeytin-hasadina-1-hafta-ara-cagrisi-fabrika-yogunlugu-2026.jpg",
+      "gorselKucuk": "assets/envato/mersin-mut-zeytin-hasadina-1-hafta-ara-cagrisi-fabrika-yogunlugu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "aydin-kocarli-cam-fistigi-hasadi-basladi-kilosu-4-bin-lira-2026",
@@ -161,7 +173,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/aydin-haberleri/kocarlida-cam-fistigi-hasadi-basladi-vali-varol-ureticilerle-bulustu-525200365"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/aydin-kocarli-cam-fistigi-hasadi-basladi-kilosu-4-bin-lira-2026.jpg",
+      "gorselKucuk": "assets/envato/aydin-kocarli-cam-fistigi-hasadi-basladi-kilosu-4-bin-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026",
@@ -4571,6 +4586,7 @@
     "kaynak": "Envato",
     "havuz": {
       "balik": [
+        "balik-2.jpg",
         "balik-3.jpg",
         "balik-5.jpg",
         "balik-4.jpg"
