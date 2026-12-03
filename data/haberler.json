@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-02T23:09:00+03:00",
+  "guncelleme": "2026-12-03T08:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "mus-varto-siste-kaybolan-11-buyukbas-drone-ile-bulundu-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-03T08:10:00+03:00",
+      "motif": "sut",
+      "baslik": "Muş Varto'da siste kaybolan 11 büyükbaş hayvan drone ile bulundu",
+      "manset": "Siste kaybolan \"11 büyükbaş\" bulundu!",
+      "ozet": "Muş'un Varto ilçesinde yoğun sis ve olumsuz hava koşulları nedeniyle bir üreticinin 11 büyükbaş hayvanı kayboldu. Hayvan sahibi durumu Çaylar Jandarma Karakolu'na bildirdi. Muş Valiliğinin açıklamasına göre jandarma ekipleri devriye ve drone ile yürüttükleri arama sonunda hayvanları Dallıöz köyü kırsalında buldu. Hayvanların tamamı sahibine teslim edildi.",
+      "neYapmali": "Sisli ve karlı günlerde hayvanları meraya salmadan önce hava tahminini kontrol edin, sürüyü gözetimsiz bırakmayın. Hayvan kaybolursa vakit kaybetmeden en yakın jandarma karakoluna ya da 112 Acil Çağrı Merkezi'ne haber verin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mus-haberleri/musta-kaybolan-11-buyukbas-hayvan-drone-destekli-calismayla-bulundu-525184081"
+        }
+      ]
+    },
+    {
+      "id": "konya-beysehir-kar-altinda-serada-cilek-hasadi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-02",
+      "eklenme": "2026-12-03T08:09:00+03:00",
+      "motif": "tohum",
+      "baslik": "Beyşehir'de kar yağarken serada çilek hasadı sürüyor",
+      "manset": "Dışarıda kar, serada \"çilek\" var!",
+      "ozet": "Konya'nın Beyşehir ilçesinde kar yağışı araziyi beyaza bürürken Kurucuova Mahallesi'ndeki üreticiler örtü altında çilek üretimini sürdürüyor. Beyşehir Gölü kıyısındaki mahallede kardeşiyle birlikte üretim yapan Mehmet Evli, 4 bin 200 metrekarelik tam otomasyonlu serada kış boyunca hasada devam ettiklerini anlattı. Karla kaplı tarlaların ortasındaki seralarda olgunlaşan çilekler dikkat çekici görüntüler oluşturdu. Evli, kış döneminde üretim yapan tüm yetiştiricilere bereketli bir sezon diledi.",
+      "neYapmali": "Kışın örtü altında üretime geçmek isteyen üreticiler, sera yatırımlarına yönelik hibe çağrılarını il ya da ilçe tarım ve orman müdürlüğünden sorabilir. Karlı günlerde sera çatılarında biriken karı düzenli kontrol edip temizlemek yapıya gelecek zararı önler.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/konya-haberleri/beysehirde-kar-altinda-cilek-bereketi-525223430"
+        }
+      ]
+    },
     {
       "id": "mersin-mut-zeytin-hasadina-1-hafta-ara-cagrisi-fabrika-yogunlugu-2026",
       "kategori": "Bitkisel Üretim",
@@ -3537,55 +3571,6 @@
       "gorsel": "assets/iha/eskisehir-mavi-sertifikali-zeytin-fidani-basvuru-15-kasim-2026.jpg",
       "gorselKucuk": "assets/iha/eskisehir-mavi-sertifikali-zeytin-fidani-basvuru-15-kasim-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "malatya-kayisi-sonbahar-hastalik-mucadelesi-uyarisi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-11",
-      "eklenme": "2026-11-11T20:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Malatya'da kayısı üreticisine sonbahar uyarısı: Çil, bakteriyel kanser ve zamklanmaya karşı ilaçlama zamanı",
-      "manset": "Kayısıda ilaçlama \"yaprak dökümünden\" sonra",
-      "ozet": "Malatya İl Tarım ve Orman Müdürlüğü, kayısı bahçelerinde verimi düşüren yaprak delen (çil), bakteriyel kanser ve zamklanma hastalıklarına karşı üreticileri sonbahar mücadelesine çağırdı. Müdürlük, bu hastalıkların yaprak, meyve ve genç dallara zarar verdiğini, dal kurumaları ve kanserli yaralarla ciddi verim kaybına yol açabildiğini hatırlattı. Hastalıklı dalların budanıp bahçeden çıkarılması, budama aletlerinin dezenfekte edilmesi ve yaprakların yüzde 75-80'i döküldükten sonra ilaçlama yapılması öneriliyor. Sürgün ve dal yanıklığı görülen bahçelerde yüzde 3'lük bordo bulamacı tavsiye ediliyor.",
-      "neYapmali": "İlaçlamayı yaprakların büyük kısmı döküldükten sonra yapın; hangi ilacı hangi dozda kullanacağınızı ilçe tarım müdürlüğünüzle teyit edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/malatya-haberleri/kayisi-bahcelerinde-sonbahar-mucadelesi-uyarisi-514558534"
-        }
-      ],
-      "gorsel": "assets/iha/malatya-kayisi-sonbahar-hastalik-mucadelesi-uyarisi-2026.jpg",
-      "gorselKucuk": "assets/iha/malatya-kayisi-sonbahar-hastalik-mucadelesi-uyarisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "milli-agaclandirma-gunu-ankara-45-bin-600-fidan-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-11",
-      "eklenme": "2026-11-11T15:14:00+03:00",
-      "motif": "tohum",
-      "baslik": "11 Kasım Milli Ağaçlandırma Günü'nde 81 ilde fidan dikildi: Ankara'da 16 noktaya 45 bin 600 fidan",
-      "manset": "Ankara'da tek günde \"45 bin\" fidan",
-      "ozet": "Milli Ağaçlandırma Günü dolayısıyla 11 Kasım'da 81 ilde eş zamanlı fidan dikimi yapıldı; Tarım ve Orman Bakanı İbrahim Yumaklı yaptığı açıklamada Yeşil Vatan Seferberliği kapsamında milyonlarca fidanın toprakla buluştuğunu bildirdi ve 12 Kasım'da yaptığı paylaşımda bir yıl içinde 600 milyon fidan ve tohum dikimi hedefine ulaşıldığını duyurdu. Ankara'da Orman Bölge Müdürlüğü 16 noktada 45 bin 600 fidan dikti; bunların 10 bini Atatürk Orman Çiftliği'nde 8 hektarlık alana sedir, kızılçam ve karaçam olarak toprağa verildi. Ankara Orman Bölge Müdürü Esat Şimşek, kentte son 23 yılda 180 bin hektara 126 milyon fidan dikildiğini ve yıl sonuna kadar 2 milyon fidan daha hedeflendiğini söyledi. Giresun'da 12 noktada 84 hektara 167 bin 500, Ağrı'da ise valiliğin açıklamasına göre 125 bin fidan dikildi.",
-      "neYapmali": "Tarla kenarı, mera sınırı ya da erozyon riski taşıyan araziler için ağaçlandırma ve fidan talebi olan üreticiler bölgedeki orman işletme şefliği ya da orman bölge müdürlüğüne başvurabilir; dikim için kış başı uygun dönemdir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA (Son Dakika)",
-          "url": "https://www.sondakika.com/cevre/haber-gelecege-nefes-dunyaya-baris-ankara-da-45-bin-600--20416999/"
-        },
-        {
-          "ad": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/tr/gundem/milli-agaclandirma-gununde-milyonlarca-fidan-toprakla-bulusturuluyor/4120059"
-        },
-        {
-          "ad": "İHA (Son Dakika) - Giresun",
-          "url": "https://www.sondakika.com/cevre/haber-giresun-da-167-bin-500-fidan-toprakla-bulustu-20417163/"
-        },
-        {
-          "ad": "İHA (Yumaklı açıklaması)",
-          "url": "https://www.iha.com.tr/ankara-haberleri/bakan-yumakli-600-milyon-fidan-ve-tohum-hedefine-ulastik-515089472"
-        }
-      ]
     },
     {
       "id": "peynir-tebligi-koy-peyniri-yasak-30-nisan-2027",
