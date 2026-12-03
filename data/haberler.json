@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-03T18:33:00+03:00",
+  "guncelleme": "2026-12-03T20:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "bursa-karacabey-karadere-tasti-tarim-arazileri-su-altinda-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-03",
+      "eklenme": "2026-12-03T20:10:00+03:00",
+      "motif": "tohum",
+      "baslik": "Karacabey'de Karadere taştı: Mısır, karnabahar, buğday ve soğan tarlaları su altında",
+      "manset": "Karadere taştı, tarlalar \"sular altında\"",
+      "ozet": "Bursa'nın Karacabey ilçesine bağlı Şahinköy Mahallesi'nde son günlerdeki yağışlar Karadere'nin yatağından taşmasına neden oldu. Taşan su, mahalledeki çok sayıda ekili araziyi kapladı. Sudan etkilenen tarlalarda mısır, kışlık karnabahar, lahana, buğday ve soğan bulunuyor. Üreticiler, suyun çekilmesinin ardından ürünlerde ne kadar kayıp olacağını endişeyle bekliyor.",
+      "neYapmali": "Zarar gören üreticiler durumu fotoğraflarla belgeleyip ilçe tarım ve orman müdürlüğüne ve muhtarlığa bildirmeli; TARSİM poliçesi olanlar hasarı vakit kaybetmeden sigorta şirketine ihbar etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bursa-haberleri/karacabeyde-karadere-tasti-tarim-arazileri-sular-altinda-kaldi-525711715"
+        }
+      ]
+    },
+    {
+      "id": "mersin-mtb-organize-besi-bolgesi-arazi-arayisi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-03",
+      "eklenme": "2026-12-03T20:09:00+03:00",
+      "motif": "sut",
+      "baslik": "Mersin Ticaret Borsası, kente Organize Besi Bölgesi kurmak için arazi arıyor",
+      "manset": "Besi bölgesi için \"arazi\" aranıyor",
+      "ozet": "Mersin Ticaret Borsası Yönetim Kurulu Başkanı Münir Şen, kentte büyükbaş ve küçükbaş besiciliğin bir arada yapılacağı bir Organize Besi Bölgesi için uygun alan aramaya başladıklarını açıkladı. Planlanan bölgede et üretimi, yem depolama, gübre işleme ve biyogaz gibi hayvansal atıkları değerlendiren tesislerin yer alması hedefleniyor. Şen, Mersin'deki oda ve borsaların ortak toplantısında narenciye ve zeytindeki yüksek rekoltenin fiyatları düşürdüğünü, depolama ile işleme kapasitesine yatırım gerektiğini de söyledi. Borsa, 17-20 Aralık'ta düzenlenecek Mersin Tarım Fuarı için de oda ve borsalardan destek istedi.",
+      "neYapmali": "Bölgede yer almak isteyen Mersinli besiciler proje sürecini Mersin Ticaret Borsası ve il tarım ve orman müdürlüğünden takip edebilir; 17-20 Aralık'taki Mersin Tarım Fuarı da yeni yatırımları görmek için bir fırsat.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mersin-haberleri/mtb-mersine-organize-besi-bolgesi-kazandirmak-icin-harekete-gecti-525740609"
+        }
+      ]
+    },
     {
       "id": "corum-iskilip-5-5-deprem-7-ilde-hissedildi-2026",
       "kategori": "Gündem",
@@ -3547,54 +3581,6 @@
       "gorsel": "assets/iha/kahramanmaras-ayva-hasadi-6-bin-ton-rekolte-2026.jpg",
       "gorselKucuk": "assets/iha/kahramanmaras-ayva-hasadi-6-bin-ton-rekolte-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "elazig-alabalik-turk-somonu-40-bin-ton-200-milyon-dolar-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T12:11:00+03:00",
-      "motif": "balik",
-      "baslik": "Elazığ'da 200'ü aşkın işletme yılda 40 bin tonun üzerinde alabalık ve Türk somonu üretiyor",
-      "manset": "Baraj göllerinden \"200 milyon dolar\"",
-      "ozet": "Keban ve Karakaya baraj gölleriyle iç su balıkçılığının merkezlerinden olan Elazığ, alabalık ve Türk somonu yetiştiriciliğinde Türkiye'de ilk sırada yer alıyor. Elazığ İç Su Ürünleri Yetiştiricileri Üretici Birliği Başkanı Gökhan Elgin, kentteki 200'ün üzerindeki işletmenin yılda 40 bin tonu aşan üretim yaptığını ve bu üretimin ekonomik değerinin yaklaşık 200 milyon dolar olduğunu açıkladı. Sektörde 2 bine yakın kişi çalışıyor; 3 işleme tesisi faaliyette, 2 tesisin de birkaç ay içinde açılması bekleniyor. Porsiyonluk alabalıklar ağırlıklı olarak Avrupa Birliği ülkelerine, Türk somonu ise Rusya, Japonya, ABD ve Kanada'ya gönderiliyor.",
-      "neYapmali": "Kafes ya da havuz yetiştiriciliğine girmek isteyen üreticiler izin ve kapasite konularında il tarım ve orman müdürlüğü su ürünleri birimine, pazar bağlantıları için üretici birliğine danışabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/elazig-haberleri/elazigdan-abye-alabalik-rusya-japonya-ve-abdye-somon-514919477"
-        },
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/elazig-haberleri/elazigdan-200-milyon-dolarlik-ihracat-abye-alabalik-rusya-japonya-ve-abdye-somon-514917260"
-        }
-      ],
-      "gorsel": "assets/iha/elazig-alabalik-turk-somonu-40-bin-ton-200-milyon-dolar-2026.jpg",
-      "gorselKucuk": "assets/iha/elazig-alabalik-turk-somonu-40-bin-ton-200-milyon-dolar-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "aydin-cuma-bulusmalari-13-kasim-17-ilce-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T10:00:00+03:00",
-      "motif": "para",
-      "baslik": "Aydın'da tarım ekipleri 13 Kasım'da 17 ilçede aynı anda üreticilerle buluşacak",
-      "manset": "Cuma saat 14.00'te \"17 ilçede\" buluşma",
-      "ozet": "Aydın İl Tarım ve Orman Müdürlüğü, 13 Kasım Cuma günü saat 14.00'te ilin 17 ilçesinde eş zamanlı Cuma Buluşmaları düzenleyecek. Toplantılarda 2027 ÇKS işlemleri, incirde kurutma ve depolama, zeytin, kestane ve pamuk üretimi ile B-Reçete uygulaması anlatılacak. Orman yangınlarına karşı önlemler ve anız yakılmasının önlenmesi de gündemde olacak. Müdürlük, üreticilerin soru ve taleplerini yerinde dinleyeceğini belirterek tüm çiftçileri davet etti.",
-      "neYapmali": "Bulunduğunuz ilçedeki buluşmanın yerini ilçe tarım ve orman müdürlüğünden öğrenin; ÇKS ve B-Reçete ile ilgili sorularınızı önceden not alarak katılın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA (Son Dakika)",
-          "url": "https://www.sondakika.com/yerel/haber-aydin-il-tarim-ve-orman-mudurlugu-13-kasim-da-17-i-20419067/"
-        },
-        {
-          "ad": "İHA (Haberler.com)",
-          "url": "https://www.haberler.com/yerel/aydin-il-tarim-ve-orman-mudurlugu-13-kasim-da-17-20419061-haberi/"
-        }
-      ],
-      "gorsel": "assets/envato/aydin-cuma-bulusmalari-13-kasim-17-ilce-2026.jpg",
-      "gorselKucuk": "assets/envato/aydin-cuma-bulusmalari-13-kasim-17-ilce-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
     },
     {
       "id": "peynir-tebligi-koy-peyniri-yasak-30-nisan-2027",
