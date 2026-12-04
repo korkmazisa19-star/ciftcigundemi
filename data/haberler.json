@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04T15:08:00+03:00",
+  "guncelleme": "2026-12-04T20:08:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "istanbul-yas-sebze-meyve-fiyat-manipulasyonu-41-supheli-iddianame-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-04",
+      "eklenme": "2026-12-04T20:08:00+03:00",
+      "motif": "para",
+      "baslik": "Yaş sebze ve meyvede fahiş fiyat soruşturması bitti: 41 şüpheli için iddianame hazırlandı",
+      "manset": "Sebze-meyve fiyatına \"41 şüpheli\" iddianamesi",
+      "ozet": "İstanbul Cumhuriyet Başsavcılığı, yaş sebze ve meyve piyasasındaki fiyat artışlarıyla ilgili yürüttüğü soruşturmayı tamamlayarak iddianame hazırladı. İddianamede 39'u tutuklu 41 şüpheli için fiyatları etkileme, özel belgede sahtecilik, vergi kanununa muhalefet ve suç gelirini aklama suçlamalarıyla 13 yıldan 34 yıl 6 aya kadar hapis istendi. Dosyada Vergi Denetim Kurulunun incelemesi de yer aldı; müstahsil makbuzuyla yüksek tutarlı alım yapan 207 firma riskli bulunarak incelenmiş, bunlardan 41'i hakkında ayrıntılı inceleme yapılmış. Firmaların önemli kısmının zincir marketlere düzenli ürün sağladığı, bu nedenle tedarik zincirindeki belge, maliyet ve fiyat oluşumunun da incelendiği belirtildi. Dava süreci mahkemede sürecek; şüpheliler hakkında karar yargılama sonunda verilecek.",
+      "neYapmali": "Ürününü tüccara ya da komisyoncuya satan üreticiler, müstahsil makbuzundaki miktar ve tutarın gerçek satışla birebir uyuştuğunu kontrol etmeli, kendi adlarına düzenlenen belgelerin bir kopyasını saklamalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/istanbul-haberleri/yas-sebze-ve-meyve-piyasasinda-fiyat-manipulasyonu-iddiasiyla-41-supheli-hakkinda-iddianame-hazirlandi-526268719"
+        }
+      ]
+    },
+    {
+      "id": "sirnak-silopi-tavuk-olumleri-tarim-mudurlugu-saha-calismasi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-04",
+      "eklenme": "2026-12-04T20:07:00+03:00",
+      "motif": "traktor",
+      "baslik": "Silopi'de art arda tavuk ölümleri: Veteriner hekimler işletmelerde inceleme başlattı",
+      "manset": "Kümeste peş peşe ölüm, \"nekropsi\" yapıldı",
+      "ozet": "Şırnak'ın Silopi ilçesinde bir yetiştiricinin tavuklarında art arda ölümler görülmesi ve çevredeki başka yetiştiricilerden de benzer bildirimler gelmesi üzerine İlçe Tarım ve Orman Müdürlüğü harekete geçti. Veteriner hekimler ölümlerin nedenini bulmak ve olası bulaşıcı hastalıkları araştırmak için işletmeye giderek sürüden alınan 2 tavukta ölüm sonrası muayene (nekropsi) yaptı. Müdürlük, ilçedeki kanatlı işletmelerinde saha kontrollerinin sürdüğünü bildirdi. Ölümlerin nedenine ilişkin bir sonuç henüz açıklanmadı.",
+      "neYapmali": "Kümesinde ani ölüm ya da olağan dışı belirti gören yetiştiriciler vakit kaybetmeden ilçe tarım ve orman müdürlüğüne haber vermeli; ölen hayvanları gelişigüzel atmamalı, kümese dışarıdan giriş-çıkışı sınırlamalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sirnak-haberleri/silopide-tavuk-olumlerine-karsi-saha-calismasi-baslatildi-526303499"
+        }
+      ]
+    },
     {
       "id": "manisa-207-yatirimci-ve-ureticiye-190-milyon-lira-hibe-2026",
       "kategori": "Hibe",
@@ -3513,46 +3547,6 @@
       ],
       "gorsel": "assets/iha/samsun-ilkadim-100-bin-nergis-sogani-destegi-2026.jpg",
       "gorselKucuk": "assets/iha/samsun-ilkadim-100-bin-nergis-sogani-destegi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "aydin-kocarli-bagarasi-sulamasi-146-bin-dekar-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-13T08:18:00+03:00",
-      "motif": "sera",
-      "baslik": "Aydın'da Koçarlı Bağarası Sulaması'nda boru döşeme sürüyor: 146 bin dekar modern sulamaya geçecek",
-      "manset": "146 bin dekara \"borulu\" su!",
-      "ozet": "Aydın'ın Koçarlı ilçesinde yürütülen Koçarlı Bağarası Sulaması 2. Kısım İkmali inşaatında boru montajı aralıksız devam ediyor. Proje, Koçarlı ile Söke ilçelerindeki tarım arazilerine modern borulu sulama sistemi götürecek. Çalışmalar bittiğinde toplam 146 bin 40 dekar zirai alanın bu sistemle sulanması hedefleniyor. Yeni hattın, bölgedeki arazileri taşkın riskine karşı da koruması bekleniyor.",
-      "neYapmali": "Koçarlı ve Söke'de projeden yararlanacak üreticiler, bağlı oldukları sulama birliğinden sisteme bağlantı takvimi ve su kullanım planı hakkında bilgi alabilir. Borulu sisteme uygun damla ya da yağmurlama düzenine geçişi şimdiden planlamak sulama dönemini kolaylaştırır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/tarim-arazileri-taskindan-koruyacak-projede-calismalar-suruyor-515020386"
-        }
-      ],
-      "gorsel": "assets/iha/aydin-kocarli-bagarasi-sulamasi-146-bin-dekar-2026.jpg",
-      "gorselKucuk": "assets/iha/aydin-kocarli-bagarasi-sulamasi-146-bin-dekar-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kirklareli-kiyikoy-trol-tekneleri-su-urunleri-denetimi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-13T08:17:00+03:00",
-      "motif": "balik",
-      "baslik": "Kırklareli'nin Kıyıköy beldesinde trol teknelerine su ürünleri denetimi",
-      "manset": "Trol teknelerine \"sıkı\" denetim",
-      "ozet": "Kırklareli İl Tarım ve Orman Müdürlüğü ekipleri, Vize ilçesine bağlı Kıyıköy Balıkçı Barınağı'nda trol ve ortasu trolü teknelerini denetledi. Kontrollerde avcılık faaliyetlerinin su ürünleri mevzuatına uygun yürütülüp yürütülmediği incelendi. Denetimlerin amacının balık stoklarını korumak, kaçak avcılığı önlemek ve sürdürülebilir balıkçılığı sağlamak olduğu açıklandı. Yetkililer kontrollerin aralıksız süreceğini bildirdi.",
-      "neYapmali": "Balıkçılar ruhsat, av sahası, ağ ve boy sınırlarını yürürlükteki su ürünleri avcılığı düzenlemesinden kontrol etmeli, teknede gerekli belgeleri hazır bulundurmalı. Mevzuatla ilgili sorular için il ve ilçe tarım müdürlüklerinin su ürünleri birimlerine başvurulabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kirklareli-haberleri/kiyikoyde-balikci-teknelerine-siki-denetim-515100503"
-        }
-      ],
-      "gorsel": "assets/iha/kirklareli-kiyikoy-trol-tekneleri-su-urunleri-denetimi-2026.jpg",
-      "gorselKucuk": "assets/iha/kirklareli-kiyikoy-trol-tekneleri-su-urunleri-denetimi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
