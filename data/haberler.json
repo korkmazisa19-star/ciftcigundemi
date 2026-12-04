@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-03T23:09:00+03:00",
+  "guncelleme": "2026-12-04T08:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "adana-kozan-zeytinyagi-sikim-ucreti-kilo-basi-4-lira-tavsiye-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-03",
+      "eklenme": "2026-12-04T08:09:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Kozan'da zeytinyağı sıkım ücreti için tavsiye 4 lira oldu, fabrikalara kasa ve hijyen kuralı geldi",
+      "manset": "Sıkım ücreti kilosu \"4 lira\"",
+      "ozet": "Adana'nın Kozan ilçesinde zeytinyağı fabrikalarında uygulanacak sıkım ücreti için kilogram başına 4 lira tavsiye edildi; ücret daha önce 5 lira seviyesindeydi. Karar, 3 Aralık'ta İlçe Tarım ve Orman Müdürlüğü koordinasyonunda İlçe Tarım ve Orman Müdürü, OSB müdürü ve fabrika temsilcilerinin katıldığı toplantıda alındı. Toplantıda zeytinin çuvalda bekletilmemesi, temiz ve hava alan kasalarla taşınması, fabrikaların çuval yerine büyük kasalara en geç 1 Eylül 2027'ye kadar geçmesi kararlaştırıldı. Ayrıca sıkım öncesi zeytinin yıkanması, yağın gıdaya uygun tanklarda saklanması ve üretim alanlarına dışarıdan kişilerin alınmaması gibi hijyen kuralları da oybirliğiyle kabul edildi.",
+      "neYapmali": "Kozanlı üreticiler zeytini fabrikaya götürmeden önce sıkım ücretini teyit etmeli, ürünü çuvalda bekletmeden hava alan kasalarla taşımalı. Ayrıntılar için Kozan İlçe Tarım ve Orman Müdürlüğü'ne başvurulabilir.",
+      "kaynaklar": [
+        {
+          "ad": "Kozan Ekspres",
+          "url": "https://kozanekspres.com/haber/kozan-zeytinyagi-sikim-ucreti-tavsiye-karari-8666"
+        }
+      ]
+    },
+    {
+      "id": "mugla-ortaca-limon-bahcelerinde-hasat-ve-verim-denetimi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-04",
+      "eklenme": "2026-12-04T08:08:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Ortaca'da limon bahçeleri tek tek geziliyor: Hasat kaybı ve bitki sağlığı denetleniyor",
+      "manset": "Limon bahçelerinde \"hasat\" denetimi",
+      "ozet": "Muğla'nın Ortaca ilçesinde limon hasadının sürdüğü bahçelerde Ortaca Tarım ve Orman İlçe Müdürlüğü teknik ekipleri saha kontrolleri yapıyor. Ekipler bahçelerde verim durumunu, hasat sırasında yaşanan ürün kayıplarını ve ağaçların sağlık durumunu yerinde inceliyor. Çalışmayla ürün kalitesinin yükseltilmesi ve hasatta yaşanan kayıpların azaltılması amaçlanıyor. Yetkililer kontrollerin ilçe genelinde süreceğini bildirdi.",
+      "neYapmali": "Ortacalı limon üreticileri hasatta ürün kaybı ya da hastalık belirtisi görürse İlçe Tarım ve Orman Müdürlüğü teknik personelinden destek isteyebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mugla-haberleri/ortacada-limon-bahcelerinde-hasat-denetimi-526061638"
+        }
+      ]
+    },
     {
       "id": "duzce-ab-ulkelerine-11-ayda-14-bin-848-ton-findik-ihracati-2026",
       "kategori": "Piyasa",
@@ -3546,46 +3580,6 @@
       ],
       "gorsel": "assets/envato/tunceli-kirsal-kalkinma-21-proje-112-milyon-hibe-2026.jpg",
       "gorselKucuk": "assets/envato/tunceli-kirsal-kalkinma-21-proje-112-milyon-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzincan-akdeniz-meyve-sinegi-tuzak-kontrolu-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T19:23:00+03:00",
-      "motif": "tohum",
-      "baslik": "Erzincan'da meyve bahçelerinde Akdeniz meyve sineği nöbeti: Tuzaklar tek tek kontrol ediliyor",
-      "manset": "Bahçelerde \"tuzaklı\" nöbet sürüyor",
-      "ozet": "Erzincan İl Tarım ve Orman Müdürlüğü Bitki Sağlığı Şube Müdürlüğü ekipleri, meyve üretimine zarar veren Akdeniz meyve sineğine karşı kentteki farklı bahçelere yerleştirilen tuzakları denetliyor. Tuzaklardan elde edilen verilerle zararlının yayılımı izleniyor ve mücadelenin yönü bu verilere göre belirleniyor. Ekiplerin saha çalışmalarını aralıksız sürdürdüğü, amacın üreticinin emeğini ve ürününü korumak olduğu bildirildi.",
-      "neYapmali": "Bahçesinde delikli, yumuşamış ya da erken dökülen meyve gören üreticiler bu meyveleri toplayıp gömerek imha etmeli ve ilaçlama yapmadan önce il ya da ilçe tarım müdürlüğünün bitki sağlığı birimine danışmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/akdeniz-meyve-sinegine-karsi-tuzakli-mucadele-515074588"
-        }
-      ],
-      "gorsel": "assets/envato/erzincan-akdeniz-meyve-sinegi-tuzak-kontrolu-2026.jpg",
-      "gorselKucuk": "assets/envato/erzincan-akdeniz-meyve-sinegi-tuzak-kontrolu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "manisa-buyuksehir-144-tarim-makinesi-21-milyon-ziraat-odalari-2026",
-      "kategori": "Makine",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T15:10:00+03:00",
-      "motif": "traktor",
-      "baslik": "Manisa Büyükşehir'den 16 ziraat odasına 21 milyon liralık 144 tarım makinesi",
-      "manset": "Çiftçinin ortak kullanımına \"144 makine\"",
-      "ozet": "Manisa Büyükşehir Belediyesi, 16 ilçe ziraat odasına toplam yaklaşık 21 milyon lira değerinde 144 yeni nesil tarım makinesi teslim etti. Zeytin eleğinden mibzere, taş toplama makinesinden sulama ekipmanına uzanan makineler, küçük üreticinin tek başına almakta zorlandığı ekipmanlar arasından ilçelerin ürün desenine göre seçildi. Teslim programı Akhisar'da yapıldı ve makineler odalar aracılığıyla çiftçilerin ortak kullanımına sunuldu. Belediye yetkilileri, bu yıl çiftçilere sağlanan toplam desteğin 600 milyon liraya yaklaştığını açıkladı.",
-      "neYapmali": "Manisa'daki üreticiler makinelerden yararlanma koşullarını ve sırasını öğrenmek için bağlı oldukları ilçe ziraat odasına başvurabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/manisa-haberleri/manisa-tarimina-21-milyon-liralik-makine-destegi-514986659"
-        }
-      ],
-      "gorsel": "assets/iha/manisa-buyuksehir-144-tarim-makinesi-21-milyon-ziraat-odalari-2026.jpg",
-      "gorselKucuk": "assets/iha/manisa-buyuksehir-144-tarim-makinesi-21-milyon-ziraat-odalari-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
