@@ -4388,6 +4388,46 @@
       "tiktok": "atlandi",
       "deneme": 0,
       "zaman": "2026-12-04T08:35:00+03:00"
+    },
+    "rize-palamut-bollugu-hamsi-tezgaha-gelmedi-2026": {
+      "deneme": 1,
+      "x": "atlandi",
+      "facebook": "ok",
+      "facebook_hikaye": "hata",
+      "stil": "hikaye",
+      "zaman": "2026-12-04T22:28:10+03:00",
+      "linkler": {
+        "facebook": "https://www.facebook.com/reel/5666596206897796/",
+        "instagram": "https://www.instagram.com/reel/DgicpVGsvaf/"
+      },
+      "instagram": "ok",
+      "instagram_hikaye": "desteklenmiyor"
+    },
+    "giresun-findik-170-lirada-sabit-yilbasina-kadar-degisim-beklenmiyor-2026": {
+      "deneme": 1,
+      "x": "atlandi",
+      "facebook": "ok",
+      "facebook_hikaye": "ok",
+      "stil": "rakam",
+      "zaman": "2026-12-04T22:28:10+03:00",
+      "instagram": "ok",
+      "instagram_hikaye": "desteklenmiyor",
+      "linkler": {
+        "instagram": "https://www.instagram.com/reel/Dgic4szsDQg/"
+      }
+    },
+    "sirnak-silopi-tavuk-olumleri-tarim-mudurlugu-saha-calismasi-2026": {
+      "deneme": 1,
+      "x": "atlandi",
+      "facebook": "ok",
+      "facebook_hikaye": "ok",
+      "stil": "klasik",
+      "zaman": "2026-12-04T22:28:10+03:00",
+      "instagram": "ok",
+      "instagram_hikaye": "desteklenmiyor",
+      "linkler": {
+        "instagram": "https://www.instagram.com/reel/DgidDlAsajM/"
+      }
     }
   }
 }
