@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04T08:09:00+03:00",
+  "guncelleme": "2026-12-04T12:08:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "kutahya-87-ureticiye-yuzde-50-hibeyle-17-ton-sera-ortusu-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-04",
+      "eklenme": "2026-12-04T12:08:00+03:00",
+      "motif": "para",
+      "baslik": "Kütahya'da 87 üreticiye yüzde 50 hibeyle 17,7 ton sera örtüsü dağıtıldı",
+      "manset": "Seralara \"yüzde 50\" hibeli örtü",
+      "ozet": "Kütahya İl Tarım ve Orman Müdürlüğü'nün yürüttüğü seraların rehabilitasyonu projesi kapsamında 87 üreticiye toplam 17 bin 700 kilogram sera örtüsü teslim edildi. Örtülerin bedelinin yarısı hibe olarak karşılandı ve üreticilere sağlanan destek 1 milyon 600 bin TL'ye ulaştı. Proje Merkez, Domaniç, Emet, Gediz, Hisarcık, Pazarlar, Simav, Şaphane ve Tavşanlı olmak üzere 9 ilçeyi kapsıyor. Amaç eskiyen seraları yenileyerek verimi ve ürün kalitesini artırmak, örtü altı üretimi yaygınlaştırmak.",
+      "neYapmali": "Kütahya'da serası olan üreticiler, projenin yeni dönemi ve başvuru koşulları için ilçe tarım ve orman müdürlüklerine danışabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-87-ureticiye-1-6-milyon-tllik-sera-ortusu-destegi-526151164"
+        }
+      ]
+    },
+    {
+      "id": "rize-palamut-bollugu-hamsi-tezgaha-gelmedi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-04",
+      "eklenme": "2026-12-04T12:07:00+03:00",
+      "motif": "balik",
+      "baslik": "Rize'de palamut bolluğu sürüyor, hamsi aralıkta hâlâ tezgâha gelmedi",
+      "manset": "Aralık geldi, hamsi \"yok\"!",
+      "ozet": "Rize'de üç aydır kesintisiz süren palamut avı nedeniyle Karadeniz hamsisi aralık ayına girilmesine rağmen tezgâhlarda görünmüyor. Balıkçı esnafı, palamutun hamsi sürülerini dağıttığını ve tükettiğini, bu yüzden hamsinin kıyıya ulaşmadığını anlatıyor. Bazı teknelerin hâlâ yüzlerce kasa palamut tuttuğunu belirten esnaf, avın bir buçuk ay daha sürebileceğini öngörüyor. Hamsi soran vatandaşa ürün veremeyen balıkçılar, havaların soğumasıyla birkaç gün içinde hamsinin gelmesini umuyor.",
+      "neYapmali": "Balıkçılar av yasağı ve boy sınırı kurallarına uymayı sürdürmeli; tüketiciler hamsi yerine bol ve görece uygun olan palamutu tercih edebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/rize-haberleri/rizeliler-palamut-yuzunden-hamsiye-hasret-kaldi-526105456"
+        }
+      ]
+    },
     {
       "id": "adana-kozan-zeytinyagi-sikim-ucreti-kilo-basi-4-lira-tavsiye-2026",
       "kategori": "Piyasa",
@@ -3543,46 +3577,6 @@
       ],
       "gorsel": "assets/iha/adiyaman-golbasi-trabzon-hurmasi-zirai-don-hasar-tespiti-2026.jpg",
       "gorselKucuk": "assets/iha/adiyaman-golbasi-trabzon-hurmasi-zirai-don-hasar-tespiti-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "karadeniz-balik-bollugu-tezgahta-kilosu-75-lira-palamut-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T20:10:00+03:00",
-      "motif": "balik",
-      "baslik": "Karadeniz'de balık bolluğu: tezgâhta kilosu 75 liraya indi",
-      "manset": "Tezgâhta kilosu \"75 lira\"",
-      "ozet": "Doğu Karadeniz'den Marmara'ya doğru ilerleyen balık sürüleri av miktarını artırdı ve fiyatlar geriledi. Düzce'de balıkçıların aktardığına göre balığın toptan kilogram fiyatı 60 liraya kadar düşerken tezgâhlarda satış 75 liradan başlıyor. Palamudun çifti ise toptan 110-120 lira aralığında alıcı buluyor. Balıkçı barınaklarında yoğunluk yaşanırken ürünler başta Anadolu olmak üzere farklı bölgelere sevk ediliyor.",
-      "neYapmali": "Su ürünleri üreticileri ve kooperatifler bolluk döneminde toptan fiyatları yakından izleyip soğuk zincir ve sevkiyat planlamasını buna göre yapmalı; tüketiciler tezgâhta balığın tazeliğini kontrol etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/duzce-haberleri/karadenizde-balik-bollugu-tezgahlara-yansidi-kilosu-75-liradan-satiliyor-514954042"
-        }
-      ],
-      "gorsel": "assets/iha/karadeniz-balik-bollugu-tezgahta-kilosu-75-lira-palamut-2026.jpg",
-      "gorselKucuk": "assets/iha/karadeniz-balik-bollugu-tezgahta-kilosu-75-lira-palamut-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "tunceli-kirsal-kalkinma-21-proje-112-milyon-hibe-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T19:24:00+03:00",
-      "motif": "para",
-      "baslik": "Tunceli'de 21 tarım projesine 112,8 milyon lira hibe: Sözleşmeler imzalandı",
-      "manset": "Tunceli'ye \"112,8 milyon\" lira hibe",
-      "ozet": "Tarım ve Orman Bakanlığının 2026 Kırsal Kalkınma Yatırım Programı kapsamında Tunceli'de destek almaya hak kazanan üreticilerle hibe sözleşmeleri imzalandı. Toplam yatırım tutarı 178 milyon 601 bin 151 lira olan 21 projeye yüzde 60 ile 70 arasında hibe verilecek; hibe tutarı 112 milyon 802 bin 341 liraya ulaşıyor. Desteklenen projeler büyükbaş ve küçükbaş hayvancılık yatırımları, arıcılık, tasarruflu tarımsal sulama sistemleri ve hayvancılıkta kullanılacak makine-ekipman alımlarını kapsıyor. Programla ildeki üreticilerin yatırım gücünün artırılması ve kırsalda üretimin desteklenmesi amaçlanıyor.",
-      "neYapmali": "Sözleşme imzalayan üreticiler yatırımlarını projede belirtilen takvime göre tamamlayıp hibe ödemesi için harcama belgelerini il tarım ve orman müdürlüğüne eksiksiz sunmalı; gelecek dönem programına başvurmak isteyenler müdürlükteki kırsal kalkınma birimini takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/tunceli-haberleri/tuncelide-kirsal-kalkinmaya-112-8-milyon-liralik-hibe-destegi-515099739"
-        }
-      ],
-      "gorsel": "assets/envato/tunceli-kirsal-kalkinma-21-proje-112-milyon-hibe-2026.jpg",
-      "gorselKucuk": "assets/envato/tunceli-kirsal-kalkinma-21-proje-112-milyon-hibe-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
