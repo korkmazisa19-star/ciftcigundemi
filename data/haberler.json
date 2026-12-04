@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04T12:08:00+03:00",
+  "guncelleme": "2026-12-04T15:08:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "manisa-207-yatirimci-ve-ureticiye-190-milyon-lira-hibe-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-04",
+      "eklenme": "2026-12-04T15:08:00+03:00",
+      "motif": "para",
+      "baslik": "Manisa'da 207 yatırımcı ve üreticiyle hibe sözleşmesi imzalandı: Toplam destek 190,1 milyon lira",
+      "manset": "207 kişiye \"190 milyon lira\" hibe",
+      "ozet": "Manisa Valiliği ve İl Tarım ve Orman Müdürlüğü, 2026 yılı hibe programlarında hak kazananlarla 4 Aralık'ta sözleşme imzaladı. Kırsal Kalkınma Yatırım Programı'nda 19 yatırımcının toplam 196 milyon liralık projelerine, işler tamamlandığında 116,6 milyon lira hibe ödenecek. Tasarruflu tarımsal sulama sistemleri desteğinde ise 188 üreticinin 132,8 milyon liralık projelerine 73,5 milyon lira verilecek. İki programın toplamı 207 kişiye 190,1 milyon lira hibe ediyor. İl müdürlüğü verilerine göre 2006'dan bu yana Manisa'da 401 kırsal kalkınma projesine 1,96 milyar lira hibe sağlandı.",
+      "neYapmali": "Sözleşme imzalayan yatırımcı ve üreticiler, hibe ödemesinin projenin tamamlanmasına bağlı olduğunu unutmadan iş takvimini il tarım müdürlüğüyle birlikte takip etmeli. Gelecek dönem başvurularını kaçırmak istemeyenler Bakanlığın kırsal kalkınma ve sulama hibe duyurularını izleyebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/manisa-haberleri/manisa-tarimina-190-milyon-liralik-hibe-destegi-526212130"
+        }
+      ]
+    },
+    {
+      "id": "giresun-findik-170-lirada-sabit-yilbasina-kadar-degisim-beklenmiyor-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-04",
+      "eklenme": "2026-12-04T15:07:00+03:00",
+      "motif": "findik",
+      "baslik": "Giresun'da serbest piyasada fındık 170 lirada kaldı: Tüccar yılbaşına kadar fiyat hareketi beklemiyor",
+      "manset": "Fındıkta \"170 lira\" durgunluğu",
+      "ozet": "Giresun'da serbest piyasada fındığın kilosu bir süredir 170 lira seviyesinde alıcı buluyor. Sezonu 190 lira civarında açan fiyat zamanla bu düzeye indi ve yıl sonu yaklaşırken yerinde saydı. Fındık tüccarı Sezgin Kumaş, Avrupa'daki alıcıların yılbaşı tatiline girmesi nedeniyle ocak ayına kadar fiyatta değişiklik beklemediklerini söyledi. Kumaş'a göre yeni yılda arz-talep dengesi, şubat ortasından itibaren de hava koşulları ve karanfil sayımlarına dayanan rekolte beklentileri fiyatı belirleyecek.",
+      "neYapmali": "Elinde fındık bulunan üreticiler satış zamanlamasını yaparken TMO ve borsa fiyatlarını serbest piyasayla birlikte izlemeli. Şubattan itibaren bahçede karanfil gelişimini takip etmek yeni sezon beklentisini değerlendirmeye yardımcı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/giresun-haberleri/giresunda-findik-fiyati-170-lirada-sabitlendi-yilbasina-kadar-degisim-beklenmiyor-526216005"
+        }
+      ]
+    },
     {
       "id": "kutahya-87-ureticiye-yuzde-50-hibeyle-17-ton-sera-ortusu-2026",
       "kategori": "Hibe",
@@ -3538,46 +3572,6 @@
       "gorselKucuk": "assets/iha/aksaray-mamasin-baraji-olu-baliklar-kiyiya-vurdu-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/aksaray-mamasin-baraji-olu-baliklar-kiyiya-vurdu-2026.mp4"
-    },
-    {
-      "id": "erzincan-5-koy-mera-islahi-projesi-bakanlik-onayi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T23:08:00+03:00",
-      "motif": "koyun",
-      "baslik": "Erzincan'da 5 köyün merası için hazırlanan ıslah projeleri Bakanlıktan onay aldı",
-      "manset": "Beş köyün merası \"2027\"de yenileniyor",
-      "ozet": "Erzincan İl Tarım ve Orman Müdürlüğü'nün hazırladığı 5 mera ıslah ve amenajman projesi, Tarım ve Orman Bakanlığı Bitkisel Üretim Genel Müdürlüğü tarafından uygun bulundu. Projeler İznik'te yapılan değerlendirme toplantısında ele alındı. Çalışmaların 2027'de Kemah'a bağlı Oğuz köyü ile merkeze bağlı Handeresi, Heybeli, Çatalarmut ve Mecidiye köylerinin meralarında yapılması planlanıyor. Amaç, meraların verimini yükseltmek ve bölgedeki hayvancılığı güçlendirmek.",
-      "neYapmali": "Proje kapsamındaki köylerin yetiştiricileri, ıslah süresince otlatma düzeni ve uyulacak kurallar için Erzincan İl Tarım ve Orman Müdürlüğü ile muhtarlıklardan bilgi almalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-5-koyde-mera-islahi-yapilacak-515077266"
-        }
-      ],
-      "gorsel": "assets/iha/erzincan-5-koy-mera-islahi-projesi-bakanlik-onayi-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-5-koy-mera-islahi-projesi-bakanlik-onayi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adiyaman-golbasi-trabzon-hurmasi-zirai-don-hasar-tespiti-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-12",
-      "eklenme": "2026-11-12T20:11:00+03:00",
-      "motif": "don",
-      "baslik": "Adıyaman Gölbaşı'nda zirai don Trabzon hurmasını vurdu, hasar tespiti sürüyor",
-      "manset": "Hurma bahçelerini \"don\" vurdu",
-      "ozet": "Adıyaman'ın Gölbaşı ilçesinde zirai dondan zarar gören Trabzon hurması bahçeleri yerinde incelendi. Kaymakam Kadir Algın ve ilgili kurum amirleri Karaburun köyünde üreticilerle görüşerek yaşanan kayıplar hakkında bilgi aldı. İlçe Tarım ve Orman Müdürlüğü ekiplerinin etkilenen arazilerde hasar tespitini sürdürdüğü bildirildi. Zararın kayda geçmesi için üreticilerin müdürlüğe dilekçeyle başvurması gerekiyor.",
-      "neYapmali": "Dondan zarar gören Gölbaşı'ndaki üreticiler, hasarın tespit edilebilmesi için İlçe Tarım ve Orman Müdürlüğü'ne dilekçeyle başvurmalı; TARSİM poliçesi olanlar ayrıca sigorta ihbarını da yapmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adiyaman-haberleri/kaymakam-algin-dondan-etkilenen-trabzon-hurmasi-bahcelerini-inceledi-514980764"
-        }
-      ],
-      "gorsel": "assets/iha/adiyaman-golbasi-trabzon-hurmasi-zirai-don-hasar-tespiti-2026.jpg",
-      "gorselKucuk": "assets/iha/adiyaman-golbasi-trabzon-hurmasi-zirai-don-hasar-tespiti-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "peynir-tebligi-koy-peyniri-yasak-30-nisan-2027",
