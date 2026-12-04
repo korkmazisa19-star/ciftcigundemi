@@ -4395,39 +4395,74 @@
       "facebook": "ok",
       "facebook_hikaye": "hata",
       "stil": "hikaye",
-      "zaman": "2026-12-04T22:28:10+03:00",
+      "zaman": "2026-12-04T22:31:26+03:00",
       "linkler": {
         "facebook": "https://www.facebook.com/reel/5666596206897796/",
-        "instagram": "https://www.instagram.com/reel/DgicpVGsvaf/"
+        "instagram": "https://www.instagram.com/reel/DgicpVGsvaf/",
+        "tiktok": "https://www.tiktok.com/@ciftcigundemi/video/7715533099853008136"
       },
       "instagram": "ok",
-      "instagram_hikaye": "desteklenmiyor"
+      "instagram_hikaye": "desteklenmiyor",
+      "tiktok": "ok",
+      "tiktok_hikaye": "desteklenmiyor"
     },
     "giresun-findik-170-lirada-sabit-yilbasina-kadar-degisim-beklenmiyor-2026": {
-      "deneme": 1,
+      "deneme": 2,
       "x": "atlandi",
       "facebook": "ok",
       "facebook_hikaye": "ok",
       "stil": "rakam",
-      "zaman": "2026-12-04T22:28:10+03:00",
+      "zaman": "2026-12-04T22:37:51+03:00",
       "instagram": "ok",
       "instagram_hikaye": "desteklenmiyor",
       "linkler": {
-        "instagram": "https://www.instagram.com/reel/Dgic4szsDQg/"
-      }
+        "instagram": "https://www.instagram.com/reel/Dgic4szsDQg/",
+        "tiktok": "https://www.tiktok.com/@ciftcigundemi/video/7715533381597007112",
+        "facebook": "https://www.facebook.com/reel/30337374969197390/"
+      },
+      "tiktok": "ok",
+      "tiktok_hikaye": "desteklenmiyor"
     },
     "sirnak-silopi-tavuk-olumleri-tarim-mudurlugu-saha-calismasi-2026": {
-      "deneme": 1,
+      "deneme": 2,
       "x": "atlandi",
       "facebook": "ok",
       "facebook_hikaye": "ok",
       "stil": "klasik",
-      "zaman": "2026-12-04T22:28:10+03:00",
+      "zaman": "2026-12-04T22:37:51+03:00",
       "instagram": "ok",
       "instagram_hikaye": "desteklenmiyor",
       "linkler": {
-        "instagram": "https://www.instagram.com/reel/DgidDlAsajM/"
-      }
+        "instagram": "https://www.instagram.com/reel/DgidDlAsajM/",
+        "tiktok": "https://www.tiktok.com/@ciftcigundemi/video/7715533649130638599",
+        "facebook": "https://www.facebook.com/reel/1508324531214926/"
+      },
+      "tiktok": "ok",
+      "tiktok_hikaye": "desteklenmiyor"
+    },
+    "tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026": {
+      "facebook": "atlandi",
+      "instagram": "atlandi",
+      "x": "atlandi",
+      "tiktok": "atlandi",
+      "deneme": 0,
+      "zaman": "2026-12-04T22:37:51+03:00"
+    },
+    "erzincan-pancar-ureticisi-sokum-avansi-ve-taban-fiyat-tepkisi-2026": {
+      "facebook": "atlandi",
+      "instagram": "atlandi",
+      "x": "atlandi",
+      "tiktok": "atlandi",
+      "deneme": 0,
+      "zaman": "2026-12-04T22:37:51+03:00"
+    },
+    "kutahya-aslanapa-uc-ekmeklik-bugday-cesidi-demonstrasyon-ekimi-2026": {
+      "facebook": "atlandi",
+      "instagram": "atlandi",
+      "x": "atlandi",
+      "tiktok": "atlandi",
+      "deneme": 0,
+      "zaman": "2026-12-04T22:37:51+03:00"
     }
   }
 }
