@@ -90,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/giresun-haberleri/giresunda-findik-fiyati-170-lirada-sabitlendi-yilbasina-kadar-degisim-beklenmiyor-526216005"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/giresun-findik-170-lirada-sabit-yilbasina-kadar-degisim-beklenmiyor-2026.jpg",
+      "gorselKucuk": "assets/envato/giresun-findik-170-lirada-sabit-yilbasina-kadar-degisim-beklenmiyor-2026-k.jpg",
+      "gorselKaynak": "Temsili fotoğraf"
     },
     {
       "id": "kutahya-87-ureticiye-yuzde-50-hibeyle-17-ton-sera-ortusu-2026",
@@ -4583,7 +4586,6 @@
       "bugday": [],
       "don": [],
       "findik": [
-        "findik-5.jpg",
         "findik-6.jpg",
         "findik-7.jpg"
       ],
