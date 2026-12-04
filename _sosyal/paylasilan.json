@@ -4468,11 +4468,17 @@
       "deneme": 1,
       "x": "atlandi",
       "linkler": {
-        "facebook": "https://www.facebook.com/reel/1037807251986318"
+        "facebook": "https://www.facebook.com/reel/1037807251986318",
+        "instagram": "https://www.instagram.com/reel/DgijN9eMuwV/",
+        "tiktok": "https://www.tiktok.com/@ciftcigundemi/video/7715547054646463751"
       },
       "facebook": "ok",
       "facebook_hikaye": "ok",
-      "zaman": "2026-12-04T23:19:05+03:00"
+      "zaman": "2026-12-04T23:23:30+03:00",
+      "instagram": "ok",
+      "instagram_hikaye": "desteklenmiyor",
+      "tiktok": "ok",
+      "tiktok_hikaye": "desteklenmiyor"
     }
   }
 }
