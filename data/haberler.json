@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-05T15:10:00+03:00",
+  "guncelleme": "2026-12-05T20:08:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "mus-ovasi-camurlu-tarlalarda-pancar-sokumu-iki-ayi-asti-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-05",
+      "eklenme": "2026-12-05T20:08:00+03:00",
+      "motif": "pancar",
+      "baslik": "Muş Ovası'nda sağanak tarlaları göle çevirdi, pancar sökümü iki ayı aştı",
+      "manset": "Pancar hasadı \"iki aydır\" çamurda",
+      "ozet": "Muş Ovası'nda süren yağışlar şeker pancarı tarlalarını su ve çamurla kapladı; uzaktan bakıldığında araziler çeltik tarlasını andırıyor. Normalde 15-20 günde biten söküm bu yıl iki ayı geçti. İş makinelerinin giremediği parsellerde üreticiler pancarı elle ve imece usulüyle çıkarıyor. Üretici Abdullah Balkaya, tarlada hâlâ 400-500 ton pancarlarının beklediğini ve 50 dönümün daha sökülmeyi beklediğini anlattı.",
+      "neYapmali": "Söküm ve teslimde gecikme yaşayan üreticiler, kantar ve teslim takvimi için bağlı oldukları şeker fabrikası bölge şefliğiyle görüşmeli; ürün kaybı varsa ilçe tarım müdürlüğüne bildirmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mus-haberleri/musta-pancar-tarlalari-pirinc-tarlasini-andiriyor-526813987"
+        }
+      ]
+    },
+    {
+      "id": "aydin-efeler-dalama-hayvan-pazari-6-aralikta-aciliyor-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-05",
+      "eklenme": "2026-12-05T20:07:00+03:00",
+      "motif": "sut",
+      "baslik": "Aydın'da Dalama Hayvan Pazarı pazar sabahı yeniden açılıyor",
+      "manset": "Küpesiz hayvan \"pazara giremez\"",
+      "ozet": "Aydın'ın Efeler ilçesindeki Dalama Hayvan Pazarı, 6 Aralık Pazar günü saat 06.00'da yeniden hizmet vermeye başlayacak. Açılış, Aydın Kasaplar ve Celepler Odası'nın duyurusuyla ilan edildi. Pazara yalnızca küpeli ve evrakı tam hayvanlar alınacak. Kural hem büyükbaş hem küçükbaş hayvanlar için geçerli olacak.",
+      "neYapmali": "Hayvan getirecek üreticiler küpelerin takılı olduğunu ve hayvan pasaportu ile sevk belgelerinin yanlarında bulunduğunu önceden kontrol etmeli; eksik evrak için ilçe tarım müdürlüğüne başvurmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/aydin-haberleri/dalama-hayvan-pazari-6-aralikta-aciliyor-526789789"
+        }
+      ]
+    },
     {
       "id": "karaman-karla-kaplanan-bahcelerde-son-elma-hasadi-800-bin-ton-2026",
       "kategori": "Bitkisel Üretim",
@@ -3496,46 +3530,6 @@
       ],
       "gorsel": "assets/iha/konya-ovasi-don-hububata-zarar-vermedi-misirda-nem-15-2026.jpg",
       "gorselKucuk": "assets/iha/konya-ovasi-don-hububata-zarar-vermedi-misirda-nem-15-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "yalova-47-uretici-405-bin-marul-fidesi-organik-gubre-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-14",
-      "eklenme": "2026-11-14T12:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Yalova'da 47 üreticiye 405 bin kıvırcık marul fidesi, aronya üreticilerine organik gübre verildi",
-      "manset": "Tarlaya \"405 bin\" marul fidesi",
-      "ozet": "Yalova İl Tarım ve Orman Müdürlüğü'nün yürüttüğü projelerle 47 üreticiye, yaklaşık 35 dekarda yetiştirilmek üzere 405 bin kıvırcık marul fidesi dağıtıldı. Bütçesi 1 milyon 267 bin 650 lira olan projenin yüzde 48'ini Tarım ve Orman Bakanlığı, yüzde 27'sini İl Özel İdaresi, yüzde 25'ini ise üreticiler üstlendi. Organik aronya yetiştiren 29 üreticinin 133 dekarlık alanı için kontrol ve sertifikasyon hizmetleri desteklendi, bu üreticilere 1.595 litre organik sıvı gübre verildi. Aronya projesinin tutarı 224 bin 113 lira 50 kuruş olarak açıklandı. Vali Ahmet Hamdi Usta, köy altyapısının yanında üretimi destekleyen projeleri de sürdüreceklerini söyledi.",
-      "neYapmali": "Yalova'da benzer fide ve girdi desteklerinden yararlanmak isteyen üreticiler, yeni proje dönemleri için il ve ilçe tarım ve orman müdürlüklerinin duyurularını takip etmeli; ÇKS kaydının güncel olduğundan emin olmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/yalova-haberleri/yalovada-ciftciye-marul-fidesi-ve-organik-gubre-destegi-515991551"
-        }
-      ],
-      "gorsel": "assets/iha/yalova-47-uretici-405-bin-marul-fidesi-organik-gubre-2026.jpg",
-      "gorselKucuk": "assets/iha/yalova-47-uretici-405-bin-marul-fidesi-organik-gubre-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "aydin-kosk-4-bin-litre-taklit-zeytinyagi-ele-gecirildi-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-13",
-      "eklenme": "2026-11-14T08:11:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Aydın Köşk'te jandarma yolda durdurduğu araçta 4 bin litre taklit ve tağşiş zeytinyağı yakaladı",
-      "manset": "Araçtan \"4 bin litre\" sahte yağ!",
-      "ozet": "Aydın İl Jandarma Komutanlığına bağlı Köşk İlçe Jandarma Komutanlığı ekipleri, Aydın-Denizli Karayolu'nda durdurdukları bir araçta arama yaptı. Aramada piyasaya sürülmeye hazırlandığı belirlenen 4 bin litre taklit ve tağşiş zeytinyağı ele geçirildi. Araçtaki 43 ve 46 yaşlarındaki iki şüpheli gözaltına alındı, haklarında adli ve idari işlem başlatıldı. Hasat ve sızma yağ sezonunun sürdüğü bu dönemde operasyon, gerçek üretici ve tüketici açısından denetimin önemini bir kez daha gösterdi.",
-      "neYapmali": "Tüketiciler zeytinyağını etiketinde işletme kayıt numarası bulunan, faturalı satış yapan yerlerden almalı; şüpheli ürünleri ALO 174 Gıda Hattı'na bildirebilir. Üreticiler satışlarında belgeli ve izlenebilir kayıt tutmaya özen göstermeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/aydinda-4-bin-litre-taklit-zeytinyagi-ele-gecirildi-515619518"
-        }
-      ],
-      "gorsel": "assets/iha/aydin-kosk-4-bin-litre-taklit-zeytinyagi-ele-gecirildi-2026.jpg",
-      "gorselKucuk": "assets/iha/aydin-kosk-4-bin-litre-taklit-zeytinyagi-ele-gecirildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
