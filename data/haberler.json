@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04T23:10:00+03:00",
+  "guncelleme": "2026-12-05T08:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "mugla-ege-su-urunleri-ihracati-kasimda-175-milyon-dolar-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-05",
+      "eklenme": "2026-12-05T08:08:00+03:00",
+      "motif": "balik",
+      "baslik": "Ege'nin su ürünleri ihracatı kasımda yüzde 7 arttı, Muğla öne çıktı",
+      "manset": "Su ürünleri ihracatı \"175,2 milyon dolar\"",
+      "ozet": "Ege Su Ürünleri ve Hayvansal Mamuller İhracatçıları Birliği'nin kasım ayı ihracatı, geçen yılın aynı ayındaki 164 milyon dolardan yüzde 7 artışla 175,2 milyon dolara yükseldi. Eylül ve ekimde Ege İhracatçı Birlikleri içinde ilk sırada olan birlik, kasımda ikinci oldu. Levrek ve çipura yetiştiriciliğinde Türkiye'nin önde gelen merkezi olan Muğla, bölgedeki bu performansın taşıyıcılarından biri olarak gösterildi. EİB Koordinatör Başkanı Muhammet Öztürk, son 12 aylık ihracatın 19 milyar 389 milyon dolara ulaştığını ve 2027'de 20 milyar doları aşmayı hedeflediklerini açıkladı.",
+      "neYapmali": "Su ürünleri yetiştiricileri ve ihracata ürün veren üreticiler, ihracat destekleri ve pazar bilgisi için bağlı oldukları ihracatçı birliğiyle ve il tarım müdürlüğünün su ürünleri birimiyle iletişimde kalabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mugla-haberleri/muglanin-su-urunleri-ihracati-egenin-ihracatina-guc-katti-526584607"
+        }
+      ]
+    },
+    {
+      "id": "istanbul-akom-sari-kod-kar-uyarisi-sibirya-soguk-hava-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-04",
+      "eklenme": "2026-12-05T08:07:00+03:00",
+      "motif": "don",
+      "baslik": "İstanbul'a sarı kodlu kar uyarısı: Sibirya soğuğu pazartesi kente iniyor",
+      "manset": "İstanbul'da sıcaklık \"0 dereceye\" iniyor",
+      "ozet": "İstanbul Büyükşehir Belediyesi Afet Koordinasyon Merkezi (AKOM), Sibirya kaynaklı soğuk hava dalgası nedeniyle kent için sarı kodlu kar uyarısı yayımladı. Şu an 5-8 derece civarında olan sıcaklığın pazar gecesinden itibaren 0-4 dereceye düşmesi bekleniyor. Pazar günü yer yer kuvvetli yağmurun önce yüksek kesimlerde, ardından kent genelinde kara dönmesi öngörülüyor. Kar yağışının pazartesi ve salı sabah saatlerinde yer yer kuvvetli olabileceği, saatte 40-60 kilometre hızla esen rüzgârın eşlik edebileceği ve etkisinin salı akşamına kadar süreceği bildirildi.",
+      "neYapmali": "Çatalca, Silivri ve Şile gibi kırsal ilçelerdeki üreticiler sera örtülerini ve ısıtma sistemlerini kontrol etmeli, açıktaki fide ve sebzeleri korumaya almalı, hayvan barınaklarında su hatlarını donmaya karşı yalıtmalıdır. Güncel uyarılar için AKOM ve Meteoroloji duyurularını takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/istanbul-haberleri/akomdan-istanbula-sari-kodlu-kar-uyarisi-526270992"
+        }
+      ]
+    },
     {
       "id": "samsun-bafra-sera-otb-iki-projeye-38-milyon-tl-hibe-2026",
       "kategori": "Hibe",
@@ -3499,46 +3533,6 @@
       ],
       "gorsel": "assets/iha/bitlis-ahlat-don-10-bin-dekar-patates-tarlada-kaldi-2026.jpg",
       "gorselKucuk": "assets/iha/bitlis-ahlat-don-10-bin-dekar-patates-tarlada-kaldi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "giresun-findik-serbest-piyasa-165-liraya-geriledi-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-13",
-      "eklenme": "2026-11-13T20:09:00+03:00",
-      "motif": "findik",
-      "baslik": "Giresun'da serbest piyasada fındık 165 liraya indi, üretici TMO kuyruğunda",
-      "manset": "Sezona 200'le girdi, şimdi \"165 lira\"",
-      "ozet": "Giresun'da 50 randıman fındığın serbest piyasadaki kilogram fiyatı sezon başındaki 200 lira seviyesinden merkezde 165 liraya kadar düştü; bazı ilçelerde 175 liraya kadar fiyat verildiği öğrenildi. Fiyat düşüşüyle serbest piyasada satış neredeyse durdu, üreticiler TMO alım noktalarında uzun kuyruklar oluşturuyor. TMO, 50 randıman fındık için kilogram başına 255 lira alım fiyatı açıklamıştı ve Giresun'daki yedi noktada alımı sürdürüyor. Fiskobirlik'e bağlı Giresun kooperatifinde ise fiyat 187 lira olarak uygulanıyor. Emanetteki fındık miktarının fazlalığı fiyatları baskılayan etken olarak gösteriliyor.",
-      "neYapmali": "TMO'ya satış yapmak isteyen üreticiler ÇKS kaydının güncel olduğunu kontrol etmeli ve alım süresinin son günü 14 Kasım'ı kaçırmamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/giresun-haberleri/giresunda-findik-fiyatlari-165-liraya-kadar-geriledi-515586952"
-        }
-      ],
-      "gorsel": "assets/iha/giresun-findik-serbest-piyasa-165-liraya-geriledi-2026.jpg",
-      "gorselKucuk": "assets/iha/giresun-findik-serbest-piyasa-165-liraya-geriledi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adana-kozan-safran-hasadi-gram-900-lira-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-13",
-      "eklenme": "2026-11-13T15:11:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kozan'da safran hasadı: Yağışlar verimi artırdı, gramı 900 liradan alıcı buluyor",
-      "manset": "Bir dönümden \"900 gram\" safran beklentisi",
-      "ozet": "Adana'nın Kozan ilçesinde bir dönümlük bahçede safran yetiştiren Ali Gök, bu yılki hasadı ilçe protokolüyle birlikte yaptı. Üretici, bol yağış sayesinde geçen yıllarda 600 gram civarında kalan ürünün bu sezon 900 grama çıkmasını beklediğini söyledi. Elinde şu an yaklaşık 650 gram ürün bulunan Gök, gramı 900 liradan alıcı bulduğunu belirtti. Hasada Kozan Belediye Başkan Yardımcısı Enes Bekir Erkek ile İlçe Tarım ve Orman Müdürü Mutlu Karataş da katıldı; belediye ve tarım müdürlükleri üreticiye destek verdiklerini açıkladı.",
-      "neYapmali": "Safran gibi alternatif ürünlere geçmeyi düşünen üreticiler, iklim ve toprak uygunluğu ile soğan temini konusunda önce ilçe tarım ve orman müdürlüğüne danışmalı, pazarlama kanalını hasattan önce netleştirmelidir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/dunyanin-en-pahali-baharati-safranda-yagislar-bereketi-artirdi-515560620"
-        }
-      ],
-      "gorsel": "assets/iha/adana-kozan-safran-hasadi-gram-900-lira-2026.jpg",
-      "gorselKucuk": "assets/iha/adana-kozan-safran-hasadi-gram-900-lira-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
