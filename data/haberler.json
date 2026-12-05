@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/samsun-haberleri/hamsi-bu-sezon-kendini-agirdan-satiyor-526706981"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/samsun-hamsi-kilosu-250-lira-palamut-tanesi-90-lira-2026.jpg",
+      "gorselKucuk": "assets/iha/samsun-hamsi-kilosu-250-lira-palamut-tanesi-90-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kutahya-emet-38-yetistiriciye-sut-sigirciligi-kursu-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/kutahya-haberleri/emette-38-yetistiriciye-80-saatlik-sut-sigirciligi-egitimi-526636800"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kutahya-emet-38-yetistiriciye-sut-sigirciligi-kursu-2026.jpg",
+      "gorselKucuk": "assets/iha/kutahya-emet-38-yetistiriciye-sut-sigirciligi-kursu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "mus-ovasi-camurlu-tarlalarda-pancar-sokumu-iki-ayi-asti-2026",
