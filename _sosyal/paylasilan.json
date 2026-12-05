@@ -4548,6 +4548,16 @@
     },
     "mersin-mtb-organize-besi-bolgesi-arazi-arayisi-2026": {
       "facebook": "atlandi"
+    },
+    "samsun-hamsi-kilosu-250-lira-palamut-tanesi-90-lira-2026": {
+      "facebook": "ok",
+      "facebook_hikaye": "ok",
+      "deneme": 1,
+      "zaman": "2026-12-05T23:22:53+03:00",
+      "linkler": {
+        "facebook": "https://www.facebook.com/reel/1049423968178104"
+      },
+      "stil": "rakam"
     }
   }
 }
