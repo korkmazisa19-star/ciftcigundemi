@@ -4506,6 +4506,26 @@
       "facebook": "atlandi",
       "deneme": 0,
       "zaman": "2026-12-05T08:21:16+03:00"
+    },
+    "kayseri-kocasinan-jeotermal-sera-otb-15-kuyu-sicak-su-2026": {
+      "facebook": "atlandi",
+      "deneme": 0,
+      "zaman": "2026-12-05T12:12:07+03:00"
+    },
+    "gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026": {
+      "facebook": "atlandi",
+      "deneme": 0,
+      "zaman": "2026-12-05T12:12:07+03:00"
+    },
+    "artvin-yusufeli-butko-zeytinyagi-litresi-1500-lira-2026": {
+      "facebook": "ok",
+      "facebook_hikaye": "ok",
+      "deneme": 1,
+      "zaman": "2026-12-05T12:18:05+03:00",
+      "linkler": {
+        "facebook": "https://www.facebook.com/ciftcigundemicom/reels/"
+      },
+      "stil": "rakam"
     }
   }
 }
