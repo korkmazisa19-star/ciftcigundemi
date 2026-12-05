@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/karaman-haberleri/karla-kaplanan-bahcelerde-yilin-son-elma-hasadi-yapildi-526675383"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/karaman-karla-kaplanan-bahcelerde-son-elma-hasadi-800-bin-ton-2026.jpg",
+      "gorselKucuk": "assets/iha/karaman-karla-kaplanan-bahcelerde-son-elma-hasadi-800-bin-ton-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kutahya-meralara-28-bin-tuz-calisi-fidani-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-meralar-icin-28-bin-tuz-calisi-fidani-dikilecek-526168056"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kutahya-meralara-28-bin-tuz-calisi-fidani-2026.jpg",
+      "gorselKucuk": "assets/iha/kutahya-meralara-28-bin-tuz-calisi-fidani-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "erzurum-palandoken-hayvan-pazari-sap-karantinasi-hafta-basi-kalkiyor-2026",
