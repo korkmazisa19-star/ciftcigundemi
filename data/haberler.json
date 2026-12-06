@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T20:10:00+03:00",
+  "guncelleme": "2026-12-06T23:09:16+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "canakkale-biga-20-bugday-cesidi-demonstrasyon-ekimi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-06",
+      "eklenme": "2026-12-06T23:09:00+03:00",
+      "motif": "bugday",
+      "baslik": "Biga'da 20 buğday çeşidi yan yana ekildi: Bölgeye en uygun tohum tarlada belirlenecek",
+      "manset": "Aynı tarlada \"20 çeşit\" buğday",
+      "ozet": "Çanakkale İl Tarım ve Orman Müdürlüğü, Biga ilçesinde buğday çeşitlerini karşılaştırmak için bir demonstrasyon tarlası kurdu. Trakya, Ege ve Sakarya'daki tarımsal araştırma enstitülerinden getirilen, bölgenin iklimine uygun ve yüksek verim potansiyeli taşıyan 20 farklı çeşidin tohumu aynı sahada toprağa verildi. Ekim, il ve ilçe müdürlüğü teknik ekiplerinin gözetiminde, üretici ile sanayiciyi bir araya getiren bir iş birliği modeliyle yapıldı. Çalışmayla Çanakkale'nin toprak ve iklim koşullarında en iyi sonuç veren çeşitlerin belirlenmesi ve çiftçinin tohum seçimine yol gösterilmesi amaçlanıyor.",
+      "neYapmali": "Bölgede buğday eken üreticiler, gelecek sezon tohum tercihi öncesinde Biga İlçe Tarım ve Orman Müdürlüğü'nden demonstrasyon sahasındaki çeşitlerin gelişimini ve hasat sonuçlarını takip edebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/canakkale-haberleri/20-farkli-cesitten-olusan-bugday-cesit-demonstrasyonu-canakkalede-kuruldu-527263025"
+        }
+      ],
+      "gorsel": "assets/iha/canakkale-biga-20-bugday-cesidi-demonstrasyon-ekimi-2026.jpg",
+      "gorselKucuk": "assets/iha/canakkale-biga-20-bugday-cesidi-demonstrasyon-ekimi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "adana-tufanbeyli-koy-urunleri-pazari-araci-olmadan-satis-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-06",
+      "eklenme": "2026-12-06T23:08:00+03:00",
+      "motif": "sera",
+      "baslik": "Tufanbeyli'de köylü üretici tezgâhını kendi kuruyor: Fasulyeden tarhanaya aracısız satış",
+      "manset": "Tarladan tezgâha \"aracısız\"",
+      "ozet": "Adana'nın Tufanbeyli ilçesinde köylerden gelen üreticiler, yetiştirdikleri sebze ve meyveyi ve evde hazırladıkları yöresel gıdaları Köy Ürünleri Pazarı'nda doğrudan tüketiciye satıyor. Tezgâhlarda taze ürünlerin yanında tarhana ve erişte gibi ev yapımı ürünler de yer alıyor. Pınarlar Mahallesi'nden Mehmet Tokdemir, eşiyle birlikte kabak çekirdeği, ay çekirdeği ve Tufanbeyli beyaz fasulyesi satıyor. Tokdemir, pazarın yanı sıra farklı şehirlerden gelen siparişleri kargoyla gönderdiklerini anlatıyor.",
+      "neYapmali": "Ürününü aracısız satmak isteyen üreticiler, köy ürünleri pazarında tezgâh açma koşullarını ilçe belediyesinden öğrenebilir; kargo satışlarında ev yapımı gıdalar için gerekli kayıt ve belgeleri ilçe tarım ve orman müdürlüğüne sorabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adana-haberleri/tufanbeylide-koylu-ureticiler-urunlerini-aracisiz-tuketiciyle-bulusturuyor-527162356"
+        }
+      ],
+      "gorsel": "assets/iha/adana-tufanbeyli-koy-urunleri-pazari-araci-olmadan-satis-2026.jpg",
+      "gorselKucuk": "assets/iha/adana-tufanbeyli-koy-urunleri-pazari-araci-olmadan-satis-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "turuncu-kod-6-il-sel-kar-tipi-uyarisi-2026",
       "kategori": "Zirai Don",
@@ -3454,26 +3494,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "bolu-aricilik-kurslari-200-kursiyer-hedef-250-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-18T12:08:00+03:00",
-      "motif": "kovan",
-      "baslik": "Bolu'da arıcılık kurslarına ilgi: 200 kişi eğitim aldı, yıl sonu hedefi 250",
-      "manset": "Arıcılığa \"200 yeni\" aday",
-      "ozet": "Bolu İl Tarım ve Orman Müdürlüğü ile Bolu Halk Eğitimi Merkezi arasındaki protokolle açılan arıcılık kursları sürüyor. Bugüne kadar beşi merkezde, biri Gerede'de olmak üzere altı kurs düzenlendi ve yaklaşık 200 kişi eğitim aldı. Yıl sonuna kadar açılacak yeni kurslarla katılımcı sayısının 250'ye çıkarılması planlanıyor. Kursu bitirenlerin bir kısmı arıcılık işletmesi açmak için müdürlüğe resmî başvuru yapmaya başladı.",
-      "neYapmali": "Bolu'da kursa katılmak isteyenler e-Devlet üzerinden e-Yaygın sistemine girerek başvurabilir; işletme açmak için İl Tarım ve Orman Müdürlüğüne başvurmak gerekiyor.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bolu-haberleri/boluda-aricilik-sektorune-yeni-ureticiler-kazandiriliyor-518030059"
-        }
-      ],
-      "gorsel": "assets/iha/bolu-aricilik-kurslari-200-kursiyer-hedef-250-2026.jpg",
-      "gorselKucuk": "assets/iha/bolu-aricilik-kurslari-200-kursiyer-hedef-250-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "erzincan-cobanlik-destegi-2026-basvuru-5-ocak-2027",
       "kategori": "Destek",
       "tarih": "2026-11-18",
@@ -3495,26 +3515,6 @@
       ],
       "gorsel": "assets/iha/erzincan-cobanlik-destegi-2026-basvuru-5-ocak-2027.jpg",
       "gorselKucuk": "assets/iha/erzincan-cobanlik-destegi-2026-basvuru-5-ocak-2027-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzincan-seker-pancari-hasadi-gece-mesaisi-yagis-oncesi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-18T08:08:00+03:00",
-      "motif": "pancar",
-      "baslik": "Erzincan'da yağış uyarısı pancar hasadını geceye taşıdı",
-      "manset": "Pancar hasadı \"gece\" de sürüyor",
-      "ozet": "Erzincan'da mart ayında ekilen şeker pancarlarının sökümü sürerken, meteorolojinin yağış uyarısı üzerine çiftçiler mesaiyi gece saatlerine uzattı. Yaklaşık 180 günlük yetişme dönemini tamamlayan pancarlar, traktör ve kamyonlarla Erzincan Şeker Fabrikası'na taşınıyor. Çayırlı ilçesinde üreticiler, yağmur gelmeden ürünü tarladan kaldırmak için hasadı hızlandırdı. Fabrikaya ulaşan pancarlar analizden geçirildikten sonra işlenerek şekere dönüştürülüyor.",
-      "neYapmali": "Hasadı süren üreticiler, yağış öncesi sökülen pancarı tarlada uzun süre bekletmeden fabrika teslim programına göre sevk etmeli; gece çalışmasında traktör ve römork aydınlatmasını kontrol etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-seker-pancari-hasadinda-gece-mesaisi-517928634"
-        }
-      ],
-      "gorsel": "assets/iha/erzincan-seker-pancari-hasadi-gece-mesaisi-yagis-oncesi-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-seker-pancari-hasadi-gece-mesaisi-yagis-oncesi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
