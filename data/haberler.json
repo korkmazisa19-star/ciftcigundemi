@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-05T23:08:00+03:00",
+  "guncelleme": "2026-12-06T08:18:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,44 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "ipard-iii-kasim-ayi-387-milyon-lira-destek-odemesi-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-05",
+      "eklenme": "2026-12-06T08:20:00+03:00",
+      "motif": "para",
+      "baslik": "IPARD-III'te kasım ödemeleri yattı: Üretici ve yatırımcılara 387,7 milyon lira",
+      "manset": "IPARD'dan kasımda \"387,7 milyon\" ödeme",
+      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, AB destekli IPARD-III Programı kapsamındaki kasım ayı hak edişlerinin hesaplara geçtiğini 5 Aralık'ta duyurdu. Toplam 387,7 milyon liralık ödemenin en büyük payı, 187 milyon 717 bin lira ile tarım ve balıkçılık ürünlerini işleyip pazarlayan tesislerin yatırımlarına gitti. Tarımsal işletmelerin fiziki yatırımlarına 85 milyon 922 bin lira, çiftlik faaliyetlerinin çeşitlendirilmesi ve iş geliştirmeye 77 milyon 485 bin lira aktarıldı. LEADER yaklaşımı ve yerel kalkınma stratejileri kapsamındaki projelere ise 36 milyon 609 bin lira ödendi.",
+      "neYapmali": "Projesi IPARD-III kapsamında onaylanan yatırımcılar ödeme durumunu TKDK il koordinatörlüğünden öğrenebilir. Yeni çağrılara başvurmayı düşünen üreticiler TKDK ve il tarım ve orman müdürlüğü duyurularını takip etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "T.C. Tarım ve Orman Bakanlığı",
+          "url": "https://www.tarimorman.gov.tr/Haber/7424/Ipard-Iii-Programi-Kapsamindaki-3877-Milyon-Liralik-Kasim-Ayi-Odemeleri"
+        }
+      ]
+    },
+    {
+      "id": "bursa-inegol-saripinar-samanlik-yangini-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-05",
+      "eklenme": "2026-12-06T08:19:00+03:00",
+      "motif": "traktor",
+      "baslik": "İnegöl'ün kırsalında samanlık yandı: Yangın bir saatte söndürülebildi",
+      "manset": "Samanlık \"kullanılamaz\" hale geldi",
+      "ozet": "Bursa'nın İnegöl ilçesine bağlı kırsal Sarıpınar Mahallesi'nde 5 Aralık akşamı saat 19.30 sıralarında bir samanlıkta yangın çıktı. Alevleri fark eden mahalle sakinlerinin ihbarı üzerine bölgeye çok sayıda İnegöl İtfaiyesi ekibi gönderildi. Ekipler yangını yaklaşık bir saat süren çalışmayla kontrol altına alıp söndürdü, ancak samanlık tamamen kullanılamaz hale geldi. Yangının nedeni henüz belirlenemedi; jandarma olayla ilgili soruşturma başlattı. Söndürme çalışmaları termal kameralı dronla havadan da kayda alındı.",
+      "neYapmali": "Kış boyunca saman ve kuru ot depolayan yetiştiriciler samanlıkları elektrik tesisatı, soba ve ısıtıcılardan uzak tutmalı, nemli otun kendi kendine ısınmasına karşı balyaları kuru ve havadar yerde istiflemeli. Yangın anında 112'yi aramak gerekir; ahır ve samanlıkların yangına karşı TARSİM'le sigortalanıp sigortalanamayacağı il ya da ilçe tarım müdürlüğünden ve sigorta acentesinden sorulabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bursa-haberleri/bursada-samanlik-alev-alev-yandi-o-anlar-havadan-goruntulendi-526914339"
+        }
+      ],
+      "gorsel": "assets/iha/bursa-inegol-saripinar-samanlik-yangini-2026.jpg",
+      "gorselKucuk": "assets/iha/bursa-inegol-saripinar-samanlik-yangini-2026-k.jpg",
+      "video": "assets/video/bursa-inegol-saripinar-samanlik-yangini-2026.mp4",
+      "gorselKaynak": "Fotoğraf/Video: İHA"
+    },
     {
       "id": "samsun-hamsi-kilosu-250-lira-palamut-tanesi-90-lira-2026",
       "kategori": "Piyasa",
@@ -251,9 +289,9 @@
           "url": "https://www.iha.com.tr/istanbul-haberleri/akomdan-istanbula-sari-kodlu-kar-uyarisi-526270992"
         }
       ],
-      "gorsel": "assets/iha/istanbul-akom-sari-kod-kar-uyarisi-sibirya-soguk-hava-2026.jpg",
-      "gorselKucuk": "assets/iha/istanbul-akom-sari-kod-kar-uyarisi-sibirya-soguk-hava-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA (temsili)"
+      "gorsel": "assets/iha/istanbul-akom-sari-kod-kar-uyarisi-sibirya-soguk-hava-2026-gercek.jpg",
+      "gorselKucuk": "assets/iha/istanbul-akom-sari-kod-kar-uyarisi-sibirya-soguk-hava-2026-gercek-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "samsun-bafra-sera-otb-iki-projeye-38-milyon-tl-hibe-2026",
@@ -3476,46 +3514,6 @@
       ],
       "gorsel": "assets/iha/kirikkale-keskin-bir-donum-safran-hasadi-2026.jpg",
       "gorselKucuk": "assets/iha/kirikkale-keskin-bir-donum-safran-hasadi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kars-arpacay-ahir-yangini-18-buyukbas-telef-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-14",
-      "eklenme": "2026-11-14T20:11:00+03:00",
-      "motif": "sut",
-      "baslik": "Kars Arpaçay'da ahır yangını: 18 büyükbaş ve bir at telef oldu",
-      "manset": "Ahırda yangın: \"19 hayvan\" telef",
-      "ozet": "Kars'ın Arpaçay ilçesine bağlı Tomarlı köyünde bir ahırda henüz nedeni belirlenemeyen yangın çıktı. Kısa sürede büyüyen alevler ahırın bitişiğindeki eve ve önünde duran traktöre de sıçradı. Yangında ahırdaki 18 büyükbaş hayvan ile bir at telef oldu; ev, ahır ve traktörde ağır hasar oluştu. İtfaiye ekiplerinin müdahalesiyle söndürülen yangının çıkış nedeni araştırılıyor.",
-      "neYapmali": "Kış aylarında ahırlarda elektrik tesisatını, sobaları ve kuru ot ile saman depolarını kontrol edin; ahır yakınına yangın tüpü bulundurun. TARSİM hayvan hayat sigortası yaptırmayı değerlendirebilirsiniz.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kars-haberleri/karsta-alevler-ahiri-evi-ve-traktoru-sardi-19-hayvan-telef-oldu-515977617"
-        }
-      ],
-      "gorsel": "assets/iha/kars-arpacay-ahir-yangini-18-buyukbas-telef-2026.jpg",
-      "gorselKucuk": "assets/iha/kars-arpacay-ahir-yangini-18-buyukbas-telef-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kirklareli-pinarhisar-ariciya-hibe-plastik-kovan-tabani-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-14",
-      "eklenme": "2026-11-14T20:10:00+03:00",
-      "motif": "kovan",
-      "baslik": "Pınarhisar'da arıcılara yüzde 100 hibeyle plastik kovan tabanı verildi",
-      "manset": "Arıcıya kovan tabanı \"yüzde 100\" hibe!",
-      "ozet": "Kırklareli İl Tarım ve Orman Müdürlüğü, İl Özel İdaresinin 2026 yılı desteğiyle yürüttüğü proje kapsamında Pınarhisar'daki arıcılara plastik kovan tabanı dağıttı. Malzemeler, Pınarhisar Bal Üreticileri Birliğine kayıtlı üreticilere tamamen hibe olarak teslim edildi. Projeyle arıcıların ekipman ihtiyacının karşılanması ve üretim maliyetlerinin düşürülmesi amaçlanıyor.",
-      "neYapmali": "Benzer destekler genellikle birliğe kayıtlı üreticilere verildiği için Arıcılık Kayıt Sistemi ve bal üreticileri birliği kayıtlarınızı güncel tutun; yeni dağıtımları il ve ilçe tarım müdürlüklerinden takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kirklareli-haberleri/kirklarelinde-bal-ureticilerine-tam-destek-516018348"
-        }
-      ],
-      "gorsel": "assets/iha/kirklareli-pinarhisar-ariciya-hibe-plastik-kovan-tabani-2026.jpg",
-      "gorselKucuk": "assets/iha/kirklareli-pinarhisar-ariciya-hibe-plastik-kovan-tabani-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
