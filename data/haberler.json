@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T15:08:00+03:00",
+  "guncelleme": "2026-12-06T20:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "turuncu-kod-6-il-sel-kar-tipi-uyarisi-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-06",
+      "eklenme": "2026-12-06T20:10:00+03:00",
+      "motif": "don",
+      "baslik": "Altı ile turuncu kodlu uyarı: Sel, tipi ve don riskine karşı tedbir çağrısı",
+      "manset": "\"Turuncu kod\" verilen 6 il hangileri?",
+      "ozet": "Meteoroloji Genel Müdürlüğü, yurdun birçok bölgesi için kuvvetli yağmur ve yer yer yoğun kar yağışı, Marmara'nın kuzeydoğusu için de kuvvetli rüzgâr uyarısı yayımladı. İçişleri Bakanı Mustafa Çiftçi, 6 Aralık akşamı yaptığı paylaşımda turuncu kodla uyarı verilen illerin Düzce, Ordu, Giresun, Erzincan, Malatya ve Bingöl olduğunu duyurdu. Bakan, bu illerde yaşayanlardan sel, su baskını, tipi, buzlanma ve don riskine karşı azami dikkat göstermelerini istedi. Vatandaşlardan AFAD ve ilgili kurumların uyarılarını takip etmeleri istendi.",
+      "neYapmali": "Dere yataklarına yakın ahır, ağıl ve depolardaki hayvanları ve ürünleri güvenli yere alın, seraların örtü ve gergilerini kontrol edin. Güncel uyarıları MGM ve AFAD'ın resmî kanallarından takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/bakan-ciftciden-turuncu-kodla-uyarilan-6-ile-tedbir-cagrisi-527298163"
+        }
+      ]
+    },
+    {
+      "id": "karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-06",
+      "eklenme": "2026-12-06T20:09:00+03:00",
+      "motif": "koyun",
+      "baslik": "Karabük'te köye inen 4 kurt, bekçi köpeğini kapının önünden kaptı",
+      "manset": "Kapının önünde \"4 kurt\" pusuda",
+      "ozet": "Karabük'te aç kaldığı değerlendirilen 4 kurt, gece saatlerinde yerleşim yerine indi. Köpeklerden birinin havlamasıyla bir süre bekleyen kurtlar, köpeklerden biri kapının altından dışarı çıkınca saldırıya geçti. Kurtların sürükleyerek götürdüğü köpek telef oldu. Olay anı çevredeki bir güvenlik kamerasına yansıdı.",
+      "neYapmali": "Kış aylarında ağıl ve ahır kapılarını gece sağlam kapatın, bekçi köpeklerini ve sürüyü korunaklı, aydınlatılmış alanda tutun. Kurt saldırısında hayvan kaybı olursa durumu jandarmaya ve il tarım ve orman müdürlüğüne bildirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/karabuk-haberleri/ac-kalan-kurtlar-yerlesim-yerinde-dehset-sacti-o-anlar-kamerada-526947344"
+        }
+      ]
+    },
     {
       "id": "gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026",
       "kategori": "Bitkisel Üretim",
@@ -3474,46 +3508,6 @@
       ],
       "gorsel": "assets/iha/erzincan-seker-pancari-hasadi-gece-mesaisi-yagis-oncesi-2026.jpg",
       "gorselKucuk": "assets/iha/erzincan-seker-pancari-hasadi-gece-mesaisi-yagis-oncesi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "hatay-samandag-mandalina-dalda-2-tl-sehirde-50-90-tl-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-17",
-      "eklenme": "2026-11-17T23:10:00+03:00",
-      "motif": "narenciye",
-      "baslik": "Hatay'da mandalina dalda 2 liraya düştü, büyükşehirde 50-90 liradan satılıyor",
-      "manset": "Bahçede 2, şehirde \"90 lira\"!",
-      "ozet": "Hatay'da mandalinada rekolte bu yıl beklentinin üzerine çıktı, ancak bahçe fiyatı kilogramda 2 liraya kadar geriledi ve alıcı bulamayan ürün dalda kalmaya başladı. Samandağ Ziraat Odası Başkanı Selim Kamacı, aynı mandalinanın büyükşehirlerde 50 ile 90 lira arasında satıldığını belirterek aradaki farka dikkat çekti. Kamacı, son iki yıldır Akdeniz meyve sineğine karşı ilaç yerine tuzak yöntemiyle ekolojik mücadele yapıldığını ve ürünün ihracata uygun kalitede olduğunu söyledi. Yüklü ağaçların dalları desteklerle ayakta tutuluyor.",
-      "neYapmali": "Elindeki ürünü değerlendiremeyen mandalina üreticileri ziraat odası ve kooperatifler üzerinden toplu satış, ihracatçı ve belediye alım imkânlarını sorabilir; hasat ve satış belgelerini saklamaları olası destek başvurularında işe yarar.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/hatay-haberleri/dalinda-2-tlye-satilan-mandalinanin-buyuksehirlerde-yuksek-rakamlara-satilmasina-ureticiden-tepki-517719254"
-        }
-      ],
-      "gorsel": "assets/iha/hatay-samandag-mandalina-dalda-2-tl-sehirde-50-90-tl-2026.jpg",
-      "gorselKucuk": "assets/iha/hatay-samandag-mandalina-dalda-2-tl-sehirde-50-90-tl-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "samsun-61-ureticiye-18-ton-sera-naylonu-destegi-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-17",
-      "eklenme": "2026-11-17T23:09:00+03:00",
-      "motif": "sera",
-      "baslik": "Samsun'da 61 üreticiye 18 ton sera naylonu: Bedelin yarısını Bakanlık ödüyor",
-      "manset": "Sera örtüsüne \"yüzde 50\" destek",
-      "ozet": "Samsun'da Tarım ve Orman Bakanlığı katkısıyla yürütülen Alternatif Üretim Yöntemlerinin Geliştirilmesi Projesi kapsamında 61 üreticiye yaklaşık 99 bin metrekare, yani 18 ton sera naylonu teslim ediliyor. Projenin 2 milyon 733 bin 840 liralık bütçesinin yarısını Bakanlık, yarısını üreticiler karşılıyor. Destekten, örtüsü afetle zarar gören ya da ömrünü dolduran metal veya ahşap iskeletli ticari seralar yararlanıyor. Bu yıl en çok üretici Çarşamba (21) ve Bafra'dan (19) olmak üzere 9 ilçeden. Son 3 yılda 407 üreticinin 350 dekarlık serasının örtüsü yenilendi.",
-      "neYapmali": "Samsun'da örtüsü yıpranan sera sahipleri, sonraki dönem başvuru takvimi ve katkı payı koşulları için ilçe tarım ve orman müdürlüğüne başvurabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/samsunda-61-ureticiye-sera-naylonu-destegi-517599448"
-        }
-      ],
-      "gorsel": "assets/iha/samsun-61-ureticiye-18-ton-sera-naylonu-destegi-2026.jpg",
-      "gorselKucuk": "assets/iha/samsun-61-ureticiye-18-ton-sera-naylonu-destegi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
