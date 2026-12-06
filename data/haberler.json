@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T12:11:00+03:00",
+  "guncelleme": "2026-12-06T15:08:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-06",
+      "eklenme": "2026-12-06T15:07:00+03:00",
+      "motif": "elma",
+      "baslik": "Gümüşhane'de unutulmaya yüz tutan elma çeşitleri aşıyla yeniden çoğaltılıyor",
+      "manset": "24 çeşidin \"17'si\" hâlâ yaşıyor",
+      "ozet": "Bir dönem 24 çeşit elma ve 32 çeşit armudun yetiştiği Gümüşhane'de yerel meyve mirasını korumak için çalışma başlatıldı. Gümüşhane Ticaret ve Sanayi Odası, Osmanlı sarayında da sevildiği bilinen sarı ve yeşil göbek elması için coğrafi işaret başvurusu yaptı. Kentteki bazı üreticiler, yaklaşık 300 ağaçlı bahçelerde yabani elma ağaçlarına aşı yaparak göbek, gelin, misket ve İngiliz elması gibi yerel çeşitleri çoğaltıyor. İHA'ya konuşan Engin Doğru, eski 24 çeşidin 16-17'sinin bugün hâlâ bulunduğunu, ancak bahçelerin zamanla yerini yapılaşmaya bıraktığını anlattı.",
+      "neYapmali": "Yerel elma çeşidi yetiştiren üreticiler aşı kalemi ve fidan temini için il tarım ve orman müdürlüğüne danışabilir; coğrafi işaret sürecini Gümüşhane TSO'dan takip edebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/gumushane-haberleri/24-cesit-elmanin-yetistigi-gumushane-eski-unune-kavusmak-istiyor-527145758"
+        }
+      ],
+      "gorsel": "assets/iha/gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026.jpg",
+      "gorselKucuk": "assets/iha/gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "erzincan-yillik-55-milyon-alabalik-yavrusu-3132-ton-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-06",
+      "eklenme": "2026-12-06T15:06:00+03:00",
+      "motif": "balik",
+      "baslik": "Erzincan'ın 16 tesisi yılda 55 milyon alabalık yavrusu yetiştiriyor",
+      "manset": "Yılda \"55 milyon\" yavru balık",
+      "ozet": "Erzincan'da su kaynakları üzerine kurulu 16 tesiste yılda 3 bin 132 ton alabalık ve 55 milyon 150 bin alabalık yavrusu üretiliyor. Sakaltutan bölgesindeki tesislerde yavru üretiminin yanında somon yetiştiriciliği ve genetik çalışmalar da yapılıyor. İşletmeyi üçüncü kuşak olarak yürüten Ozaner Akpolat, kuluçkahanede yaklaşık 10 gramda büyütülen balıkların barajlardan sonra Karadeniz'deki deniz çiftliklerine aktarıldığını söyledi. Akpolat'a göre üretimin yaklaşık yüzde 90'ı, Karadeniz somonu adıyla Rusya, Çin, Japonya ve Almanya'nın da aralarında bulunduğu yaklaşık 18 ülkeye gidiyor.",
+      "neYapmali": "Su ürünleri yetiştiriciliğine girmek isteyenler proje ve izin süreçleri için il tarım ve orman müdürlüğü su ürünleri birimine başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-yillik-55-milyon-alabalik-yavrusu-uretiliyor-527134864"
+        }
+      ],
+      "gorsel": "assets/iha/erzincan-yillik-55-milyon-alabalik-yavrusu-3132-ton-2026.jpg",
+      "gorselKucuk": "assets/iha/erzincan-yillik-55-milyon-alabalik-yavrusu-3132-ton-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "izmir-kemalpasa-zeytin-sikim-tesislerinde-10-gun-sira-2026",
       "kategori": "Bitkisel Üretim",
@@ -3474,46 +3514,6 @@
       ],
       "gorsel": "assets/iha/samsun-61-ureticiye-18-ton-sera-naylonu-destegi-2026.jpg",
       "gorselKucuk": "assets/iha/samsun-61-ureticiye-18-ton-sera-naylonu-destegi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "silopi-28-ciftciye-yuzde-75-hibeli-kirmizi-mercimek-tohumu-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-17",
-      "eklenme": "2026-11-17T20:12:00+03:00",
-      "motif": "tohum",
-      "baslik": "Silopi'de 28 çiftçiye yüzde 75 hibeli 16,8 ton mercimek tohumu verildi",
-      "manset": "Mercimek tohumunda \"yüzde 75\" hibe",
-      "ozet": "Şırnak'ın Silopi ilçesinde Kırmızı Mercimek Yetiştiriciliğinin Güçlendirilmesi Projesi kapsamında ilk grup tohum dağıtımı yapıldı. Projeye hak kazanan 28 çiftçiye, maliyetin yüzde 75'i hibe olarak karşılanan toplam 16,8 ton sertifikalı kırmızı mercimek tohumu teslim edildi. Dağıtım programına Silopi Kaymakamı Çağlar Partal katıldı. Destekle üretim maliyetinin düşürülmesi ve ilçede mercimek ekim alanının genişletilmesi amaçlanıyor; dağıtımın gruplar halinde sürdüğü belirtildi.",
-      "neYapmali": "Projeye başvurmuş Silopili üreticiler sonraki grup dağıtım tarihini Silopi İlçe Tarım ve Orman Müdürlüğü'nden öğrenebilir; sertifikalı tohumun ekim sıklığı ve ekim zamanı için müdürlüğün önerilerine uyulmalıdır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sirnak-haberleri/silopili-ciftcilere-yuzde-75-hibeli-mercimek-tohumu-destegi-517690616"
-        }
-      ],
-      "gorsel": "assets/iha/silopi-28-ciftciye-yuzde-75-hibeli-kirmizi-mercimek-tohumu-2026.jpg",
-      "gorselKucuk": "assets/iha/silopi-28-ciftciye-yuzde-75-hibeli-kirmizi-mercimek-tohumu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "elazig-5100-ureticiye-4-2-milyon-tl-aricilik-besi-destegi-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-17",
-      "eklenme": "2026-11-17T20:11:00+03:00",
-      "motif": "kovan",
-      "baslik": "Elazığ'da arıcı ve besicilere 4,2 milyon liralık ekipman desteği dağıtıldı",
-      "manset": "Arıcı ve besiciye \"4,2 milyon\" lira",
-      "ozet": "Elazığ İl Özel İdaresi, arıcılık ve besi hayvancılığı yapan 5 bin 100 üreticiye toplam 4 milyon 195 bin 80 lira değerinde ekipman ve mineral desteği verdi. Arı Yetiştiricileri Birliği ile yürütülen projede bin 100 arıcıya, Varroa paraziti ile mücadelede kullanılan oksalik asit buharlaştırma makinesi dağıtıldı; bu kalemin yaklaşık 2,6 milyon lirasını İl Özel İdaresi, 400 bin lirasını üreticiler karşıladı. İkinci projede 1 milyon 200 bin liralık bütçeyle 20 bin mineral yalama taşı alındı ve merkez ile tüm ilçelerdeki 4 bin büyükbaş yetiştiricisine verildi. Dağıtım 17 Kasım'da Vali Numan Hatipoğlu'nun katıldığı törenle yapıldı.",
-      "neYapmali": "Destek kapsamındaki Elazığlı üreticiler teslim durumunu ilçe tarım müdürlüğünden ya da Arı Yetiştiricileri Birliği'nden sorabilir; Varroa ilaçlamasında makinenin kullanım talimatına ve uygulama dönemine uyulmalıdır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-5-bin-100-ureticiye-4-2-milyon-tllik-destek-517608931"
-        }
-      ],
-      "gorsel": "assets/iha/elazig-5100-ureticiye-4-2-milyon-tl-aricilik-besi-destegi-2026.jpg",
-      "gorselKucuk": "assets/iha/elazig-5100-ureticiye-4-2-milyon-tl-aricilik-besi-destegi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
