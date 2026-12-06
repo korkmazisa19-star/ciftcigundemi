@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/ankara-haberleri/bakan-ciftciden-turuncu-kodla-uyarilan-6-ile-tedbir-cagrisi-527298163"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/turuncu-kod-6-il-sel-kar-tipi-uyarisi-2026.jpg",
+      "gorselKucuk": "assets/iha/turuncu-kod-6-il-sel-kar-tipi-uyarisi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026",
@@ -90,7 +93,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/karabuk-haberleri/ac-kalan-kurtlar-yerlesim-yerinde-dehset-sacti-o-anlar-kamerada-526947344"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026.jpg",
+      "gorselKucuk": "assets/iha/karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026.mp4"
     },
     {
       "id": "gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026",
