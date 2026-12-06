@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T08:18:00+03:00",
+  "guncelleme": "2026-12-06T12:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "izmir-kemalpasa-zeytin-sikim-tesislerinde-10-gun-sira-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-06",
+      "eklenme": "2026-12-06T12:10:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Kemalpaşa'da zeytin sıkım tesisleri gece gündüz çalışıyor: Sıra 10 günü buldu",
+      "manset": "Sıkım için sıra \"10 gün\"",
+      "ozet": "İzmir'in Kemalpaşa ilçesinde bu yıl zeytinin var yılına denk gelmesi, yağ fabrikalarında uzun kuyruklara yol açtı. Günde 90 ile 100 ton zeytin işleyen tesisler 24 saat çalışmasına rağmen talebe yetişemiyor ve üreticilere 10 gün sonrasına sıra veriliyor. Tesis işletmecisi Hasan Bayraktar, ilçede benzer bir yoğunluğun en son 1981'de görüldüğünü söyledi. Zeytinyağının kilosu 250 liradan satılırken bir üretici 6 kilo zeytinden 1 kilo yağ aldığını, fiyatın 200 ile 250 lira arasında değiştiğini anlattı.",
+      "neYapmali": "Zeytinini henüz sıktırmamış üreticiler tesislerden önceden sıra almalı ve bekleme süresince zeytini çuval yerine kasalarda, serin ve havadar bir yerde tutmalı. Uzun bekleyen zeytin kızışıp yağın kalitesini düşürebileceği için hasat zamanını sıra tarihine göre planlamak yararlı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/izmir-haberleri/izmirde-zeytinyagi-fabrikalarinda-yogunluk-527165544"
+        }
+      ],
+      "gorsel": "assets/iha/izmir-kemalpasa-zeytin-sikim-tesislerinde-10-gun-sira-2026.jpg",
+      "gorselKucuk": "assets/iha/izmir-kemalpasa-zeytin-sikim-tesislerinde-10-gun-sira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "balikesir-bandirma-balik-haline-2-bin-350-kasa-palamut-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-06",
+      "eklenme": "2026-12-06T12:09:00+03:00",
+      "motif": "balik",
+      "baslik": "Fırtına dindi, Bandırma'da palamut bereketi: Tek tekneden 35 bin palamut Diyarbakır'a gitti",
+      "manset": "Hale \"2 bin 350 kasa\" palamut!",
+      "ozet": "Marmara'da dört gün süren şiddetli fırtınanın ardından denize açılan balıkçılar Bandırma Körfezi'nde bol palamut yakaladı. Balıkesir Büyükşehir Belediyesine ait Bandırma Balık Hali'ne 2 bin 350 kasa palamut ile 20 kasa hamsi girdi, teknelerden doğrudan satışla yaklaşık 3 bin kasa daha alıcıya ulaştı. Bir teknenin avladığı 3 bin 500 sandık, yani yaklaşık 35 bin palamut Diyarbakır'a sevk edildi. Balıkçılar palamudun tanesinin şu an 100 ile 150 lira arasında olduğunu, fırtına hamsi avını vurduğu için tezgâhta hamsinin az kaldığını söyledi.",
+      "neYapmali": "Balıkçılar fiyatların birkaç gün içinde normale dönmesini bekliyor; alım yapacak tüketiciler ve esnaf hal fiyatlarını takip edebilir. Ava çıkacak tekneler Meteoroloji'nin Marmara için fırtına ve kuvvetli rüzgâr uyarılarını kontrol etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/balikesir-haberleri/firtina-sona-erdi-palamut-bollugu-basladi-527158067"
+        }
+      ],
+      "gorsel": "assets/iha/balikesir-bandirma-balik-haline-2-bin-350-kasa-palamut-2026.jpg",
+      "gorselKucuk": "assets/iha/balikesir-bandirma-balik-haline-2-bin-350-kasa-palamut-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "ipard-iii-kasim-ayi-387-milyon-lira-destek-odemesi-2026",
       "kategori": "Destek",
@@ -3474,46 +3514,6 @@
       ],
       "gorsel": "assets/iha/elazig-5100-ureticiye-4-2-milyon-tl-aricilik-besi-destegi-2026.jpg",
       "gorselKucuk": "assets/iha/elazig-5100-ureticiye-4-2-milyon-tl-aricilik-besi-destegi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mardin-mazidagi-misir-hasadi-verim-iyi-nem-kesintisi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-14",
-      "eklenme": "2026-11-14T23:11:00+03:00",
-      "motif": "misir",
-      "baslik": "Mazıdağı'nda mısır hasadı: Verim iyi, düşük fiyat ve nem kesintisi üreticiyi üzüyor",
-      "manset": "Verim yüksek, kazanç \"nemde\" eridi",
-      "ozet": "Mardin'in Mazıdağı ilçesinde biçerdöverlerle yürütülen mısır hasadında üreticiler bu yıl aldıkları verimden memnun. Ancak çiftçiler, alım fiyatlarının düşük kalması ve artan girdi maliyetleri yüzünden beklediklerini kazanamadıklarını söylüyor. Yağışların bu yıl erken başlaması hasat edilen mısırın nem oranını yükseltti. Yüksek nem, zaten düşük olan satış fiyatlarına ek kesinti olarak yansıdı.",
-      "neYapmali": "Mısırını satmadan önce nem ölçümünü güvenilir bir noktada yaptırın ve alıcının nem kesinti tablosunu yazılı olarak isteyin. Mümkünse ürünü kurutma imkânı olan lisanslı depo ya da TMO alım noktalarını karşılaştırın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mardin-haberleri/mardinde-misir-hasadi-ciftcilerin-yuzunu-guldurdu-516012663"
-        }
-      ],
-      "gorsel": "assets/iha/mardin-mazidagi-misir-hasadi-verim-iyi-nem-kesintisi-2026.jpg",
-      "gorselKucuk": "assets/iha/mardin-mazidagi-misir-hasadi-verim-iyi-nem-kesintisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kirikkale-keskin-bir-donum-safran-hasadi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-14",
-      "eklenme": "2026-11-14T23:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kırıkkale Keskin'de 1 dönüme safran dikti, ilk büyük hasadı başladı",
-      "manset": "Bir kilo için \"150 bin\" çiçek",
-      "ozet": "Ankara'da yazılım sektöründe çalışan 30 yaşındaki Nuh İnanç, memleketi Kırıkkale'nin Keskin ilçesinde safran hasadına başladı. Geçen yıl 100 metrekarede 20 kilogram soğanla deneme yapan üretici, olumlu sonuç alınca bu yıl ekim alanını 1 dönüme çıkarıp 200 kilogram soğan dikti. İnanç, 1 kilogram safran için yaklaşık 150 bin çiçeğin elle toplandığını ve kalitesine göre kilogram fiyatının 900 bin ile 1 milyon lira arasında değiştiğini anlattı. Üretici, soğanların çoğalmasının da ayrı bir gelir kapısı olduğunu belirtiyor.",
-      "neYapmali": "Safrana başlamak isteyen üreticiler önce küçük bir alanda deneme yapmalı ve soğanı güvenilir, belgeli kaynaktan almalı. İl ya da ilçe tarım ve orman müdürlüğünden iklim uygunluğu ve olası destekler hakkında bilgi alınabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kirikkale-haberleri/bu-tarlada-cicekler-altin-degerinde-516067597"
-        }
-      ],
-      "gorsel": "assets/iha/kirikkale-keskin-bir-donum-safran-hasadi-2026.jpg",
-      "gorselKucuk": "assets/iha/kirikkale-keskin-bir-donum-safran-hasadi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
