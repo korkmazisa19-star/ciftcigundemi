@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-07T18:57:00+03:00",
+  "guncelleme": "2026-12-07T20:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "sirnak-idil-zeytin-hasadi-643-ton-rekolte-110-ton-yag-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-07T20:10:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Şırnak'ta zeytin hasadı başladı: 643 ton dane rekolte bekleniyor",
+      "manset": "Zeytin olmaz denen yerde \"643 ton\"!",
+      "ozet": "Şırnak'ın İdil ilçesinde 2026 sezonu zeytin hasadı, kaymakam, il tarım müdürü ve ziraat odası başkanının katılımıyla başladı. Şırnak Tarım ve Orman İl Müdürü Oktay Sezgin, kentte 90 binden fazla zeytin ağacı bulunduğunu, bu yıl 643 ton dane zeytin ve yaklaşık 110 ton zeytinyağı beklendiğini açıkladı. Müdürlük her yıl çiftçilere bölgeye uygun çeşitlerde zeytin fidanı dağıtıyor. İdil'de 2010'da yüzde 70 devlet hibesiyle 150 dönümü aşkın alanda kurulan bahçe, bölgede zeytinin yetişebildiğini gösteren örneklerden biri oldu; üreticiler yeni yatırımlar için daha fazla destek istiyor.",
+      "neYapmali": "Bölgede zeytin bahçesi kurmayı düşünen üreticiler, uygun çeşit ve fidan dağıtımı hakkında bilgi almak için Şırnak Tarım ve Orman İl Müdürlüğüne ya da ilçe müdürlüğüne başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sirnak-haberleri/sirnakta-zeytin-bereketi-90-bin-agacin-bereketi-ekonomiye-donusuyor-527690628"
+        }
+      ],
+      "gorsel": "assets/iha/sirnak-idil-zeytin-hasadi-643-ton-rekolte-110-ton-yag-2026.jpg",
+      "gorselKucuk": "assets/iha/sirnak-idil-zeytin-hasadi-643-ton-rekolte-110-ton-yag-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "bolu-gerede-200-hektar-mera-islahi-tamamlandi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-07T20:09:00+03:00",
+      "motif": "koyun",
+      "baslik": "Bolu Gerede'de 200 hektarlık yayla merası ıslah edildi, 5 bin metre su hattı çekildi",
+      "manset": "Yaylaya \"5 bin metre\" su hattı",
+      "ozet": "Bolu'nun Gerede ilçesindeki Demircizopran, Kayızopran ve Şükürler Yaylası'nda toplam 200 hektarlık merada ıslah çalışmaları bitti. Gerede Orman İşletme Müdürlüğüne bağlı Haşat Orman İşletme Şefliğinin yürüttüğü proje kapsamında alana 3 hayvan gölgeliği, 3 tuzluk ve 3 kaşınma kazığı kondu. Hayvanların su ihtiyacı için bir hayvan suluğu (sıvat) yapıldı ve 5 bin metrelik su hattı döşendi. Çalışmayla yem veriminin ve kalitesinin artırılması, yaylayı kullanan köylerdeki hayvancıların faydalanması amaçlanıyor.",
+      "neYapmali": "Yaylayı kullanan yetiştiriciler meraya kapasitesine uygun sayıda hayvan çıkarmalı ve otlatma dönemine uymalı; kullanım kuralları için Gerede Orman İşletme Şefliği ya da ilçe tarım müdürlüğüyle görüşülebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bolu-haberleri/boluda-200-hektarlik-alanda-mera-islah-calismalari-tamamlandi-527701219"
+        }
+      ],
+      "gorsel": "assets/iha/bolu-gerede-200-hektar-mera-islahi-tamamlandi-2026.jpg",
+      "gorselKucuk": "assets/iha/bolu-gerede-200-hektar-mera-islahi-tamamlandi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "kocaeli-yuzde-50-hibeli-gubre-destegi-son-basvuru-9-aralik-2026",
       "kategori": "Hibe",
@@ -3465,46 +3505,6 @@
       "gorselKucuk": "assets/iha/marmara-adasi-musilaj-balikci-aglari-doldu-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/marmara-adasi-musilaj-balikci-aglari-doldu-2026.mp4"
-    },
-    {
-      "id": "samsun-kivi-5877-dekar-hasat-zamani-uyarisi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-19T08:11:00+03:00",
-      "motif": "tohum",
-      "baslik": "Samsun'da kivi üreticilerine uyarı: Yanlış hasat kaybı yüzde 50'ye çıkarabiliyor",
-      "manset": "Yanlış hasat, kayıp \"yüzde 50\"!",
-      "ozet": "Samsun Tarım ve Orman Müdürlüğü, kivi üreticilerini hasat zamanı ve hasat sonrası işlemler konusunda uyardı. Türkiye'deki kivi üretiminin yaklaşık yüzde 15'i Samsun'da yapılıyor ve ildeki kivi alanı 5 bin 877 dekara ulaştı. Müdürlüğe göre hasat, taşıma ve depolamada yapılan hatalar ürün kaybını yüzde 5 ile yüzde 50 arasında artırabiliyor. Hasat için meyvedeki suda çözünür kuru madde oranının refraktometreyle ölçülmesi ve 6,5-7 Brix düzeyinin beklenmesi öneriliyor; meyve sertliği, büyüklüğü ve çiçeklenmeden bu yana geçen süre de dikkate alınmalı.",
-      "neYapmali": "Hasattan önce meyvede kuru madde ölçümü yaptırın, kivileri kuru havada toplayıp kasaları aşırı doldurmadan taşıyın; ezik ve çürük meyveleri sağlamlardan ayırın. Ayrıntılı bilgi için ilçe tarım ve orman müdürlüğüne başvurabilirsiniz.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/turkiyenin-kivi-uretiminde-samsun-imzasi-hasatta-dogru-zaman-uyarisi-518087960"
-        }
-      ],
-      "gorsel": "assets/iha/samsun-kivi-5877-dekar-hasat-zamani-uyarisi-2026.jpg",
-      "gorselKucuk": "assets/iha/samsun-kivi-5877-dekar-hasat-zamani-uyarisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "amasya-17-etap-68-proje-161-milyon-tl-hibe-sozlesmesi-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-18T23:10:00+03:00",
-      "motif": "para",
-      "baslik": "Amasya'da 68 kırsal kalkınma projesine 161 milyon liralık hibe sözleşmesi imzalandı",
-      "manset": "Besi tesislerine \"113,4 milyon\" hibe",
-      "ozet": "Amasya İl Tarım ve Orman Müdürlüğü, Kırsal Kalkınma Yatırımlarının Desteklenmesi Programı'nın 17. etabında hak kazanan üreticilerle 18 Kasım'da sözleşme imzaladı. Toplam 68 projenin 7'si büyükbaş besi tesisi, 61'i makine ve ekipman yatırımı. Besi tesislerine 113,4 milyon lira, makine-ekipman projelerine 47,7 milyon lira hibe verilecek. Müdürlük, desteklerle akıllı tarım uygulamalarını yaygınlaştırmayı ve kırsaldaki ekonomik altyapıyı güçlendirmeyi hedeflediğini açıkladı.",
-      "neYapmali": "Sözleşme imzalayan üreticiler yatırım takvimine ve hibe ödemesi için istenen fatura ile belgelere uymalı; sonraki etaplara başvurmak isteyenler çağrı duyuruları için Amasya İl Tarım ve Orman Müdürlüğü'nü takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/amasya-haberleri/amasyada-68-proje-icin-hibe-sozlesmesi-imzalandi-518225367"
-        }
-      ],
-      "gorsel": "assets/iha/amasya-17-etap-68-proje-161-milyon-tl-hibe-sozlesmesi-2026.jpg",
-      "gorselKucuk": "assets/iha/amasya-17-etap-68-proje-161-milyon-tl-hibe-sozlesmesi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "erzincan-cobanlik-destegi-2026-basvuru-5-ocak-2027",
