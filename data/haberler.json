@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-07T08:10:13+03:00",
+  "guncelleme": "2026-12-07T12:09:37+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "van-ercis-ahir-catisi-coktu-25-buyukbas-kurtarildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-07T12:10:00+03:00",
+      "motif": "sut",
+      "baslik": "Van Erciş'te ahırın çatısı çöktü: Enkaz altındaki 25 büyükbaş itfaiyece kurtarıldı",
+      "manset": "Ahır çöktü, \"25 büyükbaş\" kurtarıldı",
+      "ozet": "Van'ın Erciş ilçesine bağlı Yeşilova Mahallesi'nde bir ahırın çatısı çöktü ve içerideki 25 büyükbaş hayvan enkaz altında kaldı. Çökmenin nedeni henüz belirlenemedi. İhbar üzerine bölgeye giden Erciş İtfaiye Grup Amirliği ekipleri, çalışmaların ardından hayvanları enkazdan çıkararak güvenli bir alana aldı. Olay, bölgede etkili olan kış koşullarında ahır yapılarının durumuna yeniden dikkat çekti.",
+      "neYapmali": "Kar yükü biriken ahır ve samanlık çatılarını düzenli olarak temizleyin, taşıyıcı kirişlerde çatlak ya da eğilme görürseniz hayvanları hemen güvenli bir alana alın. Acil durumda 112'yi arayın; hayvanlarınız TARSİM sigortalıysa hasarı vakit kaybetmeden bildirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/van-haberleri/vanda-coken-ahirdaki-25-buyukbas-kurtarildi-527643870"
+        }
+      ]
+    },
+    {
+      "id": "kutahya-324-ariciya-yuzde-50-hibeli-28-ton-ari-yemi-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-07T12:09:00+03:00",
+      "motif": "kovan",
+      "baslik": "Kütahya'da 324 arıcıya yüzde 50 hibeyle 28 bin 750 kilo arı yemi dağıtıldı",
+      "manset": "Arıcıya yarı fiyatına \"28 ton\" yem",
+      "ozet": "Kütahya İl Tarım ve Orman Müdürlüğü, \"Arıya Can Arıcıya Nefes\" projesiyle il merkezi ve 12 ilçedeki 324 arıcıya toplam 28 bin 750 kilogram arı yemi ulaştırdı. Yemler yüzde 50 hibeyle verildi, projenin kaynağı İl Özel İdaresi'nden sağlandı. Destekle kışı geçiren kolonilerin beslenmesine katkı sunulması ve üreticinin girdi maliyetinin düşürülmesi amaçlanıyor. Müdürlük, 2026 boyunca farklı üretim kollarında benzer hibeli destekler yürüttü.",
+      "neYapmali": "Kütahya'daki arıcılar sonraki hibeli dağıtımlar için bağlı oldukları ilçe tarım ve orman müdürlüğünü takip edebilir. Kış beslemesinde kovan içi nemi ve yem stokunu düzenli kontrol edin, kovanı gereksiz yere açmayın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-324-ariciya-yuzde-50-hibeli-destek-527660729"
+        }
+      ]
+    },
     {
       "id": "kar-ve-tipi-11-ilde-egitime-1-gun-ara-2026",
       "kategori": "Gündem",
@@ -3459,46 +3493,6 @@
       ],
       "gorsel": "assets/iha/bursa-nilufer-411-ciftciye-30-ton-yulaf-tohumu-yuzde-70-hibe-2026.jpg",
       "gorselKucuk": "assets/iha/bursa-nilufer-411-ciftciye-30-ton-yulaf-tohumu-yuzde-70-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adana-kozan-tepecikoren-70-dekar-suni-mera-islah-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-18T20:08:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kozan'da verimini yitiren 70 dekar mera yeniden ekildi, sırada 300 dekar var",
-      "manset": "Bozulan meraya \"70 dekar\" yeni ot",
-      "ozet": "Adana'nın Kozan ilçesine bağlı Tepecikören Mahallesi'nde mera niteliğini kaybetmiş yaklaşık 70 dekarlık alanda suni mera kuruldu ve ekim tamamlandı. Çalışma, Adana İl Tarım ve Orman Müdürlüğü'nün hazırladığı ve Bitkisel Üretim Genel Müdürlüğü'nün onayladığı Mera Islah ve Amenajman Projesi kapsamında yapılıyor. 2024'te başlayan proje 2028'e kadar sürecek. İlçe tarım müdürlüğü, yaklaşık 300 dekarlık başka bir mera alanında da ot verimini artırmak için gübreleme yapılacağını açıkladı.",
-      "neYapmali": "Kozan'daki yetiştiriciler, ıslah edilen meralarda otlatmaya ne zaman ve hangi kurallarla izin verileceğini Kozan İlçe Tarım ve Orman Müdürlüğü'nden öğrenmeli; yeni ekilen alanlara tesis süresince hayvan sokulmamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/kozanda-70-dekarlik-mera-yeniden-uretime-kazandiriliyor-518127012"
-        }
-      ],
-      "gorsel": "assets/iha/adana-kozan-tepecikoren-70-dekar-suni-mera-islah-2026.jpg",
-      "gorselKucuk": "assets/iha/adana-kozan-tepecikoren-70-dekar-suni-mera-islah-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "denizli-civril-pancar-rekoltesi-140-bin-ton-kantar-30-kasim-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-18T15:11:00+03:00",
-      "motif": "pancar",
-      "baslik": "Çivril'de 140 bin ton pancar bekleniyor, ekim alanı meyveciliğe kayıyor",
-      "manset": "Pancarın tonu \"3.720 lira\"",
-      "ozet": "Çivril Ziraat Odası Başkanı Mehmet Özkul, bölgede bu sezon yaklaşık 140 bin ton şeker pancarı rekoltesi beklendiğini açıkladı. Çivril Bölge Şefliğinin toplam 150 bin tonluk kotasının 90 bin tonu Hadım, 60 bin tonu Çivril bölgesine ait. Özkul, özellikle Işıklı çevresinde üreticilerin meyveciliğe yönelmesiyle pancar ekim alanlarının daraldığını, kotanın Çivril'de tutulması için çalışıldığını söyledi. Prim dahil ton fiyatı 3 bin 720 lira olarak açıklanırken kotasını tamamlayan üreticiye yüzde 4 prim ve yüzde 20 küspe veriliyor. Uşak Şeker Fabrikası kantarının 30 Kasım'a kadar açık kalacağı bildirildi.",
-      "neYapmali": "Pancarı henüz teslim edilmemiş üreticiler randevularını 30 Kasım'dan önce tamamlamalı; prim kaybı yaşamamak için kotayı doldurmaya ve hasat kayıplarını azaltmaya dikkat edin, alım süresindeki olası uzatmayı ziraat odasından takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/denizli-haberleri/civrilde-pancar-rekoltesi-140-bin-ton-olarak-bekleniyor-518062376"
-        }
-      ],
-      "gorsel": "assets/iha/denizli-civril-pancar-rekoltesi-140-bin-ton-kantar-30-kasim-2026.jpg",
-      "gorselKucuk": "assets/iha/denizli-civril-pancar-rekoltesi-140-bin-ton-kantar-30-kasim-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
