@@ -76,8 +76,15 @@
         {
           "ad": "İHA",
           "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-kar-ve-tipi-nedeniyle-nigde-ciftlik-ve-ciftlik-altunhisar-il-yollarinin-bazi-kesimleri-trafige-kapatildi-527447226"
+        },
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/duzce-haberleri/duzce-zonguldak-yolunda-kar-kalinligi-30-santimetreyi-asti-527441689"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kar-ve-tipi-11-ilde-egitime-1-gun-ara-2026.jpg",
+      "gorselKucuk": "assets/iha/kar-ve-tipi-11-ilde-egitime-1-gun-ara-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "mersin-tarsus-paketleme-tesisi-yangini-50-ton-nar-narenciye-2026",
@@ -94,7 +101,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mersin-haberleri/tarsusta-paketleme-tesisi-yangini-50-ton-nar-ve-narenciye-yandi-527479697"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mersin-tarsus-paketleme-tesisi-yangini-50-ton-nar-narenciye-2026.jpg",
+      "gorselKucuk": "assets/iha/mersin-tarsus-paketleme-tesisi-yangini-50-ton-nar-narenciye-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "canakkale-biga-20-bugday-cesidi-demonstrasyon-ekimi-2026",
