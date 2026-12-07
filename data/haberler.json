@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-07T12:09:37+03:00",
+  "guncelleme": "2026-12-07T18:57:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,50 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "kocaeli-yuzde-50-hibeli-gubre-destegi-son-basvuru-9-aralik-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-07T18:57:00+03:00",
+      "motif": "tohum",
+      "baslik": "Kocaeli'de yüzde 50 hibeli gübre desteğine başvurular 9 Aralık'ta sona eriyor",
+      "manset": "Gübrenin yarısı belediyeden, son \"9 Aralık\"",
+      "ozet": "Kocaeli Büyükşehir Belediyesinin üreticilerin girdi maliyetini düşürmeye yönelik yüzde 50 hibeli gübre desteği için başvuru noktalarında yoğunluk yaşanıyor. Program kapsamında meyve ve sebze yetiştiricilerine 15-15-15 kompoze gübre, fındık üreticilerine ise \"Süper Çotanak\" gübresi veriliyor. Çiftçiler ödeme dekontlarını başvuru noktalarına teslim ederek kaydını yaptırıyor; sıra karmaşası yaşanmaması için numaratör uygulanıyor. İlçe takvimine göre başvurular 9 Aralık'a kadar sürecek.",
+      "neYapmali": "Kocaeli'deki üreticiler ödeme dekontu ve güncel Çiftçi Kayıt Sistemi (ÇKS) belgesiyle 9 Aralık'a kadar ilçelerindeki başvuru noktasına gitmeli. 2027 ÇKS güncellemesini henüz yapmayanların 2026 belgesi de kabul ediliyor, ancak ÇKS güncellemesi için son gün 31 Aralık.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kocaeli-haberleri/ciftcilere-yuzde-50-hibeli-gubre-destegine-yogun-ilgi-527744241"
+        }
+      ],
+      "gorsel": "assets/iha/kocaeli-yuzde-50-hibeli-gubre-destegi-son-basvuru-9-aralik-2026.jpg",
+      "gorselKucuk": "assets/iha/kocaeli-yuzde-50-hibeli-gubre-destegi-son-basvuru-9-aralik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-07T18:56:00+03:00",
+      "motif": "koyun",
+      "baslik": "Denizli'de 300 kadın üreticiye 900 damızlık Karya koyun ve koç verilecek",
+      "manset": "Her kadın üreticiye \"3 damızlık\" koyun",
+      "ozet": "Denizli Büyükşehir Belediyesi, kadınların kırsalda üretime katılımını artırmayı amaçlayan \"Bereketli Sürüler Projesi\"ni bu yıl da sürdürüyor. Şartları taşıyan 300 kadın üreticinin her birine 2 dişi ve 1 erkek olmak üzere bölgeye uyumlu Karya ırkı damızlık hayvan teslim edilecek, toplamda 900 koyun-koç dağıtılacak. Kırsal nitelikli yerleşim alanlarında yaşayan, 18-65 yaş arasındaki, 4B Tarım Bağ-Kur dışında aktif sigortası ve hanesinde hayvanı bulunmayan kadınlar başvurabiliyor. Hak sahipleri işletmelerini 3 yıl boyunca aktif tutacak; başvuru 300'ü aşarsa kura çekilecek.",
+      "neYapmali": "Şartları taşıyan Denizlili kadın üreticiler 7-31 Aralık 2026 arasında belediyenin internet sitesindeki \"Başvurular\" bölümünden ya da DESKİ ilçe hizmet birimlerinden başvurabilir. Gerekli belgeleri başvuru ekranından kontrol edin; şehit aileleri, gaziler ve yakınlarına öncelik tanınıyor.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/denizli-haberleri/denizli-buyuksehirden-kadin-ureticilere-900-damizlik-koyun-koc-destegi-527693180"
+        },
+        {
+          "ad": "Denizli Büyükşehir Belediyesi",
+          "url": "https://www.denizli.bel.tr"
+        }
+      ],
+      "gorsel": "assets/iha/denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026.jpg",
+      "gorselKucuk": "assets/iha/denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "van-ercis-ahir-catisi-coktu-25-buyukbas-kurtarildi-2026",
       "kategori": "Hayvancılık",
@@ -3463,46 +3507,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "osmaniye-kadirli-kkydp-otomatik-dumenleme-sistemi-traktor-2026",
-      "kategori": "Makine",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-18T23:09:00+03:00",
-      "motif": "traktor",
-      "baslik": "Osmaniye'de hibeyle alınan otomatik dümenleme sistemi traktörde denendi",
-      "manset": "Traktör artık \"kendi\" gidiyor!",
-      "ozet": "Osmaniye İl Tarım ve Orman Müdürlüğü ekipleri, 17. etap Kırsal Kalkınma Yatırımlarının Desteklenmesi Programı'ndan destek alan Kadirli'nin Harkaştığı köyündeki bir çiftçiyi ziyaret etti. Ekip, traktöre takılan ve GNSS/GPS ile RTK teknolojisiyle çalışan otomatik dümenleme sistemini yerinde inceledi. Müdürlüğe göre sistem ekim, ilaçlama ve gübrelemede üst üste geçişleri azaltarak yakıt ve girdi tasarrufu sağlıyor. 250-300 dönüm arazi işleyen çiftçi Celil Güngören, başvuruyu sosyal medyadaki duyurudan öğrendiğini ve ilk denemeden memnun kaldığını anlattı.",
-      "neYapmali": "Hassas tarım ekipmanına hibe almak isteyen çiftçiler yeni etap çağrıları için il tarım ve orman müdürlüğünün kırsal kalkınma birimini takip etmeli; başvurudan önce cihazın traktörle uyumunu ve servis desteğini sormalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/osmaniye-haberleri/osmaniyede-ciftciye-otomatik-dumenleme-sistemi-destegi-518114824"
-        }
-      ],
-      "gorsel": "assets/iha/osmaniye-kadirli-kkydp-otomatik-dumenleme-sistemi-traktor-2026.jpg",
-      "gorselKucuk": "assets/iha/osmaniye-kadirli-kkydp-otomatik-dumenleme-sistemi-traktor-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bursa-nilufer-411-ciftciye-30-ton-yulaf-tohumu-yuzde-70-hibe-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-18T20:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Nilüfer'de 411 çiftçiye yüzde 70 hibeli 30 ton yulaf tohumu dağıtıldı",
-      "manset": "411 çiftçiye \"30 ton\" yulaf tohumu",
-      "ozet": "Bursa'nın Nilüfer ilçesinde belediye, Nilüfer Tarımsal Kalkınma Kooperatifi (NİLKOOP) ve Bursa İli Hayvancılığı Geliştirme Birliği (HAGEL) ortak bir yem bitkileri projesi başlattı. Proje kapsamında 18 Kasım'da 411 üreticiye toplam 30 ton yulaf tohumu, bedelinin yüzde 70'i hibe edilerek teslim edildi. Dağıtımla yaklaşık 1.250 dekar arazinin yeniden ekilmesi amaçlanıyor. Paydaşlar, girdi maliyetlerini düşürmeyi, boş kalan tarlaları üretime döndürmeyi ve ilçedeki hayvancılığa kaba yem sağlamayı hedeflediklerini belirtti.",
-      "neYapmali": "Nilüfer'de yem bitkisi ekmek isteyen üreticiler sonraki dağıtımlar ve şartlar için NİLKOOP'a ya da Nilüfer Belediyesi kırsal hizmetler birimine başvurabilir; tohumu teslim alanlar ekimi uygun dönemde tamamlamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bursa-haberleri/niluferde-ureticiye-yulaf-tohumu-destegi-518155718"
-        }
-      ],
-      "gorsel": "assets/iha/bursa-nilufer-411-ciftciye-30-ton-yulaf-tohumu-yuzde-70-hibe-2026.jpg",
-      "gorselKucuk": "assets/iha/bursa-nilufer-411-ciftciye-30-ton-yulaf-tohumu-yuzde-70-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "erzincan-cobanlik-destegi-2026-basvuru-5-ocak-2027",
       "kategori": "Destek",
       "tarih": "2026-11-18",
@@ -4143,6 +4147,12 @@
   ],
   "takvim": [
     {
+      "tarih": "2026-12-09",
+      "baslik": "Kocaeli yüzde 50 hibeli gübre desteği başvurusu son gün",
+      "kapsam": "Kocaeli",
+      "haber": "kocaeli-yuzde-50-hibeli-gubre-destegi-son-basvuru-9-aralik-2026"
+    },
+    {
       "tarih": "2026-12-15",
       "baslik": "MARKA Yenilikçi Tarım Faizsiz Kredi başvurusu son gün",
       "kapsam": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
@@ -4165,6 +4175,12 @@
       "baslik": "TMO kabuklu fındık alımı (ürün arzı sürdükçe)",
       "kapsam": "TMO alım noktaları",
       "haber": "tmo-findik-cks-tuccar-manav-2-yil-alim-yasagi"
+    },
+    {
+      "tarih": "2026-12-31",
+      "baslik": "Bereketli Sürüler damızlık koyun-koç başvurusu son gün",
+      "kapsam": "Denizli",
+      "haber": "denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026"
     },
     {
       "tarih": "2027-01-05",
