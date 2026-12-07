@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T23:09:16+03:00",
+  "guncelleme": "2026-12-07T08:10:13+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,44 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "kar-ve-tipi-11-ilde-egitime-1-gun-ara-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-07T08:11:00+03:00",
+      "motif": "para",
+      "baslik": "Kar ve tipi nedeniyle 11 il genelinde okullar bugün tatil, 19 ilde bazı ilçelerde eğitime ara verildi",
+      "manset": "Kar yüzünden \"11 ilde\" okullar tatil",
+      "ozet": "Ülke genelinde etkisini sürdüren kar yağışı ve tipi, 7 Aralık Pazartesi günü eğitimi de durdurdu. İçişleri Bakanlığının duyurusuna göre Bayburt, Düzce, Erzurum, Gümüşhane, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğde ve Sivas'ta il genelinde eğitime bir gün ara verildi. Adana, Adıyaman, Afyonkarahisar, Bitlis, Bolu, Elazığ, Giresun, Kahramanmaraş, Kastamonu ve Kayseri'nin de aralarında bulunduğu 19 ilde ise belirli ilçelerde eğitim ya da taşımalı eğitim yapılmayacak. Niğde'de bazı il yolları da kar ve tipi nedeniyle trafiğe kapatıldı.",
+      "neYapmali": "Yola çıkmadan önce valilik ve Karayolları duyurularını takip edin; kırsalda ahır çatılarındaki kar yükünü kontrol edip hayvanlar için yem ve su stoğunu önceden hazırlayın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/11-il-genelinde-ve-19-ilin-bazi-ilcelerinde-egitime-1-gun-sureyle-ara-verildi-527496500"
+        },
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-kar-ve-tipi-nedeniyle-nigde-ciftlik-ve-ciftlik-altunhisar-il-yollarinin-bazi-kesimleri-trafige-kapatildi-527447226"
+        }
+      ]
+    },
+    {
+      "id": "mersin-tarsus-paketleme-tesisi-yangini-50-ton-nar-narenciye-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-07T08:10:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Mersin'de narenciye paketleme tesisinde yangın: Soğuk hava depolarındaki 50 ton ürün zarar gördü",
+      "manset": "Depodaki \"50 ton\" meyve yandı",
+      "ozet": "Mersin-Tarsus D-400 kara yolu üzerindeki Bağlarbaşı mevkisinde bulunan bir narenciye paketleme tesisinde gece saatlerinde yangın çıktı. Yangının nedeni henüz bilinmiyor. Tesisin iki soğuk hava deposunda bekletilen toplam 50 ton nar ve narenciye alevlerden zarar gördü. Mersin Büyükşehir Belediyesi itfaiyesi, Tarsus Belediyesine ait sulama aracının da desteğiyle yangını kontrol altına aldı; ekipler soğutma çalışmasını sürdürdü.",
+      "neYapmali": "Ürününü soğuk hava deposunda bekleten üreticiler, depo sahibinin yangın sigortası ve ürün teslim belgelerini kontrol etmeli; kendi ürünleri için de TARSİM ya da işyeri sigortası kapsamını sorgulamalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mersin-haberleri/tarsusta-paketleme-tesisi-yangini-50-ton-nar-ve-narenciye-yandi-527479697"
+        }
+      ]
+    },
     {
       "id": "canakkale-biga-20-bugday-cesidi-demonstrasyon-ekimi-2026",
       "kategori": "Bitkisel Üretim",
@@ -3451,46 +3489,6 @@
       ],
       "gorsel": "assets/iha/denizli-civril-pancar-rekoltesi-140-bin-ton-kantar-30-kasim-2026.jpg",
       "gorselKucuk": "assets/iha/denizli-civril-pancar-rekoltesi-140-bin-ton-kantar-30-kasim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kocaeli-gebze-90-ciftciye-500-bin-kislik-sebze-fidesi-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-18T15:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Gebze'de 90 çiftçiye 500 bin kışlık sebze fidesi dağıtıldı",
-      "manset": "90 çiftçiye \"500 bin\" fide",
-      "ozet": "Kocaeli Büyükşehir Belediyesi, Gebze Belediyesi ve Gebze Ziraat Odası ortaklığında yürütülen projede 90 çiftçiye toplam 500 bin kışlık sebze fidesi ulaştırıldı. Dağıtılan fideler kıvırcık, pazı ve kara lahanadan oluşuyor. Yaklaşık 1,8 milyon liralık projenin dağıtım töreni 18 Kasım'da Kadıllı Mahallesi'nde yapıldı. Gebze Belediye Başkanı Zinnur Büyükgöz, geçen yıl da kışlık ve yazlık fide desteği verdiklerini hatırlatarak çalışmaların süreceğini söyledi.",
-      "neYapmali": "Gebze ve Kocaeli'deki üreticiler sonraki fide dağıtımları ve başvuru koşulları için Gebze Ziraat Odası ile belediyelerin tarım birimlerini takip edebilir; teslim alınan fideleri soğuk ve don riskine karşı uygun zamanda dikmeye özen gösterin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kocaeli-haberleri/gebzede-ciftcilere-fide-destegi-518085350"
-        }
-      ],
-      "gorsel": "assets/iha/kocaeli-gebze-90-ciftciye-500-bin-kislik-sebze-fidesi-2026.jpg",
-      "gorselKucuk": "assets/iha/kocaeli-gebze-90-ciftciye-500-bin-kislik-sebze-fidesi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "aydin-yavru-atma-destegi-buyukbas-20-bin-kucukbas-4-bin-tl-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-18",
-      "eklenme": "2026-11-18T12:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Yavru atma desteği genişledi: Büyükbaşa 20 bin, küçükbaşa 4 bin lira",
-      "manset": "Atık yapan büyükbaşa \"20 bin lira\"",
-      "ozet": "Aydın İl Tarım ve Orman Müdürlüğü, gebe hayvanlarda görülen yavru atma (atık) vakalarına verilen desteğin kapsamının genişletildiğini açıkladı. Müdürlüğün duyurusuna göre artık yalnızca aşıyla bağlantılı atıklar değil, her nedenle yaşanan yavru atma vakaları da destek kapsamında. 2026 yılı için büyükbaş hayvanlarda hayvan başına 20 bin lira, küçükbaşta ise 4 bin lira ödeme yapılacak. Destek için vakanın gecikmeden il ya da ilçe müdürlüğüne bildirilmesi ve resmî veteriner hekimin hayvanı görüp gerekli işlemi yapması şart.",
-      "neYapmali": "Sürünüzde yavru atma yaşanırsa vakit kaybetmeden il ya da ilçe tarım ve orman müdürlüğüne bildirin ve resmî veteriner hekimin hayvanı görmesini sağlayın; ayrıntılar için bağlı olduğunuz müdürlüğe danışın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/yavru-atan-hayvanlar-icin-destek-tutarlari-artirildi-518005535"
-        }
-      ],
-      "gorsel": "assets/iha/aydin-yavru-atma-destegi-buyukbas-20-bin-kucukbas-4-bin-tl-2026.jpg",
-      "gorselKucuk": "assets/iha/aydin-yavru-atma-destegi-buyukbas-20-bin-kucukbas-4-bin-tl-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
