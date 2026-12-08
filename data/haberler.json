@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mugla-haberleri/meteorolojiden-zirai-don-uyarisi-528275412"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mugla-sahil-kesimleri-zirai-don-uyarisi-10-aralik-2026.jpg",
+      "gorselKucuk": "assets/iha/mugla-sahil-kesimleri-zirai-don-uyarisi-10-aralik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "izmir-odemis-karaburun-menemen-3-bin-mavi-yemis-fidani-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/izmir-haberleri/ciftciye-yeni-kazanc-kapisi-izmire-3-bin-blueberry-fidani-528188265"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/izmir-odemis-karaburun-menemen-3-bin-mavi-yemis-fidani-2026.jpg",
+      "gorselKucuk": "assets/iha/izmir-odemis-karaburun-menemen-3-bin-mavi-yemis-fidani-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bursa-ari-isletme-belgesi-usulsuzlugu-24-sertifika-iptal-3-veteriner-aciga-2026",
