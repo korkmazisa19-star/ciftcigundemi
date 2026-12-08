@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T12:10:23+03:00",
+  "guncelleme": "2026-12-08T15:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "mugla-sahil-kesimleri-zirai-don-uyarisi-10-aralik-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-08",
+      "eklenme": "2026-12-08T15:10:00+03:00",
+      "motif": "don",
+      "baslik": "Meteoroloji'den Muğla sahiline zirai don uyarısı: Perşembe sabahına kadar sürecek",
+      "manset": "Muğla sahilinde \"zirai don\" alarmı!",
+      "ozet": "Meteoroloji 4. Bölge Müdürlüğü, Muğla'nın sahil kesimleri için zirai don uyarısı yayımladı. Uyarıya göre 8 Aralık Salı akşamından 10 Aralık Perşembe sabahına kadar sahil kesimlerinde yer yer hafif zirai don bekleniyor. Bölge müdürlüğü, tarımla uğraşan vatandaşların il ve ilçeler için yayımlanan sıcaklık tahminlerini yakından izlemesini ve dona karşı önlem almasını istedi. Uyarı, narenciye ve örtü altı üretiminin yoğun olduğu kıyı ilçelerindeki üreticileri doğrudan ilgilendiriyor.",
+      "neYapmali": "Narenciye ve sera üreticileri gece ile sabaha karşı saatlerde ısıtma, sisleme ya da örtüyle koruma önlemlerini hazır tutmalı; ilçe bazlı güncel sıcaklık tahminleri için mgm.gov.tr'yi takip etmelidir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mugla-haberleri/meteorolojiden-zirai-don-uyarisi-528275412"
+        }
+      ]
+    },
+    {
+      "id": "izmir-odemis-karaburun-menemen-3-bin-mavi-yemis-fidani-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-08",
+      "eklenme": "2026-12-08T15:09:00+03:00",
+      "motif": "tohum",
+      "baslik": "İzmir Büyükşehir'den çiftçiye 3 bin mavi yemiş fidanı: İlk dikim Ödemiş Bozdağ'da yapıldı",
+      "manset": "Bozdağ'da toprağa \"mavi yemiş\" düştü",
+      "ozet": "İzmir Büyükşehir Belediyesi, yaban mersini olarak da bilinen mavi yemişin ilde yaygınlaşması için Ödemiş, Karaburun ve Menemen'deki üreticilere toplam 3 bin fidan veriyor. Projenin ilk uygulaması Ödemiş'in Bozdağ Mahallesi'nde yapıldı; belediyenin ziraat mühendisleri ve Uludağ Blueberry Derneği Başkanı Erkan Ateş, üreticilere dikimden hasada ve pazarlamaya kadar eğitim verdi. İzmir İl Tarım ve Orman Müdürlüğünün bölgede daha önce yaptırdığı toprak analizlerinde pH değerinin 4,48 çıktığı, bunun mavi yemiş için uygun asidik toprağa işaret ettiği belirtildi. Projeyle bölgedeki üreticilere katma değeri yüksek yeni bir gelir kapısı açılması amaçlanıyor.",
+      "neYapmali": "Mavi yemiş dikmeyi düşünen üreticiler önce toprak analizi yaptırıp pH değerini öğrenmeli; asidik toprak ve düzenli sulama şart olduğu için ilçe tarım müdürlüğü ya da İzmir Büyükşehir Tarımsal Hizmetler Dairesi'nden teknik destek istemelidir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/izmir-haberleri/ciftciye-yeni-kazanc-kapisi-izmire-3-bin-blueberry-fidani-528188265"
+        }
+      ]
+    },
     {
       "id": "bursa-ari-isletme-belgesi-usulsuzlugu-24-sertifika-iptal-3-veteriner-aciga-2026",
       "kategori": "Hayvancılık",
@@ -144,9 +178,9 @@
       "tarih": "2026-12-07",
       "eklenme": "2026-12-07T23:11:00+03:00",
       "motif": "para",
-      "baslik": "Amasra'da kömür ocağında patlama: 14 madenci yaralandı, 46 işçi güvenle çıkarıldı",
+      "baslik": "Amasra'daki maden ocağı patlamasında 1 işçi hayatını kaybetti, 15 yaralının tedavisi sürüyor",
       "manset": "Ocaktaki \"46 madenci\" tahliye edildi",
-      "ozet": "Bartın'ın Amasra ilçesinde HEMA'ya ait özel bir kömür ocağında 7 Aralık akşamı patlama meydana geldi. Bartın Valisi Ali Çalgan'ın açıklamasına göre patlama anında ocakta bulunan 60 madenciden 46'sı patlama noktasından uzakta olduğu için etkilenmedi ve güvenli bölgeden tahliye edildi. Yaralanan 14 işçi ambulanslarla Bartın Devlet Hastanesine götürüldü; Vali Çalgan hastanede 15 kişinin tedavisinin sürdüğünü, gerekirse uçak ambulansın da hazır olduğunu söyledi. Karabük'ten takviye AFAD ekiplerinin de bölgeye geldiği, İçişleri Bakanı Mustafa Çiftçi'nin de yer altındaki madencilerin tamamına ulaşıldığını duyurduğu bildirildi.",
+      "ozet": "Bartın'ın Amasra ilçesinde HEMA'ya ait özel kömür ocağında 7 Aralık akşamı meydana gelen patlamada ilk açıklamalarda 14 işçinin yaralandığı, ocaktaki diğer madencilerin ise güvenli bölgeden tahliye edildiği bildirilmişti. Sağlık Bakanı Kemal Memişoğlu 8 Aralık'ta yaptığı açıklamada olayda 1 kişinin hayatını kaybettiğini, yaralanan 15 kişinin tedavisinin hastanelerde sürdüğünü duyurdu. İHA'nın 8 Aralık tarihli haberine göre ocakta üretim tamamen durduruldu, TTK iş güvenliği uzmanlarından oluşan bir heyet yer altı ve yer üstündeki çalışma koşullarını incelemeye başladı. Bartın Cumhuriyet Savcılığının olayla ilgili başlattığı soruşturma sürüyor.",
       "neYapmali": "Yakınlarının durumunu öğrenmek isteyenler Bartın Valiliği ve AFAD'ın resmî açıklamalarını takip etmeli, doğrulanmamış paylaşımlara itibar etmemelidir.",
       "kaynaklar": [
         {
@@ -156,6 +190,10 @@
         {
           "ad": "İHA",
           "url": "https://www.iha.com.tr/bartin-haberleri/amasrada-patlamanin-yasandigi-maden-ocagindaki-46-isci-tahliye-edildi-527902653"
+        },
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bartin-haberleri/metal-parlamasinin-oldugu-maden-ocaginda-uretim-durdu-528212068"
         }
       ],
       "gorsel": "assets/iha/bartin-amasra-maden-ocaginda-patlama-14-yarali-46-isci-tahliye-2026.jpg",
@@ -3448,46 +3486,6 @@
       ],
       "gorsel": "assets/iha/amasya-gokhoyuk-tigem-guzluk-ekilis-9583-dekar-2026.jpg",
       "gorselKucuk": "assets/iha/amasya-gokhoyuk-tigem-guzluk-ekilis-9583-dekar-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "gaziantep-sahinbey-ciftciye-20628-ton-tohum-destegi-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-19",
-      "eklenme": "2026-11-19T23:11:00+03:00",
-      "motif": "bugday",
-      "baslik": "Şahinbey Belediyesi'nin çiftçiye verdiği tohum desteği 20 bin 628 tona ulaştı",
-      "manset": "Tarlaya \"20 bin 628 ton\" tohum",
-      "ozet": "Gaziantep'te Şahinbey Belediyesi, ilçedeki çiftçilere bugüne kadar toplam 20 bin 628 ton tohum desteği sağladığını açıkladı. Belediye, son olarak dağıttığı buğday ve arpa tohumu ile gübrenin bir kısmını Sırasöğüt köyünde üreticilerle birlikte ekti. Destek kapsamında tohumun yanı sıra gübre, hayvan yemi, zeytin ve fıstık fidanı, büyükbaş ve küçükbaş hayvan, mercimek, yonca ve İtalyan çimi dağıtıldığı belirtildi. Belediye Başkanı Mehmet Tahmazoğlu, amacın ekilmeyen tarlaların yeniden üretime kazandırılması olduğunu söyledi.",
-      "neYapmali": "Şahinbey'deki üreticiler, tohum, gübre ve fidan dağıtımlarının yeni dönemleri ile başvuru şartlarını belediyenin kırsal hizmetler birimine ya da muhtarlıklara sorabilir; ekim öncesi tohumun bölgeye uygun çeşit olduğunu kontrol etmekte yarar var.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/gaziantep-haberleri/tahmazoglu-dagittigi-tohumlari-ciftcilerle-ekti-518644135"
-        }
-      ],
-      "gorsel": "assets/iha/gaziantep-sahinbey-ciftciye-20628-ton-tohum-destegi-2026.jpg",
-      "gorselKucuk": "assets/iha/gaziantep-sahinbey-ciftciye-20628-ton-tohum-destegi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adiyaman-celikhan-ciftcilere-macar-figi-tohumu-yuzde-75-destek-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-19",
-      "eklenme": "2026-11-19T23:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Çelikhan'da kaba yem açığı için çiftçilere Macar fiği tohumu dağıtıldı",
-      "manset": "Fiğ tohumuna \"yüzde 75\" destek",
-      "ozet": "Adıyaman İl Tarım ve Orman Müdürlüğü'nün hazırladığı 'Fiğ Ekimi ile Çelikhan'da Hayvancılığa Teşvik Projesi' kapsamında ilçedeki çiftçilere Macar fiği tohumu verildi. Tohumlar 18 Kasım'da ilçe merkezi ile köylerdeki üreticilere teslim edildi. Projenin maliyetinin yüzde 75'ini Adıyaman İl Özel İdaresi üstlenirken kalan yüzde 25 çiftçilerin katkı payıyla karşılandı. İl Tarım ve Orman Müdürü Abdulkadir Akkan, hedefin yem bitkisi ekimini yaygınlaştırarak işletmelerin kaba yem ihtiyacını kendi tarlasından karşılaması olduğunu söyledi.",
-      "neYapmali": "Tohumu alan üreticiler ekim zamanı, ekim sıklığı ve gübreleme için ilçe tarım ve orman müdürlüğünün teknik önerilerine uymalı; benzer projelere katılmak isteyenler de katkı payı şartlarını müdürlükten öğrenebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adiyaman-haberleri/celikhanda-ciftcilere-macar-figi-tohumu-destegi-518618690"
-        }
-      ],
-      "gorsel": "assets/iha/adiyaman-celikhan-ciftcilere-macar-figi-tohumu-yuzde-75-destek-2026.jpg",
-      "gorselKucuk": "assets/iha/adiyaman-celikhan-ciftcilere-macar-figi-tohumu-yuzde-75-destek-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
