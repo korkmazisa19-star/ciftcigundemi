@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-07T23:10:00+03:00",
+  "guncelleme": "2026-12-08T08:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "nigde-ciftlik-yaylada-mahsur-kalan-coban-ve-surusu-kurtarildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-08T08:11:00+03:00",
+      "motif": "koyun",
+      "baslik": "Niğde'de yoğun karda yaylada kalan çoban ve koyun sürüsü kurtarıldı",
+      "manset": "Karda mahsur kalan \"sürü\" kurtarıldı",
+      "ozet": "Niğde'nin Çiftlik ilçesinde etkisini artıran yoğun kar yağışı, dağlık bölgedeki yaylada bir çobanı ve koyun sürüsünü mahsur bıraktı. Belediyeye gelen ihbar üzerine belediye ekipleri ile Karayolları ekipleri harekete geçti; güzergâhtaki yol açma çalışmasının ardından çoban ve sürü güvenli bölgeye indirildi. Çalışmaya katılan Çiftlik Belediye Başkanı Arif Çakıl, ağır kış şartlarında vatandaşların yanında olmayı sürdüreceklerini söyledi. Kar yağışı bölgede ulaşımı da zorlaştırıyor.",
+      "neYapmali": "Kar ve tipi uyarısı süren bölgelerde sürüyü yayla ve meralardan erkenden ağıla indirin; mahsur kalma durumunda vakit kaybetmeden 112 Acil Çağrı Merkezi'ne ve belediyeye haber verin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-mahsur-kalan-coban-ve-koyun-surusu-kurtarildi-527754671"
+        }
+      ]
+    },
+    {
+      "id": "hakkari-yuksekova-safran-hasadi-4-uretici-250-gram-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-07",
+      "eklenme": "2026-12-08T08:10:00+03:00",
+      "motif": "tohum",
+      "baslik": "Yüksekova'da safran hasadı bitti: 4 üretici yaklaşık 250 gram ürün aldı",
+      "manset": "Kilosu \"1,4 milyon liraya\" kadar çıktı",
+      "ozet": "Hakkari'nin Yüksekova ilçesinde alternatif ürün olarak safran yetiştiren 4 üretici bu sezonun hasadını tamamladı ve farklı tarlalardan toplam 250-270 gram civarında safran elde etti. Üretimin öncüsü Kerim Erişmiş, işe ilk başladığında bölgede safran yetişeceğine kimsenin inanmadığını, zamanla katılan üreticilerle sayının 4'e çıktığını anlattı. Erişmiş'e göre geçen yıl kilosu 950 bin lira civarında olan safran bu yıl 1 milyon 300 bin ile 1 milyon 400 bin lira arasında alıcı buluyor; üreticiler ürünü kendi internet sayfaları üzerinden satmayı planlıyor. Gelecek yıl yaklaşık 1 ton safran soğanı dikip 1 ila 1,5 kilogram ürün almayı hedefliyorlar.",
+      "neYapmali": "Safranla ilgilenen üreticiler, soğan temini, dikim zamanı ve bölgeye uygunluk konusunda il ya da ilçe tarım ve orman müdürlüğünden bilgi alarak küçük bir deneme alanıyla başlayabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/hakkari-haberleri/yuksekovada-4-ureticiyle-250-gramlik-kirmizi-altin-hasadi-527648489"
+        }
+      ]
+    },
     {
       "id": "bartin-amasra-maden-ocaginda-patlama-14-yarali-46-isci-tahliye-2026",
       "kategori": "Gündem",
@@ -3448,46 +3482,6 @@
       ],
       "gorsel": "assets/iha/igdir-melekli-su-kanalina-dusen-78-koyun-telef-2026.jpg",
       "gorselKucuk": "assets/iha/igdir-melekli-su-kanalina-dusen-78-koyun-telef-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "antalya-kumluca-168-seraciya-dijital-sensor-hibesi-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-19",
-      "eklenme": "2026-11-19T15:12:00+03:00",
-      "motif": "sera",
-      "baslik": "Kumluca'da 168 seracıya dijital sensör hibe edildi: Sıcaklık ve nem cep telefonundan izlenecek",
-      "manset": "Seraya \"telefondan\" don alarmı!",
-      "ozet": "Antalya Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi, Dijital Tarım Projesi kapsamında Kumluca'da örtü altı üretim yapan çiftçilere 168 dijital sensör dağıttı. Sensörler Kasapçayırı, Ortaköy, Beşikçi ve Beykonak mahallelerindeki seracılara teslim edildi. Seraya yerleştirilen cihazlar sıcaklık ve nem verilerini telefondaki uygulamaya anlık olarak aktarıyor, belirlenen sınırlar aşılınca üreticiye uyarı gönderiyor. Belediye, sistemin özellikle kış aylarındaki ani soğuma ve don riskine karşı erken önlem almayı kolaylaştıracağını, aşırı nemden kaynaklanan hastalık kayıplarını da azaltmayı hedeflediğini bildirdi.",
-      "neYapmali": "Sensör alan üreticiler uyarı eşiklerini ürünlerine göre ayarlamalı; projeden yararlanmak isteyen Antalya'daki seracılar Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi'ne başvuru koşullarını sorabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/antalya-haberleri/kumlucada-168-ureticiye-dijital-sensor-hibe-edildi-518572653"
-        }
-      ],
-      "gorsel": "assets/iha/antalya-kumluca-168-seraciya-dijital-sensor-hibesi-2026.jpg",
-      "gorselKucuk": "assets/iha/antalya-kumluca-168-seraciya-dijital-sensor-hibesi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "gaziantep-araban-yaglik-dane-misir-hasadi-donume-1100-kg-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-19",
-      "eklenme": "2026-11-19T15:11:00+03:00",
-      "motif": "misir",
-      "baslik": "Araban Ovası'nda ikinci ürün yağlık mısır hasadı: Dönümden yaklaşık 1,1 ton verim alınıyor",
-      "manset": "Dönümden \"1,1 ton\" mısır!",
-      "ozet": "Gaziantep'in Araban ilçesinde buğday, arpa ve sarımsaktan sonra ikinci ürün olarak ekilen yağlık dane mısırda hasat sürüyor. İlçede yaklaşık 8 bin dönüm alana ekilen mısırdan bu yıl dönüm başına 1 ton 100 kilo civarında ürün alındığı belirtiliyor. Araban Ziraat Odası Başkanı Hasan Altun, tüccarların ürünü tarlada satın alıp farklı illerdeki yağ fabrikalarına gönderdiğini anlattı. Temmuz başında ekim yapan bir üretici ise mısırın kilosunu 13 liradan sattığını söyledi.",
-      "neYapmali": "İkinci ürün mısır hasadına girecek üreticiler, satış öncesinde nem oranını ölçtürüp birkaç alıcıdan fiyat almalı; sözleşme ve tartı belgelerini saklamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/gaziantep-haberleri/araban-ovasinda-yaglik-dane-misir-hasadi-basladi-518494650"
-        }
-      ],
-      "gorsel": "assets/iha/gaziantep-araban-yaglik-dane-misir-hasadi-donume-1100-kg-2026.jpg",
-      "gorselKucuk": "assets/iha/gaziantep-araban-yaglik-dane-misir-hasadi-donume-1100-kg-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
