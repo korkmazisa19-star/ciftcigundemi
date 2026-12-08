@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T08:11:00+03:00",
+  "guncelleme": "2026-12-08T12:10:23+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "bursa-ari-isletme-belgesi-usulsuzlugu-24-sertifika-iptal-3-veteriner-aciga-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-08",
+      "eklenme": "2026-12-08T12:10:00+03:00",
+      "motif": "sut",
+      "baslik": "Bursa'da \"hastalıktan ari\" belgesi usulsüzlüğü: 24 işletmenin sertifikası iptal edildi",
+      "manset": "24 işletmenin \"ari\" belgesi iptal",
+      "ozet": "Tarım ve Orman Bakanlığı müfettişlerinin hazırladığı 227 sayfalık rapora göre Bursa'da bazı büyükbaş işletmelerine, tüberkülin (verem) testi gibi zorunlu kontroller yapılmadan \"hastalıktan ari işletme\" sertifikası verildiği belirlendi. Raporda aynı kulak küpesinin birden fazla hayvanda kullanıldığı da tespit edildi. Tarım İl Müdürlüğü'nde görevli üç veteriner açığa alındı; hesaplarına işletmelerden para yatırıldığı belirlenen veteriner hekimler bu paraların borç-alacak ilişkisinden kaynaklandığını savundu. Üç veterinerin de aralarında bulunduğu 17 kişi hakkında Bursa Cumhuriyet Başsavcılığı'na suç duyurusunda bulunuldu ve soruşturma sürüyor. Hayvancılık Genel Müdürlüğü verilerine göre 2026'da 36 ilde 104 işletme denetlendi; ülke genelinde sertifikası iptal edilen 34 işletmenin 24'ü Bursa'da.",
+      "neYapmali": "Ari işletme statüsündeki ya da bu statüye başvurmaya hazırlanan yetiştiriciler, tüberkülin ve bruselloz testlerinin eksiksiz yapılıp kayda geçtiğini il veya ilçe tarım müdürlüğünden teyit etmeli. Damızlık ya da sağmal hayvan alırken satıcının sertifika ve test kayıtlarını mutlaka kontrol edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bursa-haberleri/binlerce-hayvana-verem-tuberkulin-testi-yapmadan-temiz-raporu-vermisler-528210111"
+        }
+      ],
+      "gorsel": "assets/iha/bursa-ari-isletme-belgesi-usulsuzlugu-24-sertifika-iptal-3-veteriner-aciga-2026.jpg",
+      "gorselKucuk": "assets/iha/bursa-ari-isletme-belgesi-usulsuzlugu-24-sertifika-iptal-3-veteriner-aciga-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "antalya-serik-seracilar-zirai-don-nobetinde-sabaha-kadar-soba-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-08",
+      "eklenme": "2026-12-08T12:09:00+03:00",
+      "motif": "sera",
+      "baslik": "Serik'te seracılar don nöbetinde: Sabaha kadar soba yakıp ürünlerini koruyorlar",
+      "manset": "Seralarda sabaha kadar \"don nöbeti\"",
+      "ozet": "Antalya'nın Serik ilçesine bağlı Cumalı ve Çandır mahallelerinde gece sıcaklıklarının 2-3 dereceye inmesiyle örtü altı üreticileri seralarında nöbete başladı. Üreticiler, sera camlarında buzlanma başlayıp çatırtı sesleri geldiğinde sobaları yakıyor ve gün ağarana kadar ateşi canlı tutuyor. Uzun geceler komşu ziyaretleri, demlenen çay ve sobada pişen kestaneyle geçiyor. Eylülde sivri biber eken üretici Aydın Bozkurt, çocuklarıyla ilgilenemediklerini ve uykusuz geceler geçirdiklerini anlattı. Üreticiler, nöbeti bir gece bile aksatmanın bir yıllık emeği boşa çıkarabileceğini vurguluyor.",
+      "neYapmali": "Akşam saatlerinde MGM'nin ilçe tahminlerini kontrol edin; sıcaklığın 3 derecenin altına ineceği gecelerden önce ısıtıcı, yakıt ve termometreyi hazır tutun. Ürününüzü don riskine karşı TARSİM kapsamında sigortalatmayı da değerlendirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/antalya-haberleri/antalyali-ciftcilerin-urunlerini-zirai-dondan-korumak-icin-cay-ve-kestaneli-emek-nobeti-basladi-528192142"
+        }
+      ],
+      "gorsel": "assets/iha/antalya-serik-seracilar-zirai-don-nobetinde-sabaha-kadar-soba-2026.jpg",
+      "gorselKucuk": "assets/iha/antalya-serik-seracilar-zirai-don-nobetinde-sabaha-kadar-soba-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "nigde-ciftlik-yaylada-mahsur-kalan-coban-ve-surusu-kurtarildi-2026",
       "kategori": "Hayvancılık",
@@ -3448,46 +3488,6 @@
       ],
       "gorsel": "assets/iha/adiyaman-celikhan-ciftcilere-macar-figi-tohumu-yuzde-75-destek-2026.jpg",
       "gorselKucuk": "assets/iha/adiyaman-celikhan-ciftcilere-macar-figi-tohumu-yuzde-75-destek-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "manisa-buyuksehir-5-bin-ureticiye-13-milyon-metre-damla-sulama-borusu-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-19",
-      "eklenme": "2026-11-19T20:13:00+03:00",
-      "motif": "sera",
-      "baslik": "Manisa'da yıl başından bu yana 5 bin üreticiye 13 milyon metre damla sulama borusu verildi",
-      "manset": "Tarlaya \"13 milyon metre\" boru!",
-      "ozet": "Manisa Büyükşehir Belediyesi, 2026'nın başından bu yana 17 ilçede yaklaşık 5 bin üreticiye toplam 13 milyon metre damla sulama borusu ulaştırdığını açıkladı. Son dağıtım Akhisar ve Saruhanlı'da yapıldı: Akhisar'da 603 üretici 1 milyon 808 bin 900 metre, Saruhanlı'da 426 üretici 1 milyon 167 bin metre boru teslim aldı. Kırsal kalkınma projeleri kapsamındaki destekle sulama maliyetinin düşürülmesi ve suyun daha tasarruflu kullanılması amaçlanıyor. Belediye Başkanı Besim Dutlulu, zor geçen yılda çiftçinin yükünü hafifletmek için çalışmaların süreceğini söyledi.",
-      "neYapmali": "Manisa'da damla sulama borusu desteğinden yararlanmak isteyen üreticiler, yeni dağıtım dönemleri ve başvuru şartları için Büyükşehir Belediyesi Kırsal Hizmetler Dairesi'ne ya da ilçe ziraat odasına danışabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/manisa-haberleri/manisa-buyuksehirden-17-ilcede-ureticiye-13-milyon-metre-damlama-sulama-destegi-518648388"
-        }
-      ],
-      "gorsel": "assets/iha/manisa-buyuksehir-5-bin-ureticiye-13-milyon-metre-damla-sulama-borusu-2026.jpg",
-      "gorselKucuk": "assets/iha/manisa-buyuksehir-5-bin-ureticiye-13-milyon-metre-damla-sulama-borusu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "igdir-melekli-su-kanalina-dusen-78-koyun-telef-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-19",
-      "eklenme": "2026-11-19T20:12:00+03:00",
-      "motif": "koyun",
-      "baslik": "Iğdır'da yayladan dönen sürü su kanalına düştü: 78 koyun telef oldu",
-      "manset": "Su kanalında \"78 koyun\" telef oldu",
-      "ozet": "Iğdır'ın Melekli beldesi yakınlarında, Aralık ilçesinden bir yetiştiriciye ait koyun sürüsü yayladan dönüş sırasında su kanalına düştü. Kanalda sıkışan hayvanların birbirini ezmesi sonucu 78 koyun telef oldu. Bölgeye jandarma ile İl Tarım ve Orman Müdürlüğü ekipleri gönderildi ve sayımla kayıp kesinleşti. Telef olan hayvanlar TARSİM ekiplerinin incelemesinin ardından İl Tarım ve Orman Müdürlüğü tarafından itlaf edildi.",
-      "neYapmali": "Sürü göçlerinde kanal, köprü ve dar geçişlerde hayvanları küçük gruplar halinde geçirmek kaybı azaltır; hayvanları sigortalı olan yetiştiriciler kayıp durumunda vakit kaybetmeden TARSİM'e ve il/ilçe tarım müdürlüğüne bildirim yapmalıdır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/igdir-haberleri/igdirda-su-kanalina-dusen-78-koyun-telef-oldu-518687532"
-        }
-      ],
-      "gorsel": "assets/iha/igdir-melekli-su-kanalina-dusen-78-koyun-telef-2026.jpg",
-      "gorselKucuk": "assets/iha/igdir-melekli-su-kanalina-dusen-78-koyun-telef-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
