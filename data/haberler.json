@@ -73,7 +73,10 @@
           "ad": "İhlas Haber Ajansı (İHA)",
           "url": "https://www.iha.com.tr/igdir-haberleri/igdirda-sahte-veteriner-iddiasi-11-buyukbas-hayvan-telef-oldu-528327254"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/igdir-sahte-veteriner-iddiasi-11-buyukbas-telef-2026.jpg",
+      "gorselKucuk": "assets/iha/igdir-sahte-veteriner-iddiasi-11-buyukbas-telef-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "karabuk-kkyp-7-hayvancilik-projesine-89-5-milyon-hibe-2026",
@@ -90,7 +93,10 @@
           "ad": "İhlas Haber Ajansı (İHA)",
           "url": "https://www.iha.com.tr/karabuk-haberleri/karabukte-hayvancilik-yatirimlarina-89-5-milyon-liralik-hibe-destegi-528432975"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/karabuk-kkyp-7-hayvancilik-projesine-89-5-milyon-hibe-2026.jpg",
+      "gorselKucuk": "assets/iha/karabuk-kkyp-7-hayvancilik-projesine-89-5-milyon-hibe-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "aksaray-eskil-kaybolan-26-koyun-termal-dronla-bulundu-2026",
