@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-mahsur-kalan-coban-ve-koyun-surusu-kurtarildi-527754671"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/nigde-ciftlik-yaylada-mahsur-kalan-coban-ve-surusu-kurtarildi-2026.jpg",
+      "gorselKucuk": "assets/iha/nigde-ciftlik-yaylada-mahsur-kalan-coban-ve-surusu-kurtarildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "hakkari-yuksekova-safran-hasadi-4-uretici-250-gram-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/hakkari-haberleri/yuksekovada-4-ureticiyle-250-gramlik-kirmizi-altin-hasadi-527648489"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/hakkari-yuksekova-safran-hasadi-4-uretici-250-gram-2026.jpg",
+      "gorselKucuk": "assets/iha/hakkari-yuksekova-safran-hasadi-4-uretici-250-gram-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bartin-amasra-maden-ocaginda-patlama-14-yarali-46-isci-tahliye-2026",
