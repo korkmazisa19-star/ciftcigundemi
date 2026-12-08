@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T20:11:00+03:00",
+  "guncelleme": "2026-12-08T23:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "igdir-sahte-veteriner-iddiasi-11-buyukbas-telef-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-08",
+      "eklenme": "2026-12-08T23:10:00+03:00",
+      "motif": "sut",
+      "baslik": "Iğdır'da aşı sonrası 11 büyükbaş telef oldu: Uygulamayı yapanın veteriner olmadığı iddiası",
+      "manset": "Aşıdan sonra \"11 hayvan\" telef oldu",
+      "ozet": "Iğdır'da kredi çekerek büyükbaş yetiştiriciliği yapan Yusuf Akbaş, hayvanlarını aşılatmak için veteriner hekim sandığı bir kişiyle anlaştığını, uygulamaların ardından hayvanlarının tek tek telef olmaya başladığını anlattı. Akbaş'a göre ölen hayvan sayısı 11'e çıktı ve durumu ağır olan başka hayvanlar da var. Iğdır Veteriner Hekimler Odası Başkanı Serhat Sağlam, işlemi yapan kişinin veteriner hekim değil kanatlı hayvan teknikeri olduğunu açıkladı ve oda olarak soruşturma başlattıklarını söyledi. Sağlam, aynı kişiyle ilgili daha önce açılmış ve karar aşamasına gelen bir dosya bulunduğunu da belirtti. Uygulamayı yapan kişinin iddialara ilişkin bir açıklaması haberde yer almıyor.",
+      "neYapmali": "Aşı ve tedavi yaptırmadan önce hekimin adını ilinizdeki Veteriner Hekimler Odası'na ya da il/ilçe tarım müdürlüğüne sorarak doğrulayın; kullanılan ilacın kutusunu ve faturasını saklayın, şüpheli bir ölümde hemen il tarım müdürlüğüne bildirin.",
+      "kaynaklar": [
+        {
+          "ad": "İhlas Haber Ajansı (İHA)",
+          "url": "https://www.iha.com.tr/igdir-haberleri/igdirda-sahte-veteriner-iddiasi-11-buyukbas-hayvan-telef-oldu-528327254"
+        }
+      ]
+    },
+    {
+      "id": "karabuk-kkyp-7-hayvancilik-projesine-89-5-milyon-hibe-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-08",
+      "eklenme": "2026-12-08T23:09:00+03:00",
+      "motif": "sut",
+      "baslik": "Karabük'te 7 hayvancılık projesine 89,5 milyon lira hibe: Sözleşmeler imzalandı",
+      "manset": "7 projeye \"89,5 milyon lira\" hibe",
+      "ozet": "Karabük İl Tarım ve Orman Müdürlüğü, Kırsal Kalkınma Yatırım Programı'nın 2026 yılı 17. etabında destek almaya hak kazanan yatırımcılarla hibe sözleşmelerini imzaladı. Kapsamda 4'ü besi, 1'i süt sığırcılığı olmak üzere 5 büyükbaş ahırı ile 2 makine-ekipman projesi yer alıyor. Projelerin toplam tutarı yaklaşık 149,7 milyon lira; bunun 89 milyon 526 bin lirası hibe olarak karşılanacak. İl Müdürü Yasin Önder'in imzaladığı sözleşmelerle ilde süt ve kırmızı et üretim kapasitesinin artırılması hedefleniyor.",
+      "neYapmali": "Sonraki KKYP etaplarına başvurmayı düşünen üreticiler proje çağrılarını il tarım ve orman müdürlüğünden takip etmeli; başvuru öncesi ahır projesi, arazi ve ruhsat belgelerini hazır tutmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İhlas Haber Ajansı (İHA)",
+          "url": "https://www.iha.com.tr/karabuk-haberleri/karabukte-hayvancilik-yatirimlarina-89-5-milyon-liralik-hibe-destegi-528432975"
+        }
+      ]
+    },
     {
       "id": "aksaray-eskil-kaybolan-26-koyun-termal-dronla-bulundu-2026",
       "kategori": "Hayvancılık",
@@ -3437,26 +3471,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "hakkari-yuksekova-kislik-patates-kilosu-20-cuvali-800-tl-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-20",
-      "eklenme": "2026-11-20T15:11:00+03:00",
-      "motif": "patates",
-      "baslik": "Yüksekova'da kışlık patates tezgâhlarda: Kilosu 20, 40 kiloluk çuvalı 800 lira",
-      "manset": "Kış stoğu çuvalla: \"800 lira\"",
-      "ozet": "Hakkari'nin Yüksekova ilçesinde havaların soğumasıyla birlikte kışlık patates satışları başladı. İlçe merkezindeki tezgâhlarda patatesin kilosu 20 liradan, yaklaşık 40 kiloluk çuvalı ise 800 liradan alıcı buluyor. Satıcılar, uzun ve sert geçen kış nedeniyle kalabalık ailelerin kiloluk alım yerine çuvalla stok yapmayı tercih ettiğini anlatıyor. Satılan patateslerin bir kısmı yerli üretim, bir kısmı ise çevre illerden getiriliyor; esnaf soğukların artmasıyla talebin yükselmesini bekliyor.",
-      "neYapmali": "Kışlık patates stoklayan üretici ve tüketiciler, ürünü serin, karanlık ve iyi havalanan bir yerde saklamalı; filizlenmeyi ve çürümeyi önlemek için çuvalları düzenli kontrol etmelidir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/hakkari-haberleri/yuksekovada-kislik-patates-tezgahlarda-yerini-aldi-519106304"
-        }
-      ],
-      "gorsel": "assets/iha/hakkari-yuksekova-kislik-patates-kilosu-20-cuvali-800-tl-2026.jpg",
-      "gorselKucuk": "assets/iha/hakkari-yuksekova-kislik-patates-kilosu-20-cuvali-800-tl-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "bursa-iznik-zeytinyagi-litresi-200-tl-araci-uretici-dogrudan-satis-2026",
       "kategori": "Piyasa",
       "tarih": "2026-11-20",
@@ -3476,23 +3490,6 @@
       "gorselKucuk": "assets/iha/bursa-iznik-zeytinyagi-litresi-200-tl-araci-uretici-dogrudan-satis-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/bursa-iznik-zeytinyagi-litresi-200-tl-araci-uretici-dogrudan-satis-2026.mp4"
-    },
-    {
-      "id": "tuik-tarim-gfe-eylul-2026-yillik-yuzde-32-36",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-20",
-      "eklenme": "2026-11-20T12:09:00+03:00",
-      "motif": "para",
-      "baslik": "Çiftçinin girdi maliyeti bir yılda yüzde 32 arttı: En büyük yük enerji ve yağlayıcılarda",
-      "manset": "Enerji kalemi \"yüzde 53\" pahalandı",
-      "ozet": "TÜİK'in açıkladığı Eylül ayı Tarımsal Girdi Fiyat Endeksi'ne göre tarımda kullanılan girdilerin fiyatı bir önceki yılın aynı ayına kıyasla yüzde 32,36 yükseldi. Endeks ağustosa göre yüzde 3,78, geçen yılın aralık ayına göre ise yüzde 25,73 arttı. Tarımda doğrudan kullanılan mal ve hizmetlerde yıllık artış yüzde 33,90 olurken, tarımsal yatırıma katkı sağlayan kalemlerde yüzde 22,97'de kaldı. Hem yıllık hem aylık en sert artış enerji ve yağlayıcılar grubunda görüldü: Bu kalem bir yılda yüzde 53,38, yalnızca eylülde yüzde 9,56 pahalandı.",
-      "neYapmali": "Mazot ve diğer enerji giderleri maliyette en hızlı artan kalem olduğundan, üreticiler sezonluk girdi planlarını güncel fiyatlarla yeniden hesaplayıp mazot ve gübre desteklerinin ödeme takvimini il/ilçe tarım müdürlüğünden takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/istanbul-haberleri/tarim-gfe-yillik-yuzde-32-36-artti-519000593"
-        }
-      ]
     },
     {
       "id": "marmara-adasi-musilaj-balikci-aglari-doldu-2026",
