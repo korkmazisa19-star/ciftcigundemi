@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T08:10:00+03:00",
+  "guncelleme": "2026-12-09T12:08:23+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "duzce-cilimli-findik-isleme-tesisine-2-8-milyon-tl-kkyp-hibesi-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-09",
+      "eklenme": "2026-12-09T12:08:00+03:00",
+      "motif": "findik",
+      "baslik": "Düzce Çilimli'de fındık işleme projesine 2,8 milyon liralık hibe sözleşmesi imzalandı",
+      "manset": "Fındık işlemeye \"yüzde 50\" hibe",
+      "ozet": "Tarım ve Orman Bakanlığı'nın Kırsal Kalkınma Yatırım Programı 17. Etabı kapsamında Düzce'nin Çilimli ilçesindeki bir fındık işletmesiyle hibe sözleşmesi imzalandı. Toplam bedeli 5 milyon 649 bin 600 lira olan kapasite artırma projesinin yarısı, yani 2 milyon 824 bin 800 lirası Bakanlık tarafından karşılanacak. Sözleşme Düzce İl Tarım ve Orman Müdürlüğü ile yatırımcı arasında yapıldı; destek makine ve ekipman alımında kullanılacak. İl Müdürü Esra Uzun, fındığın kentte yerinde işlenmesinin ürüne katma değer kazandıracağını vurguladı.",
+      "neYapmali": "Tarımsal ürün işleme ya da depolama yatırımı planlayan üreticiler, Kırsal Kalkınma Yatırım Programı'nın yeni etap duyurularını ve başvuru şartlarını il tarım ve orman müdürlüğünden takip edebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/duzce-haberleri/duzcede-findik-yatirimina-2-8-milyon-tl-hibe-destegi-528563916"
+        }
+      ]
+    },
+    {
+      "id": "mugla-9-ayda-64-bin-ton-su-urunu-630-milyon-dolar-ihracat-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-09",
+      "eklenme": "2026-12-09T12:07:00+03:00",
+      "motif": "balik",
+      "baslik": "Muğla'dan 9 ayda 64 bin ton su ürünü ihraç edildi, gelir 630 milyon doları aştı",
+      "manset": "Levrek ve çipuradan \"630 milyon dolar\"",
+      "ozet": "Su ürünleri üretimi ve ihracatında Türkiye'nin lider ili Muğla, yılın ilk dokuz ayında 64 bin 989 ton ürün ihraç ederek 630 milyon 901 bin dolar gelir elde etti. Geçen yılın aynı döneminde ihracat geliri 545 milyon dolar seviyesindeydi. Türkiye genelinde su ürünleri ve hayvansal mamuller ihracatı ise 2026'nın ilk 10 ayında yüzde 20 artarak 2 milyar 140 milyon dolara ulaştı. Muğla'da yetiştiricilik ağırlıklı olarak Bodrum, Milas ve çevresindeki kıyılarda yapılıyor; levrek ve çipura işlenerek Japonya, ABD, Rusya ve Avrupa başta olmak üzere 70'ten fazla ülkeye gönderiliyor.",
+      "neYapmali": "Su ürünleri yetiştiricileri, ihracat pazarlarındaki talep ve destekler hakkında güncel bilgiyi il tarım ve orman müdürlüğü ile su ürünleri ihracatçı birliklerinden alabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mugla-haberleri/muglali-ureticilerden-9-ayda-dunya-sofralarina-630-milyon-dolarlik-ihracat-528552363"
+        }
+      ]
+    },
     {
       "id": "kirklareli-demirkoy-350-buyukbaslik-ciftlikte-saman-yangini-2026",
       "kategori": "Hayvancılık",
@@ -3435,46 +3469,6 @@
       ],
       "gorsel": "assets/iha/batman-sason-ayi-25-ari-kovanina-zarar-verdi-2026.jpg",
       "gorselKucuk": "assets/iha/batman-sason-ayi-25-ari-kovanina-zarar-verdi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "gaziantep-haydi-sofraya-cumartesi-dana-kiyma-500-kusbasi-600-tl-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-20",
-      "eklenme": "2026-11-20T23:08:00+03:00",
-      "motif": "sut",
-      "baslik": "Gaziantep Büyükşehir'in et satış noktalarında cumartesi indirimi: Kıyma 500, kuşbaşı 600 lira",
-      "manset": "Cumartesi kıymanın kilosu \"500 lira\"",
-      "ozet": "Gaziantep Büyükşehir Belediyesi, Haydi Sofraya adlı et satış noktalarında yalnızca cumartesi günleri geçerli bir indirim uygulamasına geçti. Kampanya kapsamında dana kıymanın kilosu 500, dana kuşbaşının kilosu ise 600 liradan satılacak. Ürünler belediyeye ait tesislerde hazırlanıp paketleniyor ve Çınarlı'daki satış noktası ile Düztepe Çamlık Parkı'ndaki alanda tüketiciye sunuluyor. Belediye, uygulamanın amacını kırmızı ete daha uygun fiyatla erişimi kolaylaştırmak olarak açıkladı.",
-      "neYapmali": "Gaziantep'te indirimli etten yararlanmak isteyenler cumartesi günleri Çınarlı ve Düztepe Çamlık Parkı'ndaki Haydi Sofraya noktalarına gidebilir. Besiciler, belediye satış noktalarının bölgedeki perakende et fiyatlarına etkisini takip etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/gaziantep-haberleri/gaziantep-buyuksehirin-uygun-fiyatli-et-satis-noktalarinda-cumartesi-gunlerine-ozel-kampanya-519076776"
-        }
-      ],
-      "gorsel": "assets/iha/gaziantep-haydi-sofraya-cumartesi-dana-kiyma-500-kusbasi-600-tl-2026.jpg",
-      "gorselKucuk": "assets/iha/gaziantep-haydi-sofraya-cumartesi-dana-kiyma-500-kusbasi-600-tl-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "balikesir-havran-ziraat-odasi-21-5-milyon-liralik-zirai-drone-hibesi-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-20",
-      "eklenme": "2026-11-20T20:10:00+03:00",
-      "motif": "traktor",
-      "baslik": "Havran Ziraat Odası'nın zirai drone projesine KKYDP hibesi: Üreticiye ilaçlama ve gübreleme hizmeti verilecek",
-      "manset": "Havran'a \"21,5 milyonluk\" drone yatırımı",
-      "ozet": "Balıkesir'in Havran ilçesinde Ziraat Odası'nın hazırladığı Zirai Drone (ZİHA) Projesi için hibe sözleşmesi 20 Kasım'da imzalandı. Proje, Tarım ve Orman Bakanlığı'nın 17. Etap Kırsal Kalkınma Yatırımlarının Desteklenmesi Programı (KKYDP) kapsamında destekleniyor ve toplam bedeli 21,5 milyon lira. Alınacak tarım drone'larıyla ilçedeki üreticilere aynı anda ilaçlama ve gübreleme hizmeti sunulması, böylece iş gücü maliyetinin düşürülüp verimin artırılması amaçlanıyor. İmza törenine Havran Kaymakamı Muhammed Evlice, Belediye Başkanı Emin Ersoy ve Balıkesir İl Tarım ve Orman Müdürü Dr. Hüseyin Düzgün katıldı.",
-      "neYapmali": "Havranlı üreticiler drone ile ilaçlama ve gübreleme hizmetinden ne zaman ve hangi koşullarla yararlanabileceklerini Havran Ziraat Odası ile Havran İlçe Tarım ve Orman Müdürlüğü'nden öğrenebilir. Kendi bölgesinde benzer proje düşünen odalar ve kooperatifler KKYDP etap duyurularını il tarım müdürlüğünden takip etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/havrana-21-5-milyon-liralik-zirai-drone-yatirimi-519167608"
-        }
-      ],
-      "gorsel": "assets/iha/balikesir-havran-ziraat-odasi-21-5-milyon-liralik-zirai-drone-hibesi-2026.jpg",
-      "gorselKucuk": "assets/iha/balikesir-havran-ziraat-odasi-21-5-milyon-liralik-zirai-drone-hibesi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
