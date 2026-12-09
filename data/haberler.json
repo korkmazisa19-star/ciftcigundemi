@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/sirnak-haberleri/sirnakta-karda-mahsur-kalan-7-coban-ve-yaklasik-750-hayvan-kurtarildi-528723403"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/sirnak-karda-mahsur-kalan-7-coban-750-kucukbas-kurtarildi-2026.jpg",
+      "gorselKucuk": "assets/iha/sirnak-karda-mahsur-kalan-7-coban-750-kucukbas-kurtarildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "sivas-tahtiment-koyunde-inek-sagip-universiteye-giden-ogrenci-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/sivas-haberleri/her-gun-inek-sagip-hamur-yogurup-universitenin-yolunu-tutuyor-528645818"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/sivas-tahtiment-koyunde-inek-sagip-universiteye-giden-ogrenci-2026.jpg",
+      "gorselKucuk": "assets/iha/sivas-tahtiment-koyunde-inek-sagip-universiteye-giden-ogrenci-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "aydin-buyuksehir-aile-tipi-koyunculuk-sakiz-koyunu-honamli-teke-hibesi-2026",
