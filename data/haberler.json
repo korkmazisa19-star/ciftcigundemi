@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T20:10:00+03:00",
+  "guncelleme": "2026-12-09T23:08:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "samsun-ilkadim-atakum-ureticilere-5-bin-seftali-fidani-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-09",
+      "eklenme": "2026-12-09T23:08:00+03:00",
+      "motif": "tohum",
+      "baslik": "Samsun'da İlkadım ve Atakum üreticilerine 5 bin şeftali fidanı dağıtıldı",
+      "manset": "Yüzde 25 katkıyla \"5 bin\" fidan",
+      "ozet": "Samsun Büyükşehir Belediyesi, İlkadım ve Atakum ilçelerinde şeftali bahçelerinin kurulması ve yenilenmesi için başlattığı projede üreticilere toplam 5 bin şeftali fidanı verdi. Fidanlar yüzde 25 çiftçi katkı payıyla dağıtıldı. Projeyle iki ilçede yeni bahçeler kurulması, mevcut bahçelerin rehabilite edilerek daha verimli hale getirilmesi ve bölgedeki meyve çeşitliliğinin artırılması amaçlanıyor.",
+      "neYapmali": "Projeden yararlanmak isteyen Samsun'daki meyve üreticileri, sonraki dağıtımlar ve katkı payı şartları için Büyükşehir Belediyesi'nin tarım hizmetleri birimine başvurabilir; fidanları dikerken sulama ve aşı noktası toprak üstünde kalacak şekilde dikime dikkat etmeleri önerilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/samsunda-yeni-seftali-bahceleri-kuruluyor-ureticilere-5-bin-fidani-destegi-528670644"
+        }
+      ],
+      "gorsel": "assets/iha/samsun-ilkadim-atakum-ureticilere-5-bin-seftali-fidani-2026.jpg",
+      "gorselKucuk": "assets/iha/samsun-ilkadim-atakum-ureticilere-5-bin-seftali-fidani-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "diyarbakir-60-kadin-tibbi-aromatik-bitki-yetistiriciligi-kursu-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-09",
+      "eklenme": "2026-12-09T23:07:00+03:00",
+      "motif": "tohum",
+      "baslik": "Diyarbakır'da 60 kadın tıbbi ve aromatik bitki yetiştiriciliğini öğreniyor",
+      "manset": "\"60 kadın\" şifalı bitki üreticisi oluyor",
+      "ozet": "Diyarbakır Büyükşehir Belediyesi Kadın Politikaları Dairesi Başkanlığı'nın tıbbi ve aromatik bitki yetiştiriciliği kursunun ikinci dönemi başladı. Benusen ve Yeniköy kadın yaşam merkezlerinde 60 kadın, bitkileri tanımayı, yetiştirmeyi ve bakımını tohumdan hasada uygulamalı olarak öğreniyor. Sertifikalı kursta bitkilerin krem, merhem, tentür ve sirke gibi ürünlere dönüştürülmesi de çalışılıyor. Kurum uzmanı, ekonomik değeri yüksek bu alanı kadınlar için gelir kapısına dönüştürmeyi hedeflediklerini söyledi.",
+      "neYapmali": "Kursa katılmak isteyen Diyarbakırlı kadınlar sonraki dönemler için Büyükşehir Belediyesi'nin kadın yaşam merkezlerine başvurabilir; ürün satmayı düşünenler, kozmetik ve gıda ürünlerinde gerekli izin ve kayıt şartlarını önceden öğrenmelidir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/diyarbakir-haberleri/diyarbakir-60-kadin-tibbi-ve-aromatik-bitki-yetistiriciligini-ogreniyor-528662982"
+        }
+      ],
+      "gorsel": "assets/iha/diyarbakir-60-kadin-tibbi-aromatik-bitki-yetistiriciligi-kursu-2026.jpg",
+      "gorselKucuk": "assets/iha/diyarbakir-60-kadin-tibbi-aromatik-bitki-yetistiriciligi-kursu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "sirnak-karda-mahsur-kalan-7-coban-750-kucukbas-kurtarildi-2026",
       "kategori": "Hayvancılık",
@@ -3413,48 +3453,6 @@
       "gorsel": "assets/iha/bati-karadeniz-duzce-zonguldak-bartin-firtina-uyarisi-23-kasim-2026.jpg",
       "gorselKucuk": "assets/iha/bati-karadeniz-duzce-zonguldak-bartin-firtina-uyarisi-23-kasim-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bitlis-agacdere-ahir-yangini-80-kucukbas-telef-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-22",
-      "eklenme": "2026-11-22T20:11:00+03:00",
-      "motif": "koyun",
-      "baslik": "Bitlis'te ahır yangını: 80 küçükbaş hayvan telef oldu",
-      "manset": "Ahır yandı, \"80 küçükbaş\" telef oldu",
-      "ozet": "Bitlis merkeze bağlı Ağaçdere köyünün Yavuzlar mezrasında bir besiciye ait ahırda 22 Kasım akşamı yangın çıktı. İlk belirlemelere göre elektrik tesisatından başladığı düşünülen alevler kısa sürede tüm ahırı sardı. İtfaiyenin müdahalesiyle yangın kontrol altına alındı ancak içerideki 80 küçükbaş hayvan kurtarılamadı. Söndürmeye yardım eden köylülerden biri dumandan etkilendi; hayati tehlikesinin olmadığı bildirildi.",
-      "neYapmali": "Kış aylarında ahırlardaki elektrik tesisatını ve ısıtıcıları bir elektrikçiye kontrol ettirin, kablo ve prizleri saman ile yemden uzak tutun. Hayvanlarınız TARSİM'li ise hasarı vakit kaybetmeden sigorta şirketine ve il/ilçe tarım müdürlüğüne bildirin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bitlis-haberleri/bitliste-ahirda-cikan-yanginda-80-kucukbas-hayvan-telef-oldu-520197610"
-        }
-      ],
-      "gorsel": "assets/iha/bitlis-agacdere-ahir-yangini-80-kucukbas-telef-2026.jpg",
-      "gorselKucuk": "assets/iha/bitlis-agacdere-ahir-yangini-80-kucukbas-telef-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA",
-      "video": null
-    },
-    {
-      "id": "mugla-bayir-hayvan-pazari-tarim-jandarma-zabita-denetimi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-22",
-      "eklenme": "2026-11-22T20:10:00+03:00",
-      "motif": "sut",
-      "baslik": "Muğla'da Bayır Hayvan Pazarı'nda küpe, belge ve nakil aracı denetimi",
-      "manset": "Pazarda \"kayıt dışı\" hayvana geçit yok",
-      "ozet": "Muğla Tarım ve Orman Müdürlüğü, jandarma ve zabıta ekipleri Bayır Hayvan Pazarı'nda ortak denetim yaptı. Ekipler satışa getirilen hayvanların kimlik ve kayıt belgelerini, hayvan nakil araçlarının durumunu ve pazardaki hayvanların sağlık koşullarını tek tek kontrol etti. Denetimin amacı salgın hastalıkların yayılmasını önlemek, hayvan hareketlerini izlemek ve kayıt dışı satışın önüne geçmek olarak açıklandı. Yetkililer bu kontrollerin düzenli olarak süreceğini belirtti.",
-      "neYapmali": "Pazara hayvan götürmeden önce kulak küpelerinin takılı, pasaport ve veteriner sağlık raporu ile nakil belgelerinin eksiksiz olduğundan emin olun. Nakil aracınızın hayvan taşımaya uygun ve kayıtlı olmasına dikkat edin; eksik belge cezaya ve satış yasağına yol açabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mugla-haberleri/bayir-hayvan-pazarinda-denetim-520031648"
-        }
-      ],
-      "gorsel": "assets/iha/mugla-bayir-hayvan-pazari-tarim-jandarma-zabita-denetimi-2026.jpg",
-      "gorselKucuk": "assets/iha/mugla-bayir-hayvan-pazari-tarim-jandarma-zabita-denetimi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA",
-      "video": null
     },
     {
       "id": "trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026",
