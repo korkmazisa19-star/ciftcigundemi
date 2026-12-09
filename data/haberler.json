@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T15:09:00+03:00",
+  "guncelleme": "2026-12-09T20:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "sirnak-karda-mahsur-kalan-7-coban-750-kucukbas-kurtarildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-09",
+      "eklenme": "2026-12-09T20:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Şırnak'ta kışlağa inerken kara saplanan 7 çoban ve 750 küçükbaş kurtarıldı",
+      "manset": "Karda mahsur kalan \"750 hayvan\" kurtarıldı",
+      "ozet": "Şırnak'ın Kaymakam Çeşmesi köyü ile Güneyçam kırsalında kışlaklarına dönmek için yola çıkan göçerler, yoğun kar yağışı nedeniyle sürüleriyle birlikte dağlık alanda yolda kaldı. Jandarma, AFAD ve İl Özel İdaresi ekipleri ortak çalışma başlatarak kapanan yolları yeniden ulaşıma açtı. Zorlu arazi ve hava koşullarına rağmen 7 çoban ve yanlarındaki yaklaşık 750 küçükbaş hayvan güvenli şekilde kurtarıldı. Yolların açılmasının ardından göçerler hayvanlarıyla birlikte daha ılık bölgelere doğru yola devam etti.",
+      "neYapmali": "Sürüyle yayladan ya da kışlağa yola çıkacak üreticiler MGM'nin kar ve fırtına uyarılarını takip etmeli, mahsur kalma durumunda vakit kaybetmeden 112'yi aramalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sirnak-haberleri/sirnakta-karda-mahsur-kalan-7-coban-ve-yaklasik-750-hayvan-kurtarildi-528723403"
+        }
+      ]
+    },
+    {
+      "id": "sivas-tahtiment-koyunde-inek-sagip-universiteye-giden-ogrenci-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-09",
+      "eklenme": "2026-12-09T20:09:00+03:00",
+      "motif": "sut",
+      "baslik": "Sivas'ta köyde inek sağıp üniversiteye giden Büşra Yalçın, hayat hikâyesini kendi filmine taşıdı",
+      "manset": "Sabah ahırda, öğlen \"üniversitede\"",
+      "ozet": "Sivas Cumhuriyet Üniversitesi İletişim Fakültesi Halkla İlişkiler ve Tanıtım Bölümü 2. sınıf öğrencisi Büşra Yalçın, şehir merkezine 25 kilometre uzaklıktaki Tahtıment köyünde yaşıyor. Yalçın her sabah inekleri sağıyor, tavuklara yem veriyor ve hamur açıyor; ardından otomobiliyle okula gidiyor. Köy yaşamıyla akademik hayatını birlikte sürdüren genç, kendi hikâyesini anlatan kısa bir film de hazırladı. Yalçın, köy hayatını ve bölümünü sevdiğini, yalnızca sınav haftalarında biraz zorlandığını söyledi.",
+      "neYapmali": "Kırsalda yaşayıp okumak isteyen gençler, üniversitelerin ve il tarım müdürlüklerinin genç çiftçi programlarını ve burs duyurularını takip edebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sivas-haberleri/her-gun-inek-sagip-hamur-yogurup-universitenin-yolunu-tutuyor-528645818"
+        }
+      ]
+    },
     {
       "id": "aydin-buyuksehir-aile-tipi-koyunculuk-sakiz-koyunu-honamli-teke-hibesi-2026",
       "kategori": "Hibe",
@@ -3417,26 +3451,6 @@
       "video": null
     },
     {
-      "id": "antalya-serik-zeytinyagi-fabrika-kuyrugu-30-saat-yag-orani-dustu-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-22",
-      "eklenme": "2026-11-22T18:59:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Serik'te zeytin üreticisi fabrika önünde 30 saati aşan kuyrukta: Rekolte yüksek, yağ oranı düşük",
-      "manset": "Sıra \"30 saat\", yağ yarı yarıya",
-      "ozet": "Antalya'nın Serik ilçesinde zeytin hasadının hızlanmasıyla yağhanelerin önünde traktör ve kamyonet kuyrukları oluştu; üreticiler ürünlerini sıkmak için 24 ila 35 saat arasında bekliyor. Bu yıl zeytin rekoltesi yüksek olsa da yağ oranı belirgin şekilde geriledi. Fabrika işletmecilerinden Şevket Gaffar, 8 kilonun üzerinde zeytinden ancak 1 kilo yağ alınabildiğini, yoğunluğun yaklaşık 40 gün daha süreceğini belirterek üreticilere toplamayı yavaşlatma çağrısı yaptı. Üretici Tevfik Karatoy ise önceki yıllarda 5 kilo zeytinden 1 kilo yağ aldıklarını hatırlattı. İşletmeciler, karasu ve pirina gibi atıkların nakliyesinin de sorun haline geldiğini aktardı.",
-      "neYapmali": "Serikli üreticiler hasadı yağhanenin kapasitesine göre planlayıp randevu ya da sıra durumunu önceden sorabilir; bekleyen zeytinin çuvalda ısınıp kızışmaması için kasada, havadar ortamda tutulması kaliteyi korur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/antalya-haberleri/zeytinyagi-fabrikalarinin-onunde-uzun-kuyruklar-olustu-520035120"
-        }
-      ],
-      "gorsel": "assets/iha/antalya-serik-zeytinyagi-fabrika-kuyrugu-30-saat-yag-orani-dustu-2026.jpg",
-      "gorselKucuk": "assets/iha/antalya-serik-zeytinyagi-fabrika-kuyrugu-30-saat-yag-orani-dustu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026",
       "kategori": "Piyasa",
       "tarih": "2026-11-22",
@@ -3456,26 +3470,6 @@
       "gorselKucuk": "assets/iha/trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026.mp4"
-    },
-    {
-      "id": "nigde-bozkoy-don-patates-hasadi-gecikti-verim-yariya-dustu-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-22",
-      "eklenme": "2026-11-22T18:57:00+03:00",
-      "motif": "patates",
-      "baslik": "Niğde'nin yüksek rakımlı tarlalarında don vurdu: Geciken patates hasadında ürünün yarısı tarlada kaldı",
-      "manset": "Patatesin \"yarısı\" tarlada kaldı",
-      "ozet": "Niğde'nin Çiftlik ilçesine bağlı Bozköy beldesinde ilkbahardaki yoğun yağışlar yüzünden patates ekimi temmuz ortasına kadar sarktı, hasat da soğuklar nedeniyle gecikti. Bin 600 ila bin 800 metre rakımda üretim yapan ziraat mühendisi Tamer Tekeli, normalde 15 Ekim'e kadar biten hasadın 20 Kasım'da hâlâ sürdüğünü söyledi. Tekeli, hasat öncesinde sıcaklığın sıfırın altında 10-12 dereceye düştüğünü, dondan kaynaklı kaybın yüzde 40-50 arasında olduğunu ve ürünün yaklaşık yarısını tarlada bırakmak zorunda kaldığını anlattı.",
-      "neYapmali": "Dondan zarar gören üreticiler TARSİM poliçesi varsa hasarı vakit kaybetmeden bildirmeli; sigortasız olanlar zarar tespiti için ilçe tarım ve orman müdürlüğüne başvurabilir. Donmuş yumruların depoda çürüyüp sağlam ürünü bozmaması için ayıklanması gerekir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/nigde-haberleri/nigdenin-yuksek-rakimli-arazilerinde-geciken-patates-hasadi-ile-verim-yariya-dustu-520004533"
-        }
-      ],
-      "gorsel": "assets/iha/nigde-bozkoy-don-patates-hasadi-gecikti-verim-yariya-dustu-2026.jpg",
-      "gorselKucuk": "assets/iha/nigde-bozkoy-don-patates-hasadi-gecikti-verim-yariya-dustu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bursa-iznik-zeytinyagi-litresi-200-tl-araci-uretici-dogrudan-satis-2026",
