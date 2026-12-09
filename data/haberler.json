@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T23:10:00+03:00",
+  "guncelleme": "2026-12-09T08:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "kirklareli-demirkoy-350-buyukbaslik-ciftlikte-saman-yangini-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-08",
+      "eklenme": "2026-12-09T08:10:00+03:00",
+      "motif": "sut",
+      "baslik": "Demirköy'de 350 büyükbaşlık çiftlikte yangın: Saman balyalarının olduğu bölüm alevlere teslim oldu",
+      "manset": "\"350 büyükbaşlık\" çiftlikte yangın!",
+      "ozet": "Kırklareli'nin Demirköy ilçesinde 350 büyükbaş hayvanın bulunduğu bir çiftlikte 8 Aralık akşamı yangın çıktı. Alevler, yaklaşık 1.500 saman balyasının depolandığı bölümde başladı ve kısa sürede büyüdü. Çevre il ve ilçelerden gönderilen itfaiye ekipleri yangını kontrol altına aldı, soğutma çalışmaları sürdü. Demirköy Kaymakamı ve Belediye Başkanı çalışmaları yerinde takip etti. Yangının nedeni henüz belirlenmedi.",
+      "neYapmali": "Saman ve yem depolarını ahır ve elektrik panolarından ayrı tutun, kablolama ile prizleri kış öncesi kontrol ettirin, işletmede yangın tüpü bulundurun. Bina, yem ve hayvanlarınızı TARSİM kapsamında sigortalatmayı değerlendirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kirklareli-haberleri/kirklarelinde-hayvan-ciftliginde-yangin-528426232"
+        }
+      ]
+    },
+    {
+      "id": "balikesir-gonen-tarlaya-ekotoksik-atik-105-milyon-lira-ceza-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-08",
+      "eklenme": "2026-12-09T08:09:00+03:00",
+      "motif": "tohum",
+      "baslik": "Gönen'de tarla vasfındaki araziye zehirli atık döken tesise 105 milyon lira ceza",
+      "manset": "Tarlaya atık dökene \"105 milyon\" ceza",
+      "ozet": "Balıkesir Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü ekipleri, Gönen'de tarla vasfındaki bir arazide kirlilik tespit edilmesi üzerine inceleme başlattı. İncelemede araziye ekotoksik özellikte atık döküldüğü belirlendi. Sorumlu tutulan tesise Çevre Kanunu kapsamında 105 milyon lira idari para cezası verildi, tesisin çevre izin ve lisans belgesi iptal edildi. Tesis yetkilileri hakkında Cumhuriyet Başsavcılığına suç duyurusunda bulunuldu.",
+      "neYapmali": "Tarlanıza ya da çevresine atık döküldüğünü fark ederseniz fotoğraflayıp Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğüne veya ALO 181 hattına bildirin. Kirlenmiş toprakta ekim yapmadan önce il tarım müdürlüğünden toprak analizi isteyin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/balikesir-haberleri/gonende-tarlaya-atik-doken-tesise-105-milyon-lira-ceza-528467730"
+        }
+      ]
+    },
     {
       "id": "igdir-sahte-veteriner-iddiasi-11-buyukbas-telef-2026",
       "kategori": "Hayvancılık",
@@ -3434,46 +3468,6 @@
       ],
       "gorsel": "assets/iha/balikesir-havran-ziraat-odasi-21-5-milyon-liralik-zirai-drone-hibesi-2026.jpg",
       "gorselKucuk": "assets/iha/balikesir-havran-ziraat-odasi-21-5-milyon-liralik-zirai-drone-hibesi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "samsun-bafra-sera-otb-160-donum-sera-yatirimi-japon-firma-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-20",
-      "eklenme": "2026-11-20T20:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Bafra Sera Organize Tarım Bölgesi'nde 160 dönümlük sera yatırımı Valilikte ele alındı",
-      "manset": "Bafra'da \"160 dönümlük\" sera",
-      "ozet": "Bafra Sera Organize Tarım Bölgesi'nde (OTB) 160 dönümlük alanda kurulumu süren sera projesi, Samsun Valiliği'ndeki bir yatırım görüşmesinde değerlendirildi. Sera kurulumunu yapan yatırımcı firmanın yerli ve Japonya merkezli yetkilileri Vali Orhan Tavlı'yı ziyaret etti. Görüşmeye Çevre, Şehircilik ve İklim Değişikliği İl Müdürü Tevfik Akçay ile Bafra TDİ Sera OTB Müdürü Hamit Bozer de katıldı. Projenin Bafra'nın örtü altı üretim kapasitesini geliştirmesi açısından önemli olduğu vurgulandı.",
-      "neYapmali": "Bafra Ovası'ndaki üreticiler bölgedeki yeni sera yatırımlarının sözleşmeli üretim, fide ya da istihdam fırsatlarını Bafra TDİ Sera OTB Müdürlüğü ve Bafra İlçe Tarım ve Orman Müdürlüğü'nden sorabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/bafrada-160-donumluk-sera-yatirimi-519115490"
-        }
-      ],
-      "gorsel": "assets/iha/samsun-bafra-sera-otb-160-donum-sera-yatirimi-japon-firma-2026.jpg",
-      "gorselKucuk": "assets/iha/samsun-bafra-sera-otb-160-donum-sera-yatirimi-japon-firma-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bursa-buyuksehir-250-ciftciye-45-ton-cendere-bugday-tohumu-bukka-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-20",
-      "eklenme": "2026-11-20T15:12:00+03:00",
-      "motif": "bugday",
-      "baslik": "Bursa Büyükşehir 250 çiftçiye 45 ton yerli buğday tohumu dağıttı, Kırsal Kalkınma Akademisi açıldı",
-      "manset": "250 çiftçiye \"45 ton\" yerli tohum",
-      "ozet": "Bursa Büyükşehir Belediyesi, iştiraki Tarım Peyzaj AŞ aracılığıyla 250 çiftçiye toplam 45 tonu aşan yerli cendere buğdayı tohumunu yüzde 100 hibe olarak verdi. Erkenci ve kuraklığa dayanıklı olduğu belirtilen tohumla yaklaşık 2 bin 268 dekar alanda ekim hedefleniyor. Dağıtımda küçük ölçekli üreticiler, kadınlar, gençler ve ilk kez hibe alacak çiftçiler öncelikli tutuldu. Aynı törende Bursa Uludağ Üniversitesi ile hazırlanan Bursa Kırsal Kalkınma Akademisi (BUKKA) de devreye alındı; akademi genç ziraat mühendisleriyle kırsal mahallelerde ücretsiz danışmanlık, 2 bin ücretsiz toprak analizi ve 700 işletmede küpeleme hizmeti vermeyi planlıyor.",
-      "neYapmali": "Bursa'daki üreticiler ücretsiz toprak analizi, danışmanlık ve hibe başvurularında rehberlik için Büyükşehir Belediyesi Tarım Peyzaj AŞ ve BUKKA ile iletişime geçebilir; ekim öncesi toprak analizi yaptırmak gübre maliyetini düşürmeye yardımcı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bursa-haberleri/bursada-uretimin-gucu-bilimsel-bilgiyle-artacak-519093732"
-        }
-      ],
-      "gorsel": "assets/iha/bursa-buyuksehir-250-ciftciye-45-ton-cendere-bugday-tohumu-bukka-2026.jpg",
-      "gorselKucuk": "assets/iha/bursa-buyuksehir-250-ciftciye-45-ton-cendere-bugday-tohumu-bukka-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
