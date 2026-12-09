@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T12:08:23+03:00",
+  "guncelleme": "2026-12-09T15:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "aydin-buyuksehir-aile-tipi-koyunculuk-sakiz-koyunu-honamli-teke-hibesi-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-09",
+      "eklenme": "2026-12-09T15:11:00+03:00",
+      "motif": "koyun",
+      "baslik": "Aydın Büyükşehir küçük üreticilere sakız koyunu, sakız koçu ve Honamlı tekesi hibe etti",
+      "manset": "Yeni başlayana \"2 koyun, 1 koç\"",
+      "ozet": "Aydın Büyükşehir Belediyesi, Aile Tipi Koyunculuk Projesi kapsamında küçük üreticilere hayvan dağıtımını sürdürüyor. Küçükbaş hayvancılığa yeni başlayacak üreticilere sürülerini kurmaları için 2 dişi sakız koyunu ve 1 sakız koçu verildi. Sürüsü olan üreticilere ırkı iyileştirmek amacıyla sakız koçu, keçi yetiştiricilerine ise Honamlı tekesi hibe edildi. Belediye, kendi sakız koyunu çiftliğinde bu iki yerli ırkı çoğaltarak il geneline yaymayı hedefliyor.",
+      "neYapmali": "Projeden yararlanmak isteyen Aydınlı küçük üreticiler, başvuru şartlarını Aydın Büyükşehir Belediyesi Tarım ve Hayvancılık birimlerinden ya da muhtarlıklardan öğrenebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/aydin-haberleri/aydin-buyuksehirden-ureticilere-koyun-hibesi-528658592"
+        }
+      ]
+    },
+    {
+      "id": "bayburt-demirozu-alabalik-hasadi-yillik-650-ton-turk-somonu-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-09",
+      "eklenme": "2026-12-09T15:10:00+03:00",
+      "motif": "balik",
+      "baslik": "Bayburt'ta yılda 650 ton su ürünü üretiliyor, Demirözü'nde büyütülen balıklar Türk somonu olarak ihraç edilecek",
+      "manset": "Bayburt'tan dünyaya \"Türk somonu\"",
+      "ozet": "Bayburt'un Demirözü ilçesindeki su ürünleri işletmelerinde balık hasadı yapıldı. İl Tarım ve Orman Müdürü Ebubekir Köse, iki işletmedeki hasada katılarak üretim hakkında bilgi aldı. Köse'nin verdiği bilgiye göre ilde yılda yaklaşık 650 ton su ürünü üretiliyor ve balıkların büyük kısmı Karadeniz'deki işletmelere gönderiliyor. Burada büyütülen balıkların 2027'nin mayıs-haziran aylarında hasat edilip Türk somonu adıyla yurt dışı pazarlara satılması planlanıyor.",
+      "neYapmali": "Su ürünleri yetiştiriciliğine girmek ya da kapasite artırmak isteyen üreticiler, izin ve destek konularında il ve ilçe tarım ve orman müdürlüklerinden bilgi alabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bayburt-haberleri/demirozunde-balik-hasadi-yapildi-528627900"
+        }
+      ]
+    },
     {
       "id": "duzce-cilimli-findik-isleme-tesisine-2-8-milyon-tl-kkyp-hibesi-2026",
       "kategori": "Hibe",
@@ -3435,46 +3469,6 @@
       ],
       "gorsel": "assets/iha/nigde-bozkoy-don-patates-hasadi-gecikti-verim-yariya-dustu-2026.jpg",
       "gorselKucuk": "assets/iha/nigde-bozkoy-don-patates-hasadi-gecikti-verim-yariya-dustu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mersin-akdeniz-narenciye-meyve-sinegi-dijital-tuzak-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-22",
-      "eklenme": "2026-11-22T18:56:00+03:00",
-      "motif": "narenciye",
-      "baslik": "Mersin'de narenciye bahçelerine dijital tuzak: Akdeniz meyve sineği uzaktan izlenecek",
-      "manset": "Meyve sineğine \"dijital\" nöbet",
-      "ozet": "Mersin'in Akdeniz ilçesinde narenciyenin önemli zararlılarından Akdeniz meyve sineğiyle mücadele için dijital tuzak uygulaması başlatıldı. İlk kurulum, bölgedeki önder üreticilerden birinin bahçesinde Mersin İl Tarım ve Orman Müdürü Erdem Karadağ ile ilçe müdürlüğü ekiplerinin katılımıyla yapıldı. Tuzaklardan gelen verilerle zararlının popülasyonunun düzenli izlenmesi ve ilaçlama gibi mücadele adımlarının doğru zamanda atılması amaçlanıyor. Müdürlük, uygulamanın ürün kaybını azaltmaya katkı sağlayacağını belirtti.",
-      "neYapmali": "Narenciye üreticileri tuzak verilerine göre yapılan mücadele uyarılarını ilçe tarım ve orman müdürlüğünden takip etmeli; dökülen ve kurtlu meyveleri bahçede bırakmadan toplayıp imha etmek zararlının çoğalmasını azaltır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/akdenizde-narenciye-bahcelerine-dijital-koruma-520085733"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-akdeniz-narenciye-meyve-sinegi-dijital-tuzak-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-akdeniz-narenciye-meyve-sinegi-dijital-tuzak-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "batman-sason-ayi-25-ari-kovanina-zarar-verdi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-20",
-      "eklenme": "2026-11-20T23:09:00+03:00",
-      "motif": "kovan",
-      "baslik": "Sason'da ayı arılığa dadandı: 25 kovan parçalandı, ballar yendi",
-      "manset": "Ayı arılığa daldı, \"25 kovan\" gitti",
-      "ozet": "Batman'ın Sason ilçesine bağlı Yakabağ köyü Kaman mezrasında bir arıcının kovanları ayı saldırısına uğradı. Arıcı Zülküf Ebinç, arılarını kışa hazırlamak için arılığa gittiğinde kovanların dağıtıldığını ve peteklerin parçalandığını gördü. Kovanlar üzerindeki tırnak izlerinden saldırının ayıya ait olduğu anlaşıldı. Ayının ballarla birlikte 25 kovana zarar verdiği bildirildi.",
-      "neYapmali": "Ayı görülen bölgelerdeki arıcılar kovanlarını elektrikli çit ya da sağlam bir çevirmeyle korumalı, zararı ilçe tarım ve orman müdürlüğüne ve doğa koruma birimine bildirmeli. Kovanları TARSİM arıcılık sigortası kapsamında olanlar hasar ihbarını gecikmeden yapmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/batman-haberleri/sasonda-ari-kovanlarina-saldiran-ayi-25-kovana-zarar-verdi-519224682"
-        }
-      ],
-      "gorsel": "assets/iha/batman-sason-ayi-25-ari-kovanina-zarar-verdi-2026.jpg",
-      "gorselKucuk": "assets/iha/batman-sason-ayi-25-ari-kovanina-zarar-verdi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
