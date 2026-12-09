@@ -4436,18 +4436,18 @@
     }
   ],
   "hava": {
-    "donem": "9-13 Aralık",
-    "genel": "MGM tahminine göre 9-13 Aralık arasında izlenen 36 ilin 26'sında il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk 10 Aralık'ta Ardahan'da −21°C, 9 Aralık'ta Erzurum'da −20°C ve Kars'ta −19°C bekleniyor, Erzincan'da −15°C, Kayseri'de −13°C görülecek.",
+    "donem": "10-14 Aralık",
+    "genel": "MGM tahminine göre 10-14 Aralık arasında izlenen 36 ilin 28'inde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk 10 Aralık'ta Ardahan'da −21°C, Erzurum'da −18°C ve Kars'ta −16°C bekleniyor, Van'da −12°C, Erzincan'da −11°C görülecek.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -20,
-        "not": "en soğuk 9 Aralık, −20°C"
+        "min": -18,
+        "not": "en soğuk 10 Aralık, −18°C"
       },
       {
         "il": "Kars",
-        "min": -19,
-        "not": "en soğuk 9 Aralık, −19°C"
+        "min": -16,
+        "not": "en soğuk 10 Aralık, −16°C"
       },
       {
         "il": "Ardahan",
@@ -4456,106 +4456,108 @@
       },
       {
         "il": "Van",
+        "min": -12,
+        "not": "en soğuk 11 Aralık, −12°C"
+      },
+      {
+        "il": "Sivas",
+        "min": -8,
+        "not": "en soğuk 10 Aralık, −8°C"
+      },
+      {
+        "il": "Erzincan",
         "min": -11,
         "not": "en soğuk 10 Aralık, −11°C"
       },
       {
-        "il": "Sivas",
-        "min": -10,
-        "not": "en soğuk 9 Aralık, −10°C"
-      },
-      {
-        "il": "Erzincan",
-        "min": -15,
-        "not": "en soğuk 9 Aralık, −15°C"
-      },
-      {
         "il": "Kayseri",
-        "min": -13,
-        "not": "en soğuk 9 Aralık, −13°C"
+        "min": -8,
+        "not": "en soğuk 10 Aralık, −8°C"
       },
       {
         "il": "Konya",
-        "min": -10,
-        "not": "en soğuk 9 Aralık, −10°C"
+        "min": -8,
+        "not": "en soğuk 10 Aralık, −8°C"
       },
       {
         "il": "Ankara",
-        "min": -5,
-        "not": "en soğuk 9 Aralık, −5°C"
+        "min": -4,
+        "not": "en soğuk 10 Aralık, −4°C"
       },
       {
         "il": "Afyonkarahisar",
         "min": -7,
-        "not": "en soğuk 9 Aralık, −7°C"
+        "not": "en soğuk 14 Aralık, −7°C"
       },
       {
         "il": "Eskişehir",
-        "min": -5,
-        "not": "en soğuk 9 Aralık, −5°C"
+        "min": -4,
+        "not": "en soğuk 10 Aralık, −4°C"
       },
       {
         "il": "Kütahya",
-        "min": -5,
-        "not": "en soğuk 9 Aralık, −5°C"
+        "min": -6,
+        "not": "en soğuk 14 Aralık, −6°C"
       },
       {
         "il": "Uşak",
-        "min": -6,
-        "not": "en soğuk 9 Aralık, −6°C"
+        "min": -7,
+        "not": "en soğuk 14 Aralık, −7°C"
       },
       {
         "il": "Isparta",
-        "min": -5,
-        "not": "en soğuk 9 Aralık, −5°C"
+        "min": -3,
+        "not": "en soğuk 10 Aralık, −3°C"
       },
       {
         "il": "Malatya",
-        "min": -10,
-        "not": "en soğuk 9 Aralık, −10°C"
+        "min": -7,
+        "not": "en soğuk 10 Aralık, −7°C"
       },
       {
         "il": "Yozgat",
-        "min": -10,
-        "not": "en soğuk 9 Aralık, −10°C"
+        "min": -9,
+        "not": "en soğuk 10 Aralık, −9°C"
       },
       {
         "il": "Çorum",
-        "min": -6,
-        "not": "en soğuk 10 Aralık, −6°C"
+        "min": -5,
+        "not": "en soğuk 10 Aralık, −5°C"
       },
       {
         "il": "Bolu",
-        "min": -11,
-        "not": "en soğuk 10 Aralık, −11°C"
+        "min": -8,
+        "not": "en soğuk 10 Aralık, −8°C"
       },
       {
         "il": "Edirne",
-        "min": -2,
-        "not": "en soğuk 10 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 10 Aralık, −3°C"
       },
       {
         "il": "Kırklareli",
         "min": -2,
-        "not": "en soğuk 9 Aralık, −2°C"
+        "not": "en soğuk 10 Aralık, −2°C"
       },
       {
         "il": "Tekirdağ",
-        "min": 1
+        "min": -1,
+        "not": "en soğuk 14 Aralık, −1°C"
       },
       {
         "il": "Çanakkale",
-        "min": 3
+        "min": -1,
+        "not": "en soğuk 14 Aralık, −1°C"
       },
       {
         "il": "Balıkesir",
         "min": -3,
-        "not": "en soğuk 9 Aralık, −3°C"
+        "not": "en soğuk 14 Aralık, −3°C"
       },
       {
         "il": "Bursa",
-        "min": -3,
-        "not": "en soğuk 9 Aralık, −3°C"
+        "min": -4,
+        "not": "en soğuk 14 Aralık, −4°C"
       },
       {
         "il": "Manisa",
@@ -4567,7 +4569,7 @@
       },
       {
         "il": "Aydın",
-        "min": 1
+        "min": 2
       },
       {
         "il": "Denizli",
@@ -4585,11 +4587,11 @@
       },
       {
         "il": "Samsun",
-        "min": 2
+        "min": 3
       },
       {
         "il": "Trabzon",
-        "min": 1
+        "min": 2
       },
       {
         "il": "Antalya",
@@ -4597,19 +4599,19 @@
       },
       {
         "il": "Adana",
-        "min": 1
+        "min": 2
       },
       {
         "il": "Şanlıurfa",
-        "min": -4,
-        "not": "en soğuk 9 Aralık, −4°C"
+        "min": -1,
+        "not": "en soğuk 10 Aralık, −1°C"
       },
       {
         "il": "İstanbul",
-        "min": 4
+        "min": 2
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (8 Aralık 2026 20:25 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (9 Aralık 2026 20:11 itibarıyla)",
     "haber": "mugla-sahil-kesimleri-zirai-don-uyarisi-10-aralik-2026"
   },
   "fotograflar": {
