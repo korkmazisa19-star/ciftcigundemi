@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T15:11:00+03:00",
+  "guncelleme": "2026-12-10T20:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "mugla-marmaris-350-ariciya-orman-yangini-egitimi-konaklama-izni-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-10",
+      "eklenme": "2026-12-10T20:11:00+03:00",
+      "motif": "kovan",
+      "baslik": "Yangın eğitimi almayan arıcıya ormanda konaklama izni yok: Marmaris'te 350 arıcı eğitimden geçti",
+      "manset": "Belgesi yoksa ormana \"kovan yok\"!",
+      "ozet": "Muğla'nın Marmaris ilçesinde devlet ormanlarında arı konaklatmak isteyen 350 arıcıya Orman Bölge Müdürlüğü eğitimcileri tarafından orman yangınlarıyla mücadele eğitimi verildi. Eğitim, 18 Haziran 2026 tarihli tebliğle bal ormanları ve arı konaklama noktalarına getirilen yeni kurallar kapsamında düzenlendi. Düzenlemeye göre eğitime katılan her arıcıya katılım belgesi veriliyor. Yangına birinci ve ikinci derece hassas orman işletmelerinin alanlarında bu eğitimi almayan arıcılara yangın sezonu boyunca konaklama izni verilmeyecek.",
+      "neYapmali": "Gelecek sezon çam ormanlarında kovan konaklatmayı planlayan arıcılar, bağlı oldukları orman işletme müdürlüğüne başvurup yangın eğitimi programını sormalı ve katılım belgesini saklamalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mugla-haberleri/yangin-egitimi-almayan-aricilara-ormanda-konaklama-izni-verilmeyecek-529193539"
+        }
+      ],
+      "gorsel": "assets/iha/mugla-marmaris-350-ariciya-orman-yangini-egitimi-konaklama-izni-2026.jpg",
+      "gorselKucuk": "assets/iha/mugla-marmaris-350-ariciya-orman-yangini-egitimi-konaklama-izni-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "manisa-17-ilcede-tarsim-tarim-sigortasi-bilgilendirme-toplantilari-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-10",
+      "eklenme": "2026-12-10T20:10:00+03:00",
+      "motif": "para",
+      "baslik": "Manisa'da çiftçilere köy köy tarım sigortası anlatılıyor: TARSİM toplantıları 17 ilçeyi gezecek",
+      "manset": "Poliçe öncesi \"bunlara\" dikkat",
+      "ozet": "Manisa İl Tarım ve Orman Müdürlüğü ile TARSİM Bölge Müdürlüğü, 2026-2027 dönemi tarım sigortaları bilgilendirme toplantılarına başladı. İlk buluşmalar Gördes ilçesine bağlı Oğulduruk ve Börez mahallelerinde yapıldı. TARSİM uzmanları üreticilere sigorta türlerini, poliçe yaptırırken dikkat edilecek noktaları, teminat kapsamlarını ve hasar tespit sürecini anlattı. Toplantıların program dahilinde Manisa'nın 17 ilçesinde sürdürüleceği bildirildi.",
+      "neYapmali": "Manisa'daki üreticiler mahallelerine gelecek toplantının tarihini ilçe tarım müdürlüğünden öğrenebilir. Poliçe yaptırmadan önce ürününüzün hangi risklere karşı teminat altında olduğunu ve hasar bildirim süresini sigorta acentesine sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/manisa-haberleri/manisada-ciftciler-icin-tarsim-seferberligi-baslatildi-529125063"
+        }
+      ],
+      "gorsel": "assets/iha/manisa-17-ilcede-tarsim-tarim-sigortasi-bilgilendirme-toplantilari-2026.jpg",
+      "gorselKucuk": "assets/iha/manisa-17-ilcede-tarsim-tarim-sigortasi-bilgilendirme-toplantilari-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026",
       "kategori": "Piyasa",
@@ -3420,46 +3460,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "turkyed-hayvancilik-destek-basvuru-1-aralik-son-gun-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-23",
-      "eklenme": "2026-11-23T15:13:00+03:00",
-      "motif": "para",
-      "baslik": "TÜRKYED'den yetiştiricilere uyarı: Buzağı, malak, kuzu ve oğlak desteğinde başvurular 1 Aralık'ta kapanıyor",
-      "manset": "Başvuru için son gün \"1 Aralık\"!",
-      "ozet": "Tarımsal Üretim ve Küçükbaş Yetiştiricileri Genel Merkezi (TÜRKYED) Genel Başkanı Nihat Çelik, 2026 yılı 1. dönem büyükbaş ve küçükbaş hayvancılık destek başvurularının 1 Aralık Salı günü mesai bitiminde sona ereceğini hatırlattı. Eylülde açılan başvurularda 2026'da doğan, aşıları tamamlanmış ve en az 120 günlük buzağı, malak, kuzu ve oğlaklar destek kapsamında değerlendiriliyor. Çelik'in aktardığına göre hayvan başına temel destek buzağıda 2 bin, malakta 4 bin, kuzu ve oğlakta 430 lira. Çelik, son günlerde yaşanabilecek yoğunluk nedeniyle başvuruların son güne bırakılmamasını istedi.",
-      "neYapmali": "Başvurunuzu üyesi olduğunuz tarımsal örgüt, küçükbaşta Damızlık Koyun Keçi Yetiştiricileri Birliği üzerinden yapın; örgüt bulunmayan illerde il ya da ilçe tarım ve orman müdürlüğüne başvurun. Hayvanlarınızın aşı ve küpe kayıtlarının eksiksiz olduğunu önceden kontrol edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ankara-haberleri/turkyed-genel-baskani-celikten-hayvan-yetistiricilerine-son-gun-uyarisi-520599023"
-        }
-      ],
-      "gorsel": "assets/iha/turkyed-hayvancilik-destek-basvuru-1-aralik-son-gun-2026.jpg",
-      "gorselKucuk": "assets/iha/turkyed-hayvancilik-destek-basvuru-1-aralik-son-gun-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "denizli-civril-yakasomak-pancar-kantari-alim-saati-tepki-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-23",
-      "eklenme": "2026-11-23T15:12:00+03:00",
-      "motif": "pancar",
-      "baslik": "Çivril'de pancar üreticileri kantar saatinin öğlene çekilmesine tepkili: Römorklar geri döndü",
-      "manset": "Kantar artık \"12.00\"de kapanıyor",
-      "ozet": "Denizli'nin Çivril ilçesinde şeker pancarı üreticileri, Yakasomak pancar kantarında alımın önce 16.00'dan 14.00'e, ardından 12.00'ye çekilmesinden şikâyetçi. Kocayaka ve Yassıhöyük gibi çevre mahallelerden gelen çiftçiler, sabah sisi yüzünden tarlaya geç çıktıklarını ve ürünü kantara yetiştiremediklerini söylüyor; bazı üreticilerin yüklü römorklarla geri döndüğü belirtiliyor. Kocayaka Muhtarı Hasan Koç, kampanyanın ayın 26'sında biteceğini, hava şartlarının sökümü de aksattığını hatırlatarak yetkililerden çözüm istedi. Haberde kantarı işleten tarafın konuya ilişkin bir açıklamasına yer verilmedi.",
-      "neYapmali": "Çivril'deki üreticiler teslim saatleri ve kampanyanın kapanış tarihi için bağlı oldukları pancar kantarı ve şeker fabrikasının bölge şefliğinden yazılı bilgi almalı, sökümü buna göre planlamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/denizli-haberleri/pancar-ureticilerinden-alim-saatinin-geri-cekilmesine-tepki-520603498"
-        }
-      ],
-      "gorsel": "assets/iha/denizli-civril-yakasomak-pancar-kantari-alim-saati-tepki-2026.jpg",
-      "gorselKucuk": "assets/iha/denizli-civril-yakasomak-pancar-kantari-alim-saati-tepki-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026",
       "kategori": "Piyasa",
       "tarih": "2026-11-22",
@@ -4439,23 +4439,23 @@
     }
   ],
   "hava": {
-    "donem": "10-14 Aralık",
-    "genel": "MGM tahminine göre 10-14 Aralık arasında izlenen 36 ilin 28'inde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk 10 Aralık'ta Ardahan'da −21°C, Erzurum'da −18°C ve Kars'ta −16°C bekleniyor, Van'da −12°C, Erzincan'da −11°C görülecek.",
+    "donem": "11-15 Aralık",
+    "genel": "MGM tahminine göre 11-15 Aralık arasında izlenen 36 ilin 28'inde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk 11 Aralık'ta Ardahan'da −18°C, Erzurum'da −16°C ve Kars'ta −14°C bekleniyor, 14 Aralık'ta Bolu'da −10°C, Afyonkarahisar'da −9°C görülecek.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -18,
-        "not": "en soğuk 10 Aralık, −18°C"
+        "min": -16,
+        "not": "en soğuk 11 Aralık, −16°C"
       },
       {
         "il": "Kars",
-        "min": -16,
-        "not": "en soğuk 10 Aralık, −16°C"
+        "min": -14,
+        "not": "en soğuk 11 Aralık, −14°C"
       },
       {
         "il": "Ardahan",
-        "min": -21,
-        "not": "en soğuk 10 Aralık, −21°C"
+        "min": -18,
+        "not": "en soğuk 11 Aralık, −18°C"
       },
       {
         "il": "Van",
@@ -4465,42 +4465,42 @@
       {
         "il": "Sivas",
         "min": -8,
-        "not": "en soğuk 10 Aralık, −8°C"
+        "not": "en soğuk 11 Aralık, −8°C"
       },
       {
         "il": "Erzincan",
         "min": -11,
-        "not": "en soğuk 10 Aralık, −11°C"
+        "not": "en soğuk 11 Aralık, −11°C"
       },
       {
         "il": "Kayseri",
-        "min": -8,
-        "not": "en soğuk 10 Aralık, −8°C"
+        "min": -7,
+        "not": "en soğuk 15 Aralık, −7°C"
       },
       {
         "il": "Konya",
-        "min": -8,
-        "not": "en soğuk 10 Aralık, −8°C"
+        "min": -7,
+        "not": "en soğuk 15 Aralık, −7°C"
       },
       {
         "il": "Ankara",
-        "min": -4,
-        "not": "en soğuk 10 Aralık, −4°C"
+        "min": -6,
+        "not": "en soğuk 14 Aralık, −6°C"
       },
       {
         "il": "Afyonkarahisar",
+        "min": -9,
+        "not": "en soğuk 14 Aralık, −9°C"
+      },
+      {
+        "il": "Eskişehir",
         "min": -7,
         "not": "en soğuk 14 Aralık, −7°C"
       },
       {
-        "il": "Eskişehir",
-        "min": -4,
-        "not": "en soğuk 10 Aralık, −4°C"
-      },
-      {
         "il": "Kütahya",
-        "min": -6,
-        "not": "en soğuk 14 Aralık, −6°C"
+        "min": -8,
+        "not": "en soğuk 14 Aralık, −8°C"
       },
       {
         "il": "Uşak",
@@ -4509,43 +4509,42 @@
       },
       {
         "il": "Isparta",
-        "min": -3,
-        "not": "en soğuk 10 Aralık, −3°C"
+        "min": -4,
+        "not": "en soğuk 14 Aralık, −4°C"
       },
       {
         "il": "Malatya",
-        "min": -7,
-        "not": "en soğuk 10 Aralık, −7°C"
+        "min": -5,
+        "not": "en soğuk 11 Aralık, −5°C"
       },
       {
         "il": "Yozgat",
-        "min": -9,
-        "not": "en soğuk 10 Aralık, −9°C"
+        "min": -10,
+        "not": "en soğuk 15 Aralık, −10°C"
       },
       {
         "il": "Çorum",
-        "min": -5,
-        "not": "en soğuk 10 Aralık, −5°C"
+        "min": -7,
+        "not": "en soğuk 15 Aralık, −7°C"
       },
       {
         "il": "Bolu",
-        "min": -8,
-        "not": "en soğuk 10 Aralık, −8°C"
+        "min": -10,
+        "not": "en soğuk 14 Aralık, −10°C"
       },
       {
         "il": "Edirne",
-        "min": -3,
-        "not": "en soğuk 10 Aralık, −3°C"
+        "min": -2,
+        "not": "en soğuk 14 Aralık, −2°C"
       },
       {
         "il": "Kırklareli",
         "min": -2,
-        "not": "en soğuk 10 Aralık, −2°C"
+        "not": "en soğuk 13 Aralık, −2°C"
       },
       {
         "il": "Tekirdağ",
-        "min": -1,
-        "not": "en soğuk 14 Aralık, −1°C"
+        "min": 0
       },
       {
         "il": "Çanakkale",
@@ -4554,8 +4553,8 @@
       },
       {
         "il": "Balıkesir",
-        "min": -3,
-        "not": "en soğuk 14 Aralık, −3°C"
+        "min": -4,
+        "not": "en soğuk 14 Aralık, −4°C"
       },
       {
         "il": "Bursa",
@@ -4564,15 +4563,15 @@
       },
       {
         "il": "Manisa",
-        "min": 1
+        "min": 0
       },
       {
         "il": "İzmir",
-        "min": 3
+        "min": 2
       },
       {
         "il": "Aydın",
-        "min": 2
+        "min": 1
       },
       {
         "il": "Denizli",
@@ -4580,41 +4579,40 @@
       },
       {
         "il": "Kocaeli",
-        "min": -1,
-        "not": "en soğuk 10 Aralık, −1°C"
+        "min": -2,
+        "not": "en soğuk 14 Aralık, −2°C"
       },
       {
         "il": "Sakarya",
-        "min": -2,
-        "not": "en soğuk 10 Aralık, −2°C"
+        "min": -1,
+        "not": "en soğuk 14 Aralık, −1°C"
       },
       {
         "il": "Samsun",
-        "min": 3
+        "min": 1
       },
       {
         "il": "Trabzon",
-        "min": 2
-      },
-      {
-        "il": "Antalya",
         "min": 5
       },
       {
+        "il": "Antalya",
+        "min": 7
+      },
+      {
         "il": "Adana",
-        "min": 2
+        "min": 6
       },
       {
         "il": "Şanlıurfa",
-        "min": -1,
-        "not": "en soğuk 10 Aralık, −1°C"
+        "min": 3
       },
       {
         "il": "İstanbul",
-        "min": 2
+        "min": 1
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (10 Aralık 2026 08:12 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (10 Aralık 2026 20:12 itibarıyla)",
     "haber": "adana-kozan-portakal-ureticileri-gece-boyu-zirai-don-nobeti-2026"
   },
   "fotograflar": {
