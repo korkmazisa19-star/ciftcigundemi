@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T12:09:00+03:00",
+  "guncelleme": "2026-12-10T15:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-10",
+      "eklenme": "2026-12-10T15:11:00+03:00",
+      "motif": "para",
+      "baslik": "Gaziantep'e soğuk hava depolu akıllı meyve sebze hali: temel ocakta atılıyor, ön başvurular 14 Aralık'ta başlıyor",
+      "manset": "Yeni hal için başvuru \"14 Aralık\"ta",
+      "ozet": "Gaziantep Büyükşehir Belediyesi'nin şirketi Gazi Konut, BÜSEM'in yanında yeni nesil bir Akıllı Meyve Sebze Hali kuracak. Projenin temeli Ocak 2027'de atılacak ve inşaatın bir yıl içinde bitirilmesi planlanıyor. Dükkânlar için ön başvurular 14-25 Aralık 2026 arasında Gazi Konut Satış Ofisi'nde alınacak. Satış ve sergi alanlarının ayrıldığı halde soğuk hava depoları ve akıllı teknolojilerle tarladan tezgâha geçen sürede ürün kaybının azaltılması hedefleniyor. Hal, şehir merkezine 15, Oğuzeli'ne 20, Nizip'e 48 kilometre mesafede olacak ve çevre illere de hizmet verebilecek.",
+      "neYapmali": "Yeni halde yer almak isteyen komisyoncu ve tüccarlar 14-25 Aralık arasında Gazi Konut Satış Ofisi'ne başvurabilir; bölge üreticileri de ürünlerini satacakları yeni hal düzenini ve soğuk depo imkânlarını takip edebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/gaziantep-haberleri/akilli-meyve-sebze-halinin-temeli-ocak-ayinda-atilacak-529152842"
+        }
+      ]
+    },
+    {
+      "id": "mus-gumusali-besiciler-kar-altinda-gunde-dort-ogun-yemleme-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-10",
+      "eklenme": "2026-12-10T15:10:00+03:00",
+      "motif": "sut",
+      "baslik": "Muş'un Gümüşali köyünde besiciler karda günde dört kez yem taşıyor: \"Geçimimizin yüzde 90'ı hayvancılık\"",
+      "manset": "Geçimin \"yüzde 90\"ı hayvancılıktan",
+      "ozet": "Muş'ta kar yağışının ardından Gümüşali köyündeki besiciler, sabahın erken saatlerinde başlayıp akşama kadar süren yoğun bir kış mesaisi yürütüyor. Hayvancılık yapan köy muhtarı Abdulrakip Gülmez, saman ve yemi torbalarla teknelere taşıyıp hayvanları günde dört kez yemlediklerini, akşam saatlerinde de ahıra kapattıklarını anlattı. Gülmez, köy halkının geçiminin büyük bölümünü hayvancılığın sağladığını, ancak pek çok kişinin bu işi bıraktığını söyledi. Muhtar, gençlerin yeniden hayvancılığa yönlendirilmesi için devlete çağrıda bulundu.",
+      "neYapmali": "Kış boyunca saman ve yem stokunu hayvan sayısına göre önceden hesaplamak, ahırlarda havalandırma ve su donmasına karşı önlem almak gerekir; hayvancılığa başlamak isteyen gençler genç çiftçi ve kırsal kalkınma destekleri için ilçe tarım ve orman müdürlüğüne danışabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mus-haberleri/musta-besicilerin-kar-altinda-zorlu-mesaisi-suruyor-529111658"
+        }
+      ]
+    },
     {
       "id": "aydin-sultanhisar-cilek-uretiminin-yuzde-52si-2026",
       "kategori": "Bitkisel Üretim",
@@ -3420,46 +3454,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "bursa-gemlik-katirli-kooperatif-zeytin-alim-fiyati-230-lira-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-23",
-      "eklenme": "2026-11-23T12:09:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Gemlik'te Katırlı Kooperatifi zeytin alım fiyatını açıkladı: İri danenin kilosu 230 lira",
-      "manset": "Kooperatif zeytine \"230 lira\" verdi!",
-      "ozet": "Bursa'nın Gemlik ilçesindeki S.S. Katırlı Köyü Tarımsal Kalkınma Kooperatifi, 2026 barem fiyat listesini duyurdu. Listeye göre kilogramında 180 dane bulunan zeytin 230 liradan, 250 daneli zeytin ise 130 liradan alınacak. Kooperatif Başkan Yardımcısı Emin Bircan, fiyatların geçen yıla göre yüzde 15 artırıldığını ve Türkiye'deki en yüksek alım fiyatı olduğunu söyledi. Bircan, rekor rekolte nedeniyle tüccarların düşük teklif verdiği çevre köylerde üreticinin zorlandığını belirterek fiyatların tüm bölgede aynı seviyede olması gerektiğini vurguladı.",
-      "neYapmali": "Zeytin satışından önce danenize (kilogramdaki tane sayısına) göre kooperatif ve tüccar baremlerini karşılaştırın; kooperatif ortaklığı ve teslim koşulları için bölgenizdeki tarımsal kalkınma kooperatifine başvurun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bursa-haberleri/bu-koyun-zeytin-yetistiren-ureticilerine-piyango-520493875"
-        }
-      ],
-      "gorsel": "assets/iha/bursa-gemlik-katirli-kooperatif-zeytin-alim-fiyati-230-lira-2026.jpg",
-      "gorselKucuk": "assets/iha/bursa-gemlik-katirli-kooperatif-zeytin-alim-fiyati-230-lira-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bayburt-aydintepe-15-gebe-angus-duve-teslim-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-23",
-      "eklenme": "2026-11-23T12:08:00+03:00",
-      "motif": "sut",
-      "baslik": "Bayburt Aydıntepe'de bir yetiştiriciye 15 gebe angus düve teslim edildi",
-      "manset": "Düve başına ayda \"1.500 lira\"!",
-      "ozet": "Kırsalda Bereket Hayvancılığa Destek Projesi kapsamında Bayburt'un Aydıntepe ilçesine bağlı Çatıksu köyündeki bir yetiştiriciye 15 baş gebe angus düve verildi. İthal hayvanları Tarım İşletmeleri Genel Müdürlüğü (TİGEM) temin etti. Proje kapsamında yetiştiriciye her hayvan için 12 ay boyunca aylık 1.500 lira bakım ve besleme desteği ödeniyor, hayvanlar da bir yıl süreyle ücretsiz TARSİM sigortasıyla güvenceye alınıyor. Aydıntepe İlçe Tarım ve Orman Müdürü İbrahim Köksal işletmeyi ziyaret ederek hayvanların bakım koşullarını ve veteriner hekimlerin yürüttüğü sağlık kontrollerini yerinde inceledi.",
-      "neYapmali": "Kırsalda Bereket kapsamındaki hayvan dağıtımları ve başvuru koşulları için bulunduğunuz ilçenin tarım ve orman müdürlüğüne danışın; teslim alınan hayvanların sigorta ve aşı kayıtlarını takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bayburt-haberleri/aydintepede-15-gebe-angus-duve-ureticiye-teslim-edildi-520497825"
-        }
-      ],
-      "gorsel": "assets/iha/bayburt-aydintepe-15-gebe-angus-duve-teslim-2026.jpg",
-      "gorselKucuk": "assets/iha/bayburt-aydintepe-15-gebe-angus-duve-teslim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026",
       "kategori": "Piyasa",
       "tarih": "2026-11-22",
@@ -4173,6 +4167,12 @@
       "baslik": "Su ürünleri yetiştiriciliği desteği",
       "kapsam": "Malatya",
       "haber": "malatya-su-urunleri"
+    },
+    {
+      "tarih": "2026-12-25",
+      "baslik": "Gaziantep Akıllı Meyve Sebze Hali dükkân ön başvurusu son gün",
+      "kapsam": "Gaziantep",
+      "haber": "gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026"
     },
     {
       "tarih": "2026-12-31",
