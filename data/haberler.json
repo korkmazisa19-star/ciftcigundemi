@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T23:08:00+03:00",
+  "guncelleme": "2026-12-10T08:12:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,51 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "adana-kozan-portakal-ureticileri-gece-boyu-zirai-don-nobeti-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-09",
+      "eklenme": "2026-12-10T08:12:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Kozan'da üreticiler tescilli portakalı dondan korumak için sabaha kadar nöbet tuttu",
+      "manset": "Termometre \"eksi 1\", bahçede nöbet",
+      "ozet": "Adana'nın Kozan ilçesinde İlçe Tarım ve Orman Müdürlüğünün zirai don uyarısının ardından portakal üreticileri geceyi bahçelerde geçirdi. İdem Köyü Tufanlı mevkiinde 40 dönüm bahçesi bulunan Hüseyin Bayrakçı ve ailesi, coğrafi işaretli Kozan portakalının Washington ve Trablus çeşitlerini korumak için sırt tipi sisleme makinesiyle dumanlama yaptı ve saman balyaları yaktı. Gece termometre eksi 1 dereceyi gösterirken bahçede kırağı oluştu. Bayrakçı, yöntemi geçen yıl da denediklerini ve etkisini gördüklerini anlattı.",
+      "neYapmali": "Narenciye üreticilerinin il ve ilçe tarım müdürlüklerinin zirai don uyarılarını izlemesi, don beklenen gecelerde sisleme, dumanlama ya da su verme gibi önlemleri sıcaklık düşmeden başlatması ve ürünü TARSİM kapsamında sigortalı değilse sigortayı yaptırması önerilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adana-haberleri/tescilli-lezzeti-kurtarmak-icin-gece-boyunca-nobet-tutuyorlar-528552507"
+        },
+        {
+          "ad": "İHA Video",
+          "url": "https://www.iha.com.tr/video-tescilli-lezzeti-kurtarmak-icin-gece-boyunca-nobet-tutuyorlar"
+        }
+      ],
+      "gorsel": "assets/iha/adana-kozan-portakal-ureticileri-gece-boyu-zirai-don-nobeti-2026.jpg",
+      "gorselKucuk": "assets/iha/adana-kozan-portakal-ureticileri-gece-boyu-zirai-don-nobeti-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/adana-kozan-portakal-ureticileri-gece-boyu-zirai-don-nobeti-2026.mp4"
+    },
+    {
+      "id": "erzincan-seker-pancari-bir-aydir-sevkiyat-bekliyor-fire-yuzde-45-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-10",
+      "eklenme": "2026-12-10T08:11:00+03:00",
+      "motif": "pancar",
+      "baslik": "Erzincan'da tonlarca şeker pancarı çamurlu yollar yüzünden bir aydır fabrikaya gidemiyor",
+      "manset": "Pancarda fire \"yüzde 45\"e dayandı",
+      "ozet": "Erzincan'da hasadı yapılan tonlarca şeker pancarı, bir aydan uzun süredir tarla kenarında fabrikaya taşınmayı bekliyor. Üreticiler, yağmur ve karın ardından çamura dönen yollara ağır tonajlı kamyonların giremediğini anlattı. Bekleyen pancarlarda yüzde 35 ile 45 arasında fire kesintisiyle karşılaştıklarını söyleyen çiftçiler, İl Özel İdaresinden greyder, kepçe ve kamyon desteği istedi. Yollar düzeltilirse taşımaya kendi traktörleriyle de katkı verebileceklerini belirten üreticiler, kota kaybının telafi edilmesini talep etti.",
+      "neYapmali": "Sevkiyatı geciken üreticilerin, bekleme süresini ve fire kesintilerini gösteren kantar fişlerini saklaması, yol ve taşıma talebini muhtarlık aracılığıyla İl Özel İdaresine ve bağlı oldukları pancar kooperatifine yazılı iletmesi yararlı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-tonlarca-seker-pancari-sevkiyat-bekliyor-528859753"
+        }
+      ],
+      "gorsel": "assets/iha/erzincan-seker-pancari-bir-aydir-sevkiyat-bekliyor-fire-yuzde-45-2026.jpg",
+      "gorselKucuk": "assets/iha/erzincan-seker-pancari-bir-aydir-sevkiyat-bekliyor-fire-yuzde-45-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "samsun-ilkadim-atakum-ureticilere-5-bin-seftali-fidani-2026",
       "kategori": "Bitkisel Üretim",
@@ -3415,46 +3460,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "mus-saganak-firtina-koylerde-hasar-ahir-yikildi-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-22",
-      "eklenme": "2026-11-22T23:09:00+03:00",
-      "motif": "traktor",
-      "baslik": "Muş'ta sağanak ve fırtına köylerde hasar bıraktı: Bir ahır yıkıldı, köy yolu heyelanla kapandı",
-      "manset": "Fırtına köyü vurdu, \"ahır\" çöktü",
-      "ozet": "Muş'ta 22 Kasım'da etkili olan sağanak ve fırtına, kırsal mahallelerde zarara yol açtı. Ağaçlı köyünde bir ahır rüzgâr ve yağışın etkisiyle yıkıldı. Balcılar-İnardı grup köy yolunda yaşanan heyelan nedeniyle bir köy minibüsü yolda kaldı. Derelerin debisi yükselirken İl Özel İdaresi ekipleri yolu açmak ve Derecik köyünde olası taşkına karşı önlem almak için çalışma başlattı.",
-      "neYapmali": "Yağış süren bölgelerde hayvanları sağlam barınaklara alın, dere yatağına yakın ahır ve depoları kontrol edin. Hasar oluşursa köy muhtarlığı ve ilçe tarım müdürlüğüne bildirin, TARSİM poliçeniz varsa ihbarı vakit kaybetmeden yapın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mus-haberleri/musta-saganak-yagis-ve-firtina-koylerde-hasara-yol-acti-520202298"
-        }
-      ],
-      "gorsel": "assets/iha/mus-saganak-firtina-koylerde-hasar-ahir-yikildi-2026.jpg",
-      "gorselKucuk": "assets/iha/mus-saganak-firtina-koylerde-hasar-ahir-yikildi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bati-karadeniz-duzce-zonguldak-bartin-firtina-uyarisi-23-kasim-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-22",
-      "eklenme": "2026-11-22T23:08:00+03:00",
-      "motif": "balik",
-      "baslik": "Meteoroloji'den Düzce, Zonguldak ve Bartın'a fırtına uyarısı: Rüzgâr saatte 75 kilometreye ulaşabilir",
-      "manset": "Batı Karadeniz'e \"75 km\" fırtına uyarısı",
-      "ozet": "Meteoroloji Genel Müdürlüğü, Düzce, Zonguldak ve Bartın için fırtına uyarısı yayımladı. Uyarı 23 Kasım Pazartesi 06.00'da başlıyor; güney ve güneybatıdan esecek rüzgârın öğleden itibaren 6-8 kuvvetinde, saatte 50 ile 75 kilometre hıza ulaşması bekleniyor. Fırtınanın 24 Kasım Salı sabahı etkisini yitirmesi öngörülüyor. Yetkililer özellikle deniz ulaşımında aksama yaşanabileceğini hatırlattı.",
-      "neYapmali": "Balıkçılar teknelerini barınağa çekip ağlarını sağlama almalı, denize açılmamalı. Sera örtülerini, çatıları ve açıktaki saman balyalarını bağlayın; güncel uyarıları MGM'nin sitesi ve mobil uygulamasından takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/duzce-haberleri/bati-karadenizde-firtina-uyarisi-520217078"
-        }
-      ],
-      "gorsel": "assets/iha/bati-karadeniz-duzce-zonguldak-bartin-firtina-uyarisi-23-kasim-2026.jpg",
-      "gorselKucuk": "assets/iha/bati-karadeniz-duzce-zonguldak-bartin-firtina-uyarisi-23-kasim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026",
       "kategori": "Piyasa",
       "tarih": "2026-11-22",
@@ -4157,12 +4162,6 @@
     }
   ],
   "takvim": [
-    {
-      "tarih": "2026-12-09",
-      "baslik": "Kocaeli yüzde 50 hibeli gübre desteği başvurusu son gün",
-      "kapsam": "Kocaeli",
-      "haber": "kocaeli-yuzde-50-hibeli-gubre-destegi-son-basvuru-9-aralik-2026"
-    },
     {
       "tarih": "2026-12-15",
       "baslik": "MARKA Yenilikçi Tarım Faizsiz Kredi başvurusu son gün",
