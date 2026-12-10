@@ -73,14 +73,17 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/gaziantep-haberleri/akilli-meyve-sebze-halinin-temeli-ocak-ayinda-atilacak-529152842"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026.jpg",
+      "gorselKucuk": "assets/iha/gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "mus-gumusali-besiciler-kar-altinda-gunde-dort-ogun-yemleme-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-10",
       "eklenme": "2026-12-10T15:10:00+03:00",
-      "motif": "sut",
+      "motif": "koyun",
       "baslik": "Muş'un Gümüşali köyünde besiciler karda günde dört kez yem taşıyor: \"Geçimimizin yüzde 90'ı hayvancılık\"",
       "manset": "Geçimin \"yüzde 90\"ı hayvancılıktan",
       "ozet": "Muş'ta kar yağışının ardından Gümüşali köyündeki besiciler, sabahın erken saatlerinde başlayıp akşama kadar süren yoğun bir kış mesaisi yürütüyor. Hayvancılık yapan köy muhtarı Abdulrakip Gülmez, saman ve yemi torbalarla teknelere taşıyıp hayvanları günde dört kez yemlediklerini, akşam saatlerinde de ahıra kapattıklarını anlattı. Gülmez, köy halkının geçiminin büyük bölümünü hayvancılığın sağladığını, ancak pek çok kişinin bu işi bıraktığını söyledi. Muhtar, gençlerin yeniden hayvancılığa yönlendirilmesi için devlete çağrıda bulundu.",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mus-haberleri/musta-besicilerin-kar-altinda-zorlu-mesaisi-suruyor-529111658"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mus-gumusali-besiciler-kar-altinda-gunde-dort-ogun-yemleme-2026.jpg",
+      "gorselKucuk": "assets/iha/mus-gumusali-besiciler-kar-altinda-gunde-dort-ogun-yemleme-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "aydin-sultanhisar-cilek-uretiminin-yuzde-52si-2026",
