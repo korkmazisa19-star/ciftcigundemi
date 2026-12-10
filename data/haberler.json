@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T08:12:00+03:00",
+  "guncelleme": "2026-12-10T12:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "aydin-sultanhisar-cilek-uretiminin-yuzde-52si-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-10",
+      "eklenme": "2026-12-10T12:09:00+03:00",
+      "motif": "tohum",
+      "baslik": "Sultanhisar, Aydın'daki çilek üretiminin yarısından fazlasını tek başına karşılıyor",
+      "manset": "Aydın'ın çileğinin \"yüzde 52\"si buradan",
+      "ozet": "TÜİK'in 2025 verilerine göre Aydın, 27 bin 6 dekarda 113 bin 990 ton çilek üretimiyle Türkiye'de ikinci sırada yer aldı ve ülke üretiminin yaklaşık yüzde 19'unu sağladı. Kentteki üretimin merkezi Sultanhisar oldu: İlçede 14 bin 85 dekarda 58 bin 975 ton çilek elde edildi, bu da il toplamının yaklaşık yüzde 52'sine denk geliyor. Sultanhisar'ı 25 bin 913 tonla Köşk ve 17 bin 838 tonla Efeler izledi. İlçede 25 dekarlık kapalı alanda topraksız yöntemle yetiştirilen çileklerde hasat sürüyor; Sultanhisar çileği 2020'den beri coğrafi işaretli.",
+      "neYapmali": "Topraksız ya da örtü altı çilek yetiştiriciliğine geçmeyi düşünen üreticiler, yatırım öncesi ilçe tarım ve orman müdürlüğünden kırsal kalkınma hibeleri ve uygun çeşitler hakkında bilgi alabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/aydin-haberleri/sultanhisar-aydin-cilek-uretiminin-yuzde-52sini-karsiliyor-529045774"
+        }
+      ]
+    },
+    {
+      "id": "adiyaman-golbasi-ciftcilere-36-bin-zeytin-fidani-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-10",
+      "eklenme": "2026-12-10T12:08:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Adıyaman Gölbaşı'nda üreticilere 36 bin zeytin fidanı teslim edildi",
+      "manset": "Gölbaşı'nda \"36 bin\" zeytin fidanı",
+      "ozet": "Adıyaman'ın Gölbaşı ilçesinde çiftçilere toplam 36 bin zeytin fidanı dağıtıldı. Kaymakam Kadir Algın'ın öncülük ettiği dağıtım programına ilçe protokolü ve çok sayıda üretici katıldı. Dağıtımla ilçede zeytin üretiminin artırılması ve bölgenin tarımsal kalkınmasına katkı sağlanması amaçlanıyor.",
+      "neYapmali": "Fidan alan üreticilerin dikimi kış donlarının geçtiği, toprağın tava geldiği bir dönemde yapması ve fidan bakımı ile sulama konusunda ilçe tarım ve orman müdürlüğünden teknik destek istemesi yararlı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adiyaman-haberleri/golbasinda-ciftcilere-36-bin-zeytin-fidani-dagitildi-529084576"
+        }
+      ]
+    },
     {
       "id": "adana-kozan-portakal-ureticileri-gece-boyu-zirai-don-nobeti-2026",
       "kategori": "Zirai Don",
@@ -3417,46 +3451,6 @@
       ],
       "gorsel": "assets/iha/bayburt-aydintepe-15-gebe-angus-duve-teslim-2026.jpg",
       "gorselKucuk": "assets/iha/bayburt-aydintepe-15-gebe-angus-duve-teslim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzurum-tekman-sel-palandoken-gecidi-3-saat-mahsur-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-22",
-      "eklenme": "2026-11-23T08:10:00+03:00",
-      "motif": "don",
-      "baslik": "Tekman'da dere taştı, evlere su doldu; Palandöken Geçidi'nde yolcular 3 saat yolda kaldı",
-      "manset": "Dere taştı, geçitte \"3 saat\" esaret",
-      "ozet": "Erzurum'un Tekman ilçesinde aşırı yağışın ardından Yiğitler Mahallesi'ndeki dere yatağından taşan su bazı evlere girdi ve mahallede maddi hasara yol açtı. İlçenin yüksek kesimlerinde ise kar ve tipi etkili oldu. Tekman-Erzurum karayolunun 44. kilometresindeki 2 bin 885 metre rakımlı Palandöken Geçidi'nde toplu taşıma araçları rampada ilerleyemedi; yolcular yaklaşık 3 saat bekledikten sonra araçlara zincir takılınca yola devam edebildi. Bölge sakinleri, kış aylarında sık yaşanan bu sorun için tünel projesinin hayata geçirilmesini istedi.",
-      "neYapmali": "Dere yataklarına yakın ahır ve depoları olan üreticiler hayvanlarını ve yem stoklarını yüksek, güvenli alanlara taşımalı; sel zararını muhtarlık aracılığıyla ilçe tarım ve orman müdürlüğüne bildirmeli. Geçit yollarında hayvan ya da ürün taşıyacak olanlar Meteoroloji uyarılarını ve Karayolları yol durumu bilgisini kontrol edip araçlarında zincir bulundurmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzurum-haberleri/tekmanda-sel-meydana-geldi-kar-yagisi-etkili-oldu-520057625"
-        }
-      ],
-      "gorsel": "assets/iha/erzurum-tekman-sel-palandoken-gecidi-3-saat-mahsur-2026.jpg",
-      "gorselKucuk": "assets/iha/erzurum-tekman-sel-palandoken-gecidi-3-saat-mahsur-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "sinop-gerze-bassoku-orman-kooperatifi-besi-sut-yemi-dagitimi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-22",
-      "eklenme": "2026-11-23T08:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Gerze'de Başsökü Köyü Orman Kooperatifi üyelerine besi ve süt yemi dağıtıldı",
-      "manset": "Kooperatiften üyesine \"yem\" desteği",
-      "ozet": "Sinop'un Gerze ilçesinde Başsökü Köyü Orman Kooperatifi, üyelerine kendi temin ettiği besi ve süt yemini dağıttı. Dağıtım, Gerze İlçe Tarım ve Orman Müdürü Fatih Sazak'ın kooperatif üyeleriyle kahvaltıda buluştuğu program sırasında yapıldı. Buluşmada üreticilere tarımsal destekler ve kırsal kalkınma çalışmaları hakkında bilgi verildi. Yem desteğinin köydeki hayvancılık faaliyetlerine katkı sağlaması hedefleniyor.",
-      "neYapmali": "Kışa girerken kaba ve kesif yem ihtiyacını hesaplayan üreticiler köylerindeki kooperatifin ortak alım ve dağıtım imkânlarını sorabilir; hayvancılık destekleri ve kırsal kalkınma programları için ilçe tarım ve orman müdürlüğünden bilgi almalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sinop-haberleri/gerzede-kooperatif-uyelerine-besi-ve-sut-yemi-dagitildi-520213478"
-        }
-      ],
-      "gorsel": "assets/iha/sinop-gerze-bassoku-orman-kooperatifi-besi-sut-yemi-dagitimi-2026.jpg",
-      "gorselKucuk": "assets/iha/sinop-gerze-bassoku-orman-kooperatifi-besi-sut-yemi-dagitimi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
