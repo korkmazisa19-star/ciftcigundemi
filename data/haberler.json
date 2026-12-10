@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/aydin-haberleri/sultanhisar-aydin-cilek-uretiminin-yuzde-52sini-karsiliyor-529045774"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/aydin-sultanhisar-cilek-uretiminin-yuzde-52si-2026.jpg",
+      "gorselKucuk": "assets/iha/aydin-sultanhisar-cilek-uretiminin-yuzde-52si-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "adiyaman-golbasi-ciftcilere-36-bin-zeytin-fidani-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/adiyaman-haberleri/golbasinda-ciftcilere-36-bin-zeytin-fidani-dagitildi-529084576"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/adiyaman-golbasi-ciftcilere-36-bin-zeytin-fidani-2026.jpg",
+      "gorselKucuk": "assets/iha/adiyaman-golbasi-ciftcilere-36-bin-zeytin-fidani-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "adana-kozan-portakal-ureticileri-gece-boyu-zirai-don-nobeti-2026",
