@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T23:12:00+03:00",
+  "guncelleme": "2026-12-11T09:27:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,47 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "giresun-gorele-zamaninda-yagan-kar-findik-ureticisini-sevindirdi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-11",
+      "eklenme": "2026-12-11T09:27:00+03:00",
+      "motif": "findik",
+      "baslik": "Görele'de fındık üreticileri zamanında yağan kardan memnun: Toprak nemi ve kış soğuklanması için olumlu",
+      "manset": "Kar fındığa \"can suyu\" oldu!",
+      "ozet": "Giresun'un Görele ilçesinde aralık ayında yağan kar, fındık bahçesi sahiplerini umutlandırdı. Üreticiler, mevsiminde düşen karın hem toprağın nem ihtiyacını karşılayacağını hem de fındığın ihtiyaç duyduğu kış soğuklanmasına katkı vereceğini söylüyor. Hürriyet Mahallesi Muhtarı ve üretici Selim Aydın, dallarda çiçeklerin oluştuğunu, önümüzdeki dönemde tozlaşmanın başlayacağını belirterek çiftçilerin kışlık gübrelerini atması gerektiğini vurguladı. Üretici Nihat Öztürk ise geçen yıl karın mart-nisanda geç yağmasının zirai dona yol açtığını, yaz kuraklığının da iç dolgunluğu ve randımanı düşürdüğünü hatırlattı.",
+      "neYapmali": "Kışlık gübrelemeyi toprak tavda iken ve hava uygun olduğunda yapın; gübre miktarı için toprak analizi yaptırıp il ya da ilçe tarım ve orman müdürlüğünün önerilerine uyun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/giresun-haberleri/mevsiminde-yagan-kar-findik-ureticisini-sevindirdi-529533843"
+        }
+      ],
+      "gorsel": "assets/iha/giresun-gorele-zamaninda-yagan-kar-findik-ureticisini-sevindirdi-2026.jpg",
+      "gorselKucuk": "assets/iha/giresun-gorele-zamaninda-yagan-kar-findik-ureticisini-sevindirdi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "yozgat-bisek-koyune-donen-oto-elektrik-ustasi-traktor-tamiri-2026",
+      "kategori": "Makine",
+      "tarih": "2026-12-10",
+      "eklenme": "2026-12-11T09:26:00+03:00",
+      "motif": "traktor",
+      "baslik": "Bursa'daki yüksek kazancı bırakıp Yozgat'taki köyüne döndü, civar köylerin traktörlerini onarıyor",
+      "manset": "Köyde \"10 bin lira\" daha bereketli!",
+      "ozet": "Yozgat'ta 1993 yılında sanayide çırak olarak başlayan oto elektrik ustası Osman Kayışdağı, Bursa'da beş yıl çalıştıktan sonra iki yıl önce köyü Bişek'e kesin dönüş yaptı. Kayışdağı, Bursa'da giderler düşüldükten sonra ayda 80-100 bin lira arasında kazandığını, ancak ailesinden uzak kalmak istemediği için köye yerleştiğini anlatıyor. Kent merkezine yaklaşık 30 kilometre uzaklıktaki atölyesine civar köylerden traktör ve otomobiller geliyor, şehirde çözülemeyen arızalar da ona yönlendiriliyor. Usta, gençlere mutlaka bir meslek edinmelerini öneriyor.",
+      "neYapmali": "Traktörlerin akü, marş ve şarj dinamosu gibi elektrik aksamını kış soğukları sertleşmeden kontrol ettirin; yakınınızdaki ustaları ve sanayi esnafını tercih ederek uzun yol masrafından kaçının.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/yozgat-haberleri/aylik-100-bin-lira-kazanci-geride-birakti-yozgattaki-koyunde-oto-elektrik-ustaligina-devam-ediyor-529060244"
+        }
+      ],
+      "gorsel": "assets/iha/yozgat-bisek-koyune-donen-oto-elektrik-ustasi-traktor-tamiri-2026.jpg",
+      "gorselKucuk": "assets/iha/yozgat-bisek-koyune-donen-oto-elektrik-ustasi-traktor-tamiri-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/yozgat-bisek-koyune-donen-oto-elektrik-ustasi-traktor-tamiri-2026.mp4"
+    },
     {
       "id": "artvin-arhavi-hamsi-kilosu-500-lira-istavrit-150-lira-2026",
       "kategori": "Piyasa",
@@ -3418,46 +3459,6 @@
       ],
       "gorsel": "assets/iha/mugla-milas-tarla-balikciligi-toprak-havuz-8750-ton-2026.jpg",
       "gorselKucuk": "assets/iha/mugla-milas-tarla-balikciligi-toprak-havuz-8750-ton-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "malatya-hekimhan-12-koy-ortak-mera-ges-tepkisi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-24",
-      "eklenme": "2026-11-24T12:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Hekimhan'da 12 köyün kullandığı meraya güneş santrali kurulmasına üreticilerden tepki",
-      "manset": "12 köyün merası \"GES\" tehdidinde",
-      "ozet": "Malatya'nın Hekimhan ilçesinde Kurşunlu, Delahasan Yurdu, Söğüt, Alholar ve Kızılmağara gibi mahallelerin ortak kullandığı Değirmenpınarı mevkiindeki meraya güneş enerjisi santrali (GES) yapılması planlanıyor. Hayvancılık ve arıcılıkla geçinen bölge sakinleri, alanın yıllardır sürüleri için otlak olarak kullanıldığını ve projenin geçim kaynaklarını tehdit ettiğini söyledi. Vatandaşlar, yaklaşık 47 bin dönümlük arazinin acele kamulaştırmayla hazineye devredildiğini ileri sürerek projenin durdurulmasını istedi. Kızılmağara Mahalle Muhtarı Ali Seydi Dağşan da meranın bölge halkının geleceği için önemli olduğunu belirterek yetkililerden destek bekledi. Habere konu iddialarla ilgili proje sahibi şirket ya da resmî kurumlardan yapılmış bir açıklama haberde yer almıyor.",
-      "neYapmali": "Mera alanlarındaki tahsis değişikliklerine itiraz etmek isteyen üreticiler, il tarım ve orman müdürlüğü bünyesindeki mera komisyonuna ve ilçe tarım müdürlüğüne yazılı başvuru yapabilir; kamulaştırma kararlarına karşı yasal itiraz sürelerini kaçırmamak için hukuki destek almaları önerilir.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/malatya-haberleri/hekimhanda-12-koyun-ortak-merasi-icin-ges-tepkisi-520988174"
-        }
-      ],
-      "gorsel": "assets/iha/malatya-hekimhan-12-koy-ortak-mera-ges-tepkisi-2026.jpg",
-      "gorselKucuk": "assets/iha/malatya-hekimhan-12-koy-ortak-mera-ges-tepkisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzincan-yayla-firtina-hayvan-cadirlari-devrildi-koyun-telef-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-24",
-      "eklenme": "2026-11-24T12:08:00+03:00",
-      "motif": "don",
-      "baslik": "Erzincan'da fırtına yayladaki hayvan çadırlarını yıktı, üreticiler sürüleri köylere indirdi",
-      "manset": "Fırtına çadırları yıktı, sürü \"köye\" indi",
-      "ozet": "Erzincan'ın yüksek kesimlerinde etkili olan şiddetli rüzgâr, yaylalarda hayvanların barındığı çadırları devirdi. Çadırların altında kalan yüzlerce koyun kurtarılırken bir koyun telef oldu, bir koyun da yaralandı. Çadırları onarmaya çalışan üreticiler, rüzgârın giderek artması üzerine yayladan ayrılma kararı aldı ve sürülerini araçlarla merkeze bağlı köylerine taşıdı. Üreticilerden Yücel Elitaş, rüzgâr nedeniyle yaylada kalmanın mümkün olmadığını anlattı.",
-      "neYapmali": "Yüksek kesimlerde hayvan barındıran üreticiler, MGM'nin kuvvetli rüzgâr ve fırtına uyarılarını takip ederek sürüleri önceden korunaklı ağıllara almalı; TARSİM hayvan hayat sigortası olan üreticiler telef olan hayvanlar için hasar ihbarını gecikmeden yapmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-firtina-nedeniyle-hayvan-cadirlari-devrildi-520979629"
-        }
-      ],
-      "gorsel": "assets/iha/erzincan-yayla-firtina-hayvan-cadirlari-devrildi-koyun-telef-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-yayla-firtina-hayvan-cadirlari-devrildi-koyun-telef-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
