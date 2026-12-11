@@ -4387,13 +4387,13 @@
     {
       "grup": "Girdi",
       "urun": "Motorin (İzmir)",
-      "deger": "87,20",
+      "deger": "87,30",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Ege",
-      "kaynak": "Petrol Ofisi · 8 Aralık 2026",
-      "onceki": "3 Aralık: 92,80",
-      "yon": "asagi",
-      "degisim": "-%6,0"
+      "kaynak": "Petrol Ofisi · 11 Aralık 2026",
+      "onceki": "8 Aralık: 87,20",
+      "yon": "yukari",
+      "degisim": "+%0,1"
     },
     {
       "grup": "Girdi",
@@ -4409,35 +4409,35 @@
     {
       "grup": "Girdi",
       "urun": "Motorin (Samsun)",
-      "deger": "87,50",
+      "deger": "87,60",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Karadeniz",
-      "kaynak": "Petrol Ofisi · 8 Aralık 2026",
-      "onceki": "3 Aralık: 93,10",
-      "yon": "asagi",
-      "degisim": "-%6,0"
+      "kaynak": "Petrol Ofisi · 11 Aralık 2026",
+      "onceki": "8 Aralık: 87,50",
+      "yon": "yukari",
+      "degisim": "+%0,1"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (Erzurum)",
-      "deger": "88,00",
+      "deger": "88,10",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Doğu Anadolu",
-      "kaynak": "Petrol Ofisi · 8 Aralık 2026",
-      "onceki": "3 Aralık: 93,60",
-      "yon": "asagi",
-      "degisim": "-%6,0"
+      "kaynak": "Petrol Ofisi · 11 Aralık 2026",
+      "onceki": "8 Aralık: 88,00",
+      "yon": "yukari",
+      "degisim": "+%0,1"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (Diyarbakır)",
-      "deger": "88,50",
+      "deger": "88,60",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Güneydoğu Anadolu",
-      "kaynak": "Petrol Ofisi · 8 Aralık 2026",
-      "onceki": "3 Aralık: 94,10",
-      "yon": "asagi",
-      "degisim": "-%6,0"
+      "kaynak": "Petrol Ofisi · 11 Aralık 2026",
+      "onceki": "8 Aralık: 88,50",
+      "yon": "yukari",
+      "degisim": "+%0,1"
     }
   ],
   "hava": {
