@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/usak-haberleri/usakta-129-milyon-tlyi-asan-hibe-destegi-529712825"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/usak-25-kirsal-kalkinma-projesine-129-milyon-tl-hibe-2026.jpg",
+      "gorselKucuk": "assets/iha/usak-25-kirsal-kalkinma-projesine-129-milyon-tl-hibe-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "karabuk-bulak-sevilmeyince-kusen-koyun-video-2026",
@@ -90,7 +93,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/karabuk-haberleri/sevilmeyince-kusen-koyun-sosyal-medyada-gundem-oldu-529637493"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/karabuk-bulak-sevilmeyince-kusen-koyun-video-2026.jpg",
+      "gorselKucuk": "assets/iha/karabuk-bulak-sevilmeyince-kusen-koyun-video-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/karabuk-bulak-sevilmeyince-kusen-koyun-video-2026.mp4"
     },
     {
       "id": "marmarabirlik-ikinci-odeme-651-milyon-tl-toplam-1-241-milyar-2026",
