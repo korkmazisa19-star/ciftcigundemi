@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11T20:11:00+03:00",
+  "guncelleme": "2026-12-11T23:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "kutahya-pazarlar-elma-ayva-ureticinin-elinde-kaldi-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-11",
+      "eklenme": "2026-12-11T23:10:00+03:00",
+      "motif": "elma",
+      "baslik": "Kütahya Pazarlar'da bol rekolteye rağmen elma ve ayva satılamadı: Üretici masrafını çıkaramıyor",
+      "manset": "Bol ürün var, alıcı \"yok\"",
+      "ozet": "Kütahya'nın Pazarlar ilçesinde bu yıl elma ve ayvada verim yüksek olmasına karşın hasat edilen ürünün önemli kısmı üreticinin elinde kaldı. Üreticiler gübre, mazot, ilaç, işçilik ve nakliye giderleri artarken tüccarın teklif ettiği fiyatın düşük kaldığını, kasalarda bekleyen meyvenin çürümeye başladığını anlatıyor. Bazı üreticiler toplama ve taşıma masrafını bile karşılayamadıklarını söylüyor. Tarladan ucuza çıkan meyvenin markette pahalı satılmasına tepki gösteren çiftçiler, aracı zincirinin kısaltılmasını ve yetkililerden çözüm istiyor.",
+      "neYapmali": "Elinde ürün kalan üreticiler soğuk hava deposu ve kooperatif ya da üretici birliği üzerinden toplu satış imkânlarını ilçe tarım müdürlüğüne sorabilir; satış belgelerini ve maliyet kayıtlarını saklamak olası destek başvurularında işe yarar.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/elma-ve-ayvalar-ureticinin-elinde-kaldi-529556283"
+        }
+      ]
+    },
+    {
+      "id": "van-50-sut-sagim-makinesi-400-ari-kovani-dagitildi-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-11",
+      "eklenme": "2026-12-11T23:09:00+03:00",
+      "motif": "sut",
+      "baslik": "Van'da üreticilere 50 süt sağım makinesi ve 400 arı kovanı teslim edildi",
+      "manset": "Gevaş'a \"400 kovan\", sağıma makine",
+      "ozet": "Van İl Tarım ve Orman Müdürlüğü'nün yürüttüğü iki proje kapsamında üreticilere 50 süt sağım makinesi ve 400 arı kovanı dağıtıldı. Sağım makineleri \"El Değmeden Sağlıklı Sütler Projesi\", kovanlar ise Gevaş İlçesi Arı Kovanı Destek Projesi ile verildi. Makineler için 1 milyon 674 bin TL, kovanlar için 1 milyon 980 bin TL harcandı. Kovan desteğiyle yılda 4 ton bal ve yaklaşık 4 milyon TL gelir hedefleniyor; sağım makinelerinin ise sütte hijyeni artırması ve çiftçinin iş yükünü azaltması bekleniyor. Vali Ozan Balcı, VOTAŞ arazisinde kurulan düve üretim merkezinden önümüzdeki yıllarda çiftçilere düve dağıtmayı planladıklarını söyledi.",
+      "neYapmali": "Benzer proje desteklerinden yararlanmak isteyen Vanlı üreticiler, yeni dönem başvuru ve şartlar için ilçe tarım ve orman müdürlüklerine başvurabilir; sağım makinesi alanlar ekipman temizliği ve bakımına düzenli dikkat etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/van-haberleri/vanda-ureticilere-sut-sagim-makinesi-ve-ari-kovani-destegi-529641628"
+        }
+      ]
+    },
     {
       "id": "usak-25-kirsal-kalkinma-projesine-129-milyon-tl-hibe-2026",
       "kategori": "Hibe",
@@ -3420,46 +3454,6 @@
       ],
       "gorsel": "assets/iha/ardahan-aricilar-serka-mugla-marmaris-teknik-inceleme-2026.jpg",
       "gorselKucuk": "assets/iha/ardahan-aricilar-serka-mugla-marmaris-teknik-inceleme-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "sirnak-silopi-gubre-bayileri-gts-barkod-denetimi-numune-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-24",
-      "eklenme": "2026-11-24T23:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Silopi'de gübre bayileri denetlendi: Ürünler barkodla izlendi, numuneler laboratuvara gönderiliyor",
-      "manset": "Gübre çuvalında \"barkod\" dönemi",
-      "ozet": "Şırnak İl ve Silopi İlçe Tarım ve Orman Müdürlüğü ekipleri, Silopi'deki gübre bayilerinde denetim yaptı. Ekipler, satıştaki ürünlerin barkodlarını tek tek okutarak tedarik zincirini Gübre Takip Sistemi (GTS) üzerinden kontrol etti ve bayilere sistem hakkında bilgi verdi. Gübre denetçisi Nazif Dursun, 2026 denetim programında Şırnak genelinde alınacak altı numuneden birinin Silopi'den alındığını açıkladı. Numunelerin laboratuvarda içerik ve kalite yönünden incelenerek etiket değerlerine uyup uymadığının belirleneceği, mevzuata aykırı ya da standart dışı ürünlerin tespitinin amaçlandığı bildirildi.",
-      "neYapmali": "Gübre alırken faturasını ve çuval üzerindeki barkodu isteyin; etiketteki besin değerlerinden şüphelenirseniz ya da kayıtsız ürünle karşılaşırsanız ilçe tarım ve orman müdürlüğüne bildirin.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/sirnak-haberleri/silopide-gubre-bayilerine-denetimlerde-barkodlar-tek-tek-okutuldu-521266120"
-        }
-      ],
-      "gorsel": "assets/iha/sirnak-silopi-gubre-bayileri-gts-barkod-denetimi-numune-2026.jpg",
-      "gorselKucuk": "assets/iha/sirnak-silopi-gubre-bayileri-gts-barkod-denetimi-numune-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "edirne-kesan-begendik-mera-ustten-tohumlama-hayvan-gubresi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-24",
-      "eklenme": "2026-11-24T23:08:00+03:00",
-      "motif": "tohum",
-      "baslik": "Edirne'de meraya hayvan gübresiyle üstten tohumlama denendi: İl genelinde 218 bin dekar ıslah edildi",
-      "manset": "Meraya \"üstten tohumlama\" denemesi",
-      "ozet": "Edirne İl Tarım ve Orman Müdürlüğü, Keşan'a bağlı Beğendik Beldesi'nde 20 dekarlık bir mera parselini deneme alanı olarak seçti. Toprak hayvan gübresiyle hazırlandıktan sonra mera otu tohumu üstten tohumlama yöntemiyle ekildi; beldede toplam 4 bin 100 dekar mera bulunuyor. Müdürlüğün verilerine göre Edirne'de 77 köyde 218 bin dekar merada ıslah tamamlandı, 9 köyde 18 bin 130 dekarda çalışma sürüyor. Bugüne kadar bin 910 dekar suni mera kuruldu, bu yıl Bakanlık desteğiyle 510 dekarda daha çalışma yürütülüyor; hayvanlara gölgelik olması için meralara 42 bin fidan dikildi.",
-      "neYapmali": "Köyünüzdeki merada ıslah ya da suni mera tesisi yapılmasını isteyen muhtarlık ve yetiştiriciler, il veya ilçe tarım ve orman müdürlüğünün mera birimine başvurabilir. Islah edilen alanlarda otlatma takvimine ve kapasite sınırlarına uymak, yatırımın kalıcı olması için önemlidir.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/edirne-haberleri/edirnede-hayvan-gubresi-kullanilarak-ustten-tohumlama-ile-mera-otu-tohumu-ekildi-521204822"
-        }
-      ],
-      "gorsel": "assets/iha/edirne-kesan-begendik-mera-ustten-tohumlama-hayvan-gubresi-2026.jpg",
-      "gorselKucuk": "assets/iha/edirne-kesan-begendik-mera-ustten-tohumlama-hayvan-gubresi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
