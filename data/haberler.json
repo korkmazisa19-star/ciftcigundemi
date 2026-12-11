@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11T12:10:00+03:00",
+  "guncelleme": "2026-12-11T20:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "usak-25-kirsal-kalkinma-projesine-129-milyon-tl-hibe-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-11",
+      "eklenme": "2026-12-11T20:11:00+03:00",
+      "motif": "para",
+      "baslik": "Uşak'ta kırsal kalkınma ve sulama programlarında 25 projeye 129 milyon lirayı aşan hibe",
+      "manset": "25 projeye \"129 milyon\" hibe",
+      "ozet": "Uşak Valisi Serdar Kartal, Kırsal Kalkınma Destekleri kapsamında hibe almaya hak kazanan yatırımcılarla makamında bir araya geldi. Kırsal Kalkınma Yatırım Programı'nın 17. etabında ilden yapılan 68 başvurudan 52'si il komisyonunca uygun bulunup Bakanlığa iletildi; toplam yatırım tutarı 212 milyon 543 bin TL olan 13 proje, 127 milyon 177 bin TL hibe almaya hak kazandı. Desteklenen yatırımlar arasında arıcılık, süt ve besi hayvancılığı, kanatlı yetiştiriciliği ile teknoloji yenileme ve modernizasyon projeleri bulunuyor. Tasarruflu Sulama Sistemlerinin Desteklenmesi Programı'nın 21. etabında da 12 projeye yaklaşık 2 milyon 10 bin TL hibe sağlandı.",
+      "neYapmali": "Hibe almaya hak kazanan yatırımcılar sözleşme ve uygulama takvimini Uşak İl Tarım ve Orman Müdürlüğü ile birlikte takip etmeli; sonraki etaplara başvurmak isteyenler Bakanlığın yayımlayacağı uygulama rehberini izlemelidir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/usak-haberleri/usakta-129-milyon-tlyi-asan-hibe-destegi-529712825"
+        }
+      ]
+    },
+    {
+      "id": "karabuk-bulak-sevilmeyince-kusen-koyun-video-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-11",
+      "eklenme": "2026-12-11T20:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Karabük'te sevilmeyince arkasını dönüp kaçan koyunun görüntüleri sosyal medyada ilgi gördü",
+      "manset": "Sevilmeyince \"küstü\", kaçtı!",
+      "ozet": "Karabük merkeze bağlı Bulak köyünde Ömer Kandemir, hobi olarak beslediği Île de France ırkı koyunlarını yemledikten sonra dışarı saldı. Kandemir'in yalnızca iki koyunu sevip üçüncüsünü görmezden geldiği anlarda, ilgi görmeyen koyun arkasını dönüp zıplayarak uzaklaştı. Kandemir'in sosyal medyada paylaştığı bu görüntüler büyük ilgi topladı. Beş yıl önce Karabük'e yerleştiğini anlatan Kandemir, üç Fransız ırkı koyunla hayvancılığa adım attığını ve onlarla evcil hayvan gibi ilgilendiğini söyledi.",
+      "neYapmali": "Hobi amaçlı da olsa koyun besleyenler hayvanlarını küpeletip ilçe tarım ve orman müdürlüğüne kaydettirmeli, aşı takvimini veteriner hekimle birlikte takip etmelidir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/karabuk-haberleri/sevilmeyince-kusen-koyun-sosyal-medyada-gundem-oldu-529637493"
+        }
+      ]
+    },
     {
       "id": "marmarabirlik-ikinci-odeme-651-milyon-tl-toplam-1-241-milyar-2026",
       "kategori": "Piyasa",
@@ -3419,46 +3453,6 @@
       ],
       "gorsel": "assets/iha/edirne-kesan-begendik-mera-ustten-tohumlama-hayvan-gubresi-2026.jpg",
       "gorselKucuk": "assets/iha/edirne-kesan-begendik-mera-ustten-tohumlama-hayvan-gubresi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "balikesir-havran-sel-350-kucukbas-35-buyukbas-70-kovan-zarar-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-24",
-      "eklenme": "2026-11-24T20:11:00+03:00",
-      "motif": "sut",
-      "baslik": "Havran'da sel: Valilik 350 küçükbaş, 35 büyükbaş hayvan ve 70 arı kovanının zarar gördüğünü açıkladı",
-      "manset": "Selde \"350 küçükbaş\" zarar gördü",
-      "ozet": "Balıkesir'in Havran ilçesinde yaklaşık dört saat süren sağanakta metrekareye 90 kilogram yağış düştü, ilçe merkezi ve kırsal mahallelerde su baskınları ve yol kapanmaları yaşandı. Vali İsmail Ustaoğlu, Dereören ve İnönü mahallelerinde yaptığı incelemelerin ardından 112'ye 500'ü aşkın ihbar ulaştığını, bunların çoğunun mahsur kalan vatandaşlar ve zarar gören hayvanlarla ilgili olduğunu söyledi. Valiliğin ilk tespitlerine göre yaklaşık 350 küçükbaş, 35 büyükbaş hayvan ve 70 arı kovanı selden etkilendi, dere yatağındaki 10 kadar araç da zarar gördü. Can kaybı yaşanmadığı, zarar tespit çalışmalarının sürdüğü bildirildi.",
-      "neYapmali": "Hayvanı, kovanı ya da tarlası selden etkilenen üreticilerin kayıplarını fotoğraflayarak vakit kaybetmeden Havran İlçe Tarım ve Orman Müdürlüğü'ne ve muhtarlığa bildirmesi, TARSİM poliçesi olanların sigorta şirketine hasar ihbarında bulunması önerilir. Dere yatağı yakınındaki ahır ve ağılların yeni yağış uyarılarında boşaltılması, meteorolojik uyarıların takip edilmesi gerekir.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/sel-sulari-otomobilleri-agaclarin-uzerine-cikardi-521158456"
-        }
-      ],
-      "gorsel": "assets/iha/balikesir-havran-sel-350-kucukbas-35-buyukbas-70-kovan-zarar-2026.jpg",
-      "gorselKucuk": "assets/iha/balikesir-havran-sel-350-kucukbas-35-buyukbas-70-kovan-zarar-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bitlis-ahlat-yagis-don-patates-fasulye-zarar-tespiti-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-11-24",
-      "eklenme": "2026-11-24T20:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Ahlat'ta kar ve dondan zarar gören patates ve fasulye tarlalarında hasar tespiti başladı",
-      "manset": "Hasadı kalan tarlalara \"zarar tespiti\"",
-      "ozet": "Bitlis'in Ahlat ilçesinde son haftalarda etkili olan yoğun yağış ve kar, hasadı tamamlanamayan tarlalarda üreticiyi zor durumda bıraktı. Ahlat İlçe Tarım ve Orman Müdürlüğü teknik ekipleri, özellikle patates ve fasulye ekili alanlarda zararı belirlemek için sahada inceleme yapıyor. Ahlat Kaymakamlığı, ekiplerin üreticilerle tek tek görüşerek ürün kayıplarını kayıt altına aldığını, saha çalışması bitince verilerin raporlanacağını ve gerekli işlemlerin başlatılacağını duyurdu.",
-      "neYapmali": "Ürünü tarlada kalan Ahlatlı üreticilerin ilçe tarım müdürlüğü ekiplerine parsel bilgisi ve ÇKS kaydıyla birlikte zararlarını bildirmesi, TARSİM poliçesi varsa hasar ihbarını ayrıca yapması önerilir.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/bitlis-haberleri/ahlatta-yagis-ve-dondan-etkilenen-tarim-arazilerinde-zarar-tespit-calismalari-521119959"
-        }
-      ],
-      "gorsel": "assets/iha/bitlis-ahlat-yagis-don-patates-fasulye-zarar-tespiti-2026.jpg",
-      "gorselKucuk": "assets/iha/bitlis-ahlat-yagis-don-patates-fasulye-zarar-tespiti-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
