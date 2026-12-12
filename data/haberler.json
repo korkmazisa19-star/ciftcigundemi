@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-12T15:11:00+03:00",
+  "guncelleme": "2026-12-12T20:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,47 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "erzincan-yaylada-karda-mahsur-1300-koyun-3-coban-kurtarildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-12T20:11:00+03:00",
+      "motif": "koyun",
+      "baslik": "Erzincan'da yaylada kara gömülen 1.300 koyun ve 3 çoban kamyonlarla kurtarıldı",
+      "manset": "Yaylada kar \"80 santim\", sürü mahsur",
+      "ozet": "Erzincan'da etkili olan kar yağışı yaylalarda kar kalınlığını 80 santime kadar çıkardı, geceleri sıcaklık eksi 18 dereceye kadar düştü. Yolların kapanmasıyla yaklaşık 1.300 koyun ve 3 çoban yaylada mahsur kaldı. Çevre köylerden gelenler hayvanlara ot, çobanlara yiyecek taşıdı. Ekiplerin yolu açmasının ardından bölgeye gönderilen kamyonlarla koyunlar güvenli alana taşındı. Üreticiler, yüksek yem maliyeti yüzünden sürüyü yaylada tutmaya çalıştıklarını ve ani karın kendilerini hazırlıksız yakaladığını anlattı.",
+      "neYapmali": "Yayladaki sürüleri kar tahmini öncesinde köye indirin, MGM uyarılarını takip edin; yol kapanmalarında muhtarlık ve il özel idaresiyle iletişime geçin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-kar-nedeniyle-yaylada-mahsur-kalan-bin-300-koyun-ve-3-coban-kurtarildi-530050900"
+        }
+      ],
+      "gorsel": "assets/iha/erzincan-yaylada-karda-mahsur-1300-koyun-3-coban-kurtarildi-2026.jpg",
+      "gorselKucuk": "assets/iha/erzincan-yaylada-karda-mahsur-1300-koyun-3-coban-kurtarildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/erzincan-yaylada-karda-mahsur-1300-koyun-3-coban-kurtarildi-2026.mp4"
+    },
+    {
+      "id": "sanliurfa-buyuksehir-25-bin-fistik-fidani-yuzde-85-hibe-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-12T20:10:00+03:00",
+      "motif": "tohum",
+      "baslik": "Şanlıurfa Büyükşehir, Urfa fıstığı için çiftçilere yüzde 85 hibeli 25 bin fidan dağıttı",
+      "manset": "Fıstık fidanında \"yüzde 85\" hibe",
+      "ozet": "Şanlıurfa Büyükşehir Belediyesi, Urfa fıstığının üretim alanını genişletmek ve girdi maliyetini düşürmek için yüzde 85 hibeli fidan dağıtım projesi yürütüyor. Bu kapsamda belediyenin Akçakale İşletmesi'nde bıttım ve menengiç tohumundan yetiştirilen bir yaşındaki 25 bin tüplü fıstık fidanı, Eyyübiye İşletmesi'nde çiftçilere teslim edildi. Üreticiler, artan girdi maliyetleri karşısında desteğin üretime katkı sağlayacağını söyledi. Belediye, destek projelerini sürdüreceğini açıkladı.",
+      "neYapmali": "Şanlıurfa'daki üreticiler sonraki dağıtım dönemleri için Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi Başkanlığı'na başvuru koşullarını sorabilir; tüplü fidanları dikimden önce sulama ve toprak hazırlığını yapın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sanliurfa-haberleri/sanliurfada-ciftcilere-25-bin-fistik-fidani-destegi-530212786"
+        }
+      ],
+      "gorsel": "assets/iha/sanliurfa-buyuksehir-25-bin-fistik-fidani-yuzde-85-hibe-2026.jpg",
+      "gorselKucuk": "assets/iha/sanliurfa-buyuksehir-25-bin-fistik-fidani-yuzde-85-hibe-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "mus-catbasi-camurlu-tarlada-pancar-elle-sokuluyor-2026",
       "kategori": "Bitkisel Üretim",
@@ -3425,43 +3466,6 @@
       "gorsel": "assets/iha/kirklareli-tagem-bugday-yulaf-macar-figi-demonstrasyon-ekimi-2026.jpg",
       "gorselKucuk": "assets/iha/kirklareli-tagem-bugday-yulaf-macar-figi-demonstrasyon-ekimi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzurum-ticaret-borsasi-hayvan-pazarlari-kapali-kredi-faizsiz-erteleme-cagrisi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-25T20:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Erzurum Ticaret Borsası: Hayvan pazarları kapandı, ticaret yüzde 90 düştü; zirai krediler faizsiz ertelensin",
-      "manset": "Hayvan ticareti \"yüzde 90\" düştü",
-      "ozet": "Erzurum Ticaret Borsası Yönetim Kurulu Başkanı Hakan Oral, bölgede görülen hayvan hastalıkları nedeniyle çok sayıda hayvan pazarının kapatıldığını ve hayvancılığa dayalı ticari hacmin yaklaşık yüzde 90 azaldığını söyledi. Oral, daralmanın yetiştiricinin yanı sıra tüccardan yem tedarikçisine ve nakliyeciye kadar geniş bir kesimi etkilediğini belirtti. Gelir elde edemeyen üreticinin kredi taksitlerini ödemekte zorlandığını vurgulayan Oral, tarım ve hayvancılıkta kullanılan zirai kredilerin faizsiz ertelenmesi için ilgili bakanlıklara ve finans kuruluşlarına çağrıda bulundu. Açıklama bir talep niteliğinde; kredi koşullarında şu an resmi bir değişiklik yok.",
-      "neYapmali": "Ödeme güçlüğü çeken yetiştiriciler, mevcut yapılandırma ve erteleme imkânlarını Ziraat Bankası şubesinden ya da Tarım Kredi Kooperatifi'nden yazılı olarak öğrenmeli; hayvan hareketlerinde il ve ilçe tarım müdürlüğünün karantina duyurularını takip etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzurum-haberleri/etb-baskani-hakan-oraldan-tarim-ve-hayvancilik-sektoru-icin-faizsiz-kredi-erteleme-cagrisi-521721628"
-        }
-      ],
-      "gorsel": "assets/iha/erzurum-ticaret-borsasi-hayvan-pazarlari-kapali-kredi-faizsiz-erteleme-cagrisi-2026.jpg",
-      "gorselKucuk": "assets/iha/erzurum-ticaret-borsasi-hayvan-pazarlari-kapali-kredi-faizsiz-erteleme-cagrisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adiyaman-zeytin-bereketi-1-milyon-fidan-ilk-etap-350-bin-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-25T20:08:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Adıyaman'da 1 milyon zeytin fidanı hedefi: İlk etapta 350 bin fidan toprakla buluştu",
-      "manset": "Bir yılda \"1 milyon\" zeytin ağacı",
-      "ozet": "Adıyaman'da başlatılan Zeytin Bereketi Projesi kapsamında ilk etapta 350 bin zeytin fidanı dikildi. Merkeze bağlı Bağpınar köyündeki programa Vali Abdullah Küçük ve kurum temsilcileri katıldı. İl Tarım ve Orman Müdürü Abdulkadir Akkan, ildeki zeytin alanının 2014'teki 20 bin dekardan bugün 44 bin dekara çıktığını ve yıllık üretim kapasitesinin 5 bin tona ulaştığını aktardı. Vali Küçük, gelecek yıl sonuna kadar 1 milyon ağaç daha dikilerek alanın 69 bin dekara, ağaç sayısının da 2,5 milyona çıkarılmasının hedeflendiğini söyledi.",
-      "neYapmali": "Projeden fidan almak ya da yeni zeytinlik kurmak isteyen Adıyamanlı üreticiler, başvuru koşullarını ve dağıtım takvimini İl ya da İlçe Tarım ve Orman Müdürlüğü'nden öğrenmeli; dikimden önce toprak analizi yaptırmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adiyaman-haberleri/adiyamanda-1-milyon-zeytin-fidani-icin-ilk-adim-atildi-521665500"
-        }
-      ]
     },
     {
       "id": "trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026",
