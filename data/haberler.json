@@ -73,7 +73,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/batman-haberleri/batmanda-kardan-kapanan-yolda-hayvanlariyla-birlikte-mahsur-kalan-besici-aile-kurtarildi-529799835"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026.jpg",
+      "gorselKucuk": "assets/iha/batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026.mp4"
     },
     {
       "id": "balikesir-ayvalik-bagyuzu-yangindan-etkilenen-bag-ureticilerine-asma-fidani-2026",
@@ -90,7 +94,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/balikesir-haberleri/balikesir-buyuksehir-bagyuzunde-ureticilere-asma-fidani-dagitti-529777912"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/balikesir-ayvalik-bagyuzu-yangindan-etkilenen-bag-ureticilerine-asma-fidani-2026.jpg",
+      "gorselKucuk": "assets/iha/balikesir-ayvalik-bagyuzu-yangindan-etkilenen-bag-ureticilerine-asma-fidani-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kutahya-pazarlar-elma-ayva-ureticinin-elinde-kaldi-2026",
