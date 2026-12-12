@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-12T08:09:00+03:00",
+  "guncelleme": "2026-12-12T12:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "duzce-3-aricilik-projesine-3-3-milyon-tl-kkyp-hibesi-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-12T12:09:00+03:00",
+      "motif": "kovan",
+      "baslik": "Düzce'de üç arıcıya kırsal kalkınma programından 3,3 milyon liralık hibe",
+      "manset": "Genç arıcıya \"yüzde 70\" hibe",
+      "ozet": "Düzce'de Kırsal Kalkınma Yatırım Programı'nın 17. etabında üç arıcılık projesi için hibe sözleşmeleri imzalandı. Toplam yatırım bedeli 5 milyon 119 bin lira olan projelere yaklaşık 3,3 milyon lira hibe verilecek. Akbıyıklar köyündeki genç arıcı modernizasyon projesi, eğitimli genç yatırımcı kapsamında yüzde 70 oranla 1 milyon 857 bin 23 lira destek alacak. Hocaoğlu köyündeki modernizasyon projesine 972 bin 209 lira, Hacıahmetler köyündeki bal ve arı üretimi projesine 507 bin 605 lira hibe ayrıldı. İl Tarım ve Orman Müdürü Esra Uzun, desteklerle genç ve kadın üreticilerin arıcılık yatırımlarının güçlendirildiğini söyledi.",
+      "neYapmali": "Arıcılık yatırımı planlayan üreticiler, Kırsal Kalkınma Yatırım Programı'nın yeni etap duyurularını ve genç ya da kadın yatırımcılara tanınan yüksek hibe oranlarını il tarım ve orman müdürlüğünden takip edebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/duzce-haberleri/duzcede-3-aricilik-yatirimina-3-3-milyon-tl-hibe-destegi-530077021"
+        }
+      ]
+    },
+    {
+      "id": "kayseri-tomarza-kabak-cekirdegi-ab-cografi-isaret-yolunda-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-12T12:08:00+03:00",
+      "motif": "tohum",
+      "baslik": "Tomarza kabak çekirdeği Avrupa Birliği tescili için ilk adımı attı",
+      "manset": "Tomarza çekirdeği \"Avrupa\" yolunda",
+      "ozet": "Türkiye'de coğrafi işaretle korunan Tomarza Kabak Çekirdeği için Avrupa Birliği tescil süreci başlatılıyor. Kayseri'nin Tomarza ilçesinde yapılan ön değerlendirme toplantısında, başvurunun nasıl hazırlanacağı ve hangi adımların izleneceği konuşuldu. Toplantıya ilçe tarım ve orman müdürlüğü yöneticileri, Bakanlığın Tarım Reformu Genel Müdürlüğüne bağlı tarımsal pazarlama uzmanları, Tomarza Ziraat Odası ve Tomarza Kabak Çekirdeği Üreticileri Birliği temsilcileri ile üreticiler katıldı. AB tescilinin ürünün yurt dışında tanınmasını kolaylaştırması ve ilçe ekonomisine katkı sunması bekleniyor.",
+      "neYapmali": "Tomarza'da kabak çekirdeği üreten çiftçiler, tescil sürecindeki üretim ve kayıt şartlarını öğrenmek için Tomarza Kabak Çekirdeği Üreticileri Birliği'ne ya da Tomarza İlçe Tarım ve Orman Müdürlüğü'ne başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kayseri-haberleri/tomarza-kabak-cekirdegi-avrupa-birligi-cografi-isaret-tescil-yolunda-530105154"
+        }
+      ]
+    },
     {
       "id": "batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026",
       "kategori": "Hayvancılık",
@@ -3421,46 +3455,6 @@
       ],
       "gorsel": "assets/iha/adana-yuregir-ziraat-odasi-kredi-borcu-faizsiz-erteleme-talebi-2026.jpg",
       "gorselKucuk": "assets/iha/adana-yuregir-ziraat-odasi-kredi-borcu-faizsiz-erteleme-talebi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "taris-pamuk-birligi-mahkeme-denetim-kayyumu-atadi-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-25T12:09:00+03:00",
-      "motif": "pamuk",
-      "baslik": "Tariş Pamuk Birliği'ne mahkeme kararıyla denetim kayyumu atandı",
-      "manset": "Tariş Pamuk Birliği'ne \"kayyum\" kararı",
-      "ozet": "İzmir 5. Asliye Ticaret Mahkemesi, Söke'deki 131 No'lu pamuk ve yağlı tohumlar kooperatifinin başvurusu üzerine Tariş Pamuk Birliği hakkındaki ihtiyati tedbir talebini kısmen kabul etti. İHA'nın aktardığı karara göre birliğin olağan işletme giderleri dışındaki avans, borçlanma, taşınmaz ve iştirak devri, rehin ve ipotek gibi işlemleri, mahkemenin atadığı bir YMM bilirkişinin denetim kayyumu onayına bağlandı. Tedbirin uygulanması 500 bin liralık teminatın yatırılması şartına bağlı tutuldu. Birlik yöneticileri hakkında, 2024'te bir şirkete verilen 57 milyon liralık avans nedeniyle görevi kötüye kullanma suçlamasıyla İzmir'de açılan kamu davası sürüyor.",
-      "neYapmali": "Tariş Pamuk Birliği'ne ortak kooperatiflerdeki üreticiler alacak ve ödemelerle ilgili gelişmeleri kendi kooperatiflerinden ve birliğin resmî duyurularından takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/mahkeme-taris-pamuk-birligine-kayyim-atanmasina-karar-verdi-521509276"
-        }
-      ],
-      "gorsel": "assets/iha/taris-pamuk-birligi-mahkeme-denetim-kayyumu-atadi-2026.jpg",
-      "gorselKucuk": "assets/iha/taris-pamuk-birligi-mahkeme-denetim-kayyumu-atadi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "batman-sason-ahir-yangini-109-keci-telef-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-25T12:08:00+03:00",
-      "motif": "sut",
-      "baslik": "Sason'da ahır yangını: Besici ailenin 109 keçisi telef oldu",
-      "manset": "Ailenin geçim kaynağı \"109 keçi\" yandı",
-      "ozet": "Batman'ın Sason ilçesinde bir besici aileye ait ahırda sabaha karşı yangın çıktı ve İHA'nın aktardığına göre 109 keçi telef oldu. Yangından kurtulan hayvanlar da yoğun dumandan etkilendi. Yazları Karayün köyünde hayvancılık yapan aile, kış aylarında kar nedeniyle hayvanlarını ilçe merkezindeki ahırda besliyordu. Keçilerin tek geçim kaynakları olduğunu söyleyen aile, yetkililerden yardım istedi. Yangının çıkış nedeni araştırılıyor.",
-      "neYapmali": "Kış aylarında ahırlarda elektrik tesisatını, ısıtıcıları ve kuru ot yığınlarını kontrol edin; hayvanlarınızı TARSİM hayvan hayat sigortası ile güvenceye almayı değerlendirin ve olası zararlar için il/ilçe tarım müdürlüğüne başvurun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/batman-haberleri/batmanda-ahir-yangininda-109-keci-telef-oldu-521558917"
-        }
-      ],
-      "gorsel": "assets/iha/batman-sason-ahir-yangini-109-keci-telef-2026.jpg",
-      "gorselKucuk": "assets/iha/batman-sason-ahir-yangini-109-keci-telef-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
