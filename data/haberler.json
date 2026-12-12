@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-12T20:11:00+03:00",
+  "guncelleme": "2026-12-12T23:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "balikesir-havran-selzede-yetistiricilere-hayvan-cadiri-dagitildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-12T23:11:00+03:00",
+      "motif": "sut",
+      "baslik": "Havran'da selde ahırı yıkılan yetiştiricilere hayvan çadırı verildi",
+      "manset": "Ahırı selde yıkılana \"çadır\" desteği",
+      "ozet": "Balıkesir'in Havran ilçesinde 23 Kasım'da yaşanan selde ahırları zarar gören ve hayvan kaybeden yetiştiricilere hayvan çadırı dağıtıldı. Çadırlar Tarım ve Orman Bakanlığı'ndan temin edildi ve Havran İlçe Tarım ve Orman Müdürlüğü ekiplerince teslim edildi. Dağıtım, selden en çok etkilenen İnönü ve Çamdibi mahallelerindeki hayvancılıkla uğraşan üreticileri kapsadı. Müdürlük, dağıtımın tamamlandığını duyurdu.",
+      "neYapmali": "Selde ahırı ya da hayvanı zarar gören yetiştiriciler zararlarını ilçe tarım ve orman müdürlüğüne kayıt ettirmeli; TARSİM sigortası olanlar hasar ihbarını sigorta şirketine de yapmalıdır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/balikesir-haberleri/havranda-selden-etkilenen-yetistiricilere-hayvan-cadiri-dagitildi-530199513"
+        }
+      ],
+      "gorsel": "assets/iha/balikesir-havran-selzede-yetistiricilere-hayvan-cadiri-dagitildi-2026.jpg",
+      "gorselKucuk": "assets/iha/balikesir-havran-selzede-yetistiricilere-hayvan-cadiri-dagitildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "duzce-6-yilda-37-projeyle-39-milyon-tl-tarimsal-destek-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-12T23:10:00+03:00",
+      "motif": "para",
+      "baslik": "Düzce'de atıl araziler için 6 yılda 37 proje: 2 bin 383 çiftçiye destek",
+      "manset": "6 yılda \"2.383\" çiftçiye destek",
+      "ozet": "Düzce'de Tarım Arazilerinin Kullanımının Etkinleştirilmesi Projeleri kapsamında 2021-2026 döneminde 37 proje tamamlandı ve 2 bin 383 çiftçi yararlandı. Projelerin gerçekleşen bütçesi 20 milyon 305 bin 403 TL olurken, 4 Aralık 2026 dolar kuruyla güncellenen toplam 39 milyon 74 bin 950 TL'ye ulaştı. Üreticilere yaklaşık 1,98 milyon sebze fidesi, bin 500 meyve fidanı, 95 ton hububat ve 222,76 ton çeltik tohumu verildi. Ayrıca 236 su deposu ve sulama sistemi, 921 tarımsal alet ve 472 paket ilaç-gübre desteği sağlandı. İl Tarım ve Orman Müdürü Esra Uzun, projelerin süreceğini açıkladı.",
+      "neYapmali": "Düzce'de işlenmeyen arazisi olan üreticiler yeni dönem fide, tohum ve sulama destekleri için ilçe tarım ve orman müdürlüklerinden proje duyurularını takip edebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/duzce-haberleri/duzcede-6-yilda-39-milyon-tllik-tarimsal-destek-saglandi-530077017"
+        }
+      ],
+      "gorsel": "assets/iha/duzce-6-yilda-37-projeyle-39-milyon-tl-tarimsal-destek-2026.jpg",
+      "gorselKucuk": "assets/iha/duzce-6-yilda-37-projeyle-39-milyon-tl-tarimsal-destek-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "erzincan-yaylada-karda-mahsur-1300-koyun-3-coban-kurtarildi-2026",
       "kategori": "Hayvancılık",
@@ -3425,46 +3465,6 @@
       ],
       "gorsel": "assets/iha/erzincan-tulum-peyniri-81-il-81-urun-paydas-toplantisi-2-aralik-2026.jpg",
       "gorselKucuk": "assets/iha/erzincan-tulum-peyniri-81-il-81-urun-paydas-toplantisi-2-aralik-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "trabzon-fao-iklime-dayanikli-zeytin-yerel-cesit-projesi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-25T23:09:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Trabzon'da FAO ile ortak proje: Karadeniz zeytini iklim değişikliğine karşı korunacak",
-      "manset": "Karadeniz zeytinine \"FAO\" kalkanı",
-      "ozet": "Trabzon İl Tarım ve Orman Müdürlüğü, Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO) ile Karadeniz'de iklim değişikliğine dayanıklı zeytin üretimini güçlendirmeyi amaçlayan bir projeye başladı. Projenin açılış çalıştayı paydaşların katılımıyla çevrim içi yapıldı. İl Müdürü İsa Kaplan, bölgenin iklimine uyum sağlamış yerel zeytin çeşitlerinin genetik kaynak olarak korunacağını ve dayanıklı üretim yöntemlerinin geliştirileceğini anlattı. Çalıştayda FAO uzmanlarıyla projenin hedefleri, faaliyetleri ve uygulama yol haritası belirlendi.",
-      "neYapmali": "Karadeniz'de zeytin yetiştiren üreticiler, projedeki eğitim ve uygulama çalışmalarına katılım için Trabzon İl Tarım ve Orman Müdürlüğü ile ilçe müdürlüklerinden bilgi alabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/trabzon-haberleri/karadeniz-bolgesinde-iklim-degisikligine-dayanikli-zeytin-uretilecek-521548723"
-        }
-      ],
-      "gorsel": "assets/iha/trabzon-fao-iklime-dayanikli-zeytin-yerel-cesit-projesi-2026.jpg",
-      "gorselKucuk": "assets/iha/trabzon-fao-iklime-dayanikli-zeytin-yerel-cesit-projesi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kirklareli-tagem-bugday-yulaf-macar-figi-demonstrasyon-ekimi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-25T23:08:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kırklareli'de yerli buğday, yulaf ve Macar fiği çeşitleri demonstrasyon tarlalarında denendi",
-      "manset": "Yerli tohum \"tarlada\" sınavda",
-      "ozet": "Kırklareli'nin birçok ilçesinde yerli tohum çeşitlerini yaygınlaştırmak için arazi incelemeleri ve demonstrasyon ekimleri yapıldı. Lüleburgaz'da buğday ve kanola alanlarında gelişim gözlemleri yapılırken Pehlivanköy'de TAGEM'den sağlanan buğday çeşitleri ekildi. Vize'de yerli Halkalı ve Kuşak yulaf çeşitleri, Babaeski'de ise Trakya Tarımsal Araştırma Enstitüsü'nün geliştirdiği Macar fiği bölge koşullarında denenmek üzere toprağa bırakıldı. Çalışmalarla üreticilere alternatif çeşitlerin tanıtılması amaçlanıyor.",
-      "neYapmali": "Yeni çeşitleri merak eden üreticiler, demonstrasyon tarlalarının sonuçlarını ve tohum temin imkânlarını ilçe tarım ve orman müdürlüklerinden takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kirklareli-haberleri/kirklarelinde-tarim-arazilerinde-uretim-ve-demonstrasyon-calismalari-suruyor-521607051"
-        }
-      ],
-      "gorsel": "assets/iha/kirklareli-tagem-bugday-yulaf-macar-figi-demonstrasyon-ekimi-2026.jpg",
-      "gorselKucuk": "assets/iha/kirklareli-tagem-bugday-yulaf-macar-figi-demonstrasyon-ekimi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
