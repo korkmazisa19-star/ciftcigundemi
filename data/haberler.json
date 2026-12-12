@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mus-haberleri/musta-pancar-ureticisinin-kar-ve-camurla-imtihani-530081708"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mus-catbasi-camurlu-tarlada-pancar-elle-sokuluyor-2026.jpg",
+      "gorselKucuk": "assets/iha/mus-catbasi-camurlu-tarlada-pancar-elle-sokuluyor-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "canakkale-bayramic-ciftci-400-kilo-ayvayi-bedava-dagitti-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/canakkale-haberleri/bayramicli-ciftci-400-kilo-ayvayi-bedava-dagitti-530146605"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/canakkale-bayramic-ciftci-400-kilo-ayvayi-bedava-dagitti-2026.jpg",
+      "gorselKucuk": "assets/iha/canakkale-bayramic-ciftci-400-kilo-ayvayi-bedava-dagitti-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "duzce-3-aricilik-projesine-3-3-milyon-tl-kkyp-hibesi-2026",
