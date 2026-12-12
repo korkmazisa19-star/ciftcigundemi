@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11T23:10:00+03:00",
+  "guncelleme": "2026-12-12T08:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-11",
+      "eklenme": "2026-12-12T08:09:00+03:00",
+      "motif": "koyun",
+      "baslik": "Sason'da kışlağa inen besici aile 130 hayvanıyla karda mahsur kaldı, yol açılınca kurtarıldı",
+      "manset": "130 hayvanla karda \"saatlerce\" beklediler",
+      "ozet": "Batman'ın Sason ilçesine bağlı Çakırpınar köyünün Konaklı mezrasından kışı Batman merkezde geçirmek için yola çıkan besici Veli Babayiğit ve çocukları, yoğun kar yağışı nedeniyle yolda kaldı. Ailenin yanında yaklaşık 120 küçükbaş ve 10 büyükbaş hayvan bulunuyordu. Köy muhtarı Sait Arslan'ın yardım istemesi üzerine İl Özel İdaresi ekipleri bölgeye gönderildi. Karla kapanan köy yolu açılınca mahsur kalan 3 araç yoluna devam etti; aile ilçe merkezine ulaştı, hayvanlar da yakındaki bir mezraya güvenle götürüldü.",
+      "neYapmali": "Kar yağışı sürerken sürü göçüne çıkmadan önce yol durumunu muhtarlık ve İl Özel İdaresi'nden öğrenin; mahsur kalırsanız 112 Acil Çağrı Merkezi'ni arayarak konumunuzu bildirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/batman-haberleri/batmanda-kardan-kapanan-yolda-hayvanlariyla-birlikte-mahsur-kalan-besici-aile-kurtarildi-529799835"
+        }
+      ]
+    },
+    {
+      "id": "balikesir-ayvalik-bagyuzu-yangindan-etkilenen-bag-ureticilerine-asma-fidani-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-11",
+      "eklenme": "2026-12-12T08:08:00+03:00",
+      "motif": "tohum",
+      "baslik": "Ayvalık'ta yangında bağı zarar gören üreticilere belediyeden asma fidanı",
+      "manset": "Yanan bağlara \"yeni asma\" fidanı",
+      "ozet": "Balıkesir Büyükşehir Belediyesi, Bağcılık Destekleme Programı kapsamında Ayvalık'ın Bağyüzü Mahallesi'ndeki üzüm üreticilerine asma fidanı dağıttı. Fidanlar, belediyenin kendi tesisi BAÇEM'de yılın başında üretildi. Belediye Başkanı Ahmet Akın, ağustos ayındaki yangınlarda bölgedeki bağların zarar gördüğünü, dağıtımın bu bağların yeniden kurulmasına katkı için yapıldığını söyledi. Belediye bir gün önce de yetiştiricilere damızlık koç dağıtmıştı.",
+      "neYapmali": "Yangından etkilenen bağ üreticileri, programdan yararlanma koşulları ve sonraki dağıtımlar için Balıkesir Büyükşehir Belediyesi'nin tarım birimine ve mahalle muhtarlığına başvurabilir; fidanları dikmeden önce toprak hazırlığı için il/ilçe tarım müdürlüğünden destek alın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/balikesir-haberleri/balikesir-buyuksehir-bagyuzunde-ureticilere-asma-fidani-dagitti-529777912"
+        }
+      ]
+    },
     {
       "id": "kutahya-pazarlar-elma-ayva-ureticinin-elinde-kaldi-2026",
       "kategori": "Piyasa",
@@ -3420,46 +3454,6 @@
       ],
       "gorsel": "assets/iha/batman-sason-ahir-yangini-109-keci-telef-2026.jpg",
       "gorselKucuk": "assets/iha/batman-sason-ahir-yangini-109-keci-telef-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "karabuk-safranbolu-safran-hasadi-56-kilo-rekolte-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-24",
-      "eklenme": "2026-11-25T08:11:00+03:00",
-      "motif": "tohum",
-      "baslik": "Safranbolu'da safran hasadı bitti: Bu yıl 56 kilo ürün bekleniyor",
-      "manset": "Kilosu \"1,4 milyon liraya\" kadar!",
-      "ozet": "Karabük'ün Safranbolu ilçesinde ve il genelinde safran hasadı son çiçeklerin toplanmasıyla tamamlandı. Üreticiler bu sezon yaklaşık 56 kilogram kuru safran elde etmeyi bekliyor. Toplanan çiçeklerden kırmızı tepecikler tek tek ayrılıp kurutularak ürün hazırlanıyor. Avrupa Birliği coğrafi işaret tescili bulunan Safranbolu safranının kilogramı 800 bin ile 1 milyon 400 bin lira arasında alıcı buluyor.",
-      "neYapmali": "Safran yetiştirmeyi düşünen üreticiler soğan temini ve dikim takvimi için il ya da ilçe tarım ve orman müdürlüğünden bilgi almalı; tescilli ürünü satarken coğrafi işaret ve etiket kurallarına uymalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/karabuk-haberleri/dunyanin-en-pahali-baharatinda-56-kilogram-rekolte-bekleniyor-521119964"
-        }
-      ],
-      "gorsel": "assets/iha/karabuk-safranbolu-safran-hasadi-56-kilo-rekolte-2026.jpg",
-      "gorselKucuk": "assets/iha/karabuk-safranbolu-safran-hasadi-56-kilo-rekolte-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "ardahan-aricilar-serka-mugla-marmaris-teknik-inceleme-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-24",
-      "eklenme": "2026-11-25T08:10:00+03:00",
-      "motif": "kovan",
-      "baslik": "Ardahanlı arıcılar Muğla'da örnek işletmeleri yerinde inceledi",
-      "manset": "Ardahan arıcısı \"çam balı\" diyarında",
-      "ozet": "Serhat Kalkınma Ajansı (SERKA), Ardahan'daki arıcılığın üretim kapasitesini artırmak için Muğla'ya teknik inceleme gezisi düzenledi. 19-22 Kasım'da Marmaris'te yapılan 9. Uluslararası Muğla Arıcılık ve Çam Balı Kongresi ile aynı günlere denk gelen programa Ardahan Arı Yetiştiricileri Birliği Başkanı ve üye arıcılar katıldı. Heyet, Marmaris İlçe Tarım ve Orman Müdürlüğü rehberliğinde örnek arılıklarda koloni yönetimini, petek ve arı keki üretimini, balın dolum, ambalaj ve kalite kontrol aşamalarını gördü. Katılımcılar kongrede arı sağlığı, bal kalitesi ve markalaşma konulu oturumları da izledi.",
-      "neYapmali": "Bölgedeki arıcılar benzer eğitim ve inceleme programlarından haberdar olmak için bağlı oldukları arı yetiştiricileri birliğini ve SERKA duyurularını takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ardahan-haberleri/serkadan-ardahan-aricilik-sektorune-yonelik-yurt-ici-teknik-inceleme-521006173"
-        }
-      ],
-      "gorsel": "assets/iha/ardahan-aricilar-serka-mugla-marmaris-teknik-inceleme-2026.jpg",
-      "gorselKucuk": "assets/iha/ardahan-aricilar-serka-mugla-marmaris-teknik-inceleme-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
