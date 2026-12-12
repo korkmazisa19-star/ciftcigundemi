@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-12T12:09:00+03:00",
+  "guncelleme": "2026-12-12T15:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "mus-catbasi-camurlu-tarlada-pancar-elle-sokuluyor-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-12T15:11:00+03:00",
+      "motif": "pancar",
+      "baslik": "Muş'ta çamura dönen tarlalara makine giremiyor, şeker pancarı soğukta imece usulü sökülüyor",
+      "manset": "Çamurda \"iki aydır\" pancar söküyorlar",
+      "ozet": "Muş merkeze bağlı Çatbaşı köyünde yağmur ve kar yağışı tarlaları balçığa çevirdi, iş makineleri araziye giremeyince şeker pancarı hasadı insan gücüne kaldı. Üreticiler yaklaşık 20-30 kişilik ekipler halinde, traktör ve kepçe desteğiyle imece usulü söküm yapıyor. Tarlada 70-80 ton civarında pancarı bulunan üretici Vedat Koçlardan, kampanyanın geç açılması nedeniyle iki aydır yağmur ve çamurla uğraştıklarını, hasadı yaklaşık üç günde bitirmeyi umduklarını anlattı. İşçiler molalarda tarla kenarında yaktıkları ateşle ısınıyor.",
+      "neYapmali": "Hasadı geciken pancar üreticileri, sevkiyat ve kabul takvimi için bağlı oldukları şeker fabrikasının bölge şefliğiyle görüşebilir; ürünün tarlada donmaması için söküm sonrası yığınları örtmek ve bekleme süresini kısa tutmak fireyi azaltabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mus-haberleri/musta-pancar-ureticisinin-kar-ve-camurla-imtihani-530081708"
+        }
+      ]
+    },
+    {
+      "id": "canakkale-bayramic-ciftci-400-kilo-ayvayi-bedava-dagitti-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-12T15:10:00+03:00",
+      "motif": "ayva",
+      "baslik": "Bayramiçli çiftçi bahçesinden topladığı 400 kilo ayvayı köylülere ücretsiz dağıttı",
+      "manset": "400 kilo ayva \"bedava\"!",
+      "ozet": "Çanakkale'nin Bayramiç ilçesine bağlı Yahşieli köyünde yaşayan çiftçi Necati Özden, 12 dönümlük bahçesinden topladığı yaklaşık 400 kilogram ayvayı köy meydanında karşılıksız dağıttı. Özden, bahçesine de ürünün parasız olduğunu ve isteyenin gönül rahatlığıyla yiyebileceğini anlatan esprili bir yazı astı. Aynı bahçedeki 60 zeytin ağacının meyvesini de isteyenlerin toplayabileceğini söyleyen çiftçi, kendisi için paranın önemli olmadığını dile getirdi. Ayvalardan payını alan köylüler ise Özden'e teşekkür etti.",
+      "neYapmali": "Satılamayan ya da elde kalan ürünü olan üreticiler, belediyelerin ve gıda bankalarının ihtiyaç sahiplerine yönelik bağış kanallarını da değerlendirebilir; bağış yapılacak ürünün sağlıklı ve hasarsız olmasına dikkat edilmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/canakkale-haberleri/bayramicli-ciftci-400-kilo-ayvayi-bedava-dagitti-530146605"
+        }
+      ]
+    },
     {
       "id": "duzce-3-aricilik-projesine-3-3-milyon-tl-kkyp-hibesi-2026",
       "kategori": "Hibe",
@@ -3422,46 +3456,6 @@
           "url": "https://www.iha.com.tr/adiyaman-haberleri/adiyamanda-1-milyon-zeytin-fidani-icin-ilk-adim-atildi-521665500"
         }
       ]
-    },
-    {
-      "id": "konya-karapinar-pancar-hasadi-yuzde-80-misir-nem-sorunu-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-25T15:11:00+03:00",
-      "motif": "pancar",
-      "baslik": "Karapınar'da pancar hasadı yüzde 80'e ulaştı, mısırda yüksek nem hasadı durdurdu",
-      "manset": "Mısır tarlası \"yarı yarıya\" hasat bekliyor",
-      "ozet": "Konya'nın Karapınar ilçesinde şeker pancarı hasadının yaklaşık yüzde 80'i tamamlandı. Karapınar Ziraat Odası Başkanı Durmuş Üner'in verdiği bilgiye göre sökülen pancarın yaklaşık yarısı taşındı ve ilçeden Ereğli Şeker Fabrikası'na günde 8-10 bin ton pancar gönderiliyor. Mısırda ise dane nemi düşmediği için hasat ağır ilerliyor; odanın teknik danışmanı Prof. Dr. Süleyman Soylu, ilçedeki mısır alanlarının yüzde 50-60'ında hasadın henüz yapılamadığını söyledi. Soylu, nemi yüzde 20'nin üzerindeki mısıra alıcı bulmanın zorlaştığını ve beklenen don olaylarının nemin düşmesine yardımcı olabileceğini belirtti.",
-      "neYapmali": "Mısır üreticileri hasattan önce dane nemini ölçtürmeli, kurutma ve alım koşullarını ziraat odası ile alıcılardan teyit etmeli. Pancar üreticileri sevkiyat sırası için fabrika bölge şefliğiyle iletişimde kalmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/konya-haberleri/karapinarda-pancar-hasadinda-yuzde-80e-ulasildi-misirda-nem-sorunu-suruyor-521611642"
-        }
-      ],
-      "gorsel": "assets/iha/konya-karapinar-pancar-hasadi-yuzde-80-misir-nem-sorunu-2026.jpg",
-      "gorselKucuk": "assets/iha/konya-karapinar-pancar-hasadi-yuzde-80-misir-nem-sorunu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adana-yuregir-ziraat-odasi-kredi-borcu-faizsiz-erteleme-talebi-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-25T15:10:00+03:00",
-      "motif": "para",
-      "baslik": "Yüreğir Ziraat Odası: Çiftçinin kredi borcu faizsiz ertelensin, yeni kredi şartı kalksın",
-      "manset": "Kredi için \"eski borç\" şartı kalksın",
-      "ozet": "Adana'daki Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan, finansman sıkıntısı çeken çiftçilerin Ziraat Bankası kredi borçlarının faizsiz ertelenmesini istedi. Doğan, yeni kredi kullanabilmek için mevcut borcun kapatılması şartının kaldırılması gerektiğini söyledi. Artan maliyetler ve ürünün değerinde satılamaması nedeniyle üreticinin gelir ile gideri arasındaki farkın açıldığını belirten Doğan, bu tablonun sürmesi halinde birçok çiftçinin üretimden çekilebileceği uyarısında bulundu. Açıklama bir talep niteliğinde olup kredi koşullarında şu an için resmi bir değişiklik bulunmuyor.",
-      "neYapmali": "Kredi borcu olan üreticiler, yapılandırma ve erteleme seçeneklerini bağlı oldukları Ziraat Bankası şubesinden ya da Tarım Kredi Kooperatifi'nden yazılı olarak öğrenmeli; resmi bir karar açıklanmadan ödeme planını aksatmamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/baskan-dogan-ureticiye-yeni-finansman-imkanin-saglanmalidir-521555645"
-        }
-      ],
-      "gorsel": "assets/iha/adana-yuregir-ziraat-odasi-kredi-borcu-faizsiz-erteleme-talebi-2026.jpg",
-      "gorselKucuk": "assets/iha/adana-yuregir-ziraat-odasi-kredi-borcu-faizsiz-erteleme-talebi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026",
