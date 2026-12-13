@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-12T23:11:00+03:00",
+  "guncelleme": "2026-12-13T08:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-13T08:10:00+03:00",
+      "motif": "elma",
+      "baslik": "Karaman'da rekor rekolte sonrası elmalar dalında kaldı: Tüccar kaporayı yakıp gelmedi",
+      "manset": "Sanayi elması \"2 liraya\" düştü",
+      "ozet": "Bu yıl 800 bin tonu aşan rekolteyle üretim rekoru kırılan Karaman'da, fiyatların düşmesiyle bazı bahçelerde elmalar toplanmadan dalında kaldı. Karaman Ziraat Odası Başkanı Mehmet Bayram, bazı tüccarların üreticiyle anlaşıp kapora verdiğini, ancak piyasa oluşmayınca kaporayı gözden çıkarıp ürünü almaya gelmediğini anlattı. Bayram'ın aktardığına göre meyve suyu fabrikalarına giden sanayilik elmanın kilosu zaman zaman 3 liradan 2 liraya kadar geriledi. Bayram, görüştüğü 15-20 üreticinin benzer sorunu yaşadığını, sıkıntının hem merkezde hem Akçaşehir bölgesinde görüldüğünü belirtti. Geçen yıl dondan dolayı üretimin neredeyse hiç olmadığı kentte bu yıl tablo tersine döndü.",
+      "neYapmali": "Tüccarla yapılan alım anlaşmalarını yazılı sözleşmeye bağlayın ve teslim tarihini belirtin; satılamayan ürün için ziraat odası ve soğuk hava depolarıyla görüşerek depolama ya da meyve suyu fabrikasına toplu satış seçeneklerini değerlendirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/karaman-haberleri/karamanda-elma-dalinda-kaldi-530096113"
+        }
+      ]
+    },
+    {
+      "id": "bilecik-bozuyuk-kuzu-kokoreci-cografi-isaret-tescili-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-12",
+      "eklenme": "2026-12-13T08:09:00+03:00",
+      "motif": "koyun",
+      "baslik": "Bozüyük Kuzu Kokoreci coğrafi işaret tescili aldı, belgesi törenle teslim edildi",
+      "manset": "Bozüyük'ün kokoreci artık \"tescilli\"",
+      "ozet": "Bilecik'in Bozüyük ilçesine özgü Kuzu Kokoreci, coğrafi işaretle tescillendi. Tescil belgesi, Bozüyük'te düzenlenen törende Bilecik Valisi Faik Oktay Sözer ve Türk Patent ve Marka Kurumu Başkanı Prof. Dr. Muhammed Zeki Durak'ın katılımıyla takdim edildi. Törenin ardından yöresel ürünlerin sergilendiği stantlar gezildi. Vali Sözer, tescilin ilçenin gastronomi kültürüne ve tanıtımına katkı sunmasını dilediğini söyledi. Tescil, yöredeki kuzu yetiştiriciliği ve yerel üretici için de tanıtım fırsatı anlamına geliyor.",
+      "neYapmali": "Bölgedeki kuzu yetiştiricileri ve işletmeler, coğrafi işaretli ürünün üretim şartlarını ve denetim kurallarını Türk Patent ve Marka Kurumu ile il tarım ve orman müdürlüğünden öğrenerek tescil logosunu kullanma koşullarını takip edebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bilecik-haberleri/bozuyukun-meshur-kuzu-kokoreci-cografi-isaretle-tescillendi-530087842"
+        }
+      ]
+    },
     {
       "id": "balikesir-havran-selzede-yetistiricilere-hayvan-cadiri-dagitildi-2026",
       "kategori": "Hayvancılık",
@@ -3428,43 +3462,6 @@
       ],
       "gorsel": "assets/iha/mersin-buyuksehir-20-bin-sumak-fidani-yuzde-50-hibe-mut-gulnar-silifke-2026.jpg",
       "gorselKucuk": "assets/iha/mersin-buyuksehir-20-bin-sumak-fidani-yuzde-50-hibe-mut-gulnar-silifke-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "tarim-orman-bakanligi-2027-butce-tmo-226-milyar-odeme-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-26T08:12:00+03:00",
-      "motif": "para",
-      "baslik": "Bakan Yumaklı 2027 bütçesini sundu: TMO bu yıl üreticiye 226 milyar lira ödedi",
-      "manset": "Tarıma 2027'de \"1,3 trilyon\" lira",
-      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, bakanlığın 2027 bütçesini 25 Kasım'da TBMM Plan ve Bütçe Komisyonu'nda sundu. Yumaklı'nın verdiği bilgiye göre TMO bu yıl 769 noktada 12,3 milyon ton hububat alarak rekor kırdı ve 2026'da aldığı ürünler için üreticilere 226 milyar lira ödedi. Tarıma ayrılan toplam kaynak yüzde 39 artışla 2027'de 1 trilyon 305 milyar liraya çıkarılıyor; bakanlığın kendi bütçe teklifi ise 760 milyar 597 milyon lira. Yumaklı, yıl bitmeden IPARD kapsamında 40 milyon avroluk yeni bir çağrıya çıkılacağını, 2027'de 10 dekar ve altındaki seraların modernizasyonu için yeni bir proje başlatılacağını ve Kırsal Kalkınma Yatırım Programı'nın yenileneceğini açıkladı. Atıl arazileri üretime kazandırmayı amaçlayan TAKE projesinin de 2027'de 150 bin çiftçi ve 1,9 milyon dekara genişletileceği belirtildi.",
-      "neYapmali": "IPARD ve kırsal kalkınma çağrılarını kaçırmak istemeyen üreticiler il tarım ve orman müdürlükleri ile TKDK il koordinatörlüklerinin duyurularını izleyebilir; küçük sera sahipleri yeni modernizasyon projesinin şartları açıklandığında il müdürlüğünden bilgi alabilir.",
-      "kaynaklar": [
-        {
-          "ad": "Tarım ve Orman Bakanlığı",
-          "url": "https://www.tarimorman.gov.tr/Haber/7402/Tarim-Ve-Orman-Bakanliginin-2027-Yili-Butcesi-Tbmm-Plan-Ve-Butce-Komisyonunda"
-        }
-      ]
-    },
-    {
-      "id": "erzincan-tulum-peyniri-81-il-81-urun-paydas-toplantisi-2-aralik-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-25",
-      "eklenme": "2026-11-26T08:11:00+03:00",
-      "motif": "sut",
-      "baslik": "Erzincan tulum peyniri için üretici ve paydaşlar 2 Aralık'ta bir araya geliyor",
-      "manset": "Tulum peyniri için \"2 Aralık\" buluşması",
-      "ozet": "Erzincan'ın coğrafi işaretli ürünü tulum peynirinin üretimden pazarlamaya kadar yaşadığı sorunları konuşmak için bir paydaş toplantısı düzenlenecek. Anadoludakiler 81 İl 81 Ürün Programı kapsamındaki toplantı, 2 Aralık 2026 Çarşamba günü 13.00 ile 17.00 saatleri arasında Erzincan'da bir otelin toplantı salonunda yapılacak. Katılımcılar dört ayrı tematik masada üretim kapasitesinin artırılması, ürüne katma değer kazandırılması ve peynirin daha geniş pazarlara ulaştırılması üzerine çözüm önerilerini tartışacak.",
-      "neYapmali": "Tulum peyniri üreten ya da mandıraya süt veren Erzincanlı üreticiler, toplantıya katılım ve görüş iletme imkânı için Erzincan İl Tarım ve Orman Müdürlüğü'nden ya da bağlı oldukları üretici birliğinden bilgi alabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincan-tulum-peyniri-icin-sektor-paydaslari-bir-araya-geliyor-521772740"
-        }
-      ],
-      "gorsel": "assets/iha/erzincan-tulum-peyniri-81-il-81-urun-paydas-toplantisi-2-aralik-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-tulum-peyniri-81-il-81-urun-paydas-toplantisi-2-aralik-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
