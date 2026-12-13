@@ -73,7 +73,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/bolu-haberleri/cep-telefonunu-satip-koyun-aldi-fabrikadaki-isini-birakip-suru-sahibi-oldu-530589525"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/bolu-telefonunu-satip-koyun-alan-genc-suru-sahibi-oldu-2026.jpg",
+      "gorselKucuk": "assets/iha/bolu-telefonunu-satip-koyun-alan-genc-suru-sahibi-oldu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/bolu-telefonunu-satip-koyun-alan-genc-suru-sahibi-oldu-2026.mp4"
     },
     {
       "id": "sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026",
@@ -90,7 +94,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/sirnak-haberleri/sirnakta-aricilarin-zorlu-kis-mesaisi-basladi-530603148"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026.jpg",
+      "gorselKucuk": "assets/iha/sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026",
