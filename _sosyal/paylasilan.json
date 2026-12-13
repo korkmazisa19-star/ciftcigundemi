@@ -5049,6 +5049,16 @@
       "facebook": "atlandi",
       "deneme": 0,
       "zaman": "2026-12-12T23:27:00+03:00"
+    },
+    "karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026": {
+      "facebook": "ok",
+      "facebook_hikaye": "ok",
+      "deneme": 1,
+      "zaman": "2026-12-13T08:27:00+03:00",
+      "linkler": {
+        "facebook": "https://www.facebook.com/reel/2140783443235640/"
+      },
+      "stil": "rakam"
     }
   }
 }
