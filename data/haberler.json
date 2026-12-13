@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T20:10:00+03:00",
+  "guncelleme": "2026-12-13T23:08:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,46 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "bursa-orhangazi-ciftlige-kurt-surusu-indi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-13T23:08:00+03:00",
+      "motif": "sut",
+      "baslik": "Orhangazi'de büyükbaş çiftliğine iki gece üst üste kurt indi",
+      "manset": "Önce tek kurt, sonra \"sürü\" geldi",
+      "ozet": "Bursa'nın Orhangazi ilçesine bağlı Fındıklı Mahallesi'nde Cavit Açıkgöz'e ait büyükbaş çiftliğine kurtların indiği güvenlik kamerasıyla belgelendi. Görüntülerde ilk gece tek bir kurdun geldiği, ertesi gece ise sürünün çiftliğe girdiği görülüyor. Kayıtlarda kurtların hayvanlara zarar vermediği anlaşılırken, aynı sürünün bir hafta önce bir koyunu yaraladığı belirtildi. Kırsal mahalledeki besiciler, yiyecek arayan kurtlar nedeniyle tedirgin.",
+      "neYapmali": "Kurt görülen bölgelerde ağıl ve ahır kapılarını geceleri sağlam kapatın, aydınlatmayı artırın; hayvan kaybı ya da yaralanma olursa muhtarlığa, il/ilçe tarım müdürlüğüne ve Doğa Koruma ve Milli Parklar ekiplerine bildirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bursa-haberleri/bursada-ciftlikte-yiyecek-arayan-kurtlar-kameralara-yansidi-530800608"
+        }
+      ],
+      "gorsel": "assets/iha/bursa-orhangazi-ciftlige-kurt-surusu-indi-2026.jpg",
+      "gorselKucuk": "assets/iha/bursa-orhangazi-ciftlige-kurt-surusu-indi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "samsun-bafra-sera-otb-tarim-lisesi-ogrencilerine-staj-burs-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-13T23:07:00+03:00",
+      "motif": "sera",
+      "baslik": "Bafra Sera OTB, tarım lisesi öğrencilerine staj ve burs veriyor",
+      "manset": "Tüm 9. sınıflara \"burs\" desteği",
+      "ozet": "Bafra Tarıma Dayalı İhtisas Sera Organize Tarım Bölgesi, Bafra Dedeli Tarım Mesleki ve Teknik Anadolu Lisesi öğrencilerine destek programı yürütüyor. Öğrenciler OTB bünyesindeki Ar-Ge serasında uygulamalı staj yapabiliyor. Okulun 9. sınıfında okuyan öğrencilerin tamamına da burs veriliyor. Samsun Valisi Orhan Tavlı, OTB yönetim kurulu üyeleriyle okulu ziyaret ederek öğrencilerle görüştü.",
+      "neYapmali": "Tarım lisesi öğrencisi olan ya da çocuğunu bu alana yönlendirmek isteyen aileler staj ve burs koşulları için okul idaresine ve Bafra Sera OTB yönetimine başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/bafrada-tarim-lisesi-ogrencilerine-staj-ve-burs-destegi-530824330"
+        }
+      ],
+      "gorsel": "assets/iha/samsun-bafra-sera-otb-tarim-lisesi-ogrencilerine-staj-burs-2026.jpg",
+      "gorselKucuk": "assets/iha/samsun-bafra-sera-otb-tarim-lisesi-ogrencilerine-staj-burs-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "mus-bulanik-lisansli-depoda-13-bin-ton-bugday-acigi-2026",
       "kategori": "Piyasa",
@@ -3453,46 +3493,6 @@
       ],
       "gorsel": "assets/iha/tekirdag-lodos-denize-acilamayan-balikcilar-ag-onarimi-2026.jpg",
       "gorselKucuk": "assets/iha/tekirdag-lodos-denize-acilamayan-balikcilar-ag-onarimi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "balikesir-burhaniye-sofralik-zeytin-duyusal-analiz-paneli-egitimi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-26T23:10:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Burhaniye'de sofralık zeytine bilimsel tadım paneli: Panelist yetiştirme eğitimleri sürüyor",
-      "manset": "Zeytinin kalitesine \"bilimsel\" not",
-      "ozet": "Balıkesir'in Burhaniye ilçesinde Ticaret Odası'nın hazırladığı ve Güney Marmara Kalkınma Ajansı'nın (GMKA) desteklediği Kuzey Ege Sofralık Zeytin Duyusal Analiz Paneli programında eğitimler devam ediyor. İki gün süren son oturumda katılımcılar sabah odada sofralık zeytinin duyusal kalite ölçütlerini ve analiz adımlarını dinledi, öğleden sonra ise bir işletmede uygulama yaptı. Programın amacı, Uluslararası Zeytin Konseyi standartlarına uygun bir tadım paneli kurmak ve zeytini bilimsel yöntemle puanlayabilecek panelistler yetiştirmek. Oda Başkanı Hasan Varol, çalışmanın bölgedeki kalite standartlarını yükseltmeyi ve Kuzey Ege zeytininin marka değerini artırmayı hedeflediğini söyledi.",
-      "neYapmali": "Sofralık zeytin üreten ya da işleyen bölge üreticileri, panel ve eğitimlere katılım koşullarını Burhaniye Ticaret Odası'ndan öğrenebilir; ürünlerini kalite analizine göndermek için odanın duyurularını takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/burhaniyede-zeytinde-bilimsel-kalite-icin-teorik-ve-uygulamali-egitimler-suruyor-522273140"
-        }
-      ],
-      "gorsel": "assets/iha/balikesir-burhaniye-sofralik-zeytin-duyusal-analiz-paneli-egitimi-2026.jpg",
-      "gorselKucuk": "assets/iha/balikesir-burhaniye-sofralik-zeytin-duyusal-analiz-paneli-egitimi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kahramanmaras-andirin-defne-yapragi-hasadi-mart-ayina-kadar-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-26T20:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Andırın'da defne hasadı sürüyor: Demetler sarp yamaçlardan sırtta taşınıyor",
-      "manset": "Sırtta \"50 kilo\" yeşil altın",
-      "ozet": "Kahramanmaraş'ın Andırın ilçesinde yörede 'yeşil altın' diye anılan defne yaprağının hasadı devam ediyor. Eylülde başlayan sezon mart ayına kadar sürüyor ve kış aylarında köylerin başlıca gelir kaynaklarından biri oluyor. Araç girmeyen dik ve kayalık ormanlık alanlarda budanan dallar, 40-50 kiloluk demetler halinde üreticilerin sırtında toplama noktalarına götürülüyor. Kantarda tartılan yapraklar fabrikalarda kurutulup ayrıştırıldıktan sonra kozmetik, ilaç, gıda ve baharat sanayisine gönderiliyor. Defne yaprağı Türkiye'nin ihracat kalemleri arasında yer alıyor.",
-      "neYapmali": "Orman alanında defne toplayacak üreticilerin bölgedeki Orman İşletme Şefliği'nden izin ve kesim kurallarını öğrenmesi, dalları ağaca zarar vermeden budaması gerekir; satış öncesi kantar fişini saklamak alacak takibini kolaylaştırır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kahramanmaras-haberleri/andirinin-yesil-altini-defnede-zorlu-hasat-mesaisi-suruyor-522176759"
-        }
-      ],
-      "gorsel": "assets/iha/kahramanmaras-andirin-defne-yapragi-hasadi-mart-ayina-kadar-2026.jpg",
-      "gorselKucuk": "assets/iha/kahramanmaras-andirin-defne-yapragi-hasadi-mart-ayina-kadar-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
