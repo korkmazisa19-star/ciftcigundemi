@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T08:10:00+03:00",
+  "guncelleme": "2026-12-13T12:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "bolu-telefonunu-satip-koyun-alan-genc-suru-sahibi-oldu-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-13T12:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Bolu'da sermayesi olmayan genç telefonunu satıp koyun aldı, fabrikadan ayrılıp sürü sahibi oldu",
+      "manset": "Telefonu sattı, \"sürü\" kurdu!",
+      "ozet": "Bolu'da yaşayan 29 yaşındaki Yunus Emre Çınar, elinde sermaye olmadığı için 2021'in sonlarında cep telefonunu satarak ilk koyunlarını aldı; annesi bu karara başta karşı çıktı. Yaklaşık dört yıl boyunca fabrikada işçi olarak çalışırken dişi kuzuları sürüde tutup anaç sayısını 60-70'e çıkardı. Bu yılın mart ayında fabrikadaki işini bırakarak tamamen küçükbaş hayvancılığa geçti. Geçimini büyük ölçüde kurban dönemindeki satışlardan sağlayan evli ve bir çocuk babası Çınar, sürüsünü 250 hayvana çıkarmayı hedefliyor ve köyde hayvancılığı fabrika hayatına tercih ettiğini söylüyor.",
+      "neYapmali": "Küçükbaş yetiştiriciliğine başlamayı düşünenler, il tarım ve orman müdürlüğü ile Tarım Kredi ve Ziraat Bankası'nın genç çiftçi ve hayvancılık destek ve kredi koşullarını sorarak dişi hayvanları sürüde tutup anaç sayısını adım adım artırmayı planlayabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bolu-haberleri/cep-telefonunu-satip-koyun-aldi-fabrikadaki-isini-birakip-suru-sahibi-oldu-530589525"
+        }
+      ]
+    },
+    {
+      "id": "sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-13T12:09:00+03:00",
+      "motif": "kovan",
+      "baslik": "Şırnak'ta arıcılar kışlakta bıraktıkları arıları korumak için beş ay kovan önündeki karı temizliyor",
+      "manset": "Arılar için \"5 ay\" kar mesaisi",
+      "ozet": "Doğu ve Güneydoğu Anadolu'yu etkileyen sert soğuklar, Şırnak'ta kışlaklara bırakılan bal arılarını zor durumda bırakıyor. Sıcaklığın eksi 20 dereceye kadar düştüğü bölgede kış uykusuna yatmayan arılar kovandan çıkınca kara saplanıp telef oluyor. Bu nedenle arıcılar kış boyunca, yaklaşık beş ay, kovan önlerindeki karı düzenli olarak temizliyor. Arıcı Yılmaz Gökçe, bazı üreticilerin kovanlarını sıcak bölgelere götürdüğünü, kalanların ise arıları korumak için sürekli kar kürediğini anlattı. Dağlık arazide kar ve buzlanma, arılıklara ulaşmayı daha da zorlaştırıyor.",
+      "neYapmali": "Soğuk bölgelerde kışlatma yapan arıcılar kovan uçuş deliklerini kardan açık tutmalı, kovanları rüzgâr almayan yerde yalıtarak beslemeyi kontrol etmeli; arı kayıplarında il ve ilçe tarım müdürlüğüne ve arıcılar birliğine bilgi vermeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sirnak-haberleri/sirnakta-aricilarin-zorlu-kis-mesaisi-basladi-530603148"
+        }
+      ]
+    },
     {
       "id": "karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026",
       "kategori": "Piyasa",
@@ -3428,46 +3462,6 @@
       ],
       "gorsel": "assets/iha/sinop-turkeli-18-sut-sagim-makinesi-yuzde-70-hibe-2026.jpg",
       "gorselKucuk": "assets/iha/sinop-turkeli-18-sut-sagim-makinesi-yuzde-70-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "manisa-gekis-elektronik-kupe-buyukbas-dogumdan-kesime-izleme-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-26T12:11:00+03:00",
-      "motif": "sut",
-      "baslik": "Manisa'da büyükbaş hayvanlara elektronik küpe dönemi: GEKİS ile her hayvan doğumdan kesime izlenecek",
-      "manset": "Her sığıra \"elektronik küpe\"",
-      "ozet": "Tarım ve Orman Bakanlığı'nın Elektronik Küpe ve Kimliklendirme Sistemi (GEKİS) Manisa'daki büyükbaş işletmelerinde uygulanmaya başladı. İl Tarım ve Orman Müdürü Mehmet Karayılan, Şehzadeler'de bir yetiştirici işletmesinde veteriner hekimlerin yaptığı küpeleme çalışmalarını yerinde takip etti. Sistemle hayvanın doğumundan kesimine kadar bütün kayıtların tek yerden izlenmesi, hastalıklarda erken uyarı ve hızlı müdahale yapılması amaçlanıyor. Karayılan, kesimhane tespit sistemleri, yol kontrolü ve sevk işlemleri, küpe üretim kayıtları ve el terminallerinin birbirine bağlı çalışacağını anlattı.",
-      "neYapmali": "Büyükbaş yetiştiricileri küpeleme takvimi ve işletme kayıtlarıyla ilgili bilgiyi ilçe tarım ve orman müdürlüğünden ya da işletmeyle çalışan veteriner hekimden alabilir; hayvan sevk ve satışlarında kayıtların güncel olmasına dikkat etmek gerekir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/manisa-haberleri/buyukbas-hayvanlar-dogumdan-kesime-kadar-izlenecek-522083497"
-        }
-      ],
-      "gorsel": "assets/iha/manisa-gekis-elektronik-kupe-buyukbas-dogumdan-kesime-izleme-2026.jpg",
-      "gorselKucuk": "assets/iha/manisa-gekis-elektronik-kupe-buyukbas-dogumdan-kesime-izleme-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mersin-buyuksehir-20-bin-sumak-fidani-yuzde-50-hibe-mut-gulnar-silifke-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-26T12:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Mersin Büyükşehir 3 ilçede üreticilere yüzde 50 hibeyle 20 bin sumak fidanı dağıtıyor",
-      "manset": "Fidanın \"yarısı\" belediyeden",
-      "ozet": "Mersin Büyükşehir Belediyesi, bu yıl ilk kez uyguladığı Sumak Fidanı Desteği Projesi ile Mut, Gülnar ve Silifke'deki üreticilere toplam 20 bin sumak fidanı veriyor. Fidanların 13 bin 370'i Mut'a, 5 bin 380'i Gülnar'a, 1.250'si Silifke'ye gidecek; dağıtım Mut'taki törenle başladı. Dekar başına 160 fidan öngörülen projede 144 liralık fidan bedelinin 72 lirasını belediye, 72 lirasını üretici ödüyor. Kurağa dayanıklı ve az su isteyen sumağın bölgede alternatif gelir kaynağı olması hedefleniyor.",
-      "neYapmali": "Mut, Gülnar ve Silifke'de fidan almak isteyen üreticiler, Mersin Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi Başkanlığı ile ilçe dağıtım takvimini ve kalan kontenjanı sorabilir; dikimden önce arazinin sumak için uygunluğunu danışmanla görüşmek faydalı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/mersinde-ureticilere-20-bin-sumak-fidani-destegi-522082027"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-buyuksehir-20-bin-sumak-fidani-yuzde-50-hibe-mut-gulnar-silifke-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-buyuksehir-20-bin-sumak-fidani-yuzde-50-hibe-mut-gulnar-silifke-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
