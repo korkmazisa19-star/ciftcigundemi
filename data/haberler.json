@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T15:09:00+03:00",
+  "guncelleme": "2026-12-13T20:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,44 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "mus-bulanik-lisansli-depoda-13-bin-ton-bugday-acigi-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-13T20:10:00+03:00",
+      "motif": "bugday",
+      "baslik": "Muş'ta lisanslı hububat deposunda 13 bin ton buğday eksik çıktı, ölçüm strafor düzenekle yanıltılmış",
+      "manset": "Depoda \"13 bin ton\" buğday yok!",
+      "ozet": "Muş'un Bulanık ilçesindeki lisanslı hububat deposunda TMO müfettişlerinin yürüttüğü kontrollerde yaklaşık 13 bin ton buğdayın eksik olduğu ortaya çıktı. Ticaret Bakanlığı'nın açıklamasına göre ürün tahliyesi sırasında yığının altına strafor köpükten bir düzenek kurulduğu ve bu yüzden önceki ölçümlerin eksikliği gösteremediği anlaşıldı. Bakanlık, şirketin lisansının 16 Temmuz'da 5 bin 200 tonluk ilk açık nedeniyle askıya alındığını, tahliye tamamlanınca eksiğin 13 bin 100 tona ulaştığını bildirdi. TMO'nun suç duyurusuyla başlayan soruşturmada 2 kişi tutuklandı; zararın teminat mektupları ve şirket ortaklarının mal varlığından tahsil edilmesi için işlemler sürüyor. Bakanlık ayrıca lisanslı depolarda ilk kez merkezi radar seviye ölçüm ve takip sistemine geçildiğini duyurdu.",
+      "neYapmali": "Ürününü lisanslı depoya teslim eden üreticiler, ELÜS kayıtlarını ve depo hesap hareketlerini düzenli kontrol etmeli; şüpheli bir durumda Ticaret Bakanlığı ve Türkiye Ürün İhtisas Borsası ile iletişime geçmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mus-haberleri/musta-lisansli-hububat-deposunda-13-bin-65-ton-bugday-acigi-tespit-edildi-2-tutuklama-530737321"
+        },
+        {
+          "ad": "İHA (Ticaret Bakanlığı açıklaması)",
+          "url": "https://www.iha.com.tr/ankara-haberleri/ticaret-bakanligindan-13-bin-100-ton-bugday-calindi-iddialarina-aciklama-530697283"
+        }
+      ]
+    },
+    {
+      "id": "gaziantep-balik-fiyatlari-geriledi-barbun-500-lira-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-13T20:09:00+03:00",
+      "motif": "balik",
+      "baslik": "Gaziantep'te balık tezgâhları kışla hareketlendi, barbunun kilosu geçen yılın 800 lirasından 500 liraya indi",
+      "manset": "Barbun 800'den \"500 liraya\" indi",
+      "ozet": "Havaların soğumasıyla Gaziantep'te balık tezgâhlarına ilgi arttı; esnaf özellikle hafta sonları tezgâhlarda ürün kalmadığını söylüyor. Karadeniz ve Ege'den soğutmalı araçlarla bir gün içinde getirilen balıkların fiyatı geçen yıla göre geriledi. Balıkçıların verdiği bilgiye göre barbunun kilosu 800 liradan 500 liraya, gümüş balığı 600-700 liradan 400-500 liraya düştü, sardalya ise 300 liradan satılıyor. Esnaf, bu yıl palamutta bolluk yaşandığını ve sezonun iyi geçtiğini belirtti.",
+      "neYapmali": "Balık alırken solungaçların kırmızı, gözlerin parlak ve etin sıkı olmasına bakın; fiyatlar tezgâhtan tezgâha değiştiği için birkaç satıcıyı karşılaştırın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/gaziantep-haberleri/gaziantepte-balik-tezgahlarinda-kis-bereketi-530590572"
+        }
+      ]
+    },
     {
       "id": "balikesir-ayvalik-altinova-zeytin-hasadi-dualarla-kapandi-2026",
       "kategori": "Bitkisel Üretim",
@@ -3452,26 +3490,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "aydin-tarim-ve-hayvancilik-fuari-26-29-kasim-100-firma-2026",
-      "kategori": "Makine",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-26T20:08:00+03:00",
-      "motif": "traktor",
-      "baslik": "2. Aydın Tarım ve Hayvancılık Fuarı açıldı: Yaklaşık 100 firma 29 Kasım'a kadar üreticiyle buluşuyor",
-      "manset": "Yeni tarım aletleri \"29 Kasım\"a kadar",
-      "ozet": "Aydın Büyükşehir Belediyesi'nin ev sahipliğinde düzenlenen 2. Aydın Tarım ve Hayvancılık Fuarı, Aydın Tekstil Park'taki fuar alanında törenle açıldı. 26-29 Kasım tarihleri arasında ziyaret edilebilecek fuara yaklaşık 100 firma katılıyor; yeni nesil tarım aletleri ve teknolojik ekipmanlar sergileniyor. Geçen yıl yapılan ilk fuarı 22 bin kişi gezmişti. Açılışta konuşan Başkan Vekili Polat Bora Mersin, belediyenin bugüne kadar 30 milyon ata tohumu dağıttığını ve yılda yaklaşık 3 milyon ata tohumu dağıtımı yaptığını söyledi.",
-      "neYapmali": "Makine ya da ekipman almayı düşünen üreticiler fuarda birden fazla firmadan yazılı teklif alıp karşılaştırmalı; yatırım hibesi veya kredi kullanmayı planlıyorsa fatura ve teknik belgelerin destek programı şartlarına uygunluğunu önceden il tarım müdürlüğüne sormalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/aydin-tarim-fuari-ikinci-kez-kapilarini-acti-522138562"
-        }
-      ],
-      "gorsel": "assets/iha/aydin-tarim-ve-hayvancilik-fuari-26-29-kasim-100-firma-2026.jpg",
-      "gorselKucuk": "assets/iha/aydin-tarim-ve-hayvancilik-fuari-26-29-kasim-100-firma-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026",
       "kategori": "Piyasa",
       "tarih": "2026-11-22",
@@ -3889,26 +3907,6 @@
       "gorselKucuk": "assets/envato/mersin-sel-ciftci-destek-belirsiz-k.jpg",
       "gorselKaynak": "Temsili fotoğraf: Envato",
       "manset": "Mersin'de çiftçi \"destek bekliyor\""
-    },
-    {
-      "id": "findik-ihracati-ilk-iki-ay-494-milyon-dolar",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-03",
-      "motif": "findik",
-      "baslik": "Fındık ihracatı sezonun ilk iki ayında 494,6 milyon dolara ulaştı",
-      "ozet": "Karadeniz Fındık ve Mamulleri İhracatçıları Birliği'nin verilerine göre 1 Eylül-31 Ekim 2026 döneminde 49.410 ton fındık ihraç edildi ve karşılığında yaklaşık 494,6 milyon dolar gelir elde edildi. Geçen sezonun aynı döneminde 30.768 ton ihracattan 344,1 milyon dolar kazanılmıştı. Böylece hem miktar hem de gelir geçen yılın belirgin şekilde üzerine çıktı.",
-      "neYapmali": "İhracatın güçlü seyri iç piyasa fiyatlarını her zaman hemen yansıtmayabilir; satış kararından önce TMO, Fiskobirlik ve borsa fiyatlarını karşılaştırın.",
-      "kaynaklar": [
-        {
-          "ad": "Milliyet Uzmanpara",
-          "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/turkiye-findik-ihracatindan-494-milyon-dolari-askin-gelir-sagladi-7693492"
-        }
-      ],
-      "eklenme": "2026-11-04T07:54:00+03:00",
-      "gorsel": "assets/iha/findik-ihracati-ilk-iki-ay-494-milyon-dolar.jpg",
-      "gorselKucuk": "assets/iha/findik-ihracati-ilk-iki-ay-494-milyon-dolar-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA (temsili)",
-      "manset": "Fındık ihracatı \"494,6 milyon dolar\""
     },
     {
       "id": "zirai-don-uyarisi-4-9-kasim",
