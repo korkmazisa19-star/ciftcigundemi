@@ -73,7 +73,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/karaman-haberleri/karamanda-elma-dalinda-kaldi-530096113"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026.jpg",
+      "gorselKucuk": "assets/iha/karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bilecik-bozuyuk-kuzu-kokoreci-cografi-isaret-tescili-2026",
@@ -90,7 +93,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/bilecik-haberleri/bozuyukun-meshur-kuzu-kokoreci-cografi-isaretle-tescillendi-530087842"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/bilecik-bozuyuk-kuzu-kokoreci-cografi-isaret-tescili-2026.jpg",
+      "gorselKucuk": "assets/iha/bilecik-bozuyuk-kuzu-kokoreci-cografi-isaret-tescili-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "balikesir-havran-selzede-yetistiricilere-hayvan-cadiri-dagitildi-2026",
