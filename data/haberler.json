@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T12:10:00+03:00",
+  "guncelleme": "2026-12-13T15:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -58,6 +58,40 @@
     "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
   ],
   "haberler": [
+    {
+      "id": "balikesir-ayvalik-altinova-zeytin-hasadi-dualarla-kapandi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-13T15:09:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Ayvalık'ta zeytin hasadı dualarla kapandı: Üretici \"randıman yüksek, fiyat yetersiz\" dedi",
+      "manset": "Hasat bitti, sıra \"markalaşmada\"",
+      "ozet": "Balıkesir'in Ayvalık ilçesine bağlı Altınova'da, dualar ve hayır yemeğiyle açılan zeytin hasadı yaklaşık iki ay sonra yine dualarla sona erdi. Babasından devraldığı bahçelerde üretim yapan Nuriye Hatice Yeşilkaya, sezon sonunda işçilerle helalleşip pilav ve tatlı ikram etti; törene Ayvalık Müftüsü ve İlçe Meteoroloji Müdürü de katıldı. Yeşilkaya, bu yıl hasatta beklenen yoğunluğun yaşanmadığını ama randımanın yüksek olduğunu, bölgeye göre 5-6 ile 10 kilo zeytinden bir kilo yağ alındığını anlattı. Artan maliyetlere karşın zeytin ve zeytinyağının hak ettiği değeri bulamadığını belirten üretici, tüccara bağımlı kalmamak için üreticilerin kendi markalarını oluşturması gerektiğini söyledi.",
+      "neYapmali": "Zeytinyağını kendi adıyla satmak isteyen üreticiler, etiketleme ve işletme kaydı için il/ilçe tarım ve orman müdürlüğüne, ortak markalaşma için de bölgedeki tarımsal kalkınma kooperatiflerine danışabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/balikesir-haberleri/ayvalikta-zeytin-hasadi-dualarla-basladi-dualarla-sona-erdi-530625430"
+        }
+      ]
+    },
+    {
+      "id": "mugla-ortaca-arili-kovan-tespiti-aks-kayitlari-guncellendi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-13T15:08:00+03:00",
+      "motif": "kovan",
+      "baslik": "Ortaca'da arılı kovanlar yerinde sayıldı, AKS kayıtları güncellendi",
+      "manset": "Kovanlar tek tek \"yerinde\" sayıldı",
+      "ozet": "Muğla'nın Ortaca ilçesinde 2026 yılı arılı kovan tespit ve güncelleme çalışması kapsamında mahallelerde saha denetimleri yapıldı. Ortaca İlçe Tarım ve Orman Müdürlüğü Hayvan Sağlığı Birimi ekipleri, üreticilerin başvurusu üzerine kovanları yerinde inceleyip saydı. Sahada toplanan verilerle Arıcılık Kayıt Sistemi'ndeki (AKS) bilgiler güncellendi. Müdürlük, çalışmanın kovan sayılarına dair güvenilir veri oluşturmak ve arıcılığı daha sağlıklı takip etmek için ilçe genelinde sürdüğünü bildirdi.",
+      "neYapmali": "Kovan sayısı değişen arıcılar, AKS kayıtlarını güncellettirmek için bağlı oldukları ilçe tarım ve orman müdürlüğüne başvurabilir; destek ödemelerinde kayıttaki sayının esas alındığını unutmayın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mugla-haberleri/ortacada-ari-kovan-sayilari-guncelleniyor-530654796"
+        }
+      ]
+    },
     {
       "id": "bolu-telefonunu-satip-koyun-alan-genc-suru-sahibi-oldu-2026",
       "kategori": "Hayvancılık",
@@ -3429,46 +3463,6 @@
       ],
       "gorsel": "assets/iha/aydin-tarim-ve-hayvancilik-fuari-26-29-kasim-100-firma-2026.jpg",
       "gorselKucuk": "assets/iha/aydin-tarim-ve-hayvancilik-fuari-26-29-kasim-100-firma-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "marmarabirlik-ilk-odeme-590-milyon-tl-27-kasim-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-26T15:10:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Marmarabirlik zeytin üreticisine ilk ödemeyi yapıyor: 590 milyon TL 27 Kasım'da hesaplarda",
-      "manset": "Zeytinciye ilk ödeme \"590 milyon TL\"",
-      "ozet": "Marmarabirlik, 2026/2027 iş yılı ürün alım kampanyasında ortaklarına ilk ödemeyi yapacağını açıkladı. 4-20 Kasım 2026 arasında teslim edilen zeytinlerin bedelinin yüzde 50'sine denk gelen 590 milyon TL, 27 Kasım'da ortakların hesaplarına geçecek. Yönetim Kurulu Başkanı Ali Yıldız, ödeme planının hem üreticiyi hem kurumu gözeterek yapıldığını söyledi. Yıldız, son dönemde birlik hakkında gündeme gelen iddiaları da asılsız bulduğunu belirterek iddia sahiplerini somut delil sunmaya çağırdı.",
-      "neYapmali": "Kasım başından 20 Kasım'a kadar ürün teslim eden ortaklar 27 Kasım'da hesaplarını kontrol edebilir; tutar ya da teslimat kaydıyla ilgili soruları bağlı oldukları kooperatife iletmeleri gerekir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bursa-haberleri/marmarabirlikten-uretici-ortaklarina-ilk-odeme-522159892"
-        }
-      ],
-      "gorsel": "assets/iha/marmarabirlik-ilk-odeme-590-milyon-tl-27-kasim-2026.jpg",
-      "gorselKucuk": "assets/iha/marmarabirlik-ilk-odeme-590-milyon-tl-27-kasim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "sinop-turkeli-18-sut-sagim-makinesi-yuzde-70-hibe-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-26T15:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Sinop Türkeli'de yetiştiricilere yüzde 70 hibeli 18 süt sağım makinesi teslim edildi",
-      "manset": "Sağım makinesine \"yüzde 70\" hibe",
-      "ozet": "Tarım ve Orman Bakanlığı'nın Makineli Süt Sağım Projesi kapsamında Sinop'un Türkeli ilçesinde 18 süt sağım makinesi hak sahiplerine verildi. Makineler yüzde 70 hibe desteğiyle alındı; hak sahiplerini Türkeli İlçe Tarım ve Orman Müdürlüğü belirledi. Projeyle süt üretiminde verimin artması, sağımın kolaylaşması ve yetiştiricinin iş yükünün azalması amaçlanıyor. Müdürlük, desteğin ilçede hayvancılıkta makine kullanımını yaygınlaştırmasını bekliyor.",
-      "neYapmali": "Makineli süt sağım desteğinden yararlanmak isteyen yetiştiriciler yeni başvuru dönemi ve şartlar için ilçe tarım ve orman müdürlüğüne danışabilir; işletme ve hayvan kayıtlarının güncel olması başvuru için önemlidir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sinop-haberleri/sinopta-ureticiye-can-suyu-olacak-destek-522135903"
-        }
-      ],
-      "gorsel": "assets/iha/sinop-turkeli-18-sut-sagim-makinesi-yuzde-70-hibe-2026.jpg",
-      "gorselKucuk": "assets/iha/sinop-turkeli-18-sut-sagim-makinesi-yuzde-70-hibe-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
