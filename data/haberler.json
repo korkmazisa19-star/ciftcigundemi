@@ -71,7 +71,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/sakarya-haberleri/palamut-sezonu-bitti-tezgahlar-cinekop-ve-istavritle-senlendi-530656201"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/sakarya-palamut-sezonu-bitti-cinekop-350-liraya-indi-2026.jpg",
+      "gorselKucuk": "assets/iha/sakarya-palamut-sezonu-bitti-cinekop-350-liraya-indi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bursa-karacabey-sut-ureticileri-seminer-buzagi-cekilisi-15-aralik-2026",
@@ -253,7 +256,8 @@
       ],
       "gorsel": "assets/iha/sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026.jpg",
       "gorselKucuk": "assets/iha/sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026.mp4"
     },
     {
       "id": "karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026",
