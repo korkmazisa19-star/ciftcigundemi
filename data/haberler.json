@@ -4456,8 +4456,8 @@
     }
   ],
   "hava": {
-    "donem": "14-18 Aralık",
-    "genel": "MGM tahminine göre 14-18 Aralık arasında izlenen 36 ilin 27'sinde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk 18 Aralık'ta Erzurum'da −13°C bekleniyor, Ardahan'da 14 Aralık'ta −12°C, Kars'ta 18 Aralık'ta −11°C, Kayseri ve Yozgat'ta 18 Aralık'ta −10°C görülecek.",
+    "donem": "15-19 Aralık",
+    "genel": "MGM tahminine göre 15-19 Aralık arasında izlenen 36 ilin 23'sinde il merkezinde sıcaklık 0°C ve altına inecek; en sert soğuk 19 Aralık'ta Ardahan'da −17°C bekleniyor, Kars'ta 19 Aralık'ta −15°C, Erzurum'da 18 Aralık'ta −13°C, Sivas ve Erzincan'da −12°C görülecek.",
     "iller": [
       {
         "il": "Erzurum",
@@ -4466,13 +4466,13 @@
       },
       {
         "il": "Kars",
-        "min": -11,
-        "not": "en soğuk 18 Aralık, −11°C"
+        "min": -15,
+        "not": "en soğuk 19 Aralık, −15°C"
       },
       {
         "il": "Ardahan",
-        "min": -12,
-        "not": "en soğuk 14 Aralık, −12°C"
+        "min": -17,
+        "not": "en soğuk 19 Aralık, −17°C"
       },
       {
         "il": "Van",
@@ -4481,13 +4481,13 @@
       },
       {
         "il": "Sivas",
-        "min": -6,
-        "not": "en soğuk 17 Aralık, −6°C"
+        "min": -12,
+        "not": "en soğuk 19 Aralık, −12°C"
       },
       {
         "il": "Erzincan",
-        "min": -6,
-        "not": "en soğuk 18 Aralık, −6°C"
+        "min": -12,
+        "not": "en soğuk 18 Aralık, −12°C"
       },
       {
         "il": "Kayseri",
@@ -4497,32 +4497,32 @@
       {
         "il": "Konya",
         "min": -6,
-        "not": "en soğuk 17 Aralık, −6°C"
+        "not": "en soğuk 18 Aralık, −6°C"
       },
       {
         "il": "Ankara",
-        "min": -5,
-        "not": "en soğuk 17 Aralık, −5°C"
+        "min": -3,
+        "not": "en soğuk 17 Aralık, −3°C"
       },
       {
         "il": "Afyonkarahisar",
-        "min": -6,
-        "not": "en soğuk 17 Aralık, −6°C"
-      },
-      {
-        "il": "Eskişehir",
         "min": -4,
         "not": "en soğuk 17 Aralık, −4°C"
       },
       {
+        "il": "Eskişehir",
+        "min": -3,
+        "not": "en soğuk 17 Aralık, −3°C"
+      },
+      {
         "il": "Kütahya",
-        "min": -6,
-        "not": "en soğuk 17 Aralık, −6°C"
+        "min": -4,
+        "not": "en soğuk 17 Aralık, −4°C"
       },
       {
         "il": "Uşak",
-        "min": -4,
-        "not": "en soğuk 14 Aralık, −4°C"
+        "min": -3,
+        "not": "en soğuk 17 Aralık, −3°C"
       },
       {
         "il": "Isparta",
@@ -4531,8 +4531,8 @@
       },
       {
         "il": "Malatya",
-        "min": -2,
-        "not": "en soğuk 18 Aralık, −2°C"
+        "min": -4,
+        "not": "en soğuk 18 Aralık, −4°C"
       },
       {
         "il": "Yozgat",
@@ -4541,18 +4541,18 @@
       },
       {
         "il": "Çorum",
-        "min": -9,
-        "not": "en soğuk 17 Aralık, −9°C"
+        "min": -6,
+        "not": "en soğuk 17 Aralık, −6°C"
       },
       {
         "il": "Bolu",
-        "min": -9,
-        "not": "en soğuk 17 Aralık, −9°C"
+        "min": -8,
+        "not": "en soğuk 17 Aralık, −8°C"
       },
       {
         "il": "Edirne",
-        "min": -2,
-        "not": "en soğuk 14 Aralık, −2°C"
+        "min": -1,
+        "not": "en soğuk 16 Aralık, −1°C"
       },
       {
         "il": "Kırklareli",
@@ -4565,17 +4565,17 @@
       },
       {
         "il": "Çanakkale",
-        "min": 0
+        "min": 2
       },
       {
         "il": "Balıkesir",
         "min": -3,
-        "not": "en soğuk 14 Aralık, −3°C"
+        "not": "en soğuk 15 Aralık, −3°C"
       },
       {
         "il": "Bursa",
-        "min": -3,
-        "not": "en soğuk 14 Aralık, −3°C"
+        "min": -2,
+        "not": "en soğuk 17 Aralık, −2°C"
       },
       {
         "il": "Manisa",
@@ -4587,46 +4587,46 @@
       },
       {
         "il": "Aydın",
-        "min": 3
+        "min": 4
       },
       {
         "il": "Denizli",
-        "min": 0
+        "min": 2
       },
       {
         "il": "Kocaeli",
-        "min": 0
+        "min": 2
       },
       {
         "il": "Sakarya",
-        "min": 0
+        "min": 1
       },
       {
         "il": "Samsun",
-        "min": 3
+        "min": 1
       },
       {
         "il": "Trabzon",
-        "min": 5
+        "min": 1
       },
       {
         "il": "Antalya",
-        "min": 7
+        "min": 6
       },
       {
         "il": "Adana",
-        "min": 3
+        "min": 2
       },
       {
         "il": "Şanlıurfa",
-        "min": 2
+        "min": 1
       },
       {
         "il": "İstanbul",
         "min": 2
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (13 Aralık 2026 20:20 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (14 Aralık 2026 20:12 itibarıyla)",
     "haber": "adana-kozan-portakal-ureticileri-gece-boyu-zirai-don-nobeti-2026"
   },
   "fotograflar": {
