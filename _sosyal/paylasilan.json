@@ -5107,11 +5107,13 @@
       }
     },
     "sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026": {
-      "facebook": "hata",
-      "facebook_hikaye": "hata",
-      "deneme": 1,
-      "zaman": "2026-12-14T08:37:00+03:00",
-      "linkler": {}
+      "facebook": "ok",
+      "facebook_hikaye": "ok",
+      "deneme": 2,
+      "zaman": "2026-12-14T15:16:30+03:00",
+      "linkler": {
+        "facebook": "https://www.facebook.com/reel/1569832951610376/"
+      }
     },
     "balikesir-ayvalik-bagyuzu-yangindan-etkilenen-bag-ureticilerine-asma-fidani-2026": {
       "facebook": "atlandi",
