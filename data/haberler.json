@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T23:08:00+03:00",
+  "guncelleme": "2026-12-14T08:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,10 +54,42 @@
     "kizilinler",
     "mersin-sel-ciftci-destek-belirsiz"
   ],
-  "surmanset": [
-    "findik-ihracati-ilk-iki-ay-494-milyon-dolar"
-  ],
+  "surmanset": [],
   "haberler": [
+    {
+      "id": "sakarya-palamut-sezonu-bitti-cinekop-350-liraya-indi-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-14T08:10:00+03:00",
+      "motif": "balik",
+      "baslik": "Sakarya'da palamut sezonu kapanıyor, çinekop fiyatı yarı yarıya düştü",
+      "manset": "Çinekop yarı fiyatına: \"350 lira\"",
+      "ozet": "Sakarya'nın Adapazarı ilçesindeki Katlı Pazar'da balık tezgâhlarında palamutun yerini çinekop ve istavrit aldı. Tezgâh sahibi Ramazan İbiş, bu sezon denizlerde geçen yıla göre belirgin bir bolluk yaşandığını, palamut döneminin ise sona yaklaştığını anlattı. İbiş'in verdiği bilgiye göre çinekopun kilosu 600-700 liradan 350 liraya kadar geriledi, istavrit 150 liradan satılıyor. Hamside ise fiyatlar avlanan miktara göre inip çıkıyor.",
+      "neYapmali": "Balıkçılar ve perakendeciler sezon değişimine göre stok ve tezgâh planını yeniden yapabilir; tüketiciler fiyatı tezgâhtan tezgâha karşılaştırarak alım yapmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sakarya-haberleri/palamut-sezonu-bitti-tezgahlar-cinekop-ve-istavritle-senlendi-530656201"
+        }
+      ]
+    },
+    {
+      "id": "bursa-karacabey-sut-ureticileri-seminer-buzagi-cekilisi-15-aralik-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-13",
+      "eklenme": "2026-12-14T08:09:00+03:00",
+      "motif": "sut",
+      "baslik": "Karacabey'de süt üreticilerine seminer: Mastitis ve verim kaybı konuşulacak, bir üreticiye buzağı çıkacak",
+      "manset": "Seminere katılana \"buzağı\" şansı",
+      "ozet": "Karacabey ve Mustafakemalpaşa Süt Üreticileri Birliği, üyeleri için 15 Aralık Salı günü Bursa'nın Karacabey ilçesinde bir seminer düzenliyor. Programda mastitisten korunma ve sağım hijyeni, hayvancılık işletmeciliği ile sahada görülen süt verimi kayıpları akademisyenler ve bir hayvan besleme danışmanı tarafından anlatılacak. Seminerin sonunda katılımcılar arasında yapılacak çekilişte bir üreticiye buzağı verilecek; mısır tohumu, süt yemi ve buzağı maması da hediyeler arasında yer alıyor.",
+      "neYapmali": "Birlik üyesi süt üreticileri saat ve yer bilgisini Karacabey ve Mustafakemalpaşa Süt Üreticileri Birliği'nden teyit ederek katılımını planlayabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bursa-haberleri/hem-egitim-alacaklar-hem-buzagi-kazanacaklar-530623352"
+        }
+      ]
+    },
     {
       "id": "bursa-orhangazi-ciftlige-kurt-surusu-indi-2026",
       "kategori": "Hayvancılık",
@@ -3453,46 +3485,6 @@
       ],
       "gorsel": "assets/iha/kahramanmaras-take-161-ureticiye-12600-sumak-fidani-2026.jpg",
       "gorselKucuk": "assets/iha/kahramanmaras-take-161-ureticiye-12600-sumak-fidani-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "ordu-unye-cennet-hurmasi-hasadi-alternatif-urun-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-27T08:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Ünye'de cennet hurması hasadı başladı: Fındık bölgesinde alternatif gelir kapısı",
-      "manset": "Fındığın yanında \"cennet hurması\" geliri",
-      "ozet": "Ordu'nun Ünye ilçesinde, fındığa alternatif olarak yetiştirilen cennet hurmasında hasat sezonu açıldı. Üretici Abdülkadir Doğan'ın bahçesinde Ünye Kaymakamı Kemal Yıldız ve Ordu İl Tarım ve Orman Müdürlüğü yetkililerinin katılımıyla hasat etkinliği düzenlendi. Kış aylarında tüketilen ve besin değeri yüksek olan meyve, bölgedeki üreticiler için ek gelir kaynağı oluşturuyor. İl müdürlüğü, cennet hurması üretim alanlarını genişletmeye ve üreticiyi desteklemeye yönelik çalışmaların sürdüğünü açıkladı.",
-      "neYapmali": "Fındık bahçesinin yanında ürün çeşitlendirmeyi düşünen üreticiler, cennet hurmasında uygun çeşit ve fidan seçimi için ilçe tarım ve orman müdürlüğünden teknik destek alabilir; hasatta meyvenin ezilmemesi için sapıyla birlikte toplanması pazar değerini korur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ordu-haberleri/unyede-cennet-hurmasi-hasadi-522055224"
-        }
-      ],
-      "gorsel": "assets/iha/ordu-unye-cennet-hurmasi-hasadi-alternatif-urun-2026.jpg",
-      "gorselKucuk": "assets/iha/ordu-unye-cennet-hurmasi-hasadi-alternatif-urun-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "tekirdag-lodos-denize-acilamayan-balikcilar-ag-onarimi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-26T23:11:00+03:00",
-      "motif": "balik",
-      "baslik": "Lodos Tekirdağlı balıkçıyı limana bağladı: Tekneler yerine ağlar elden geçiriliyor",
-      "manset": "Denize çıkamadılar, \"ağ\" ördüler",
-      "ozet": "Marmara Denizi'nde etkili olan lodos fırtınası, Tekirdağ'da balıkçıların denize açılmasına engel oldu. Süleymanpaşa'daki balıkçı limanında sabahtan itibaren toplanan balıkçılar, bu süreyi yıpranan ağları onarmak ve yaklaşan av dönemleri için yeni ağ örmekle değerlendirdi. Balıkçılar, hedeflenen türe göre ağ seçiminin değiştiğini; hamsi ve istavrit gibi küçük, sürü balıkları için daha sık gözlü, palamut ve lüfer gibi iri balıklar için daha geniş gözlü ağlar kullanıldığını anlatıyor.",
-      "neYapmali": "Kıyı balıkçıları, denize çıkmadan önce Meteoroloji'nin Marmara için yayımladığı fırtına ve kuvvetli rüzgâr uyarılarını kontrol etmeli, teknelerin limanda bağlama halatlarını sağlamlaştırmalıdır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/tekirdag-haberleri/denize-acilamayan-balikcilar-bos-durmadi-aglarini-ordu-522158765"
-        }
-      ],
-      "gorsel": "assets/iha/tekirdag-lodos-denize-acilamayan-balikcilar-ag-onarimi-2026.jpg",
-      "gorselKucuk": "assets/iha/tekirdag-lodos-denize-acilamayan-balikcilar-ag-onarimi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
