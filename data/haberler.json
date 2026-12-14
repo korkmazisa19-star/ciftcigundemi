@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-14T20:09:00+03:00",
+  "guncelleme": "2026-12-14T23:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "kutahya-saphane-kucukbasa-yuzde-75-hibeli-kilitli-yemlik-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-14",
+      "eklenme": "2026-12-14T23:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Şaphane'de küçükbaş yetiştiricilerine yüzde 75 hibeyle 45 kilitli yemlik verildi",
+      "manset": "Yemliğin \"yüzde 75\"i devletten",
+      "ozet": "Kütahya'nın Şaphane ilçesinde koyun ve keçi yetiştiren üreticilere, maliyetin yüzde 75'i hibe olarak karşılanan 45 adet kilitli yemlik teslim edildi. Projeyi Şaphane İlçe Tarım ve Orman Müdürlüğü yürüttü. Kilitli yemliklerle yemin yere dökülüp çiğnenerek israf olmasının önüne geçilmesi, hayvanların yemden daha verimli ve temiz koşullarda yararlanması amaçlanıyor. Müdürlük, işletmelerin modernleşmesine yönelik desteklerin süreceğini açıkladı.",
+      "neYapmali": "Küçükbaş işletmenize yönelik hibeli ekipman projelerini kaçırmamak için ilçe tarım ve orman müdürlüğüne kaydınızın güncel olduğundan emin olun ve yeni çağrıları müdürlükten sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/saphanede-kucukbas-hayvan-yetistiricilerine-yuzde-75-hibeli-yemlik-destegi-531110460"
+        }
+      ]
+    },
+    {
+      "id": "adiyaman-sincik-karla-kurtlar-koye-indi-kamerada-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-14",
+      "eklenme": "2026-12-14T23:09:00+03:00",
+      "motif": "koyun",
+      "baslik": "Adıyaman'da kar sonrası iki kurt Sakız köyündeki evlerin dibine kadar geldi",
+      "manset": "Kar yağdı, kurtlar \"köye\" indi",
+      "ozet": "Adıyaman'ın Sincik ilçesine bağlı Sakız köyünde yoğun kar yağışının ardından iki kurt yerleşim alanına kadar sokuldu. Bir evin dış cephesindeki güvenlik kamerası, kurtların karla kaplı araziden ard arda gelerek evin çevresinde dolaştığı anları kaydetti. Kurtlardan biri yarım dakikayı aşkın süre bir çalılığın yanında durup çevreyi kokladıktan sonra karanlıkta gözden kayboldu. Görüntüler, kış koşullarında yaban hayvanlarının yiyecek bulmak için köylere yaklaştığını yeniden gösterdi.",
+      "neYapmali": "Kış boyunca küçükbaş ve büyükbaş hayvanları geceleri kapısı sağlam kapanan ağıl ve ahırlarda tutun; köy yakınında kurt görürseniz Doğa Koruma ve Milli Parklar şube müdürlüğüne ya da jandarmaya bildirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adiyaman-haberleri/adiyamanda-kurtlarin-koye-indigi-anlar-kameraya-yansidi-531129903"
+        }
+      ]
+    },
     {
       "id": "gaziantep-buyuksehir-yuzde-50-hibeli-fistik-nar-bag-incir-fidani-2027",
       "kategori": "Hibe",
@@ -3454,46 +3488,6 @@
       ],
       "gorsel": "assets/iha/denizli-bereketli-suruler-309-kadin-ureticiye-arpa-flake-yem-2026.jpg",
       "gorselKucuk": "assets/iha/denizli-bereketli-suruler-309-kadin-ureticiye-arpa-flake-yem-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "sirnak-silopi-cardakli-550-dekar-mera-islahi-gubre-dagitimi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-27",
-      "eklenme": "2026-11-27T23:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Silopi'nin Çardaklı köyünde 550 dekarlık mera için gübre dağıtıldı",
-      "manset": "Meraya \"550 dekar\" bakım",
-      "ozet": "Şırnak'ın Silopi ilçesine bağlı Çardaklı köyünde mera verimini artırmayı amaçlayan proje kapsamında üreticilere gübre dağıtıldı. Çalışma 550 dekarlık mera alanını kapsıyor. Dağıtıma Silopi Kaymakamı Çağlar Partal, İl Tarım ve Orman Müdürü Oktay Sezgin ile ilçe ziraat odası ve yerfıstığı üreticileri birliği başkanları katıldı. Projeyle köydeki hayvancılık yapan üreticilerin kaba yem ihtiyacına katkı sağlanması hedefleniyor.",
-      "neYapmali": "Köyündeki merada ıslah ya da gübreleme çalışması isteyen üreticiler, il veya ilçe tarım ve orman müdürlüğüne başvurarak mera projeleri hakkında bilgi alabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sirnak-haberleri/silopide-mera-kalitesini-artiracak-proje-hayata-gecirildi-522631293"
-        }
-      ],
-      "gorsel": "assets/iha/sirnak-silopi-cardakli-550-dekar-mera-islahi-gubre-dagitimi-2026.jpg",
-      "gorselKucuk": "assets/iha/sirnak-silopi-cardakli-550-dekar-mera-islahi-gubre-dagitimi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adiyaman-belediyesi-150-donum-karakilcik-bugdayi-ekimi-halk-ekmek-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-27",
-      "eklenme": "2026-11-27T20:17:00+03:00",
-      "motif": "bugday",
-      "baslik": "Adıyaman Belediyesi atıl 150 dönüme karakılçık buğdayı ekti, unu Halk Ekmek'te kullanılacak",
-      "manset": "Ata tohumu \"Halk Ekmek\"e gidiyor",
-      "ozet": "Adıyaman Belediyesi, kent merkezinde boş duran yaklaşık 150 dönümlük arazide yerel bir ata tohumu olan karakılçık buğdayının ekimine başladı. İlk tohumları Belediye Başkanı Abdurrahman Tutdere attı. Hasattan elde edilecek buğdayın una işlenip belediyenin Halk Ekmek Fabrikası'nda ekmek üretiminde kullanılması planlanıyor. Belediye çalışmayla hem atıl araziyi üretime kazandırmayı hem de ata tohumunu yaşatmayı amaçladığını açıkladı.",
-      "neYapmali": "Karakılçık gibi yerel çeşitleri ekmek isteyen üreticiler tohum temini ve tescilli çeşitler hakkında il tarım ve orman müdürlüğünden bilgi alabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adiyaman-haberleri/adiyaman-belediyesi-150-donumluk-arazide-karakilcik-bugdayi-ekiyor-522709519"
-        }
-      ],
-      "gorsel": "assets/iha/adiyaman-belediyesi-150-donum-karakilcik-bugdayi-ekimi-halk-ekmek-2026.jpg",
-      "gorselKucuk": "assets/iha/adiyaman-belediyesi-150-donum-karakilcik-bugdayi-ekimi-halk-ekmek-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
