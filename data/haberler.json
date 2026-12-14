@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-14T12:11:00+03:00",
+  "guncelleme": "2026-12-14T15:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "erzurum-dsi-4-golet-sulamasi-11-bin-dekar-sozlesme-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-14",
+      "eklenme": "2026-12-14T15:09:00+03:00",
+      "motif": "sera",
+      "baslik": "Erzurum'da dört gölet sulaması için sözleşme imzalandı: 11 bin dekar arazi suya kavuşacak",
+      "manset": "Dört ilçede \"11 bin dekar\" sulanacak",
+      "ozet": "DSİ 8. Bölge Müdürlüğü, Erzurum'da dört ilçedeki göletlerden sulama yapılmasını sağlayacak proje işinin sözleşmesini 8 Aralık'ta imzaladı. Proje tamamlandığında toplam 11 bin dekar ekilebilir arazinin sulanması hedefleniyor. En büyük pay 4 bin 450 dekarla Palandöken Güllü Göleti'nde; Horasan Gerek Göleti 4 bin 50, Tortum Doruklu Göleti bin 820 ve Pasinler Kavuşturan Göleti 680 dekar alanı kapsıyor. Çalışmayla kuru tarım yapılan arazilerin sulu tarıma açılması ve bölgedeki üretimin artırılması amaçlanıyor.",
+      "neYapmali": "Palandöken, Horasan, Tortum ve Pasinler'de arazisi bu göletlerin çevresinde olan çiftçiler, sulama alanına girip girmediklerini ve proje takvimini DSİ 8. Bölge Müdürlüğü ile ilçe tarım ve orman müdürlüklerinden öğrenebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzurum-haberleri/erzurumda-11-bin-dekar-tarim-arazisi-suya-kavusacak-531067626"
+        }
+      ]
+    },
+    {
+      "id": "sivas-altinyayla-eski-ahirda-eksi-20-derecede-istiridye-mantari-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-14",
+      "eklenme": "2026-12-14T15:08:00+03:00",
+      "motif": "sera",
+      "baslik": "Sivas'ta baba yadigârı ahırı mantar odasına çevirdi, eksi 20 derecede istiridye mantarı üretiyor",
+      "manset": "Ahırda kışın \"mantar\" yetiştiriyor",
+      "ozet": "Sivas'ın Altınyayla ilçesine bağlı Deliilyas beldesinde yaşayan Engin İnce, babasından kalan eski ahırı tadilattan geçirerek istiridye mantarı üretim alanına dönüştürdü. Yaklaşık 7-8 yıl önce 2 metrekarelik bir odada hobi olarak başlayan üretici, dışarıda sıcaklık sıfırın altında 20 dereceye inse de iki odada kimyasal kullanmadan üretimi sürdürüyor. Buğday balyası ve samanı kendisi kompostlaştıran İnce, ürünlerini Sivas'taki manavların yanı sıra Ankara ve Gümüşhane'ye gönderiyor. Yeşil küf ve kabarcık hastalığı nedeniyle başta zarar ettiğini anlatan üretici, yeni başlayacaklara hazır kompostla işe girmelerini öneriyor.",
+      "neYapmali": "Mantar üretimine başlamak isteyenler, hastalık riskini azaltmak için hazır kompostla küçük ölçekte başlayabilir ve odaların hijyenine dikkat etmelidir; kırsal kalkınma destekleri için il ve ilçe tarım ve orman müdürlüklerine danışılabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sivas-haberleri/ahiri-uretimhaneye-cevirdi-eksi-20-derecede-mantar-yetistiriyor-531102640"
+        }
+      ]
+    },
     {
       "id": "mugla-fethiye-saganak-dere-taskini-mahsur-kalanlar-tahliye-edildi-2026",
       "kategori": "Gündem",
@@ -3454,46 +3488,6 @@
       ],
       "gorsel": "assets/iha/bakan-yumakli-2026-tarimsal-uretim-143-milyon-ton-ihracat-30-milyar-dolar.jpg",
       "gorselKucuk": "assets/iha/bakan-yumakli-2026-tarimsal-uretim-143-milyon-ton-ihracat-30-milyar-dolar-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adana-narenciye-dostu-okul-kantinleri-dalinda-kalan-urun-okullara-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-27",
-      "eklenme": "2026-11-27T15:11:00+03:00",
-      "motif": "narenciye",
-      "baslik": "Adana'da dalında kalan narenciye okullara gidiyor: Vali Yavuz 80 ile mektup yazdı",
-      "manset": "Dalda kalan narenciye \"okullara\" taşındı",
-      "ozet": "Adana'da bu sezon narenciye bolluğu yaşanırken ihracatta yaşanan sıkıntılar ve iç piyasadaki zayıf talep nedeniyle ürünün bir bölümü dalda kaldı. Adana Valiliği öncülüğünde İl Milli Eğitim, İl Tarım ve Orman ve İl Ticaret müdürlükleri ile Adana Ticaret Borsası 'Narenciye Dostu Okul Kantinleri Programı'nı başlattı. Program kapsamında kentteki okullara limon, mandalina, portakal ve greyfurt gönderildi; tanıtım 27 Kasım'da Seyhan'daki bir ortaokulda yapıldı. Vali Mustafa Yavuz, diğer 80 ilin valisine mektup göndererek kendi illerinde de öğrencilere narenciye dağıtılmasını istediğini ve gelen talepleri çiftçilerle buluşturacaklarını açıkladı.",
-      "neYapmali": "Ürünü dalda kalan Adanalı narenciye üreticileri, programa ürün verme koşullarını öğrenmek için Adana Ticaret Borsası ya da ilçe tarım ve orman müdürlüğüyle görüşebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/adanada-narenciye-seferberligi-dalinda-kalan-urunler-okullara-gonderildi-522619860"
-        }
-      ],
-      "gorsel": "assets/iha/adana-narenciye-dostu-okul-kantinleri-dalinda-kalan-urun-okullara-2026.jpg",
-      "gorselKucuk": "assets/iha/adana-narenciye-dostu-okul-kantinleri-dalinda-kalan-urun-okullara-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "karabuk-arici-yuzde-50-hibeli-900-kovan-dagitildi-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-27",
-      "eklenme": "2026-11-27T12:11:00+03:00",
-      "motif": "kovan",
-      "baslik": "Karabük'te arıcılara yüzde 50 hibeyle 900 kovan teslim edildi",
-      "manset": "Arıcılara yarı fiyatına \"900 kovan\"",
-      "ozet": "Karabük İl Tarım ve Orman Müdürlüğü, \"Arı Varsa Hayat Var\" projesi kapsamında kentteki arıcılara toplam 900 kovan dağıttı. Kovanların bedelinin yarısı hibe olarak karşılandı; proje Bakanlığın Hayvancılık Genel Müdürlüğü tarafından destekleniyor. Müdürlüğün açıklamasına göre başvuru şartlarını taşıyan yetiştiricilerin tamamı destekten yararlandı. Amaç, arıcıların kovan varlığını güçlendirmek ve kentteki bal üretim kapasitesini artırmak.",
-      "neYapmali": "Benzer kovan desteklerinden yararlanmak isteyen arıcılar, kayıtlarının Arıcılık Kayıt Sisteminde güncel olduğundan emin olup yeni proje duyuruları için il ya da ilçe tarım ve orman müdürlüğünü takip etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/karabuk-haberleri/karabukte-aricilara-yuzde-50-hibeli-900-kovan-destegi-522592753"
-        }
-      ],
-      "gorsel": "assets/iha/karabuk-arici-yuzde-50-hibeli-900-kovan-dagitildi-2026.jpg",
-      "gorselKucuk": "assets/iha/karabuk-arici-yuzde-50-hibeli-900-kovan-dagitildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
