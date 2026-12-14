@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-14T08:10:00+03:00",
+  "guncelleme": "2026-12-14T12:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "mugla-fethiye-saganak-dere-taskini-mahsur-kalanlar-tahliye-edildi-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-14",
+      "eklenme": "2026-12-14T12:11:00+03:00",
+      "motif": "para",
+      "baslik": "Fethiye'de sağanak ve dere taşkını: Mahsur kalan onlarca kişi ekiplerce tahliye edildi",
+      "manset": "Fethiye'de \"68 kişi\" tahliye edildi",
+      "ozet": "Muğla'nın Fethiye ilçesinde 12-14 Aralık'ta etkili olan yoğun yağış, su baskınlarına ve dere taşkınına yol açtı. İçişleri Bakanlığı, 13 Aralık akşamı yaptığı açıklamada dere taşması nedeniyle mahsur kalan 61 kişi ile 7 evcil hayvanın AFAD, Sahil Güvenlik ve Jandarma ekiplerinin ortak çalışmasıyla kurtarıldığını duyurdu. Muğla Büyükşehir Belediyesi itfaiyesi ise 13 Aralık sabahından 14 Aralık sabahına kadar 29 ihbar aldığını ve bu sürede 68 kişi ile 10 evcil hayvanı güvenli bölgelere taşıdığını açıkladı. Belediyeye göre su seviyesinin yüksekliği nedeniyle bazı su baskını ihbarlarına müdahale edilemedi.",
+      "neYapmali": "Yağışın sürdüğü bölgelerde dere yataklarından ve su basmış yollardan uzak durun; acil durumda 112'yi arayın, AFAD ve valilik duyurularını takip edin. Serası ya da ahırı su alan üreticiler zararı ilçe tarım ve orman müdürlüğüne, sigortalıysa TARSİM'e bildirmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İhlas Haber Ajansı (İHA) - Muğla",
+          "url": "https://www.iha.com.tr/mugla-haberleri/fethiyede-saganak-yagista-68-vatandas-ve-10-evcil-hayvan-kurtarildi-531129902"
+        },
+        {
+          "ad": "İhlas Haber Ajansı (İHA) - Ankara",
+          "url": "https://www.iha.com.tr/ankara-haberleri/bakan-ciftci-muglada-derenin-tasmasi-sonucu-mahsur-kalan-61-vatandasin-kurtarildigini-acikladi-530834174"
+        }
+      ]
+    },
+    {
+      "id": "kayseri-ithal-besilik-sigir-teslimatina-birlik-gozlemcisi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-14",
+      "eklenme": "2026-12-14T12:10:00+03:00",
+      "motif": "sut",
+      "baslik": "İthal besilik sığır şikâyetlerine birlikten yanıt: Limandaki yüklemelere üretici gözlemci katılacak",
+      "manset": "Limandaki yüklemeye \"gözlemci\" geliyor",
+      "ozet": "Kayseri Kırmızı Et Üreticileri Birliği Başkanı Ercan Aras, bazı besicilere hasta, sakat ya da aşırı zayıf ithal besilik sığır teslim edildiği yönündeki iddialarla ilgili açıklama yaptı. Aras'a göre sorun bildiren besicilerin işletmeleri, Et ve Süt Kurumu görevlilerinin de yer alacağı bir komisyon tarafından ziyaret edilecek, hayvanlar yerinde incelenip tespitler tutanağa geçirilecek. Menşeden kaynaklanan sorunlar sözleşme gereği ESK'ya bildirilecek, nakliye kaynaklı sorunlarda ise birlik besicinin hakkını arayacak. Limandaki hayvan yüklemelerine de birliğin yetkilendirdiği bir üretici nezaret edecek. Aras, ahır kapasitesi 200 başın altındaki işletmelere 2026'da 108 bin, 2027 için ise 100 bin baş kontenjan ayrıldığını hatırlattı.",
+      "neYapmali": "ESK'dan teslim aldığınız hayvanlarda hastalık, sakatlık ya da aşırı zayıflık görürseniz fotoğraf ve veteriner raporuyla belgeleyip üyesi olduğunuz kırmızı et üreticileri birliğine ve ESK'ya bildirin. Teslim sırasında hayvanları tek tek kontrol edin.",
+      "kaynaklar": [
+        {
+          "ad": "İhlas Haber Ajansı (İHA)",
+          "url": "https://www.iha.com.tr/kayseri-haberleri/ithal-sigirlara-gozlemci-531125927"
+        }
+      ]
+    },
     {
       "id": "sakarya-palamut-sezonu-bitti-cinekop-350-liraya-indi-2026",
       "kategori": "Piyasa",
@@ -3449,46 +3487,6 @@
       ],
       "gorsel": "assets/iha/karabuk-arici-yuzde-50-hibeli-900-kovan-dagitildi-2026.jpg",
       "gorselKucuk": "assets/iha/karabuk-arici-yuzde-50-hibeli-900-kovan-dagitildi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "gaziantep-sahinbey-belediyesi-zeytinyagi-teneke-4250-tl-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-27T12:10:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Şahinbey Belediyesi üreticiden aldığı zeytinyağının tenekesini 4 bin 250 liradan satıyor",
-      "manset": "Tenekesi \"4 bin 250 lira\"",
-      "ozet": "Gaziantep'te Şahinbey Belediyesi, üreticiden peşin ödemeyle satın aldığı zeytinyağını Et Satış Noktası'nda tenekesi 4 bin 250 liradan satışa çıkardı. Belediye Başkanı Mehmet Tahmazoğlu, uygulamanın ürününü vadeli ve düşük fiyata satmak zorunda kaldığını söyleyen çiftçilerin talebiyle başladığını aktardı. Tahmazoğlu, belediyenin altı yıl önce yüzde 50 hibeyle 750 bin zeytin fidanı dağıttığını ve bu yıl rekoltenin bereketli olduğunu belirtti. Ürünlerin zabıta ekipleri ve gıda mühendislerinin kontrolünden geçtiği ifade edildi.",
-      "neYapmali": "Zeytinyağını satmakta zorlanan bölge üreticileri, alım şartlarını öğrenmek için Şahinbey Belediyesi ile görüşebilir; tüketiciler de satın alırken etiket ve analiz bilgisini sormalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/gaziantep-haberleri/sahinbey-belediyesinin-uygun-fiyatli-zeytinyagina-vatandastan-yogun-ilgi-522174522"
-        }
-      ],
-      "gorsel": "assets/iha/gaziantep-sahinbey-belediyesi-zeytinyagi-teneke-4250-tl-2026.jpg",
-      "gorselKucuk": "assets/iha/gaziantep-sahinbey-belediyesi-zeytinyagi-teneke-4250-tl-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kahramanmaras-take-161-ureticiye-12600-sumak-fidani-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-26",
-      "eklenme": "2026-11-27T08:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kahramanmaraş'ta 161 üreticiye 12 bin 600 sumak fidanı: 11 ilçede 209 dekar sumak bahçesi kuruluyor",
-      "manset": "\"12 bin 600\" sumak fidanı dağıtıldı",
-      "ozet": "Kahramanmaraş İl Tarım ve Orman Müdürlüğü, Tarım Arazilerinin Kullanımının Etkinleştirilmesi Projesi (TAKE) kapsamında il genelinde 161 üreticiye 12 bin 600 sumak fidanı desteği sağladı. Fidanlar 11 ilçede toplam 209 dekarlık alana dikilerek kapama sumak bahçelerine dönüştürülecek. Dağıtımın Dulkadiroğlu ayağında 37 üreticiye, 67 dekarda kullanılmak üzere 3 bin 820 tüplü fidan teslim edildi. Törene Dulkadiroğlu Kaymakamı Hicabi Aytemür ile il müdürlüğü yetkilileri katıldı.",
-      "neYapmali": "Boş ya da atıl tarım arazisini değerlendirmek isteyen üreticiler, TAKE kapsamındaki yeni dağıtım ve başvuru dönemlerini ilçe tarım ve orman müdürlüklerinden takip edebilir; tüplü fidanların dikimden sonraki ilk yıl düzenli sulanması tutma oranını artırır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kahramanmaras-haberleri/kahramanmarasta-ureticilere-12-bin-600-sumak-fidani-destegi-522102524"
-        }
-      ],
-      "gorsel": "assets/iha/kahramanmaras-take-161-ureticiye-12600-sumak-fidani-2026.jpg",
-      "gorselKucuk": "assets/iha/kahramanmaras-take-161-ureticiye-12600-sumak-fidani-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
