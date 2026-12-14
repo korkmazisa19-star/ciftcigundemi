@@ -75,7 +75,11 @@
           "ad": "İhlas Haber Ajansı (İHA) - Ankara",
           "url": "https://www.iha.com.tr/ankara-haberleri/bakan-ciftci-muglada-derenin-tasmasi-sonucu-mahsur-kalan-61-vatandasin-kurtarildigini-acikladi-530834174"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mugla-fethiye-saganak-dere-taskini-mahsur-kalanlar-tahliye-edildi-2026.jpg",
+      "gorselKucuk": "assets/iha/mugla-fethiye-saganak-dere-taskini-mahsur-kalanlar-tahliye-edildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/mugla-fethiye-saganak-dere-taskini-mahsur-kalanlar-tahliye-edildi-2026.mp4"
     },
     {
       "id": "kayseri-ithal-besilik-sigir-teslimatina-birlik-gozlemcisi-2026",
@@ -92,7 +96,10 @@
           "ad": "İhlas Haber Ajansı (İHA)",
           "url": "https://www.iha.com.tr/kayseri-haberleri/ithal-sigirlara-gozlemci-531125927"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kayseri-ithal-besilik-sigir-teslimatina-birlik-gozlemcisi-2026.jpg",
+      "gorselKucuk": "assets/iha/kayseri-ithal-besilik-sigir-teslimatina-birlik-gozlemcisi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "sakarya-palamut-sezonu-bitti-cinekop-350-liraya-indi-2026",
