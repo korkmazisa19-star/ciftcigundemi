@@ -75,7 +75,10 @@
           "ad": "Dumlupınar Gazetesi (Kütahya Belediyesi duyurusu)",
           "url": "https://dumlupinargazetesi.com/kutahya-canli-hayvan-pazari-kapaniyor-tarih-belli-oldu"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kutahya-canli-hayvan-pazari-sap-15-aralik-kapatildi-2026.jpg",
+      "gorselKucuk": "assets/iha/kutahya-canli-hayvan-pazari-sap-15-aralik-kapatildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA (temsili)"
     },
     {
       "id": "mersin-420-yetistiriciye-10-bin-500-kucukbas-hadi-gel-koyumuze-2026",
@@ -96,7 +99,10 @@
           "ad": "ANKA Haber Ajansı",
           "url": "https://ankahaber.net/haber/mersin-buyuksehir-belediyesi-hayvan-ureticilerine-yonelik-desteklerini-surduruyor-aa311a68"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mersin-420-yetistiriciye-10-bin-500-kucukbas-hadi-gel-koyumuze-2026.jpg",
+      "gorselKucuk": "assets/iha/mersin-420-yetistiriciye-10-bin-500-kucukbas-hadi-gel-koyumuze-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "tarim-bakanligi-2027-butcesi-760-6-milyar-kredi-faiz-destegi-325-milyar",
