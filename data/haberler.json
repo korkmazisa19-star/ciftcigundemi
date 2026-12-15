@@ -75,7 +75,10 @@
           "ad": "Star (İHA)",
           "url": "https://star.com.tr/guncel/firmanin-van-deposunda-da-eksik-urun-cikti-13-bin-tonluk-bugday-kaybinda-tutuklama-haber-2060099"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/van-lisansli-depoda-5-bin-100-ton-bugday-acigi-firma-yetkilisi-tutuklandi-2026.jpg",
+      "gorselKucuk": "assets/iha/van-lisansli-depoda-5-bin-100-ton-bugday-acigi-firma-yetkilisi-tutuklandi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA (temsili)"
     },
     {
       "id": "sivas-60-bin-ton-seker-pancari-kar-altinda-sokum-30-aralik-2026",
@@ -96,7 +99,10 @@
           "ad": "Habertürk Yerel (İHA)",
           "url": "https://yerel-haberler.haberturk.com/sivas-haberleri/sivasta-60-bin-ton-seker-toprak-altinda-kaldi-ziraat-odasi-baskani-haci-cetindag-endiseye-119552501"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/sivas-60-bin-ton-seker-pancari-kar-altinda-sokum-30-aralik-2026.jpg",
+      "gorselKucuk": "assets/iha/sivas-60-bin-ton-seker-pancari-kar-altinda-sokum-30-aralik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kutahya-canli-hayvan-pazari-sap-15-aralik-kapatildi-2026",
