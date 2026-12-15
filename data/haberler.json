@@ -71,7 +71,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/bursa-haberleri/karacabeyde-drenaj-kanali-tasti-tarim-arazileri-sular-altinda-kaldi-531813742"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/bursa-karacabey-akhisar-drenaj-kanali-tasti-ahir-yem-tarla-su-altinda-2026.jpg",
+      "gorselKucuk": "assets/iha/bursa-karacabey-akhisar-drenaj-kanali-tasti-ahir-yem-tarla-su-altinda-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "mersin-akdeniz-3-bin-600-sert-cekirdekli-meyve-fidani-imha-plmvd-ppv-2026",
@@ -88,7 +91,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mersin-haberleri/mersinde-hastalik-tespit-edilen-3-bin-600-fidan-yakilarak-imha-edildi-531620802"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mersin-akdeniz-3-bin-600-sert-cekirdekli-meyve-fidani-imha-plmvd-ppv-2026.jpg",
+      "gorselKucuk": "assets/iha/mersin-akdeniz-3-bin-600-sert-cekirdekli-meyve-fidani-imha-plmvd-ppv-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "sakarya-kaynarca-lahana-yagis-suluk-rekolte-kaybi-kilosu-30-lira-2026",
