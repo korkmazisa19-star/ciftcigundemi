@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-14T23:09:00+03:00",
+  "guncelleme": "2026-12-15T08:14:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,52 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "tarim-bakanligi-2027-butcesi-760-6-milyar-kredi-faiz-destegi-325-milyar",
+      "kategori": "Destek",
+      "tarih": "2026-12-14",
+      "eklenme": "2026-12-15T08:14:00+03:00",
+      "motif": "para",
+      "baslik": "Tarım Bakanlığı'nın 2027 bütçesi Meclis'ten geçti: Kredi faiz desteğine 325 milyar lira ayrıldı",
+      "manset": "Faiz desteğine \"325 milyar lira\"!",
+      "ozet": "Tarım ve Orman Bakanlığı'nın 760 milyar 597 milyon liralık 2027 bütçesi, 14 Aralık gecesi TBMM Genel Kurulu'nda kabul edildi. Bakan İbrahim Yumaklı, çiftçinin düşük faizli kredi kullanabilmesi için ayrılan sübvansiyon kaynağının 2026'daki 270 milyar liradan 2027'de 325 milyar liraya çıkarıldığını söyledi; bu yıl 917 bin 364 üretici toplam 764 milyar lira sübvansiyonlu kredi kullandı. 2027 üretim yılında temel destek katsayısı dekara 442 lira olarak uygulanacak. Kırsal Kalkınma Yatırım Programı gelecek yıl beş kategoriye ayrılacak; bütçenin yüzde 30'u aile işletmelerine, yüzde 20'si genç girişimcilere verilecek. TARSİM'in 9 meyveyi içeren temel paketine 16 ürün daha eklenecek, parsel bazlı verim sigortası da 2027'de Kayseri ve Şanlıurfa'da başlayacak.",
+      "neYapmali": "Desteklerden yararlanmak için ÇKS kaydınızı 31 Aralık'a kadar güncelleyin. Sübvansiyonlu kredi şartlarını Ziraat Bankası ya da Tarım Kredi Kooperatifinden, 2027 kırsal kalkınma başvuru takvimini il/ilçe tarım müdürlüğünden öğrenin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/tarim-ve-orman-ile-cevre-sehircilik-ve-iklim-degisikligi-bakanliklarinin-2027-yili-butcesi-kabul-edildi-531372644"
+        },
+        {
+          "ad": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-yumakli-bugune-kadar-102-bin-projeye-2714-milyar-lira-destek-verdik-966542.html"
+        },
+        {
+          "ad": "Akşam",
+          "url": "https://www.aksam.com.tr/guncel/bakani-yumaklidan-ciftciye-mujde-kredi-destegi-325-milyar-liraya-cikarildi-sigorta-kapsami/haber-1722450"
+        }
+      ]
+    },
+    {
+      "id": "rize-findikli-narenciye-yuklu-ro-ro-gemisi-lider-ilyas-suruklendi-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-14",
+      "eklenme": "2026-12-15T08:13:00+03:00",
+      "motif": "para",
+      "baslik": "Karadeniz'de saldırıya uğrayan narenciye yüklü gemi Rize kıyısına sürüklendi, 12 mil açığa çekildi",
+      "manset": "Mürettebatsız gemi \"Rize\" açıklarında",
+      "ozet": "Rusya'nın Tuapse Limanı açıklarında 6 Aralık'ta insansız hava aracı saldırısına uğradığı bildirilen Kamerun bayraklı \"Lider İlyas\" adlı Ro-Ro gemisi, günlerce sürüklendikten sonra 14 Aralık'ta Rize'nin Fındıklı ilçesi kıyılarına ulaştı. Fındıklı Kaymakamlığı, 14'ü Türk 20 personelin daha önce tahliye edilip Samsun Limanı'na götürüldüğünü, gemide 53 dorse ile 455 palet dökme narenciye bulunduğunu açıkladı. Fırtınada kıyıya yaklaşan gemi, aynı gün yürütülen çalışmayla 12 mil açığa çekildi. Yedekleme tamamlanınca geminin Ordu Limanı'na götürülmesi planlanıyor; Sahil Güvenlik ekipleri bölgede emniyet tedbiri aldı.",
+      "neYapmali": "Bölgedeki balıkçılar ve tekne sahipleri gemiden ve yedekleme sahasından uzak dursun, denizde gördükleri tehlikeyi Sahil Güvenlik'e (158) bildirsin. Gelişmeler Fındıklı Kaymakamlığı ve Sahil Güvenlik Komutanlığı duyurularından izlenebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/rize-haberleri/firtinada-suruklenen-gemi-12-mil-aciga-cekildi-531279957"
+        },
+        {
+          "ad": "İHA (Fındıklı Kaymakamlığı açıklaması)",
+          "url": "https://www.iha.com.tr/rize-haberleri/karadenizde-iha-saldirisina-ugrayan-ro-ro-gemisi-firtinada-suruklenerek-rizenin-findikli-ilcesi-sahilinde-karaya-oturdu-531200214"
+        }
+      ]
+    },
     {
       "id": "kutahya-saphane-kucukbasa-yuzde-75-hibeli-kilitli-yemlik-2026",
       "kategori": "Hibe",
@@ -3456,46 +3502,6 @@
       "gorselKucuk": "assets/iha/adana-yuregir-sulama-kanali-suyu-kesildi-yuzlerce-balik-telef-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/adana-yuregir-sulama-kanali-suyu-kesildi-yuzlerce-balik-telef-2026.mp4"
-    },
-    {
-      "id": "mersin-mut-kurt-saldirisi-kaybolan-90-keciden-40i-sag-bulundu-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-27",
-      "eklenme": "2026-11-28T08:12:00+03:00",
-      "motif": "sut",
-      "baslik": "Mut'ta kurt saldırısının ardından dağılan 90 keçiden 40'ı beş gün sonra sağ bulundu",
-      "manset": "Kaybolan 90 keçiden \"40\"ı bulundu",
-      "ozet": "Mersin'in Mut ilçesinde Serkan ve Furkan Altıkat kardeşlere ait ağıla 22 Kasım'da kurt girmesinin ardından 90 keçi kayboldu. İlk aramalarda 8 keçinin birbirinden yaklaşık birer kilometre uzaklıkta telef olmuş halde bulunduğu bildirildi. AFAD, jandarma, dron ekipleri ve köylülerin katıldığı geniş çaplı aramada 40 keçi Damlaçamı mevkiinde sağ olarak bulundu. Kalan hayvanlar için arama çalışmalarının sürdüğü açıklandı.",
-      "neYapmali": "Yaban hayvanı saldırısı riski olan bölgelerde ağıl kapı ve çitlerini güçlendirin, sürüyü geceleri kapalı alanda tutun; kayıp ya da telef olan hayvanları muhtarlığa, jandarmaya ve ilçe tarım ve orman müdürlüğüne bildirin, TARSİM poliçeniz varsa sigorta şirketine de haber verin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/mutta-kaybolan-90-kecinin-40i-sag-bulundu-522695623"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-mut-kurt-saldirisi-kaybolan-90-keciden-40i-sag-bulundu-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-mut-kurt-saldirisi-kaybolan-90-keciden-40i-sag-bulundu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "denizli-bereketli-suruler-309-kadin-ureticiye-arpa-flake-yem-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-27",
-      "eklenme": "2026-11-27T23:11:00+03:00",
-      "motif": "para",
-      "baslik": "Denizli Büyükşehir, küçükbaş desteği verdiği 309 kadın üreticiye yem dağıtmaya başladı",
-      "manset": "Her hayvana \"bir çuval\" yem",
-      "ozet": "Denizli Büyükşehir Belediyesi, Bereketli Sürüler Projesi kapsamında daha önce ikişer dişi koyun ve birer damızlık koç verdiği kadın üreticilere arpa flake yem dağıtımına başladı. Program toplam 309 kadın üreticiyi kapsıyor ve her hayvan için bir çuval yem veriliyor. İlk etapta Tavas, Beyağaç, Kale, Çameli, Acıpayam ve Serinhisar'daki üreticilere teslimat yapıldı. Üç etaplı dağıtımın aralık ayının ilk haftasında tüm ilçelerde bitirilmesi planlanıyor.",
-      "neYapmali": "Projeden hayvan alan kadın üreticiler, kendi ilçelerindeki dağıtım tarihini Büyükşehir Kırsal Hizmetler Dairesi Başkanlığı'ndan öğrenebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/denizli-haberleri/denizli-buyuksehirden-kadin-ureticilere-arpa-flake-yem-dopingi-522632344"
-        }
-      ],
-      "gorsel": "assets/iha/denizli-bereketli-suruler-309-kadin-ureticiye-arpa-flake-yem-2026.jpg",
-      "gorselKucuk": "assets/iha/denizli-bereketli-suruler-309-kadin-ureticiye-arpa-flake-yem-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "trabzon-palamut-bogazdan-geri-dondu-tanesi-100-125-tl-2026",
