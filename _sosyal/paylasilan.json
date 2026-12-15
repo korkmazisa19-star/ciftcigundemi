@@ -5206,8 +5206,11 @@
       "facebook": "ok",
       "facebook_hikaye": "ok",
       "deneme": 1,
-      "zaman": "2026-12-15T15:23:18+03:00",
-      "stil": "hikaye"
+      "zaman": "2026-12-15T15:24:08+03:00",
+      "stil": "hikaye",
+      "linkler": {
+        "facebook": "https://www.facebook.com/reel/2207995880094421/"
+      }
     },
     "mugla-ortaca-arili-kovan-tespiti-aks-kayitlari-guncellendi-2026": {
       "facebook": "atlandi",
