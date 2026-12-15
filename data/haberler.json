@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-15T20:25:00+03:00",
+  "guncelleme": "2026-12-15T23:15:22+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "bursa-karacabey-akhisar-drenaj-kanali-tasti-ahir-yem-tarla-su-altinda-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-15",
+      "eklenme": "2026-12-15T23:15:22+03:00",
+      "motif": "sera",
+      "baslik": "Karacabey Akhisar'da drenaj kanalı bu yıl üçüncü kez taştı: Ahırlar, yemler ve tarlalar su altında",
+      "manset": "Kanal bu yıl \"3 kez\" taştı!",
+      "ozet": "Bursa'nın Karacabey ilçesine bağlı Akhisar Mahallesi'nde yağışla kabaran drenaj kanalı taştı; su, ekili arazilerle hayvancılık yapılan alanlara yayıldı. Çiftçiler hayvan barınakları ile yem stoklarının zarar gördüğünü söylüyor. Mahalle sakinlerine göre aynı sıkıntı yaklaşık 18 yıldır sürüyor ve yalnızca bu yıl üç kez yaşandı. Üreticiler, kanaldaki sazlıklar temizlenmediği için suyun akmadığını, daha önce yapılan kapak ve klapenin de çözüm olmadığını savunuyor. Haberde kanaldan sorumlu kurumun açıklamasına yer verilmedi; mahalleli temizlik ve kalıcı altyapı çalışması istiyor.",
+      "neYapmali": "Su basan tarla, ahır ve yemi tarihli fotoğraflarla kayda geçirip ilçe tarım ve orman müdürlüğüne hasar tespiti için başvurun; poliçeniz varsa TARSİM'e gecikmeden ihbar edin. Islanan ve küflenen yemi hayvanlara vermeyin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bursa-haberleri/karacabeyde-drenaj-kanali-tasti-tarim-arazileri-sular-altinda-kaldi-531813742"
+        }
+      ]
+    },
+    {
+      "id": "mersin-akdeniz-3-bin-600-sert-cekirdekli-meyve-fidani-imha-plmvd-ppv-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-15",
+      "eklenme": "2026-12-15T23:14:22+03:00",
+      "motif": "tohum",
+      "baslik": "Mersin'de fidanlık denetiminde hastalık çıktı: 3 bin 600 sert çekirdekli meyve fidanı yakıldı",
+      "manset": "Hastalıklı \"3.600 fidan\" yakıldı!",
+      "ozet": "Mersin'in Akdeniz ilçesindeki fidanlıklarda yapılan bitki sağlığı taramasında, sert çekirdekli meyve fidanlarında iki ayrı hastalık etmeni arandı. İlçe Tarım ve Orman Müdürlüğü ekiplerinin topladığı numuneler Adana Biyolojik Mücadele Araştırma Enstitüsü'nde incelendi. Analizde PLMVd (şeftali latent mozaik viroidi) ve PPV (şarka virüsü) yönünden bulaşık bulunan 3 bin 600 fidan, hastalık yayılmasın diye teknik personelce yakılarak yok edildi. İlçe Müdürü Hasan Hatipoğlu denetimlerin süreceğini bildirdi. Çalışma, Bakanlığın 2026 Yılı Bitki Sağlığı Uygulama Programı çerçevesinde yürütüldü.",
+      "neYapmali": "Şeftali, kayısı, erik gibi fidanları sertifikalı ve etiketli olarak, kayıtlı fidanlıktan alıp faturasını saklayın. Bahçenizde yaprakta halka ya da mozaik lekeler, meyvede şekil bozukluğu görürseniz ilçe tarım ve orman müdürlüğüne haber verin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mersin-haberleri/mersinde-hastalik-tespit-edilen-3-bin-600-fidan-yakilarak-imha-edildi-531620802"
+        }
+      ]
+    },
     {
       "id": "sakarya-kaynarca-lahana-yagis-suluk-rekolte-kaybi-kilosu-30-lira-2026",
       "kategori": "Bitkisel Üretim",
@@ -3433,26 +3467,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-28",
-      "eklenme": "2026-11-29T08:12:00+03:00",
-      "motif": "tohum",
-      "baslik": "Niğde'de akademisyenler kuraklığa karşı yem bitkisi seçimi ve toprak yönetimini konuştu",
-      "manset": "Yoncaya alternatif \"silajlık soya\" mı?",
-      "ozet": "Niğde Ömer Halisdemir Üniversitesi Tarım Bilimleri ve Teknolojileri Fakültesi'nde iklim krizi ve kuraklıkla mücadelede sürdürülebilir tarım konulu bir panel düzenlendi. Panelde su yetersizliği karşısında silajlık soya ve mısır üretimi ele alınırken soyanın yoncanın yerini tutup tutamayacağı tartışıldı. Konuşmacılar yem bitkisi seçiminde bölgenin iklimi ve su kaynaklarının dikkate alınması gerektiğini vurguladı. Tarım arazilerinin planlı kullanılması, toprak sağlığının korunması ve düzensiz yağışların verim ile kaliteye etkisi de panelin başlıkları arasındaydı.",
-      "neYapmali": "Gelecek sezon yem bitkisi planlarken tarlanızın su durumunu ve bölgenizin yağış düzenini hesaba katın. Tür ve çeşit seçimi için il ya da ilçe tarım müdürlüğünden ve ziraat fakültelerinden görüş alabilirsiniz.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-tarimda-kuraklikla-mucadele-ele-alindi-523130591"
-        }
-      ],
-      "gorsel": "assets/iha/nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026.jpg",
-      "gorselKucuk": "assets/iha/nigde-ohu-panel-kuraklik-surdurulebilir-tarim-silajlik-soya-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-11-28",
@@ -3472,30 +3486,6 @@
       "gorselKucuk": "assets/iha/balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026.mp4"
-    },
-    {
-      "id": "konya-emirgazi-ciftlige-giren-kurt-koyunu-telef-etti-kamera-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-28",
-      "eklenme": "2026-11-28T23:09:00+03:00",
-      "motif": "koyun",
-      "baslik": "Konya Emirgazi'de üç kurt çiftliğe girdi: Köpekleri oyalayıp bir koyunu telef ettiler",
-      "manset": "Köpekleri oyaladılar, \"tel örgüyü\" aştılar",
-      "ozet": "Konya'nın Emirgazi ilçesine bağlı Kepez mevkisindeki bir çiftlikte yaklaşık iki hafta önce sabaha karşı yaşanan kurt saldırısı güvenlik kamerasına yansıdı. Çiftlik sahibi Bekir Kaymak'ın anlattığına göre üç kurttan ikisi çiftlikteki iki köpeği koyunlardan uzaklaştırırken, üçüncüsü yaklaşık 2 metrelik tel örgüyü aşarak ağıla girdi. Saldırıda bir koyun telef oldu; köpeklerden birinin erken dönmesi zararın büyümesini önledi. Kaymak, bölgedeki diğer üreticileri de dikkatli olmaları konusunda uyardı.",
-      "neYapmali": "Kış aylarında ağıl çevresindeki tel örgünün yüksekliğini ve sağlamlığını kontrol edin, gece sürüyü kapalı alanda tutun ve çoban köpeği sayısını artırmayı düşünün; yaban hayvanı saldırısında jandarmaya ve ilçe tarım müdürlüğüne bilgi verin, sigortalı hayvanlar için TARSİM'e hasar ihbarında bulunun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/konya-haberleri/ciftlige-giren-kurt-koyunu-telef-etti-523169024"
-        },
-        {
-          "ad": "İHA (video)",
-          "url": "https://www.iha.com.tr/konya-haberleri/ciftlige-giren-kurt-koyunu-telef-etti-o-anlar-kamerada-523163944"
-        }
-      ],
-      "gorsel": "assets/iha/konya-emirgazi-ciftlige-giren-kurt-koyunu-telef-etti-kamera-2026.jpg",
-      "gorselKucuk": "assets/iha/konya-emirgazi-ciftlige-giren-kurt-koyunu-telef-etti-kamera-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "adana-yuregir-sulama-kanali-suyu-kesildi-yuzlerce-balik-telef-2026",
