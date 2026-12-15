@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-15T08:14:00+03:00",
+  "guncelleme": "2026-12-15T12:12:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,48 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "kutahya-canli-hayvan-pazari-sap-15-aralik-kapatildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-15",
+      "eklenme": "2026-12-15T12:12:00+03:00",
+      "motif": "sut",
+      "baslik": "Kütahya'da hayvan pazarı şap tedbiriyle kapandı, açılış için tarih verilmedi",
+      "manset": "Hayvan pazarına \"şap\" kilidi!",
+      "ozet": "Kütahya Belediyesi Canlı Hayvan Pazarı, şap hastalığının yayılmasını önlemek için 15 Aralık'tan itibaren alım satıma kapatıldı. Belediyenin duyurusuna göre kararı İl Hayvan Sağlığı Zabıtası Komisyonu aldı. Kapanış ikinci bir emre kadar sürecek; pazarın hangi tarihte yeniden açılacağı henüz duyurulmadı.",
+      "neYapmali": "Kütahya'da hayvan satmayı ya da almayı planlayanlar yola çıkmadan önce belediyeden veya İl Tarım ve Orman Müdürlüğü'nden pazarın durumunu sorsun. Ağızda yara, salya ya da topallık gören yetiştirici hayvanı ayırıp hemen ilçe tarım müdürlüğüne haber versin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-canli-hayvan-pazari-sap-hastaligi-nedeniyle-kapatildi-531582515"
+        },
+        {
+          "ad": "Dumlupınar Gazetesi (Kütahya Belediyesi duyurusu)",
+          "url": "https://dumlupinargazetesi.com/kutahya-canli-hayvan-pazari-kapaniyor-tarih-belli-oldu"
+        }
+      ]
+    },
+    {
+      "id": "mersin-420-yetistiriciye-10-bin-500-kucukbas-hadi-gel-koyumuze-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-15",
+      "eklenme": "2026-12-15T12:11:00+03:00",
+      "motif": "koyun",
+      "baslik": "Mersin'de köyde kalan yetiştiriciye 25 küçükbaş: Projeden yararlanan işletme sayısı 420'ye çıktı",
+      "manset": "Köyünde kalana \"25 küçükbaş\" desteği!",
+      "ozet": "Mersin Büyükşehir Belediyesi'nin yedinci yılına giren \"Hadi Gel Köyümüze Destek Verelim\" projesinde bugüne kadar 420 işletmeye 10 bin 500 küçükbaş hayvan ve 1.680 ton yem verildi. Yalnızca 2026'da 60 işletme 1.500 hayvan ile 240 ton yem aldı. Her yararlanıcıya 25 küçükbaşın yanında 4 ton yem ve aşı desteği sağlanıyor. Belediye, son üç yılda dağıtılan hayvanları satın almadığını, önceki yıllarda destek verdiği üreticilerden geri alıp yeni yetiştiricilere aktardığını belirtiyor. Mezitli'nin Akarca Mahallesi'nden Saadet Bayram da 2024'te yaptığı başvuruyla 24 dişi ve 1 erkek koyun sahibi oldu.",
+      "neYapmali": "Projede kırsal mahallede oturma, 25-45 yaş aralığında olma, hayvancılık deneyimi ve en az 25 hayvan alacak ağıl ya da arazi şartı aranıyor. Yeni başvuru tarihi açıklanmadı; ilgilenenler Mersin Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi'ne sorabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mersin-haberleri/mersinde-420-yetistiriciye-10-bin-500-kucukbas-hayvan-destegi-531596850"
+        },
+        {
+          "ad": "ANKA Haber Ajansı",
+          "url": "https://ankahaber.net/haber/mersin-buyuksehir-belediyesi-hayvan-ureticilerine-yonelik-desteklerini-surduruyor-aa311a68"
+        }
+      ]
+    },
     {
       "id": "tarim-bakanligi-2027-butcesi-760-6-milyar-kredi-faiz-destegi-325-milyar",
       "kategori": "Destek",
@@ -3447,46 +3489,6 @@
       ],
       "gorsel": "assets/iha/antalya-mersin-muz-ureticileri-ortak-hareket-karari-matso-2026.jpg",
       "gorselKucuk": "assets/iha/antalya-mersin-muz-ureticileri-ortak-hareket-karari-matso-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "aydin-nazilli-kestane-uretimi-yuzde-45-dokek-kuyusu-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-28",
-      "eklenme": "2026-11-28T12:10:00+03:00",
-      "motif": "kestane",
-      "baslik": "Aydın'da dökek kuyularındaki kestaneler çıkarılıyor: Nazilli ilin üretiminin yarısına yakınını sağlıyor",
-      "manset": "Aydın kestanesinde Nazilli payı \"yüzde 45\"",
-      "ozet": "Aydın'da hasattan sonra geleneksel dökek kuyularında bekletilen kestaneler çıkarılıp temizlenerek pazara hazırlanıyor. 2025 verilerine göre Türkiye'de 82 bin 758 ton kestane üretildi; Aydın 25 bin 362 tonla ülke üretiminin yaklaşık yüzde 31'ini sağladı. Nazilli ilçesi 11 bin 440 tonluk üretimle ilin kestanesinin yaklaşık yüzde 45'ini tek başına karşılıyor. Nazilli Kaymakamı Huriye Küpeli Kan, ürünün kırsal kalkınmadaki önemine dikkat çekti; coğrafi işaretli Aydın kestanesinin korunması ve kalitenin artırılması için çalışmaların sürdüğü belirtildi.",
-      "neYapmali": "Kestane üreticileri dökek kuyusundan çıkan ürünü bekletmeden ayıklayıp kuru ve serin ortamda saklamalı; coğrafi işaret ve pazarlama destekleri için ilçe tarım ve orman müdürlüğüne danışabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/nazilli-aydin-kestane-uretiminin-yuzde-45ini-karsiliyor-523079578"
-        }
-      ],
-      "gorsel": "assets/iha/aydin-nazilli-kestane-uretimi-yuzde-45-dokek-kuyusu-2026.jpg",
-      "gorselKucuk": "assets/iha/aydin-nazilli-kestane-uretimi-yuzde-45-dokek-kuyusu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "sinop-boyabat-hayvan-pazari-30-kasim-yeniden-aciliyor-sap-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-28",
-      "eklenme": "2026-11-28T12:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Şap tedbiriyle iki aydır kapalı olan Boyabat hayvan pazarı 30 Kasım'da yeniden açılıyor",
-      "manset": "Boyabat'ta pazar \"30 Kasım\"da açılıyor",
-      "ozet": "Sinop'un Boyabat ilçesinde, çevre illerde görülen şap hastalığına karşı 30 Eylül 2026'da geçici olarak kapatılan belediye hayvan pazarı yeniden hizmete giriyor. Boyabat İlçe Tarım ve Orman Müdürlüğünün 11 Kasım tarihli kararı doğrultusunda pazar 30 Kasım Pazartesi günü kapılarını açacak. Kapatma kararı Hayvan Sağlığı Zabıtası Komisyonu tarafından alınmıştı. Belediyenin duyurusuyla birlikte yetiştiriciler ve hayvan ticareti yapanlar alım satıma yeniden başlayabilecek.",
-      "neYapmali": "Pazara hayvan götürecek yetiştiriciler küpe, pasaport ve veteriner sağlık belgelerini önceden hazırlamalı; şaptan korunmak için aşı kayıtlarını ilçe tarım ve orman müdürlüğünden kontrol ettirmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sinop-haberleri/sinopta-canli-hayvan-pazari-yeniden-aciliyor-523032443"
-        }
-      ],
-      "gorsel": "assets/iha/sinop-boyabat-hayvan-pazari-30-kasim-yeniden-aciliyor-sap-2026.jpg",
-      "gorselKucuk": "assets/iha/sinop-boyabat-hayvan-pazari-30-kasim-yeniden-aciliyor-sap-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
