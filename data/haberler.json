@@ -79,7 +79,10 @@
           "ad": "Akşam",
           "url": "https://www.aksam.com.tr/guncel/bakani-yumaklidan-ciftciye-mujde-kredi-destegi-325-milyar-liraya-cikarildi-sigorta-kapsami/haber-1722450"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/tarim-bakanligi-2027-butcesi-760-6-milyar-kredi-faiz-destegi-325-milyar.jpg",
+      "gorselKucuk": "assets/envato/tarim-bakanligi-2027-butcesi-760-6-milyar-kredi-faiz-destegi-325-milyar-k.jpg",
+      "gorselKaynak": "Temsili fotoğraf: Envato"
     },
     {
       "id": "rize-findikli-narenciye-yuklu-ro-ro-gemisi-lider-ilyas-suruklendi-2026",
@@ -100,7 +103,11 @@
           "ad": "İHA (Fındıklı Kaymakamlığı açıklaması)",
           "url": "https://www.iha.com.tr/rize-haberleri/karadenizde-iha-saldirisina-ugrayan-ro-ro-gemisi-firtinada-suruklenerek-rizenin-findikli-ilcesi-sahilinde-karaya-oturdu-531200214"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/rize-findikli-narenciye-yuklu-ro-ro-gemisi-lider-ilyas-suruklendi-2026.jpg",
+      "gorselKucuk": "assets/iha/rize-findikli-narenciye-yuklu-ro-ro-gemisi-lider-ilyas-suruklendi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/rize-findikli-narenciye-yuklu-ro-ro-gemisi-lider-ilyas-suruklendi-2026.mp4"
     },
     {
       "id": "kutahya-saphane-kucukbasa-yuzde-75-hibeli-kilitli-yemlik-2026",
