@@ -71,7 +71,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/sakarya-haberleri/yagis-ve-suluk-tarlalari-yuttu-toptancilar-eli-bos-dondu-531688511"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/sakarya-kaynarca-lahana-yagis-suluk-rekolte-kaybi-kilosu-30-lira-2026.jpg",
+      "gorselKucuk": "assets/iha/sakarya-kaynarca-lahana-yagis-suluk-rekolte-kaybi-kilosu-30-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "adana-baraj-doluluk-orani-yuzde-73-ciftci-su-sikintisi-beklemiyor-2026",
@@ -88,7 +91,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/adana-haberleri/adanada-barajlar-doldu-ciftcinin-yuzu-guldu-531587965"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/adana-baraj-doluluk-orani-yuzde-73-ciftci-su-sikintisi-beklemiyor-2026.jpg",
+      "gorselKucuk": "assets/iha/adana-baraj-doluluk-orani-yuzde-73-ciftci-su-sikintisi-beklemiyor-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "van-lisansli-depoda-5-bin-100-ton-bugday-acigi-firma-yetkilisi-tutuklandi-2026",
