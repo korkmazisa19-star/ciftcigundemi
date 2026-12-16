@@ -71,7 +71,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/kutahya-haberleri/hisarcikta-pancar-ureticilerinden-fire-tepkisi-fabrikaya-yikayarak-gonderiyorlar-532096179"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kutahya-hisarcik-seker-pancari-yuzde-37-fire-kesintisi-yikama-2026.jpg",
+      "gorselKucuk": "assets/iha/kutahya-hisarcik-seker-pancari-yuzde-37-fire-kesintisi-yikama-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "usak-camyuva-koyden-cikmayan-traktore-kocaeli-9-hgs-cezasi-2026",
@@ -92,7 +95,11 @@
           "ad": "Gazete Oksijen (HGS itiraz yolları)",
           "url": "https://gazeteoksijen.com/turkiye/hgs-cezalari-neden-yeniden-gundemde-10-soruda-otoyol-gecis-ucretleri-cezalar-ve-itiraz-yollari-296285"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/usak-camyuva-koyden-cikmayan-traktore-kocaeli-9-hgs-cezasi-2026.jpg",
+      "gorselKucuk": "assets/iha/usak-camyuva-koyden-cikmayan-traktore-kocaeli-9-hgs-cezasi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/usak-camyuva-koyden-cikmayan-traktore-kocaeli-9-hgs-cezasi-2026.mp4"
     },
     {
       "id": "motorin-otv-16-0166-lira-16-aralik-pompa-fiyati-ayni-2026",
@@ -577,7 +584,10 @@
           "ad": "İHA (seminer sonrası)",
           "url": "https://www.iha.com.tr/bursa-haberleri/ureticilerin-bulusmasinda-buzagi-surprizi-532088521"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/bursa-karacabey-sut-ureticileri-seminer-buzagi-cekilisi-15-aralik-2026.jpg",
+      "gorselKucuk": "assets/iha/bursa-karacabey-sut-ureticileri-seminer-buzagi-cekilisi-15-aralik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bursa-orhangazi-ciftlige-kurt-surusu-indi-2026",
