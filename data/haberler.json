@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T12:14:26+03:00",
+  "guncelleme": "2026-12-16T15:09:25+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,48 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "malatya-puturge-4-7-deprem-cevre-illerde-hissedildi-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-16T15:09:25+03:00",
+      "motif": "para",
+      "baslik": "Malatya Pütürge'de 4,7 büyüklüğünde deprem: Çevre illerde de hissedildi, ilk belirlemelerde hasar yok",
+      "manset": "Pütürge'de \"4,7\" büyüklüğünde deprem",
+      "ozet": "Malatya'nın Pütürge ilçesinde 16 Aralık Çarşamba günü saat 13.45'te 4,7 büyüklüğünde deprem oldu. AFAD verilerine göre yerin 9,72 kilometre altında gerçekleşen sarsıntı Malatya'nın yanı sıra Adıyaman, Elazığ ve Şanlıurfa'da da hissedildi. AFAD, saat 14.00 itibarıyla olumsuz bir durumun bulunmadığını ve saha taramasının sürdüğünü bildirdi. Malatya Valisi Abdullah Erin de ilk belirlemelerde kurumlara ulaşan bir olumsuzluk olmadığını açıkladı.",
+      "neYapmali": "Evinizde, ahırınızda ya da ağılınızda çatlak veya hasar gördüyseniz içeri girmeyin, hayvanları güvenli bir yere alın ve durumu 112'ye bildirin. Artçı sarsıntılar için yalnızca AFAD ve Malatya Valiliği'nin duyurularını takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/malatya-haberleri/malatyada-47-buyuklugundeki-deprem-kamerada-532183831"
+        },
+        {
+          "ad": "İHA (AFAD açıklaması)",
+          "url": "https://www.iha.com.tr/ankara-haberleri/afad-malatyanin-puturge-ilcesinde-saat-1345te-47-buyuklugunde-deprem-meydana-geldi-532172549"
+        },
+        {
+          "ad": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/malatyada-47-buyuklugunde-deprem-1755825"
+        }
+      ]
+    },
+    {
+      "id": "samsun-havza-almanyadan-donen-muhendis-kaz-yetistiriyor-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-16T15:08:25+03:00",
+      "motif": "koyun",
+      "baslik": "Almanya'da mühendislik okudu, Havza'ya dönüp küçükbaş ve kaz yetiştirmeye başladı",
+      "manset": "Almanya'dan döndü, \"kaz\" yetiştiriyor!",
+      "ozet": "Almanya'da elektrik mühendisliği eğitimi alan 38 yaşındaki İlyas Tekkeşin, oradaki yaşamını bırakıp memleketi Samsun'un Havza ilçesine yerleşti. Taşkaracaören Mahallesi'ndeki çiftliğinde küçükbaş hayvan besleyen Tekkeşin, yavruyken aldığı kazları da büyütüp Havza Kapalı Halk Pazarı'nda kendisi satıyor. Canlı ağırlığı 5-6 kilo olan kazlar 2 bin 500 ile 3 bin liradan alıcı buluyor; temizlenmiş kazın kilosu ise 800 ile bin lira arasında. Tekkeşin, soğukta gün boyu tezgâh başında beklemenin zor olduğunu ama satış yapınca yorgunluğunu unuttuğunu söylüyor.",
+      "neYapmali": "Kaz yetiştirmeyi düşünüyorsanız palaz, yem ve kesim giderini pazar fiyatıyla karşılaştırarak hesap yapın. Canlı ya da kesilmiş kaz satmadan önce kayıt, sağlık belgesi ve satış yeri koşullarını ilçe tarım ve orman müdürlüğüne sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/almanyayi-birakip-memleketine-dondu-hayvan-yetistiriciligine-basladi-532108711"
+        }
+      ]
+    },
     {
       "id": "kutahya-hisarcik-seker-pancari-yuzde-37-fire-kesintisi-yikama-2026",
       "kategori": "Bitkisel Üretim",
@@ -3446,46 +3488,6 @@
       ],
       "gorsel": "assets/iha/gaziantep-buyuksehir-yuzde-50-hibeli-20-bin-sumak-fidani-nizip-2026.jpg",
       "gorselKucuk": "assets/iha/gaziantep-buyuksehir-yuzde-50-hibeli-20-bin-sumak-fidani-nizip-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "balikesir-burhaniye-zeytin-hasadi-makine-kullanimi-artti-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-29",
-      "eklenme": "2026-11-29T20:12:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Burhaniye'de zeytin hasadında makine dönemi: Üreticiler maliyeti makineyle düşürmeye çalışıyor",
-      "manset": "Zeytinde çare \"makine\" oldu",
-      "ozet": "Edremit Körfezi'nde bereketli bir zeytin yılı yaşanırken Balıkesir'in Burhaniye ilçesinde hasat sürüyor ve dal silkeleyen makineleri kullananların sayısı artıyor. Bahçelerde çalışan üreticiler, makinelerin işi hızlandırdığını ve yüksek hasat maliyetini aşağı çektiğini anlatıyor. Öte yandan zeytinyağı fiyatlarının düşük kalması nedeniyle hem bahçe sahiplerinin hem de işçilerin kazançtan memnun olmadığı belirtiliyor. Üreticiler, düşük yağ fiyatı karşısında işçilik giderlerini makineleşmeyle dengelemeye çalıştıklarını söylüyor.",
-      "neYapmali": "Hasatta makine kullanmayı düşünen üreticiler, ziraat odalarının ortak kullanım makinelerini ve ilçe tarım müdürlüğünün makine-ekipman hibe çağrılarını takip edebilir; makineyle hasatta dal ve kabuk yaralanmalarına karşı bakır içerikli koruyucu uygulamalar için teknik personele danışmak faydalı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/zeytinde-maliyeti-dusurmenin-yolu-makinelesmekten-geciyor-523691667"
-        }
-      ],
-      "gorsel": "assets/iha/balikesir-burhaniye-zeytin-hasadi-makine-kullanimi-artti-2026.jpg",
-      "gorselKucuk": "assets/iha/balikesir-burhaniye-zeytin-hasadi-makine-kullanimi-artti-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "hatay-karakilcik-bugdayi-35-dekar-tarim-lisesi-1-ton-tohum-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-29",
-      "eklenme": "2026-11-29T15:10:00+03:00",
-      "motif": "bugday",
-      "baslik": "Hatay'da atalık karakılçık buğdayı yeniden toprakla buluşuyor: 35 dekarda ekim başladı",
-      "manset": "Atalık buğday \"35 dekarda\" yeniden",
-      "ozet": "Hatay Büyükşehir Belediyesi, kentin yerel tohumlarından karakılçık buğdayını korumak ve yaygınlaştırmak için bir üretim ve eğitim projesi başlattı. Proje için 1 ton tohumluk karakılçık buğdayı sağlandı; ekim, Saadet-Yusuf Mıstıkoğlu Tarım Lisesi ile birlikte 35 dekarlık alanda yapılacak. Öğrenciler ekimden hasada kadar her aşamada sahada yer alacak. Belediye daha önce aynı okulun 52 dekarlık arazisinde buğday üretimini desteklemiş, elde edilen ürün una dönüştürülerek 15 ilçedeki ihtiyaç sahibi ailelere dağıtılmıştı.",
-      "neYapmali": "Yerel tohumla üretim yapmak isteyen Hataylı çiftçiler, atalık tohum projeleri ve tohum temini için Hatay Büyükşehir Belediyesi'nin tarım birimine ya da ilçe tarım müdürlüğüne başvurabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/hatay-haberleri/hatayda-35-dekarlik-alanda-karakilcik-bugdayi-uretilecek-523642759"
-        }
-      ],
-      "gorsel": "assets/iha/hatay-karakilcik-bugdayi-35-dekar-tarim-lisesi-1-ton-tohum-2026.jpg",
-      "gorselKucuk": "assets/iha/hatay-karakilcik-bugdayi-35-dekar-tarim-lisesi-1-ton-tohum-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
