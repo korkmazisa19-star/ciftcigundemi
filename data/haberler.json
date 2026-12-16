@@ -75,7 +75,10 @@
           "ad": "Yeni Asır (İHA)",
           "url": "https://www.yeniasir.com.tr/izmir/2026/12/16/izmirde-cakal-panigi-koyunlari-telef-etti-o-anlar-kamerada"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/izmir-cesme-cakal-saldirilari-10-koyun-telef-2026.jpg",
+      "gorselKucuk": "assets/iha/izmir-cesme-cakal-saldirilari-10-koyun-telef-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "hatay-kumlu-kirsal-uydu-kent-777-koy-evi-sebze-bahcesi-2026",
@@ -96,7 +99,11 @@
           "ad": "Son Dakika (İHA)",
           "url": "https://www.sondakika.com/yerel/haber-hatay-da-yaklasik-777-koy-evi-depremzedelere-20529788/"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/hatay-kumlu-kirsal-uydu-kent-777-koy-evi-sebze-bahcesi-2026.jpg",
+      "gorselKucuk": "assets/iha/hatay-kumlu-kirsal-uydu-kent-777-koy-evi-sebze-bahcesi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/hatay-kumlu-kirsal-uydu-kent-777-koy-evi-sebze-bahcesi-2026.mp4"
     },
     {
       "id": "mersin-limani-2027-tarifesi-yuzde-84-zam-kuru-meyve-hububat-ihracatcisi-2026",
