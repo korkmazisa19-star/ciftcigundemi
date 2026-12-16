@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T08:16:31+03:00",
+  "guncelleme": "2026-12-16T12:14:26+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "kutahya-hisarcik-seker-pancari-yuzde-37-fire-kesintisi-yikama-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-16T12:14:26+03:00",
+      "motif": "pancar",
+      "baslik": "Hisarcık'ta çiftçi yüksek fire kesintisine karşı pancarı hortumla yıkayıp fabrikaya gönderiyor",
+      "manset": "Fireden kaçmak için pancara \"banyo\"!",
+      "ozet": "Kütahya'nın Hisarcık ilçesinde şeker pancarı üreticileri, söktükleri ürünü traktöre yüklemeden önce hortumla yıkıyor. Hisarcık Pancar Ekicileri Grup Başkanı Mehmet Özkan, Kütahya Şeker Fabrikası'na kamyonla giden pancarlardan bu yıl yüzde 17 ile yüzde 37 arasında fire düşüldüğünü söylüyor. Üreticiler kesintinin çamur gerekçesiyle yapıldığını, yıkamanın ise kendilerine fazladan iş ve zaman kaybı getirdiğini anlatıyor. Çiftçiler fabrikadaki uygulamanın denetlenmesini istiyor. 16 Aralık tarihli ajans haberinde fabrikanın konuya ilişkin bir açıklaması yer almıyor.",
+      "neYapmali": "Pancar teslim ederken kantar fişini ve fire oranını gösteren belgeyi mutlaka alıp saklayın; kesinti yüksekse fabrikanın ziraat servisine ve bağlı olduğunuz pancar ekicileri kuruluşuna yazılı başvurun. Yüklemeden önce pancarın toprağını ve yaprağını temizlemek fireyi azaltmaya yardımcı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/hisarcikta-pancar-ureticilerinden-fire-tepkisi-fabrikaya-yikayarak-gonderiyorlar-532096179"
+        }
+      ]
+    },
+    {
+      "id": "usak-camyuva-koyden-cikmayan-traktore-kocaeli-9-hgs-cezasi-2026",
+      "kategori": "Makine",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-16T12:13:26+03:00",
+      "motif": "traktor",
+      "baslik": "Uşak'ta köyden çıkmadığı söylenen 1980 model traktöre Kocaeli otoyollarından 9 ihlalli geçiş kaydı",
+      "manset": "Köyden çıkmayan traktöre \"9 HGS cezası\"!",
+      "ozet": "Uşak merkeze bağlı Çamyuva köyünde yaşayan 40 yaşındaki İbrahim İşgören, 1980 model traktörü adına Kocaeli'deki otoyollardan dokuz ayrı ihlalli geçiş kaydı bulunduğunu e-Devlet bildirimiyle öğrendi. İlk kaydın 24 Haziran tarihli olduğunu belirten İşgören'in önünde toplam 1.548 lira dolayında borç görünüyor. Çiftçi, yaklaşık sekiz yıldır kullandığı traktörün yalnızca köydeki işlerde çalıştığını, bu yıl Uşak merkeze bile gitmediğini söylüyor. Başvurularından sonuç alamadığını anlatan İşgören, kayıtların silinmesini istiyor.",
+      "neYapmali": "Traktörünüzün plakasına ait ihlalli geçişleri e-Devlet'ten ara ara sorgulayın; size ait olmayan bir kayıt görürseniz ruhsat ve geçiş kayıtlarıyla düzeltme başvurusu yapın. İcra ödeme emri gelirse itiraz süresi genel olarak 7 gündür ve düzeltme başvurusu bu süreyi durdurmaz.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/usak-haberleri/koyden-cikmayan-traktore-kocaeliden-9-ayri-hgs-cezasi-geldi-532093743"
+        },
+        {
+          "ad": "Gazete Oksijen (HGS itiraz yolları)",
+          "url": "https://gazeteoksijen.com/turkiye/hgs-cezalari-neden-yeniden-gundemde-10-soruda-otoyol-gecis-ucretleri-cezalar-ve-itiraz-yollari-296285"
+        }
+      ]
+    },
     {
       "id": "motorin-otv-16-0166-lira-16-aralik-pompa-fiyati-ayni-2026",
       "kategori": "Piyasa",
@@ -526,14 +564,18 @@
       "tarih": "2026-12-13",
       "eklenme": "2026-12-14T08:09:00+03:00",
       "motif": "sut",
-      "baslik": "Karacabey'de süt üreticilerine seminer: Mastitis ve verim kaybı konuşulacak, bir üreticiye buzağı çıkacak",
+      "baslik": "Karacabey'de süt üreticileri seminerde buluştu, çekilişte buzağı Hotanlı Mahallesi'ne gitti",
       "manset": "Seminere katılana \"buzağı\" şansı",
-      "ozet": "Karacabey ve Mustafakemalpaşa Süt Üreticileri Birliği, üyeleri için 15 Aralık Salı günü Bursa'nın Karacabey ilçesinde bir seminer düzenliyor. Programda mastitisten korunma ve sağım hijyeni, hayvancılık işletmeciliği ile sahada görülen süt verimi kayıpları akademisyenler ve bir hayvan besleme danışmanı tarafından anlatılacak. Seminerin sonunda katılımcılar arasında yapılacak çekilişte bir üreticiye buzağı verilecek; mısır tohumu, süt yemi ve buzağı maması da hediyeler arasında yer alıyor.",
-      "neYapmali": "Birlik üyesi süt üreticileri saat ve yer bilgisini Karacabey ve Mustafakemalpaşa Süt Üreticileri Birliği'nden teyit ederek katılımını planlayabilir.",
+      "ozet": "Karacabey ve Mustafakemalpaşa Süt Üreticileri Birliği'nin duyurduğu seminer Karacabey Ticaret Borsası'nda yapıldı. Çok sayıda süt üreticisinin katıldığı programda mastitisten korunma, sağım hijyeni ve hayvancılık işletmeciliği akademisyenler tarafından anlatıldı. Seminerin sonundaki çekilişte mısır tohumu, süt yemi ve buzağı maması dağıtıldı; buzağı ise Hotanlı Mahallesi'nden bir üreticiye çıktı.",
+      "neYapmali": "Seminere katılamayan üreticiler mastitis ve sağım hijyeni konusunda birlikten ya da ilçe tarım ve orman müdürlüğünden bilgi isteyebilir.",
       "kaynaklar": [
         {
           "ad": "İHA",
           "url": "https://www.iha.com.tr/bursa-haberleri/hem-egitim-alacaklar-hem-buzagi-kazanacaklar-530623352"
+        },
+        {
+          "ad": "İHA (seminer sonrası)",
+          "url": "https://www.iha.com.tr/bursa-haberleri/ureticilerin-bulusmasinda-buzagi-surprizi-532088521"
         }
       ]
     },
@@ -3437,26 +3479,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "aydin-17-ilcede-cuma-bulusmalari-2027-cks-kayit-incir-depolama-2026",
-      "kategori": "Destek",
-      "tarih": "2026-11-29",
-      "eklenme": "2026-11-29T15:09:00+03:00",
-      "motif": "para",
-      "baslik": "Aydın'da tarım ekipleri 17 ilçede çiftçiyle buluştu: gündemde 2027 ÇKS kaydı ve incir depolama",
-      "manset": "17 ilçede aynı gün \"çiftçi buluşması\"",
-      "ozet": "Aydın Tarım ve Orman İl Müdürlüğü, Cuma Buluşmaları kapsamında 17 ilçede eş zamanlı olarak üreticilerle toplantı yaptı. Bozdoğan'dan Yenipazar'a kadar her ilçede belirlenen bir mahallede kurulan masalarda 2027 yılı Çiftçi Kayıt Sistemi (ÇKS) işlemleri anlatıldı. İncirin kurutulması ve depolanması, zeytin, kestane ve pamuk üretimi ile B-Reçete uygulaması da konuşulan başlıklar arasındaydı. Üreticiler yaşadıkları sorunları ve taleplerini doğrudan teknik personele iletti.",
-      "neYapmali": "Aydınlı üreticiler 2027 ÇKS kaydı ve B-Reçete uygulamasıyla ilgili sorularını bağlı oldukları ilçe tarım ve orman müdürlüğüne iletebilir; destek başvurularının ön koşulu olan ÇKS kaydını zamanında yenilemeleri önemli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/aydinda-17-ilcede-ureticilerle-tarim-bulusmasi-523569192"
-        }
-      ],
-      "gorsel": "assets/iha/aydin-17-ilcede-cuma-bulusmalari-2027-cks-kayit-incir-depolama-2026.jpg",
-      "gorselKucuk": "assets/iha/aydin-17-ilcede-cuma-bulusmalari-2027-cks-kayit-incir-depolama-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "artvin-ardanuc-yesil-bal-kilosu-60-bin-lira-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-11-29",
@@ -3476,26 +3498,6 @@
       "gorselKucuk": "assets/iha/artvin-ardanuc-yesil-bal-kilosu-60-bin-lira-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/artvin-ardanuc-yesil-bal-kilosu-60-bin-lira-2026.mp4"
-    },
-    {
-      "id": "yalova-balik-hali-hamsi-300-palamut-200-lira-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-29",
-      "eklenme": "2026-11-29T12:12:00+03:00",
-      "motif": "balik",
-      "baslik": "Yalova Balık Hali'nde hava etkisi: hamsi 300, iri palamudun tanesi 200 lira",
-      "manset": "Palamudun tanesi \"200 lira\"",
-      "ozet": "Olumsuz hava koşulları Yalova'da balıkçı tezgâhlarına zam olarak yansıdı. Yalova Balık Hali'nde hamsinin kilogramı 300 liradan, istavrit 200 liradan, levrek 550 liradan, çinekop ise 600-700 lira aralığında satılıyor. Hal esnafı, avlanan palamut miktarının azaldığını ve daha önce 80-100 lira olan iri palamudun tanesinin 200 liraya çıktığını anlattı. Esnafa göre palamut sezonu birkaç ay içinde kapanacak ve tezgâhlarda yerini çinekop gibi türler alacak.",
-      "neYapmali": "Balıkçılar av planını Meteoroloji'nin deniz ve rüzgâr uyarılarına göre yapmalı; tüketiciler ise fiyatları hal ve semt tezgâhları arasında karşılaştırarak alışveriş yapabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/yalova-haberleri/yalovada-hava-kosullari-balik-fiyatlarini-etkiledi-523586605"
-        }
-      ],
-      "gorsel": "assets/iha/yalova-balik-hali-hamsi-300-palamut-200-lira-2026.jpg",
-      "gorselKucuk": "assets/iha/yalova-balik-hali-hamsi-300-palamut-200-lira-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "balikesir-atkoy-suheda-kirbiyik-tek-basina-hayvancilik-mucadeleci-kadin-2026",
