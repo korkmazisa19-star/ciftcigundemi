@@ -79,7 +79,10 @@
           "ad": "Capital (kademeli ÖTV takvimi)",
           "url": "https://www.capital.com.tr/haberler/tum-haberler/enflasyonla-mucadelenin-desteklenmesi-icin-motorine-kademeli-otv-uygulanacak"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/motorin-otv-16-0166-lira-16-aralik-pompa-fiyati-ayni-2026.jpg",
+      "gorselKucuk": "assets/envato/motorin-otv-16-0166-lira-16-aralik-pompa-fiyati-ayni-2026-k.jpg",
+      "gorselKaynak": "Temsili fotoğraf: Envato"
     },
     {
       "id": "istanbul-omerli-baraji-kontrollu-su-tahliyesi-riva-deresi-seralar-2026",
@@ -96,7 +99,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/istanbul-haberleri/omerli-barajinda-doluluk-orani-yuzde-94u-asti-kontrollu-su-tahliyesi-havadan-goruntulendi-531661902"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/istanbul-omerli-baraji-kontrollu-su-tahliyesi-riva-deresi-seralar-2026.jpg",
+      "gorselKucuk": "assets/iha/istanbul-omerli-baraji-kontrollu-su-tahliyesi-riva-deresi-seralar-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/istanbul-omerli-baraji-kontrollu-su-tahliyesi-riva-deresi-seralar-2026.mp4"
     },
     {
       "id": "bursa-karacabey-akhisar-drenaj-kanali-tasti-ahir-yem-tarla-su-altinda-2026",
