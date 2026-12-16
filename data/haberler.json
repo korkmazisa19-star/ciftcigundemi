@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T15:26:25+03:00",
+  "guncelleme": "2026-12-16T20:13:48+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,48 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "mersin-limani-2027-tarifesi-yuzde-84-zam-kuru-meyve-hububat-ihracatcisi-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-16T20:13:48+03:00",
+      "motif": "para",
+      "baslik": "Mersin Limanı'nda yılbaşında yüzde 84'e varan zam planı: Kuru meyve ve hububat ihracatçısı geri çekilmesini istiyor",
+      "manset": "Limanda \"yüzde 84\" zam kapıda!",
+      "ozet": "Mersin Limanı'nda 1 Ocak 2027'de başlaması öngörülen yeni tarife, bazı hizmetlerin dolar bazındaki ücretini yüzde 84'e varan oranda artırıyor. Güneydoğu Anadolu Kuru Meyve ve Mamulleri İhracatçıları Birliği Başkanı Murat Bakır, artışın hem ürün sevkiyatını hem de ambalaj ve işlemede kullanılan ithal girdileri pahalılaştıracağını söylüyor. Hububat, bakliyat ve yağlı tohum ihracatçılarını temsil eden Celal Kadooğlu da düzenlemenin yürürlüğe girmeden yeniden ele alınmasını istedi. Mersin Ticaret Borsası Başkanı Münir Şen'in paylaştığı oranlara göre en yüksek artış ithalat konteynerinin ardiyesinde; soğutuculu konteynerin elektrik ve ardiye ücreti ise yüzde 50'ye varan oranda yükseliyor. Liman işletmecisinin itirazlara yanıtı, yararlandığımız haberlerde yer almıyor.",
+      "neYapmali": "Ürününüzü ihracatçıya veya tüccara veriyorsanız 2027 anlaşmalarında liman ve nakliye giderini kimin üstleneceğini yazılı olarak netleştirin. Soğutuculu konteynerle mal gönderiyorsanız yılbaşından sonraki sevkiyat için nakliyecinizden güncel liman ücretini isteyin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/gaziantep-haberleri/kuru-meyve-ihracatcilarindan-mersin-limani-tarife-zammina-tepki-532169244"
+        },
+        {
+          "ad": "Son Dakika (İHA)",
+          "url": "https://www.sondakika.com/ekonomi/haber-kadooglu-na-gore-mersin-limani-ndaki-yuzde-84-e-20530310/"
+        },
+        {
+          "ad": "Haber Denizde",
+          "url": "https://www.haberdenizde.com/denizde-gundem/mersin-limaninin-zamlari-belli-oldu/"
+        }
+      ]
+    },
+    {
+      "id": "zonguldak-kozlu-istavrit-kilosu-50-lira-ihtiyac-sahibine-ucretsiz-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-16T20:12:48+03:00",
+      "motif": "balik",
+      "baslik": "Zonguldak'ta balıkçı istavritin kilosunu 50 liradan satıyor, parası olmayana ücretsiz veriyor",
+      "manset": "İstavrit \"50 lira\", parası olmayana bedava!",
+      "ozet": "Zonguldak'ın Kozlu ilçesinde 16 yıldır balıkçılık yapan Çağrı Eliyazıcı, bol geçen avın ardından istavritin kilosunu 50 liradan satmaya başladı. Eliyazıcı, maddi durumu elvermeyenlerden ise para almıyor. Satıştan kalan geliri de muhtarların yardımıyla ihtiyaç sahiplerine kumanya olarak ulaştıracağını söylüyor. Balıkçı, uygulamanın hem tezgâhta hem sosyal medyada olumlu karşılandığını anlatıyor.",
+      "neYapmali": "Av bol olduğunda fiyatlar kısa sürede düşebildiği için almadan önce birkaç tezgâhın fiyatını karşılaştırın. Balığın gözünün parlak, solungacının kırmızı olmasına bakın ve eve soğuk zinciri bozmadan götürün.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/zonguldak-haberleri/istavritin-kilosunu-50-liradan-satan-balikci-ihtiyac-sahiplerine-de-ucretsiz-dagitti-532187105"
+        }
+      ]
+    },
     {
       "id": "osmaniye-kadirli-lahananin-icinden-altin-cikti-sahibi-araniyor-2026",
       "kategori": "Piyasa",
@@ -3455,46 +3497,6 @@
       ],
       "gorsel": "assets/iha/ordu-persembe-7-hamsi-festivali-5-ton-palamut-bollugu-2026.jpg",
       "gorselKucuk": "assets/iha/ordu-persembe-7-hamsi-festivali-5-ton-palamut-bollugu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-28",
-      "eklenme": "2026-11-29T23:11:00+03:00",
-      "motif": "narenciye",
-      "baslik": "Ordu Perşembe'de narenciye hasadı başladı: 80 ton mandalina bekleniyor, kilosu pazarda 25-30 lira",
-      "manset": "Karadeniz'de mandalina \"300 rakıma\" çıktı",
-      "ozet": "Fındığıyla bilinen Ordu'nun Perşembe ilçesinde mandalina, portakal ve limon hasadı başladı. İlçede bu sezon yaklaşık 80 ton mandalina, 40 ton portakal ve 20 ton limon rekoltesi bekleniyor. TZOB Yönetim Kurulu Üyesi Arslan Soydan, başta hobi olarak dikilen ağaçların ziraat odası ve tarım müdürlüğünün fidan dağıtımlarıyla yaygınlaştığını ve üretimin sahilden 300 rakıma kadar çıktığını anlattı. İnce kabuklu mandalina yerel pazarlarda kilosu 25-30 liradan alıcı buluyor. Soydan, üretim arttıkça pazarın yetmeyeceğini, marketler ve meyve suyu fabrikalarının da devreye girmesi gerektiğini söyledi.",
-      "neYapmali": "Bahçesine narenciye dikmek isteyen Ordulu üreticiler fidan dağıtımları ve uygun rakım bilgisi için ilçe tarım ve orman müdürlüğüne ya da ziraat odasına başvurabilir; ürünü pazar dışında değerlendirmek isteyenler market ve meyve suyu tesisleriyle önceden görüşmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ordu-haberleri/orduda-narenciye-hasadi-basladi-523029291"
-        }
-      ],
-      "gorsel": "assets/iha/ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026.jpg",
-      "gorselKucuk": "assets/iha/ordu-persembe-narenciye-hasadi-80-ton-mandalina-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "elazig-sivrice-ilincak-8-zeytin-agacindan-250-kilo-hasat-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-29",
-      "eklenme": "2026-11-29T23:10:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Elazığ Sivrice'de \"burada yetişmez\" denilen zeytin 8 ağaçtan 250 kilo ürün verdi",
-      "manset": "\"Yetişmez\" dediler, 8 ağaçtan 250 kilo!",
-      "ozet": "Elazığ'ın Sivrice ilçesine bağlı Ilıncak köyünde çiftçi Erhan İnan, alternatif ürün olarak diktiği zeytin ağaçlarında hasadı sürdürüyor. İnan, yıllar önce Muğla'dan getirdiği 8 zeytin ağacını köylülerin zeytinin bölgede yetişmeyeceği yorumlarına rağmen bahçesine dikti. Ağaçların altına naylon serip sırıkla silkerek yaptığı hasatta 8 ağaçtan 250 kilogram zeytin topladı. Çiftçi, sonuçtan memnun kalarak ağaç sayısını artırmayı hedefliyor.",
-      "neYapmali": "Zeytin gibi alternatif ürünleri denemek isteyen Doğu Anadolu'daki üreticiler, çeşit seçimi ve don riskine karşı önlemler için önce ilçe tarım ve orman müdürlüğünden danışmanlık almalı ve küçük bir deneme bahçesiyle başlamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-zeytin-hasadi-suruyor-523554657"
-        }
-      ],
-      "gorsel": "assets/iha/elazig-sivrice-ilincak-8-zeytin-agacindan-250-kilo-hasat-2026.jpg",
-      "gorselKucuk": "assets/iha/elazig-sivrice-ilincak-8-zeytin-agacindan-250-kilo-hasat-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
