@@ -79,7 +79,10 @@
           "ad": "NTV",
           "url": "https://www.ntv.com.tr/turkiye/malatyada-47-buyuklugunde-deprem-1755825"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/malatya-puturge-4-7-deprem-cevre-illerde-hissedildi-2026.jpg",
+      "gorselKucuk": "assets/iha/malatya-puturge-4-7-deprem-cevre-illerde-hissedildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "samsun-havza-almanyadan-donen-muhendis-kaz-yetistiriyor-2026",
@@ -96,7 +99,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/samsun-haberleri/almanyayi-birakip-memleketine-dondu-hayvan-yetistiriciligine-basladi-532108711"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/samsun-havza-almanyadan-donen-muhendis-kaz-yetistiriyor-2026.jpg",
+      "gorselKucuk": "assets/iha/samsun-havza-almanyadan-donen-muhendis-kaz-yetistiriyor-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kutahya-hisarcik-seker-pancari-yuzde-37-fire-kesintisi-yikama-2026",
