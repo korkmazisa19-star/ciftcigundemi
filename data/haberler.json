@@ -4503,28 +4503,28 @@
     }
   ],
   "hava": {
-    "donem": "16-20 Aralık",
-    "genel": "MGM'nin 16-20 Aralık tahmininde, izlenen 36 ilin 24 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il 18 Aralık'ta −19°C ile Ardahan olurken Kars'ta −18°C, Erzurum'da −14°C, Sivas ve Erzincan'da −10°C öngörülüyor.",
+    "donem": "17-21 Aralık",
+    "genel": "MGM'nin 17-21 Aralık tahmininde, izlenen 36 ilin 26 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk iller 18 Aralık'ta −17°C ile Ardahan ve Kars olurken Erzurum'da −13°C, Sivas ve Erzincan'da −10°C öngörülüyor.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -14,
-        "not": "en soğuk 18 Aralık, −14°C"
+        "min": -13,
+        "not": "en soğuk 18 Aralık, −13°C"
       },
       {
         "il": "Kars",
-        "min": -18,
-        "not": "en soğuk 18 Aralık, −18°C"
+        "min": -17,
+        "not": "en soğuk 18 Aralık, −17°C"
       },
       {
         "il": "Ardahan",
-        "min": -19,
-        "not": "en soğuk 18 Aralık, −19°C"
+        "min": -17,
+        "not": "en soğuk 18 Aralık, −17°C"
       },
       {
         "il": "Van",
-        "min": -7,
-        "not": "en soğuk 20 Aralık, −7°C"
+        "min": -6,
+        "not": "en soğuk 20 Aralık, −6°C"
       },
       {
         "il": "Sivas",
@@ -4538,28 +4538,28 @@
       },
       {
         "il": "Kayseri",
-        "min": -9,
-        "not": "en soğuk 17 Aralık, −9°C"
+        "min": -8,
+        "not": "en soğuk 19 Aralık, −8°C"
       },
       {
         "il": "Konya",
-        "min": -8,
-        "not": "en soğuk 17 Aralık, −8°C"
+        "min": -7,
+        "not": "en soğuk 18 Aralık, −7°C"
       },
       {
         "il": "Ankara",
-        "min": -3,
-        "not": "en soğuk 17 Aralık, −3°C"
+        "min": -4,
+        "not": "en soğuk 17 Aralık, −4°C"
       },
       {
         "il": "Afyonkarahisar",
-        "min": -5,
-        "not": "en soğuk 17 Aralık, −5°C"
+        "min": -6,
+        "not": "en soğuk 17 Aralık, −6°C"
       },
       {
         "il": "Eskişehir",
-        "min": -3,
-        "not": "en soğuk 17 Aralık, −3°C"
+        "min": -4,
+        "not": "en soğuk 17 Aralık, −4°C"
       },
       {
         "il": "Kütahya",
@@ -4568,43 +4568,42 @@
       },
       {
         "il": "Uşak",
+        "min": -4,
+        "not": "en soğuk 17 Aralık, −4°C"
+      },
+      {
+        "il": "Isparta",
         "min": -3,
         "not": "en soğuk 17 Aralık, −3°C"
       },
       {
-        "il": "Isparta",
-        "min": -2,
-        "not": "en soğuk 17 Aralık, −2°C"
-      },
-      {
         "il": "Malatya",
-        "min": -4,
-        "not": "en soğuk 18 Aralık, −4°C"
+        "min": -5,
+        "not": "en soğuk 18 Aralık, −5°C"
       },
       {
         "il": "Yozgat",
-        "min": -8,
-        "not": "en soğuk 17 Aralık, −8°C"
+        "min": -7,
+        "not": "en soğuk 17 Aralık, −7°C"
       },
       {
         "il": "Çorum",
-        "min": -4,
-        "not": "en soğuk 18 Aralık, −4°C"
+        "min": -3,
+        "not": "en soğuk 17 Aralık, −3°C"
       },
       {
         "il": "Bolu",
-        "min": -6,
-        "not": "en soğuk 17 Aralık, −6°C"
+        "min": -7,
+        "not": "en soğuk 17 Aralık, −7°C"
       },
       {
         "il": "Edirne",
-        "min": -2,
-        "not": "en soğuk 16 Aralık, −2°C"
+        "min": -1,
+        "not": "en soğuk 17 Aralık, −1°C"
       },
       {
         "il": "Kırklareli",
-        "min": -3,
-        "not": "en soğuk 16 Aralık, −3°C"
+        "min": 0
       },
       {
         "il": "Tekirdağ",
@@ -4626,19 +4625,19 @@
       },
       {
         "il": "Manisa",
-        "min": 1
+        "min": 0
       },
       {
         "il": "İzmir",
-        "min": 4
-      },
-      {
-        "il": "Aydın",
         "min": 3
       },
       {
-        "il": "Denizli",
+        "il": "Aydın",
         "min": 2
+      },
+      {
+        "il": "Denizli",
+        "min": 1
       },
       {
         "il": "Kocaeli",
@@ -4646,19 +4645,19 @@
       },
       {
         "il": "Sakarya",
-        "min": 1
+        "min": 0
       },
       {
         "il": "Samsun",
-        "min": 1
+        "min": 2
       },
       {
         "il": "Trabzon",
-        "min": 1
+        "min": 2
       },
       {
         "il": "Antalya",
-        "min": 6
+        "min": 7
       },
       {
         "il": "Adana",
@@ -4666,14 +4665,14 @@
       },
       {
         "il": "Şanlıurfa",
-        "min": 0
+        "min": 1
       },
       {
         "il": "İstanbul",
-        "min": 1
+        "min": 0
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (16 Aralık 2026 08:10 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (16 Aralık 2026 20:10 itibarıyla)",
     "haber": "istanbul-omerli-baraji-kontrollu-su-tahliyesi-riva-deresi-seralar-2026"
   },
   "fotograflar": {
