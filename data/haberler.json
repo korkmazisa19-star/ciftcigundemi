@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T20:13:48+03:00",
+  "guncelleme": "2026-12-16T23:15:29+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,48 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "izmir-cesme-cakal-saldirilari-10-koyun-telef-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-16T23:15:29+03:00",
+      "motif": "koyun",
+      "baslik": "Çeşme'de çakallar iki haftada 10 koyunu telef etti, bir saldırıyı güvenlik kamerası kaydetti",
+      "manset": "Çakallar \"10 koyunu\" telef etti",
+      "ozet": "İzmir'in Çeşme ilçesinde koyunlar çakalların hedefi oldu. Musalla Mahallesi'nin Kuşyeri mevkiinde 30 Kasım'la 13 Aralık arasında ayrı günlerde yaşanan saldırılarda kaybedilen koyun sayısı 10'a ulaştı. Saldırılardan biri güvenlik kamerasına takıldı; gece çekilen görüntüde çakalın koyunun başında olduğu görülüyor. Koyunların kaç üreticiye ait olduğu ve bölgede bir önlem alınıp alınmadığı haberlerde belirtilmiyor.",
+      "neYapmali": "Sürünüzü gece çevresi kapalı ve aydınlatılmış ağılda tutun, tel örgünün altında boşluk bırakmayın. Saldırı olursa telef olan hayvanı kaldırmadan fotoğraflayın, ilçe tarım müdürlüğüne ve Doğa Koruma ve Milli Parklar birimine bildirin; sigortanız varsa poliçenizin yabani hayvan saldırısını kapsayıp kapsamadığını sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/izmir-haberleri/izmirde-cakal-koyuna-saldirdi-o-anlar-kameraya-yansidi-532308877"
+        },
+        {
+          "ad": "Yeni Asır (İHA)",
+          "url": "https://www.yeniasir.com.tr/izmir/2026/12/16/izmirde-cakal-panigi-koyunlari-telef-etti-o-anlar-kamerada"
+        }
+      ]
+    },
+    {
+      "id": "hatay-kumlu-kirsal-uydu-kent-777-koy-evi-sebze-bahcesi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-16T23:14:29+03:00",
+      "motif": "sera",
+      "baslik": "Depremde evi yıkılan Hataylı kadın, kırsal uydu kentteki yeni evinin önünü sebze bahçesine çevirdi",
+      "manset": "Yeni köy evinin önü \"bahçe\" oldu",
+      "ozet": "Hatay'ın Kumlu ilçesinde depremzedeler için kurulan kırsal uydu kentte yaşayan Perihan Berberoğlu, evinin önündeki toprağı eken isimlerden. Akkuyu Mahallesi'ndeki evini depremde kaybeden Berberoğlu, 2026'nın başında taşındığı yeni yerinde turp, ıspanak, roka, maydanoz, tere ve nane yetiştiriyor; eski evinde de bahçe ektiğini anlatıyor. Türkiye'nin ilk kırsal uydu kenti olarak tanıtılan yerleşimde Kumlu, Reyhanlı ve Antakya'nın 16 mahallesinden depremzedeler için 777 dolayında köy evi yapıldı. Eskiden mera olan alandaki evlerin büyüklüğü 100 ile 125 metrekare arasında değişiyor. Altyapı ve yol çalışmaları ise sürüyor.",
+      "neYapmali": "Evinizin önünde küçük bir bahçe kuracaksanız kışın ıspanak, roka, maydanoz ve tere gibi serin iklim sebzeleriyle başlayabilirsiniz. Bölgenize uygun çeşit ve ekim zamanı için ilçe tarım ve orman müdürlüğüne danışın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/hatay-haberleri/turkiyenin-ilk-kirsal-uydu-kenti-depremzede-vatandaslara-sicak-yuva-oldu-532079905"
+        },
+        {
+          "ad": "Son Dakika (İHA)",
+          "url": "https://www.sondakika.com/yerel/haber-hatay-da-yaklasik-777-koy-evi-depremzedelere-20529788/"
+        }
+      ]
+    },
     {
       "id": "mersin-limani-2027-tarifesi-yuzde-84-zam-kuru-meyve-hububat-ihracatcisi-2026",
       "kategori": "Piyasa",
@@ -3464,46 +3506,6 @@
       ],
       "gorsel": "assets/iha/kayseri-buyuksehir-12-mahallede-ges-hayvan-icme-suyu-41-milyon-2026.jpg",
       "gorselKucuk": "assets/iha/kayseri-buyuksehir-12-mahallede-ges-hayvan-icme-suyu-41-milyon-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzincan-caglayan-camurlu-tarlada-pancar-hasadi-232-bin-ton-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-11-30T07:50:00+03:00",
-      "motif": "pancar",
-      "baslik": "Erzincan'da yağış tarlaları çamura çevirdi: Pancar hasadı makine yerine dirgen ve kürekle sürüyor",
-      "manset": "Makine saplandı, pancar \"kürekle\" çıkıyor",
-      "ozet": "Erzincan'da son günlerdeki yağış ve soğuk hava, şeker pancarı tarlalarını çamurla kapladı. Ağırlaşan toprakta traktörler ve söküm makineleri ilerlemekte zorlanınca hasat yavaşladı. Özellikle Çağlayan beldesindeki üreticiler, makinenin giremediği yerlerde dirgen, çatal ve kürekle toprakta kalan pancarları topluyor. Kentte 44 bin 762 dekarda yapılan şeker pancarı üretiminin 232 bin 974 tona ulaştığı belirtiliyor. Çiftçiler sabahın erken saatlerinden geceye kadar çalışarak hasadı tamamlamaya çalışıyor.",
-      "neYapmali": "Hasadı geciken üreticiler, kantar ve teslim takvimindeki olası değişiklikler için bağlı oldukları pancar kooperatifi ya da şeker fabrikasıyla görüşmeli; zarar oluşursa TARSİM poliçesi varsa hasarı vakit kaybetmeden bildirmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/camura-bata-cika-pancar-hasadi-523983832"
-        }
-      ],
-      "gorsel": "assets/iha/erzincan-caglayan-camurlu-tarlada-pancar-hasadi-232-bin-ton-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-caglayan-camurlu-tarlada-pancar-hasadi-232-bin-ton-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "ordu-persembe-7-hamsi-festivali-5-ton-palamut-bollugu-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-29",
-      "eklenme": "2026-11-30T07:49:00+03:00",
-      "motif": "balik",
-      "baslik": "Perşembe Hamsi Festivali'nde 5 ton hamsi ikram edildi: Palamut bolluğu hamsi bulmayı zorlaştırdı",
-      "manset": "Palamut bol, hamsi \"yarıya\" indi",
-      "ozet": "Ordu'nun sakin şehir unvanlı Perşembe ilçesinde bu yıl yedincisi düzenlenen Hamsi Festivali'nde yaklaşık 5 ton hamsi ikram edildi. Belediye Başkanı Cihat Albayrak, bu sezon palamut bolluğu nedeniyle hamsi temininde zorlandıklarını, açığı ilçedeki balık esnafının desteğiyle kapattıklarını söyledi. Geçen yılki festivalde 10 ton hamsi ikram edildiği hatırlatıldı. Festivalde hamsinin yanında pancar çorbası, mısır ekmeği ve ilçenin coğrafi işaretli cevizli helvası da sunuldu.",
-      "neYapmali": "Hamsi avına çıkan balıkçılar ve balık satıcıları, sezonun seyrine göre av ve satış planlamasını yaparken il tarım ve orman müdürlüğünün av yasakları ile boy sınırı duyurularını takip etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ordu-haberleri/sakin-sehirde-hamsi-festivali-5-ton-hamsi-saatler-icerisinde-tuketildi-523669825"
-        }
-      ],
-      "gorsel": "assets/iha/ordu-persembe-7-hamsi-festivali-5-ton-palamut-bollugu-2026.jpg",
-      "gorselKucuk": "assets/iha/ordu-persembe-7-hamsi-festivali-5-ton-palamut-bollugu-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
