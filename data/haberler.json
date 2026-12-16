@@ -79,7 +79,10 @@
           "ad": "Haber Denizde",
           "url": "https://www.haberdenizde.com/denizde-gundem/mersin-limaninin-zamlari-belli-oldu/"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/mersin-limani-2027-tarifesi-yuzde-84-zam-kuru-meyve-hububat-ihracatcisi-2026.jpg",
+      "gorselKucuk": "assets/iha/mersin-limani-2027-tarifesi-yuzde-84-zam-kuru-meyve-hububat-ihracatcisi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "zonguldak-kozlu-istavrit-kilosu-50-lira-ihtiyac-sahibine-ucretsiz-2026",
@@ -96,7 +99,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/zonguldak-haberleri/istavritin-kilosunu-50-liradan-satan-balikci-ihtiyac-sahiplerine-de-ucretsiz-dagitti-532187105"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/zonguldak-kozlu-istavrit-kilosu-50-lira-ihtiyac-sahibine-ucretsiz-2026.jpg",
+      "gorselKucuk": "assets/iha/zonguldak-kozlu-istavrit-kilosu-50-lira-ihtiyac-sahibine-ucretsiz-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/zonguldak-kozlu-istavrit-kilosu-50-lira-ihtiyac-sahibine-ucretsiz-2026.mp4"
     },
     {
       "id": "osmaniye-kadirli-lahananin-icinden-altin-cikti-sahibi-araniyor-2026",
