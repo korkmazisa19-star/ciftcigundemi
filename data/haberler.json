@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T08:25:09+03:00",
+  "guncelleme": "2026-12-17T12:09:45+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "istanbul-arnavutkoy-imrahor-yilbasi-hindisi-2-bin-500-liradan-basliyor-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-17T12:09:45+03:00",
+      "motif": "para",
+      "baslik": "İstanbul'un hindi mahallesinde yılbaşı satışı hızlandı: Çiftlikte fiyat 2 bin 500 liradan başlıyor",
+      "manset": "Hindi \"2 bin 500 liradan\" başlıyor",
+      "ozet": "İstanbul Arnavutköy'ün İmrahor Mahallesi'nde yaklaşık yarım asırdır tavuk ve hindi yetiştiren üreticiler, yılbaşı yaklaşırken en yoğun günlerini yaşıyor. Çayırda otlayan yüzlerce hindi mahallenin sokaklarında da dolaşıyor. Yetiştiriciler hindiyi ağırlığına göre 2 bin 500 ile 4 bin 500 lira arasında hem toptancıya hem de çiftliğe gelen vatandaşa satıyor. Üretici Halil İbrahim Can, 8-10 kiloluk erkek hindiyi 3 bin 500 liraya, 6 kilo dolayındaki dişiyi 2 bin 500-2 bin 700 liraya verdiklerini söyledi. Kentteki bazı işletmelerde pişirilmiş bütün hindinin fiyatı ise 10 bin lirayı buluyor.",
+      "neYapmali": "Hindi yetiştiriyorsanız fiyatı canlı ağırlığa ve cinsiyete göre ayrı belirleyin, yılbaşı siparişlerini önceden toplayın. Doğrudan satış ve kesim için gereken kayıt ve hijyen şartlarını ilçe tarım ve orman müdürlüğüne sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/istanbul-haberleri/arnavutkoyde-yilbasi-hindisi-mesaisi-sokaklar-hindilere-kaldi-532070350"
+        },
+        {
+          "ad": "Haberler.com",
+          "url": "https://www.haberler.com/ekonomi/arnavutkoy-de-yilbasi-hindi-satislari-hareketlendi-20529667-haberi/"
+        }
+      ]
+    },
+    {
+      "id": "samsun-carsamba-11-ureticiye-50-dekar-kivi-bahcesi-yuzde-75-destek-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-17",
+      "eklenme": "2026-12-17T12:08:45+03:00",
+      "motif": "tohum",
+      "baslik": "Samsun Çarşamba'da 11 üreticiye 50 dekar kivi bahçesi kuruluyor, bütçenin yüzde 75'i belediyeden",
+      "manset": "Kivi bahçesinin \"yüzde 75'i\" belediyeden",
+      "ozet": "Samsun Büyükşehir Belediyesi, Çarşamba ilçesinde 11 üreticinin toplam 50 dekar arazisine kapama kivi bahçesi kurduruyor. Bütçesi 4 milyon 691 bin 435 lira olan projenin yüzde 75'ini belediye, yüzde 25'ini üreticiler karşılıyor. Sulama boruları, sulama başlıkları ve gübre tankları çiftçilere verildi; sırada beton direk, galvanizli tel ve bağlantı malzemeleri var. Son aşamada 3 bin 900 kivi fidanı ile 2 bin 500 kilo 15-15-15 gübre dağıtılacak. Fidanların 3 bin 550'si Hayward dişi, 350'si Tomuri erkek çeşidinden oluşacak.",
+      "neYapmali": "Kivi bahçesi kuracaksanız dişi fidanların yanına tozlayıcı erkek fidan eklemeyi, telli terbiye sistemini ve sulamayı baştan planlayın. Samsun'daki üreticiler benzer destekleri büyükşehir belediyesinin kırsal hizmetler biriminden ve ilçe tarım müdürlüğünden sorabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/samsunda-kivi-uretimine-destek-yeni-bahceler-kuruluyor-532576497"
+        }
+      ]
+    },
     {
       "id": "kirikkale-akcakavak-yanginda-evi-yanan-cifte-yeni-ev-2026",
       "kategori": "Destek",
@@ -3482,46 +3520,6 @@
       ],
       "gorsel": "assets/iha/gaziantep-islahiye-nurdagi-yer-fistigi-hasadi-5350-ton-2026.jpg",
       "gorselKucuk": "assets/iha/gaziantep-islahiye-nurdagi-yer-fistigi-hasadi-5350-ton-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "diyarbakir-cermik-uzum-ureticileri-pestil-pekmez-satis-cagrisi-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-11-30T15:11:00+03:00",
-      "motif": "para",
-      "baslik": "Çermikli üzüm üreticileri elde kalan pestil ve pekmez için tüketiciden destek istedi",
-      "manset": "Üzüm bol, pestil \"elde kaldı\"",
-      "ozet": "Diyarbakır'ın Çermik ilçesine bağlı Kuyu Mahallesi'nde bu yıl bol yağış nedeniyle üzüm üretimi arttı. Sonbaharda yağmurların erken başlaması yüzünden üreticiler üzümün önemli bir kısmını taze olarak satamadı. Ürünü pekmez, pestil, cevizli sucuk ve üzüm helvasına işleyen üreticiler, üretim fazlası nedeniyle bu ürünleri de pazarlamakta zorlanıyor. Üreticiler vatandaşları hazır içecek ve atıştırmalıklar yerine kendi doğal ürünlerini almaya çağırdı.",
-      "neYapmali": "Elinde işlenmiş üzüm ürünü kalan üreticiler kooperatif, belediye üretici pazarları ve yerel satış noktalarını sorabilir. Ürünleri etiketleyip saklama koşullarına dikkat etmek satış süresini uzatır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/diyarbakir-haberleri/diyarbakirda-uzum-ureticilerinden-vatandaslara-cagri-524131681"
-        }
-      ],
-      "gorsel": "assets/iha/diyarbakir-cermik-uzum-ureticileri-pestil-pekmez-satis-cagrisi-2026.jpg",
-      "gorselKucuk": "assets/iha/diyarbakir-cermik-uzum-ureticileri-pestil-pekmez-satis-cagrisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kutahya-344-ureticiye-yem-bitkisi-tohumu-3320-dekar-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-11-30T15:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kütahya'da 344 üreticiye yarı yarıya destekle yem bitkisi tohumu: 3 bin 320 dekarda ekim yapılacak",
-      "manset": "Yem tohumunun \"yarısı\" il özel idareden",
-      "ozet": "Kütahya'da kaba yem üretimini artırmak ve hayvancılıkta yem giderlerini düşürmek amacıyla 344 üreticiye yem bitkisi tohumu verildi. Merkez ve Tavşanlı'da 85 üretici 1.000 dekarda ekilecek yem bezelyesi tohumu aldı. Emet, Hisarcık, Çavdarhisar, Dumlupınar ve Merkez'de ise 259 üretici 2 bin 320 dekar için Macar fiği tohumu teslim aldı. Tohum bedelinin yüzde 50'sini İl Özel İdaresi, yüzde 50'sini üretici karşıladı. İl Tarım ve Orman Müdürlüğü desteklerin süreceğini bildirdi.",
-      "neYapmali": "Tohumu alan üreticiler ekimi zamanında yapıp ekim alanını müdürlük kayıtlarıyla uyumlu tutmalı. Yeni dönem yem bitkisi desteklerine katılmak isteyenler ilçe tarım ve orman müdürlüğünden başvuru takvimini sormalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-344-ureticiye-yem-bitkisi-tohumu-destegi-524096374"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-344-ureticiye-yem-bitkisi-tohumu-3320-dekar-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-344-ureticiye-yem-bitkisi-tohumu-3320-dekar-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
