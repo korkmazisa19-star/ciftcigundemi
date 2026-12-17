@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T15:13:42+03:00",
+  "guncelleme": "2026-12-17T20:15:02+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,48 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "adana-dogu-akdeniz-zirai-don-uyarisi-17-19-aralik-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-17",
+      "eklenme": "2026-12-17T20:15:02+03:00",
+      "motif": "don",
+      "baslik": "Adana Valiliği'nden zirai don uyarısı: Soğuk cumartesi öğlene kadar sürecek, iç kesimler daha riskli",
+      "manset": "Adana'da don \"cumartesiye\" kadar sürecek!",
+      "ozet": "Adana Valiliği, Doğu Akdeniz'de 17 Aralık Perşembe gecesi başlayacak soğuk hava için üreticileri zirai dona karşı uyardı. Tahmine göre soğuk, 19 Aralık Cumartesi öğle saatlerine kadar etkili olacak. Donun kıyıda hafif, iç kesimlerde ise orta kuvvette görülmesi bekleniyor. Valilik, üretimin zarar görmemesi için tedbirlerin önceden alınmasını istedi; buzlanma ve ulaşımda aksama ihtimaline de dikkat çekti.",
+      "neYapmali": "Bahçe ve seranızda don önlemlerinizi (örtü, ısıtma, sulama hattı kontrolü) gece bastırmadan hazırlayın, sıcaklığı gece boyunca izleyin. Zarar görürseniz vakit kaybetmeden ilçe tarım müdürlüğüne, poliçeniz varsa TARSİM'e bildirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adana-haberleri/adanada-zirai-don-uyarisi-532726592"
+        },
+        {
+          "ad": "5 Ocak Gazetesi",
+          "url": "https://www.5ocakgazetesi.com/19-aralika-kadar-surecek-adana-valiliginden-zirai-don-ve-buzlanma-uyarisi"
+        }
+      ]
+    },
+    {
+      "id": "diyarbakir-silvan-kumgolu-toprak-ahir-coktu-6-buyukbas-telef-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-17",
+      "eklenme": "2026-12-17T20:14:02+03:00",
+      "motif": "sut",
+      "baslik": "Silvan'da toprak ahır gece çöktü: 6 büyükbaş telef oldu, 7'si yaralı çıkarıldı",
+      "manset": "Toprak ahır çöktü: \"6 hayvan\" telef",
+      "ozet": "Diyarbakır'ın Silvan ilçesine bağlı Kumgölü Mahallesi'nin Dörtçatı Mezrası'nda Kutbettin Şen'e ait toprak ahır, 16 Aralık gecesi çöktü. Enkazın altında kalan 6 büyükbaş hayvan telef oldu, 7 hayvan yaralandı. Gürültüyü duyup dışarı çıkan aile ahırın yıkıldığını gördü; çökmenin nedeni henüz bilinmiyor. Şen, aynı yerdeki öteki ahırların da yıkılma tehlikesi taşıdığını söylüyor.",
+      "neYapmali": "Toprak damlı ahırınızda duvar çatlağı, bel veren kiriş ya da damda su birikmesi varsa hayvanları beklemeden başka yere alın. Kaybınız olursa hasarı fotoğraflayıp ilçe tarım müdürlüğüne başvurun; hayvan hayat sigortanız varsa TARSİM'e hemen haber verin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/diyarbakir-haberleri/diyarbakirda-ahir-coktu-6-buyukbas-hayvan-telef-oldu-532592541"
+        },
+        {
+          "ad": "Diyarbakır Söz",
+          "url": "https://diyarbakirsoz.com/diyarbakir/diyarbakirda-ahir-coktu-572693"
+        }
+      ]
+    },
     {
       "id": "aydin-soke-saricay-baraji-su-tutmaya-basladi-dalaman-cayi-aktarim-2026",
       "kategori": "Bitkisel Üretim",
@@ -3475,46 +3517,6 @@
       ],
       "gorsel": "assets/iha/duzce-cilimli-buyukbas-isletmesine-12-milyon-tl-kkyp-hibesi-2026.jpg",
       "gorselKucuk": "assets/iha/duzce-cilimli-buyukbas-isletmesine-12-milyon-tl-kkyp-hibesi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "antalya-kumluca-kurutma-tesisi-aronya-ejder-meyvesi-gunluk-3-ton-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-12-01T08:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kumluca'daki kurutma tesisi satılamayan meyveyi değerlendiriyor: Aronya ve ejder meyvesi öne çıktı",
-      "manset": "Satılamayan meyve \"kurutmaya\" gidiyor",
-      "ozet": "Antalya Büyükşehir Belediyesine ait ve Kumluca Tarımsal Kalkınma Kooperatifi tarafından işletilen yaş sebze meyve kurutma ve paketleme tesisi, Mavikent Toptancı Hali içinde çalışıyor. Günde 3 ton kurutma ve 130 ton paketleme kapasitesi bulunan tesiste narenciye, tropikal meyveler ve sebzelerin yanı sıra son dönemde aronya ve ejder meyvesi de sıkça kurutuluyor. Tesis, pazara çıkamayan ürünleri katma değerli ürüne dönüştürerek üreticinin kaybını azaltmayı amaçlıyor. Kooperatif yöneticileri, batı Antalya'nın tek kurutma tesisinin diğer ilçelerden gelen ürünlere de hizmet verdiğini belirtiyor.",
-      "neYapmali": "Elinde satılamayan ya da kalibre dışı meyve-sebze kalan Batı Antalya üreticileri, kurutma imkânı için Kumluca Tarımsal Kalkınma Kooperatifi ve Antalya Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi ile görüşebilir. Kooperatif aracılığıyla toplu ürün getirmek maliyeti düşürebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/antalya-haberleri/kumluca-yas-sebze-meyve-kurutma-tesisi-ile-uretici-kazaniyor-524103002"
-        }
-      ],
-      "gorsel": "assets/iha/antalya-kumluca-kurutma-tesisi-aronya-ejder-meyvesi-gunluk-3-ton-2026.jpg",
-      "gorselKucuk": "assets/iha/antalya-kumluca-kurutma-tesisi-aronya-ejder-meyvesi-gunluk-3-ton-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "ordu-mesudiye-3-mahallede-sulama-havuzu-ve-hatlari-yenileniyor-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-11-30T23:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Ordu Mesudiye'de 3 mahallede sulama havuzları ve hatları yenileniyor: Atıl araziler üretime dönecek",
-      "manset": "Atıl tarlalara \"sulama\" müjdesi",
-      "ozet": "Ordu Büyükşehir Belediyesi, DOKAP ve ilçe belediyesi iş birliğiyle Mesudiye'nin Çavdar, Kale ve Konacık mahallelerinde sulama altyapısı yenileniyor. Proje kapsamında mevcut sulama havuzları onarılıyor, yeni havuzlar ve su alma yapıları inşa ediliyor, eski hatlar yenilenip yeni hatlar çekiliyor. Sulama yetersizliği nedeniyle ilçede yüzlerce dekar arazi boş kalıyordu. Çalışmayla sulu tarım alanlarının genişlemesi ve özellikle yem bitkisi üretiminin artarak hayvancılığa katkı sağlaması hedefleniyor.",
-      "neYapmali": "Proje mahallelerindeki üreticiler, sulamaya açılacak parseller ve su kullanım düzeni için muhtarlıklar ve Ordu Büyükşehir Belediyesi ile görüşmeli. Sulu tarıma geçecek arazilerde yem bitkisi ekimi için ilçe tarım müdürlüğünden destek ve tohum programları sorulabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ordu-haberleri/ordunun-tarimsal-sulama-altyapisi-guclendiriliyor-524121478"
-        }
-      ],
-      "gorsel": "assets/iha/ordu-mesudiye-3-mahallede-sulama-havuzu-ve-hatlari-yenileniyor-2026.jpg",
-      "gorselKucuk": "assets/iha/ordu-mesudiye-3-mahallede-sulama-havuzu-ve-hatlari-yenileniyor-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
