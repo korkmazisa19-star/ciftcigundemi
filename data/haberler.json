@@ -75,7 +75,10 @@
           "ad": "Son Dakika (İHA)",
           "url": "https://www.sondakika.com/3-sayfa/haber-havsa-daki-hayvan-pazari-belediye-personeline-20536145/"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/edirne-havsa-hayvan-pazari-19-aralik-bir-hafta-kapali-2026.jpg",
+      "gorselKucuk": "assets/iha/edirne-havsa-hayvan-pazari-19-aralik-bir-hafta-kapali-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "izmir-yilbasi-kokina-demeti-300-lira-satis-iki-uc-kat-2026",
@@ -96,7 +99,11 @@
           "ad": "Son Dakika (İHA)",
           "url": "https://www.sondakika.com/ekonomi/haber-izmir-de-cicekci-tezgahlarinda-kokina-ilgisi-20529803/"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/izmir-yilbasi-kokina-demeti-300-lira-satis-iki-uc-kat-2026.jpg",
+      "gorselKucuk": "assets/iha/izmir-yilbasi-kokina-demeti-300-lira-satis-iki-uc-kat-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/izmir-yilbasi-kokina-demeti-300-lira-satis-iki-uc-kat-2026.mp4"
     },
     {
       "id": "adana-dogu-akdeniz-zirai-don-uyarisi-17-19-aralik-2026",
