@@ -75,7 +75,10 @@
           "ad": "5 Ocak Gazetesi",
           "url": "https://www.5ocakgazetesi.com/19-aralika-kadar-surecek-adana-valiliginden-zirai-don-ve-buzlanma-uyarisi"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/adana-dogu-akdeniz-zirai-don-uyarisi-17-19-aralik-2026.jpg",
+      "gorselKucuk": "assets/iha/adana-dogu-akdeniz-zirai-don-uyarisi-17-19-aralik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA (temsili)"
     },
     {
       "id": "diyarbakir-silvan-kumgolu-toprak-ahir-coktu-6-buyukbas-telef-2026",
@@ -96,7 +99,11 @@
           "ad": "Diyarbakır Söz",
           "url": "https://diyarbakirsoz.com/diyarbakir/diyarbakirda-ahir-coktu-572693"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/diyarbakir-silvan-kumgolu-toprak-ahir-coktu-6-buyukbas-telef-2026.jpg",
+      "gorselKucuk": "assets/iha/diyarbakir-silvan-kumgolu-toprak-ahir-coktu-6-buyukbas-telef-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/diyarbakir-silvan-kumgolu-toprak-ahir-coktu-6-buyukbas-telef-2026.mp4"
     },
     {
       "id": "aydin-soke-saricay-baraji-su-tutmaya-basladi-dalaman-cayi-aktarim-2026",
