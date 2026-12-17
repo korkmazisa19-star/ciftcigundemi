@@ -5367,10 +5367,13 @@
       "facebook": "ok",
       "facebook_hikaye": "ok",
       "deneme": 1,
-      "zaman": "2026-12-17T15:29:07+03:00",
+      "zaman": "2026-12-17T15:32:34+03:00",
       "linkler": {
-        "facebook": "https://www.facebook.com/reel/2036304517330164/"
-      }
+        "facebook": "https://www.facebook.com/reel/2036304517330164/",
+        "instagram": "https://www.instagram.com/p/DhDLzoIOm8f/"
+      },
+      "instagram": "ok",
+      "instagram_hikaye": "desteklenmiyor"
     },
     "van-lisansli-depoda-5-bin-100-ton-bugday-acigi-firma-yetkilisi-tutuklandi-2026": {
       "facebook": "atlandi",
