@@ -75,7 +75,11 @@
           "ad": "Haberler.com",
           "url": "https://www.haberler.com/ekonomi/arnavutkoy-de-yilbasi-hindi-satislari-hareketlendi-20529667-haberi/"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/istanbul-arnavutkoy-imrahor-yilbasi-hindisi-2-bin-500-liradan-basliyor-2026.jpg",
+      "gorselKucuk": "assets/iha/istanbul-arnavutkoy-imrahor-yilbasi-hindisi-2-bin-500-liradan-basliyor-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/istanbul-arnavutkoy-imrahor-yilbasi-hindisi-2-bin-500-liradan-basliyor-2026.mp4"
     },
     {
       "id": "samsun-carsamba-11-ureticiye-50-dekar-kivi-bahcesi-yuzde-75-destek-2026",
@@ -92,7 +96,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/samsun-haberleri/samsunda-kivi-uretimine-destek-yeni-bahceler-kuruluyor-532576497"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/samsun-carsamba-11-ureticiye-50-dekar-kivi-bahcesi-yuzde-75-destek-2026.jpg",
+      "gorselKucuk": "assets/iha/samsun-carsamba-11-ureticiye-50-dekar-kivi-bahcesi-yuzde-75-destek-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kirikkale-akcakavak-yanginda-evi-yanan-cifte-yeni-ev-2026",
