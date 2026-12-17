@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T12:09:45+03:00",
+  "guncelleme": "2026-12-17T15:13:42+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,48 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "aydin-soke-saricay-baraji-su-tutmaya-basladi-dalaman-cayi-aktarim-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-17",
+      "eklenme": "2026-12-17T15:13:42+03:00",
+      "motif": "sera",
+      "baslik": "Aydın'da Sarıçay Barajı su tutmaya başladı: Söke ve Kuşadası'na içme suyu, sırada Dalaman Çayı aktarımı var",
+      "manset": "Söke ve Kuşadası'na \"13 milyarlık\" baraj!",
+      "ozet": "Aydın'ın Söke ilçesinde 2019'da yapımına başlanan Sarıçay Barajı'nda kapaklar 17 Aralık'ta indirildi ve su tutma aşamasına geçildi. Baraj, Söke ve Kuşadası'nın içme suyu için kullanılacak; Tarım ve Orman Bakanı İbrahim Yumaklı suyun iki yıl içinde hizmete sunulmasını hedeflediklerini söyledi. İletim hattı ve arıtma tesisiyle birlikte projenin toplam maliyeti yaklaşık 13 milyar lira. Yumaklı, Dalaman Çayı'ndan Aydın'a yılda 200 milyon metreküp su aktarılmasını öngören projede de son aşamaya gelindiğini bildirdi. Bakan, 2025'in son 52 yılın en kurak su yılı olduğunu hatırlatıp kuraklık riskinin ortadan kalkmadığını vurguladı.",
+      "neYapmali": "Sarıçay Barajı içme suyu amaçlı, bu yüzden 2027 sulama planınızı bu suya göre yapmayın. Söke ve çevresinde sulama dönemi ve su dağıtımı için sulama birliğinizin ve DSİ'nin duyurularını izleyin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/aydin-haberleri/aydina-13-milyar-liralik-su-yatirimi-saricay-baraji-su-tutmaya-basladi-532675598"
+        },
+        {
+          "ad": "Haberler.com",
+          "url": "https://www.haberler.com/politika/aydin-da-saricay-baraji-su-tutmaya-basladi-300-20534893-haberi/"
+        }
+      ]
+    },
+    {
+      "id": "erzurum-aziziye-sogutlu-atli-kizakla-yaban-hayvanlarina-yem-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-17",
+      "eklenme": "2026-12-17T15:12:42+03:00",
+      "motif": "don",
+      "baslik": "Erzurum'da dedesinden kalan atlı kızakla 12 kilometre gidip yaban hayvanlarına yem bırakıyor",
+      "manset": "Dede yadigârı kızakla \"12 kilometre\"!",
+      "ozet": "Erzurum'un Aziziye ilçesine bağlı Söğütlü Mahallesi'nde yaşayan 33 yaşındaki Muhammed Aydın, karda araçla ulaşılamayan noktalara atlı kızakla yem taşıyor. Dedesinden yadigâr kalan kızakla yaklaşık 12 kilometre yol alan Aydın; ot, yem, buğday, arpa ve bayat ekmeği farklı yerlere bırakıyor. Aydın bunu her kış belirli aralıklarla tekrarladığını söylüyor. Yoğun kar yağışı, bölgede yaban hayvanlarının yiyecek bulmasını zorlaştırıyor.",
+      "neYapmali": "Yaban hayvanları için yem bırakmak isterseniz yer ve yem türünü önce Doğa Koruma ve Milli Parklar ekiplerine danışın. Yemi ağıl ve ahırlardan uzağa koyun ki yaban hayvanları sürünüze yaklaşmasın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzurum-haberleri/atli-kizakla-yaban-hayvanlari-icin-dogaya-yem-birakti-532561484"
+        },
+        {
+          "ad": "Haberler.com",
+          "url": "https://www.haberler.com/cevre/muhammed-aydin-aziziye-de-atli-kizakla-yaban-20533329-haberi/"
+        }
+      ]
+    },
     {
       "id": "istanbul-arnavutkoy-imrahor-yilbasi-hindisi-2-bin-500-liradan-basliyor-2026",
       "kategori": "Piyasa",
@@ -3469,26 +3511,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "eskisehir-sarikaya-zeytin-hasadi-aralikta-20-bin-fidan-dagitilacak-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-11-30T23:09:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Eskişehir'de zeytin hasadı şenliği: Aralık ayında 20 bin fidan daha dağıtılacak",
-      "manset": "Aralıkta \"20 bin\" zeytin fidanı",
-      "ozet": "Eskişehir Büyükşehir Belediyesi, Osmangazi Üniversitesi (ESOGÜ) ve Kent Konseyi iş birliğiyle Sarıcakaya'daki ESOGÜ Mayıslar Yerleşkesi'nde zeytin hasadı etkinliği düzenlendi. Belediye Başkanı Ayşe Ünlüce, kentte bugüne kadar 42 bin zeytin fidanı dağıtıldığını ve aralık ayında 20 bin fidanın daha üreticilere ulaştırılacağını açıkladı. Yerleşkede yetişen zeytinlerden elde edilen yağ, şişe ve teneke ambalajlarda belediyenin üretici marketlerinde satılıyor. Belediye ayrıca Laçin bölgesinde de bir zeytin bahçesi kurdu.",
-      "neYapmali": "Aralık ayındaki fidan dağıtımından yararlanmak isteyen Eskişehirli üreticiler başvuru koşulları ve tarihleri için Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi'ni takip etmeli. Fidan dikilecek arazinin don riski ve drenaj durumu önceden değerlendirilmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/eskisehir-haberleri/eskisehirin-altin-damlasi-zeytinyagi-icin-hasat-heyecani-524194818"
-        }
-      ],
-      "gorsel": "assets/iha/eskisehir-sarikaya-zeytin-hasadi-aralikta-20-bin-fidan-dagitilacak-2026.jpg",
-      "gorselKucuk": "assets/iha/eskisehir-sarikaya-zeytin-hasadi-aralikta-20-bin-fidan-dagitilacak-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026",
       "kategori": "Zirai Don",
       "tarih": "2026-11-30",
@@ -3508,26 +3530,6 @@
       "gorselKucuk": "assets/iha/istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026.mp4"
-    },
-    {
-      "id": "gaziantep-islahiye-nurdagi-yer-fistigi-hasadi-5350-ton-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-11-30T20:12:00+03:00",
-      "motif": "tohum",
-      "baslik": "İslahiye ve Nurdağı'nda yer fıstığı hasadı sürüyor: 5 bin 350 ton rekolte bekleniyor",
-      "manset": "Yer fıstığında \"5.350 ton\" beklentisi",
-      "ozet": "Gaziantep'in İslahiye ve Nurdağı ilçelerinde toplam 8 bin 915 dekar alana ekilen yer fıstığının hasadı devam ediyor. Mevsimlik tarım işçileri sabahın erken saatlerinde tarlaya girip akşama kadar çalışıyor. Özellikle İslahiye'ye bağlı Elbistanhöyüğü Mahallesi'ndeki hasatla birlikte iki ilçede 5 bin 350 ton ürün alınması öngörülüyor. Toplanan fıstıklar Gaziantep, Adana ve Osmaniye'deki alıcılara gönderiliyor.",
-      "neYapmali": "Hasat edilen yer fıstığı küf ve aflatoksin riskine karşı nemi düşene kadar iyi havalanan ortamda kurutulmalı. Satış öncesi birkaç alıcıdan fiyat alınması ve sözleşmeli satışların yazılı yapılması önerilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/gaziantep-haberleri/islahiye-ve-nurdaginda-yer-fistigi-hasadi-devam-ediyor-524158302"
-        }
-      ],
-      "gorsel": "assets/iha/gaziantep-islahiye-nurdagi-yer-fistigi-hasadi-5350-ton-2026.jpg",
-      "gorselKucuk": "assets/iha/gaziantep-islahiye-nurdagi-yer-fistigi-hasadi-5350-ton-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "artvin-ardanuc-yesil-bal-kilosu-60-bin-lira-2026",
