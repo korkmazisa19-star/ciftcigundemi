@@ -4457,6 +4457,14 @@
       "onceki": "Kurban dönemi tavan: 480"
     },
     {
+      "grup": "Hayvancılık",
+      "urun": "Sözleşmeli besi karkas",
+      "deger": "605",
+      "birim": "TL/kg",
+      "not": "ESK geri alım, ithal besilik sığır sözleşmesi, KDV hariç · 4 Ocak 2027'ye kadar",
+      "kaynak": "ESK · 3 Aralık 2026"
+    },
+    {
       "grup": "Girdi",
       "urun": "Motorin (Ankara)",
       "deger": "87,00",
