@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T20:15:02+03:00",
+  "guncelleme": "2026-12-17T23:14:59+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,48 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "edirne-havsa-hayvan-pazari-19-aralik-bir-hafta-kapali-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-17",
+      "eklenme": "2026-12-17T23:14:59+03:00",
+      "motif": "sut",
+      "baslik": "Havsa Hayvan Pazarı 19 Aralık'tan itibaren bir hafta kapalı: Karar, personele saldırının ardından alındı",
+      "manset": "Havsa hayvan pazarı \"bir hafta\" kapalı",
+      "ozet": "Edirne'de Havsa Belediyesi, işlettiği hayvan pazarını 19 Aralık 2026'dan başlayarak bir hafta süreyle kapatma kararı aldı. Gerekçe, 12 Aralık'ta pazarda görev yapan belediye personelinin fiziki saldırıya uğraması. Belediye, olayla ilgili adli ve idari sürecin başladığını duyurdu. Kapalı kalınan sürede güvenlik önlemleri yeniden düzenlenecek, giriş ve kontrol sistemi güçlendirilecek. Düzeni bozduğu belirlenen kişiler ile araçları pazara alınmayacak.",
+      "neYapmali": "Bu hafta sonu ve sonraki günlerde Havsa'ya hayvan götürmeyi planlıyorsanız nakliyeyi erteleyin. Yola çıkmadan önce pazarın açılış gününü Havsa Belediyesi'nden, alternatif pazarların durumunu ilçe tarım müdürlüğünden teyit edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/edirne-haberleri/havsa-hayvan-pazarinda-personele-saldiri-sonrasi-1-haftalik-kapatma-karari-532752237"
+        },
+        {
+          "ad": "Son Dakika (İHA)",
+          "url": "https://www.sondakika.com/3-sayfa/haber-havsa-daki-hayvan-pazari-belediye-personeline-20536145/"
+        }
+      ]
+    },
+    {
+      "id": "izmir-yilbasi-kokina-demeti-300-lira-satis-iki-uc-kat-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-17T23:13:59+03:00",
+      "motif": "para",
+      "baslik": "İzmir'de yılbaşı öncesi kokina satışı geçen yılın iki üç katına çıktı, demeti ortalama 300 lira",
+      "manset": "Kokina satışı \"iki üç katına\" çıktı!",
+      "ozet": "İzmir'de yılbaşı yaklaşırken çiçekçi tezgâhlarının en çok aranan ürünü kokina oldu. İzmir Çiçekçiler Esnaf Odası Başkanı Murat Öklü, satışların geçen yılın iki üç katına ulaştığını, bunda sosyal medya paylaşımlarının ve uygun fiyatın payı olduğunu söyledi. Bir demet ortalama 300 liradan alıcı buluyor. Kokinanın kırmızı meyveleri dalın kendisinde yetişmiyor; tek tek toplanıp yeşil dallara iple bağlanıyor. Çiçekçi Necati Efe Çopur ise diğer çiçeklerde satış azalırken kokinada günde bin demetin altına inmediklerini anlattı.",
+      "neYapmali": "Satın alırken yaprağın koyu yeşil, meyvenin canlı kırmızı olmasına bakın; bekleyen üründe meyveler kararıyor. Dal ya da meyveyi ormandan toplamayı düşünüyorsanız önce bağlı olduğunuz orman işletme müdürlüğüne izin koşullarını sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/video-kokina-satisi-cicekcilerin-yuzunu-guldurdu"
+        },
+        {
+          "ad": "Son Dakika (İHA)",
+          "url": "https://www.sondakika.com/ekonomi/haber-izmir-de-cicekci-tezgahlarinda-kokina-ilgisi-20529803/"
+        }
+      ]
+    },
     {
       "id": "adana-dogu-akdeniz-zirai-don-uyarisi-17-19-aralik-2026",
       "kategori": "Zirai Don",
@@ -3487,43 +3529,6 @@
       ],
       "gorsel": "assets/iha/samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026.jpg",
       "gorselKucuk": "assets/iha/samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "tzob-kasim-2026-uretici-market-fiyat-farki-limon-yuzde-517",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-01",
-      "eklenme": "2026-12-01T12:08:00+03:00",
-      "motif": "para",
-      "baslik": "TZOB kasım raporu: Üreticide 6,80 lira olan limon markette 41,99 liraya satıldı",
-      "manset": "Tarlada 6,80, markette \"41,99 lira\"!",
-      "ozet": "Türkiye Ziraat Odaları Birliği, kasım ayına ait üretici ve market fiyatları raporunu açıkladı. Rapora göre iki fiyat arasındaki en büyük açık yüzde 517,5 ile limonda oluştu; limonu kuru incir, maydanoz, pırasa ve havuç izledi. Markette takip edilen 35 üründen 24'ü zamlanırken en çok artış yüzde 87,1 ile salatalıkta görüldü. Üretici tarafında ise sivri biber yüzde 21,4 ile en çok değer kaybeden ürün oldu; zeytinyağının üretici fiyatı da yüksek rekolte ve stoklar nedeniyle yüzde 17,2 geriledi.",
-      "neYapmali": "Ürününü satmadan önce borsa ve hal fiyatlarını karşılaştırın; aracı zincirini kısaltmak için kooperatif, üretici pazarı ya da doğrudan satış kanallarını il tarım müdürlüğü ve ziraat odanızla birlikte değerlendirin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ankara-haberleri/kasim-ayinda-uretici-ve-market-arasindaki-fiyat-farki-en-fazla-yuzde-517-5-ile-limonda-goruldu-524567555"
-        }
-      ]
-    },
-    {
-      "id": "duzce-cilimli-buyukbas-isletmesine-12-milyon-tl-kkyp-hibesi-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-12-01T08:11:00+03:00",
-      "motif": "sut",
-      "baslik": "Düzce Çilimli'de 609 başlık büyükbaş işletmesine 12 milyon liralık makine hibesi",
-      "manset": "Ahıra \"12 milyon lira\" hibe",
-      "ozet": "Düzce İl Tarım ve Orman Müdürlüğü, Kırsal Kalkınma Yatırım Programı'nın 17. etabı kapsamında Çilimli ilçesi Alacamescit köyündeki bir büyükbaş işletmesiyle hibe sözleşmesi imzaladı. 2008'den beri faaliyette olan ve başvuru tarihinde 609 büyükbaş hayvanı bulunan işletmenin makine ve ekipman modernizasyonu projesinin ihale sonrası toplam tutarı yaklaşık 20 milyon 28 bin lira olarak belirlendi. Bu yatırımın 12 milyon lirası hibe olarak karşılanacak. Yeni ekipmanlarla hayvan refahının artırılması, bakım ve besleme işlerinin kolaylaşması ve üretim maliyetlerinin düşürülmesi hedefleniyor.",
-      "neYapmali": "Makine ve ekipman yatırımı planlayan hayvancılık işletmeleri, Kırsal Kalkınma Yatırım Programı'nın yeni etap duyurularını il tarım ve orman müdürlüklerinden takip etmeli. Başvuru öncesinde proje bütçesi, hayvan varlığı belgeleri ve teklifleri hazır tutmak süreci hızlandırır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/duzce-haberleri/hayvancilik-tesisinin-modernizasyonu-icin-hibe-sozlesmesi-imzalandi-524055872"
-        }
-      ],
-      "gorsel": "assets/iha/duzce-cilimli-buyukbas-isletmesine-12-milyon-tl-kkyp-hibesi-2026.jpg",
-      "gorselKucuk": "assets/iha/duzce-cilimli-buyukbas-isletmesine-12-milyon-tl-kkyp-hibesi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
