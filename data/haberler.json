@@ -75,7 +75,10 @@
           "ad": "Haberler.com",
           "url": "https://www.haberler.com/politika/aydin-da-saricay-baraji-su-tutmaya-basladi-300-20534893-haberi/"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/aydin-soke-saricay-baraji-su-tutmaya-basladi-dalaman-cayi-aktarim-2026.jpg",
+      "gorselKucuk": "assets/iha/aydin-soke-saricay-baraji-su-tutmaya-basladi-dalaman-cayi-aktarim-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "erzurum-aziziye-sogutlu-atli-kizakla-yaban-hayvanlarina-yem-2026",
@@ -96,7 +99,11 @@
           "ad": "Haberler.com",
           "url": "https://www.haberler.com/cevre/muhammed-aydin-aziziye-de-atli-kizakla-yaban-20533329-haberi/"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/erzurum-aziziye-sogutlu-atli-kizakla-yaban-hayvanlarina-yem-2026.jpg",
+      "gorselKucuk": "assets/iha/erzurum-aziziye-sogutlu-atli-kizakla-yaban-hayvanlarina-yem-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/erzurum-aziziye-sogutlu-atli-kizakla-yaban-hayvanlarina-yem-2026.mp4"
     },
     {
       "id": "istanbul-arnavutkoy-imrahor-yilbasi-hindisi-2-bin-500-liradan-basliyor-2026",
