@@ -75,7 +75,11 @@
           "ad": "Türkiye Gazetesi (İHA, 1 Ağustos 2026)",
           "url": "https://www.turkiyegazetesi.com.tr/yasam/aglama-canimiza-bir-sey-olmadi-sozleri-yureklere-dokunmustu-devlet-evi-yanan-yasli-ci-1806516"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/kirikkale-akcakavak-yanginda-evi-yanan-cifte-yeni-ev-2026.jpg",
+      "gorselKucuk": "assets/iha/kirikkale-akcakavak-yanginda-evi-yanan-cifte-yeni-ev-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/kirikkale-akcakavak-yanginda-evi-yanan-cifte-yeni-ev-2026.mp4"
     },
     {
       "id": "tuik-tarim-ufe-kasim-2026-aylik-yuzde-2-46-yillik-yuzde-14-16",
@@ -96,7 +100,10 @@
           "ad": "Sabah",
           "url": "https://www.sabah.com.tr/ekonomi/tarimda-uretici-fiyat-artisi-yavasladi-tarim-ufe-kasimda-yuzde-1416-artti-7723121"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/tuik-tarim-ufe-kasim-2026-aylik-yuzde-2-46-yillik-yuzde-14-16.jpg",
+      "gorselKucuk": "assets/envato/tuik-tarim-ufe-kasim-2026-aylik-yuzde-2-46-yillik-yuzde-14-16-k.jpg",
+      "gorselKaynak": "Temsili fotoğraf: Envato"
     },
     {
       "id": "izmir-cesme-cakal-saldirilari-10-koyun-telef-2026",
