@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T23:15:29+03:00",
+  "guncelleme": "2026-12-17T08:25:09+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,48 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "kirikkale-akcakavak-yanginda-evi-yanan-cifte-yeni-ev-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-17T08:25:09+03:00",
+      "motif": "para",
+      "baslik": "Kırıkkale'de ot yangınında evi ve saman balyaları yanan çift, yeni evine kavuştu",
+      "manset": "\"Ağlama Haydar\" demişti, yeni evi geldi",
+      "ozet": "Kırıkkale'nin Balışeyh ilçesindeki Akçakavak köyünde 31 Temmuz'da çıkan ot yangını, Haydar ve Dürdane Gündoğan'ın evini ve bin dolayında saman balyasını yok etmişti. O gün gözyaşı döken eşini Dürdane Gündoğan'ın teselli etmesi ülke çapında duyulmuştu. Kırıkkale Valiliği'nin yaptırdığı iki katlı ev 4,5 ayda bitirilip çifte teslim edildi; evde kalorifer ve garaj da var. Haydar Gündoğan zor günde yalnız kalmadıklarını söyledi, Dürdane Gündoğan ise evi çok beğendiğini anlattı.",
+      "neYapmali": "Saman ve ot balyalarını evden ve ahırdan uzağa istifleyin, çevresindeki kuru otu temizleyin. Yangında evi, yemi ya da ahırı zarar gören çiftçiler gecikmeden muhtarlık, kaymakamlık ve ilçe tarım müdürlüğüne başvurup hasarı kayda geçirtmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kirikkale-haberleri/aglama-haydar-diyerek-esini-teselli-etmisti-evi-yanan-ciftin-hayalini-devlet-gerceklestirdi-532100718"
+        },
+        {
+          "ad": "Türkiye Gazetesi (İHA, 1 Ağustos 2026)",
+          "url": "https://www.turkiyegazetesi.com.tr/yasam/aglama-canimiza-bir-sey-olmadi-sozleri-yureklere-dokunmustu-devlet-evi-yanan-yasli-ci-1806516"
+        }
+      ]
+    },
+    {
+      "id": "tuik-tarim-ufe-kasim-2026-aylik-yuzde-2-46-yillik-yuzde-14-16",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-16",
+      "eklenme": "2026-12-17T08:24:09+03:00",
+      "motif": "para",
+      "baslik": "Tarımda üretici fiyatları kasımda yüzde 2,46 arttı, sebze grubunda yıllık artış yüzde 75'i geçti",
+      "manset": "Sebzede yıllık artış \"yüzde 75\"",
+      "ozet": "TÜİK'in 16 Aralık'ta duyurduğu verilere göre tarım ürünlerinde üretici fiyatları kasımda bir önceki aya kıyasla yüzde 2,46, geçen yılın kasımına kıyasla yüzde 14,16 yükseldi. Ay içinde tek yıllık bitkisel ürünler yüzde 9,67, canlı hayvan ve hayvansal ürünler yüzde 1,96 pahalandı. Çok yıllık bitkisel ürünlerde ise fiyatlar yüzde 11,68 geriledi. Sebze, kavun-karpuz, kök ve yumru grubu yıllık yüzde 75,41 ile en çok artan grup oldu; tropikal ve subtropikal meyveler aylık yüzde 24,85 ile en sert düşüşü yaşadı.",
+      "neYapmali": "Bu oranlar ülke ortalamasıdır; ürününüzü satmadan önce bölgenizdeki hal ve ticaret borsası fiyatlarına bakın. Sözleşme ya da kira görüşmelerinde hangi endeksin esas alındığını yazılı olarak netleştirin.",
+      "kaynaklar": [
+        {
+          "ad": "DHA",
+          "url": "https://www.dha.com.tr/yerel-haberler/ankara/tarimda-uretici-fiyatlari-kasimda-artti-3001581"
+        },
+        {
+          "ad": "Sabah",
+          "url": "https://www.sabah.com.tr/ekonomi/tarimda-uretici-fiyat-artisi-yavasladi-tarim-ufe-kasimda-yuzde-1416-artti-7723121"
+        }
+      ]
+    },
     {
       "id": "izmir-cesme-cakal-saldirilari-10-koyun-telef-2026",
       "kategori": "Hayvancılık",
@@ -3473,46 +3515,6 @@
       ],
       "gorsel": "assets/iha/kutahya-344-ureticiye-yem-bitkisi-tohumu-3320-dekar-2026.jpg",
       "gorselKucuk": "assets/iha/kutahya-344-ureticiye-yem-bitkisi-tohumu-3320-dekar-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "antalya-gazipasa-zeytin-fabrikalari-24-saat-yaglik-zeytin-10-15-lira-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-11-30T12:09:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Gazipaşa'da zeytin fabrikaları 24 saat çalışıyor: Yağlık zeytin 10-15 liraya kadar düştü",
-      "manset": "Yağlık zeytin 40'tan \"10-15 liraya\"",
-      "ozet": "Antalya'nın Gazipaşa ilçesinde zeytin hasadı kasımın son günlerinde zirveye ulaştı; ürün girişine yetişmek için yağ fabrikaları gece gündüz çalışıyor ve bazı işletmelerin önünde uzun traktör kuyrukları oluşuyor. Antalya Ticaret Borsası meslek komitesi yöneticisi Zafer Tan, Türkiye'de geçen yıl 300 bin ton civarında olan zeytinyağı üretiminin bu sezon 600 bin ile 900 bin ton arasında olmasının beklendiğini söyledi. Sektör temsilcilerine göre geçen yıl 80 liranın altına inmeyen salamuralık zeytin bu sezon 50 lira dolayında, 40 liranın altına inmeyen yağlık zeytin ise 10-15 lira bandında alıcı buluyor. Üreticiler, kilogram maliyetinin 180 liraya yaklaştığını belirttikleri zeytinyağında taban fiyat ve destek talep ediyor.",
-      "neYapmali": "Toplanan zeytini dalda ya da çuvalda bekletmeden sıkıma götürün; bekleme kaliteyi düşürür. Satıştan önce birden fazla fabrika ve alıcıdan fiyat alın, kooperatif ya da birlik üzerinden satış seçeneklerini sorun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/antalya-haberleri/zeytin-hasadi-rekor-kiriyor-fabrikalar-24-saat-araliksiz-calismaya-basladi-524086230"
-        }
-      ],
-      "gorsel": "assets/iha/antalya-gazipasa-zeytin-fabrikalari-24-saat-yaglik-zeytin-10-15-lira-2026.jpg",
-      "gorselKucuk": "assets/iha/antalya-gazipasa-zeytin-fabrikalari-24-saat-yaglik-zeytin-10-15-lira-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kayseri-buyuksehir-12-mahallede-ges-hayvan-icme-suyu-41-milyon-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-30",
-      "eklenme": "2026-11-30T12:08:00+03:00",
-      "motif": "sut",
-      "baslik": "Kayseri'de 12 mahalleye güneş enerjili hayvan içme suyu tesisi: Yatırım 41 milyon lira",
-      "manset": "Hayvanın suyu artık \"güneşten\"",
-      "ozet": "Kayseri Büyükşehir Belediyesi, Develi, Yeşilhisar, Tomarza, Sarıoğlan, Kocasinan ve Melikgazi ilçelerindeki 12 mahallede güneş enerjisiyle çalışan sondaj tesisleri kurdu. Yaklaşık 41 milyon liraya mal olan projede 7,5 ile 15 kW arası güç üreten sistemler, suyu çıkarmak için gereken elektriği kendisi üretiyor. Böylece büyükbaş ve küçükbaş hayvanların yanında yaban hayvanlarının da içme suyu sağlanırken üreticinin elektrik ve su gideri ortadan kalkıyor. Develi Çayırözü'ndeki sondajdan çıkan suyun bir kısmı da Sultan Sazlığı'na aktarılıyor.",
-      "neYapmali": "Mahallenizde hayvan içme suyu sorunu varsa muhtarlık aracılığıyla Kayseri Büyükşehir Belediyesi Kırsal Hizmetler Daire Başkanlığı'na başvurup projenin kapsamını sorun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kayseri-haberleri/buyuksehirden-hayvanciliga-41-milyon-tllik-ges-destekli-su-yatirimi-524082746"
-        }
-      ],
-      "gorsel": "assets/iha/kayseri-buyuksehir-12-mahallede-ges-hayvan-icme-suyu-41-milyon-2026.jpg",
-      "gorselKucuk": "assets/iha/kayseri-buyuksehir-12-mahallede-ges-hayvan-icme-suyu-41-milyon-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
