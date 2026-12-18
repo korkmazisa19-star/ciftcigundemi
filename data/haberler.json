@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T12:11:00+03:00",
+  "guncelleme": "2026-12-18T15:12:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "kars-gece-eksi-23-gunduz-eksi-17-agaclar-kiragi-tuttu-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-18",
+      "eklenme": "2026-12-18T15:12:00+03:00",
+      "motif": "don",
+      "baslik": "Kars'ta dondurucu soğuk: Gece eksi 23 dereceyi gören kentte ağaçlar kırağıyla kaplandı",
+      "manset": "Kars'ta gece \"eksi 23\" derece",
+      "ozet": "Kars'ta etkisini artıran soğuk hava nedeniyle sıcaklık gece eksi 23, gündüz ise eksi 17 dereceye kadar indi. Kent genelinde ağaç dalları kırağıyla kaplanırken çam ağaçlarında buz kristalleri oluştu. Soğuğun boyutunu göstermek isteyen bir vatandaşın havaya savurduğu sıcak su saniyeler içinde buhara dönüştü. Kentte yaşayan Hasan Topçu, bu kış termometrelerde eksi 24-25 dereceyi de gördüklerini söyledi.",
+      "neYapmali": "Ahır ve ağılların kapı-pencere boşluklarını kapatın, hayvan sularının donmaması için suluk ve boruları yalıtın. Güncel don ve soğuk uyarılarını MGM'nin il tahmin sayfasından takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kars-haberleri/karsta-termometreler-eksi-17yi-gosterdi-havaya-atilan-sicak-su-buhar-oldu-533071066"
+        },
+        {
+          "ad": "İHA Video",
+          "url": "https://www.iha.com.tr/video-karsta-termometreler-eksi-17yi-gosterdi-havaya-atilan-sicak-su-buhar-oldu"
+        }
+      ]
+    },
+    {
+      "id": "antalya-kas-demre-finike-kumluca-afetzede-280-ureticiye-sera-naylonu-kovan-fidan-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-18",
+      "eklenme": "2026-12-18T15:11:00+03:00",
+      "motif": "sera",
+      "baslik": "Antalya'da yangın ve selden zarar gören 280 üreticiye sera naylonu, arı kovanı ve fidan desteği",
+      "manset": "Afetzede üreticiye \"280\" destek paketi",
+      "ozet": "Antalya Büyükşehir Belediyesi, Kaş, Demre, Finike ve Kumluca'da orman yangını, sel ve fırtınadan zarar gören toplam 280 üreticiye tarımsal afet desteği verdi. Kaş'ta 29 Ağustos'taki yangında serası zarar gören 187 üreticiye 240 bin metrekare, Demre'deki selden etkilenen 28 üreticiye 38 bin metrekare, Kumluca ve Finike'de fırtına ile su baskınından etkilenen 30 üreticiye 30 bin metrekare sera naylonu teslim edildi. Dört ilçede ayrıca 193 bin sarı ve mavi yapışkan tuzak ile 3 bin 750 fidan dağıtıldı, kovanları yanan arıcılara 81 arı kovanı verildi. Belediye, destekten yararlananların hasar tespit çalışmalarıyla belirlendiğini açıkladı.",
+      "neYapmali": "Afetten zarar gördüyseniz önce hasar tespiti için ilçe tarım ve orman müdürlüğüne başvurun. Belediye desteklerinin ayrıntıları için Antalya Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi'ne danışın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/antalya-haberleri/buyuksehirden-bati-ilcelerine-tarimsal-afet-destegi-533131261"
+        }
+      ]
+    },
     {
       "id": "eskisehir-mihaliccik-ciftciler-bugdayi-kar-altinda-ekti-2026",
       "kategori": "Bitkisel Üretim",
@@ -3501,46 +3539,6 @@
           "url": "https://www.tarimorman.gov.tr/Haber/7413/Bakan-Yumakli-Yilin-Ucuncu-Ceyregine-Iliskin-Buyume-Verilerini-Degerlendirdi"
         }
       ]
-    },
-    {
-      "id": "osmaniye-dalinda-kalan-mandalina-meyve-suyu-ogrencilere-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-01",
-      "eklenme": "2026-12-01T23:09:00+03:00",
-      "motif": "narenciye",
-      "baslik": "Osmaniye Belediyesi dalda kalan mandalinayı toplayıp okullarda meyve suyu yapıyor",
-      "manset": "Dalda kalan mandalina \"okula\" gitti",
-      "ozet": "Osmaniye Belediyesi, Sağlıklı Beslenme Günleri adıyla yürüttüğü etkinlikte üreticilerden temin ettiği portakal ve mandalinayı taze meyve suyuna çeviriyor. Son olarak Toprakkale ilçesinde hasat edilmeden dalda kalmış mandalinalar, belediye çalışanları ve izci öğrencilerce toplandı. Sıkılan meyve suyu İstiklal İlkokulu, Şehit Barış Göl İlkokulu ve Mevlana Ortaokulu'nda öğrencilere, kent merkezindeki stantlarda da vatandaşlara ikram edildi. Belediye, uygulamanın hem narenciye üreticisine destek hem de çocuklara doğal ürün alışkanlığı kazandırmak amacıyla süreceğini açıkladı.",
-      "neYapmali": "Ürünü dalda kalan Osmaniye'deki narenciye üreticileri, alım ve toplama çalışmasına katılmak için Osmaniye Belediyesi Kültür ve Sosyal İşler Müdürlüğü ile görüşebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/osmaniye-haberleri/osmaniyede-ureticiye-destek-cocuklara-dogal-meyve-suyu-524590128"
-        }
-      ],
-      "gorsel": "assets/iha/osmaniye-dalinda-kalan-mandalina-meyve-suyu-ogrencilere-2026.jpg",
-      "gorselKucuk": "assets/iha/osmaniye-dalinda-kalan-mandalina-meyve-suyu-ogrencilere-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kutahya-111-ureticiye-6-ton-corek-otu-tohumu-4-bin-dekar-2026",
-      "kategori": "Destek",
-      "tarih": "2026-12-01",
-      "eklenme": "2026-12-01T20:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kütahya'da 6 ilçede 111 üreticiye 6 ton çörek otu tohumu verildi",
-      "manset": "Çörek otuna \"4 bin dekar\" hedef",
-      "ozet": "Kütahya İl Tarım ve Orman Müdürlüğü, tıbbi ve aromatik bitki üretimini yaygınlaştırmak için 111 üreticiye toplam 6 ton çörek otu tohumu dağıttı. Bakanlık kaynaklarıyla yürütülen ve 900 bin TL bütçeli proje Merkez, Altıntaş, Aslanapa, Çavdarhisar, Emet ve Gediz ilçelerini kapsıyor. Tohumların 4 bin dekarlık alanda ekilmesi hedefleniyor. Projeyle üreticilere alternatif bir gelir kapısı açılması amaçlanıyor.",
-      "neYapmali": "Tohum alan üreticilerin ekim zamanı, toprak hazırlığı ve hasat planı için ilçe tarım ve orman müdürlüğüyle irtibatta kalması önerilir. Benzer tıbbi ve aromatik bitki projelerine katılmak isteyenler il müdürlüğünün duyurularını takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-111-ureticiye-6-ton-corek-otu-tohumu-destegi-524585591"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-111-ureticiye-6-ton-corek-otu-tohumu-4-bin-dekar-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-111-ureticiye-6-ton-corek-otu-tohumu-4-bin-dekar-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026",
