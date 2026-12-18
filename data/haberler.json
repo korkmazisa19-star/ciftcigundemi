@@ -4492,24 +4492,24 @@
     {
       "grup": "Girdi",
       "urun": "Motorin (Ankara)",
-      "deger": "87,00",
+      "deger": "87,10",
       "birim": "TL/lt",
       "not": "Pompa fiyatı",
-      "kaynak": "Petrol Ofisi · 8 Aralık 2026",
-      "yon": "asagi",
-      "degisim": "-%6,0",
-      "onceki": "3 Aralık: 92,60"
+      "kaynak": "Petrol Ofisi · 18 Aralık 2026",
+      "yon": "yukari",
+      "degisim": "+%0,1",
+      "onceki": "8 Aralık: 87,00"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (İstanbul)",
-      "deger": "85,90",
+      "deger": "86,00",
       "birim": "TL/lt",
       "not": "Pompa fiyatı, Avrupa Yakası · Marmara",
-      "kaynak": "Petrol Ofisi · 8 Aralık 2026",
-      "onceki": "3 Aralık: 91,50",
-      "yon": "asagi",
-      "degisim": "-%6,1"
+      "kaynak": "Petrol Ofisi · 18 Aralık 2026",
+      "onceki": "8 Aralık: 85,90",
+      "yon": "yukari",
+      "degisim": "+%0,1"
     },
     {
       "grup": "Girdi",
@@ -4525,22 +4525,22 @@
     {
       "grup": "Girdi",
       "urun": "Motorin (Adana)",
-      "deger": "87,80",
+      "deger": "87,90",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Akdeniz",
-      "kaynak": "Petrol Ofisi · 8 Aralık 2026",
-      "onceki": "3 Aralık: 93,40",
-      "yon": "asagi",
-      "degisim": "-%6,0"
+      "kaynak": "Petrol Ofisi · 18 Aralık 2026",
+      "onceki": "8 Aralık: 87,80",
+      "yon": "yukari",
+      "degisim": "+%0,1"
     },
     {
       "grup": "Girdi",
       "urun": "Motorin (Samsun)",
-      "deger": "87,60",
+      "deger": "87,70",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Karadeniz",
-      "kaynak": "Petrol Ofisi · 11 Aralık 2026",
-      "onceki": "8 Aralık: 87,50",
+      "kaynak": "Petrol Ofisi · 18 Aralık 2026",
+      "onceki": "11 Aralık: 87,60",
       "yon": "yukari",
       "degisim": "+%0,1"
     },
@@ -4558,11 +4558,11 @@
     {
       "grup": "Girdi",
       "urun": "Motorin (Diyarbakır)",
-      "deger": "88,60",
+      "deger": "88,70",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Güneydoğu Anadolu",
-      "kaynak": "Petrol Ofisi · 11 Aralık 2026",
-      "onceki": "8 Aralık: 88,50",
+      "kaynak": "Petrol Ofisi · 18 Aralık 2026",
+      "onceki": "11 Aralık: 88,60",
       "yon": "yukari",
       "degisim": "+%0,1"
     }
