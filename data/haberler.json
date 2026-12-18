@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T23:14:59+03:00",
+  "guncelleme": "2026-12-18T08:12:21+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "bddk-kredi-karti-ihtiyac-kredisi-48-ay-yapilandirma-aralik-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-18",
+      "eklenme": "2026-12-18T08:12:21+03:00",
+      "motif": "para",
+      "baslik": "BDDK'dan kredi kartı ve ihtiyaç kredisi borçlarına 48 aya kadar yapılandırma imkânı",
+      "manset": "Kart borcuna \"48 ay\" vade",
+      "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), dönem borcu tam ödenmemiş bireysel kredi kartları ile ödemesi 30 günden fazla geciken ihtiyaç kredilerinin yeniden yapılandırılmasına izin verdi. Kredili mevduat hesapları da kapsamda; borçlunun talebi halinde bakiye en fazla 48 ay vadeye yayılabilecek ve talebin karar tarihinden itibaren 3 ay içinde yapılması gerekiyor. Kurul ayrıca 250 bin lira ve altındaki tüketici kredilerinde azami vadeyi 36 ay, daha yüksek tutarlarda 24 ay olarak belirledi. Kredi kartıyla taksitli nakit çekimde vade en fazla 3 ay olacak; tutar, kart limitinin yüzde 25'ini ve kişi başı 40 bin lirayı aşamayacak.",
+      "neYapmali": "Gecikmiş kart ya da ihtiyaç kredisi borcu olanlar, 3 aylık süre içinde borçlu oldukları bankaya başvurarak yapılandırma talep edebilir; imzalamadan önce yeni vadede ödenecek toplam tutarı ve faiz oranını yazılı olarak isteyip karşılaştırmak gerekir.",
+      "kaynaklar": [
+        {
+          "ad": "İhlas Haber Ajansı (İHA)",
+          "url": "https://www.iha.com.tr/ankara-haberleri/bddkdan-ihtiyac-kredisi-ve-kredi-karti-borclarina-48-ay-yapilandirma-imkani-532896561"
+        },
+        {
+          "ad": "Milliyet Uzmanpara",
+          "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/bddk-duyurdu-kredi-karti-ve-ihtiyac-kredisi-borclarina-yeni-yapilandirma-7723988"
+        }
+      ]
+    },
+    {
+      "id": "adiyaman-take-projesi-472-ciftciye-208-ton-sertifikali-nohut-tohumu-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-17",
+      "eklenme": "2026-12-18T08:11:21+03:00",
+      "motif": "tohum",
+      "baslik": "Adıyaman'da TAKE Projesiyle 472 çiftçiye 208 ton sertifikalı nohut tohumu verildi",
+      "manset": "Nohut tohumunun \"yüzde 60\"ı hibe",
+      "ozet": "Adıyaman'da Tarım Arazilerinin Kullanımının Etkinleştirilmesi (TAKE) Projesi kapsamında 472 üreticiye toplam 208 ton sertifikalı nohut tohumu teslim edildi. Tarım ve Orman Bakanlığı Bitkisel Üretim Genel Müdürlüğü'nün finanse ettiği projenin bütçesi 13 milyon 95 bin 660 lira; bunun yüzde 60'ı hibeyle karşılanırken yüzde 40'ını üreticiler ödedi. Bölgenin iklim ve toprağına uygun, hastalıklara dayanıklı dört sertifikalı çeşitle yaklaşık 10 bin 400 dekarda ekim yapılması planlanıyor. İl Müdürü Abdulkadir Akkan, amacın atıl arazileri üretime kazandırmak ve çiftçinin girdi maliyetini düşürmek olduğunu söyledi.",
+      "neYapmali": "TAKE kapsamındaki tohum ve benzeri girdi destekleri için ilçe tarım ve orman müdürlüğüne ÇKS kaydınızla başvurup yeni dönem dağıtım takvimini sorun; aldığınız sertifikalı tohumun etiket ve faturasını destek denetimleri için saklayın.",
+      "kaynaklar": [
+        {
+          "ad": "İhlas Haber Ajansı (İHA)",
+          "url": "https://www.iha.com.tr/adiyaman-haberleri/adiyamanda-472-ciftciye-208-ton-sertifikali-nohut-tohumu-dagitildi-532699268"
+        }
+      ]
+    },
     {
       "id": "edirne-havsa-hayvan-pazari-19-aralik-bir-hafta-kapali-2026",
       "kategori": "Hayvancılık",
@@ -3496,46 +3534,6 @@
       ],
       "gorsel": "assets/iha/adana-kozan-10-donum-serada-muz-uretimi-kesim-fiyati-47-lira-2026.jpg",
       "gorselKucuk": "assets/iha/adana-kozan-10-donum-serada-muz-uretimi-kesim-fiyati-47-lira-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "diyarbakir-17-ilcede-150-bin-meyve-fidani-dagitimi-basladi-2026",
-      "kategori": "Destek",
-      "tarih": "2026-12-01",
-      "eklenme": "2026-12-01T15:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Diyarbakır Büyükşehir 17 ilçede çiftçilere 150 bin meyve fidanı dağıtıyor",
-      "manset": "17 ilçeye \"150 bin\" meyve fidanı",
-      "ozet": "Diyarbakır Büyükşehir Belediyesi Kırsal Hizmetler Dairesi, kırsal hanelerin gelirini artırmak için 17 ilçede çiftçilere meyve fidanı dağıtımına başladı. Dağıtılacak fidanların 65 bini fıstık, 50 bini badem, 15 bini ceviz, 7 bini cennet hurması, 5 bini zeytin, 4'er bini de üzüm ve erik. Başvurularda en az 3, en fazla 15 dönümlük bahçe kurulması şartı aranıyor. Belediye, önümüzdeki dönemde dağıtacağı fidanları kendi sahasında yetiştirmeyi planlıyor.",
-      "neYapmali": "Diyarbakır'da bahçe kurmak isteyen çiftçiler başvuru koşullarını Büyükşehir Belediyesi Kırsal Hizmetler Dairesi'nden öğrenmeli; 3-15 dönüm arası uygun arazi şartını önceden belgelemek gerekir. Fidanlar teslim alındıktan sonra bekletilmeden, toprak tavında dikilmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/diyarbakir-haberleri/diyarbakirin-17-ilcesinde-ciftcilere-150-bin-meyve-fidani-dagitilmaya-baslandi-524576916"
-        }
-      ],
-      "gorsel": "assets/iha/diyarbakir-17-ilcede-150-bin-meyve-fidani-dagitimi-basladi-2026.jpg",
-      "gorselKucuk": "assets/iha/diyarbakir-17-ilcede-150-bin-meyve-fidani-dagitimi-basladi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-01",
-      "eklenme": "2026-12-01T12:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Bafra'da süt üreticilerine 21 soğutma ve 2 araç üstü toplama tankı teslim edildi",
-      "manset": "Süt artık yolda bozulmayacak: \"21 tank\"",
-      "ozet": "Samsun'un Bafra ilçesinde süt üreticilerine 300, 400 ve 500 litrelik 21 süt soğutma tankı ile 1.000 ve 1.500 litrelik 2 araç üstü toplama tankı verildi. Proje Tarım ve Orman Bakanlığı, Samsun Büyükşehir Belediyesi ve Samsun Damızlık Sığır Yetiştiricileri Birliği ortaklığıyla yürütüldü ve toplam maliyeti 3 milyon 650 bin lira oldu. Birlik Başkanı Ömer Baykuş, amacın sütün soğutularak hijyenik biçimde saklanması ve depoya bozulmadan ulaşması olduğunu söyledi. Birliğe Bafra'da 309 işletme kayıtlı bulunuyor.",
-      "neYapmali": "Soğutma ve toplama tankı desteklerinden yararlanmak isteyen süt üreticileri Samsun Damızlık Sığır Yetiştiricileri Birliği'ne ve ilçe tarım müdürlüğüne başvurarak sonraki dağıtım dönemlerini sorabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/bafrada-sut-ureticilerine-sogutma-ve-toplama-tanki-destegi-524587685"
-        }
-      ],
-      "gorsel": "assets/iha/samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026.jpg",
-      "gorselKucuk": "assets/iha/samsun-bafra-sut-ureticilerine-21-sogutma-tanki-dagitildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
