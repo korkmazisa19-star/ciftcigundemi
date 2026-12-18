@@ -71,7 +71,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/malatya-haberleri/malatyada-coban-evi-ve-ari-kovani-dagitildi-533239361"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/malatya-88-coban-evi-982-ari-kovani-dagitildi-2027de-250-coban-evi-2026.jpg",
+      "gorselKucuk": "assets/iha/malatya-88-coban-evi-982-ari-kovani-dagitildi-2027de-250-coban-evi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "artvin-oruclu-tuneli-istiridye-mantari-coruh-hurmasi-kurutma-tesisi-2026",
@@ -88,7 +91,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/artvin-haberleri/atil-durumdaki-tunelde-mantar-uretim-ve-hurma-kurutma-tesisi-kuruldu-533240077"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/artvin-oruclu-tuneli-istiridye-mantari-coruh-hurmasi-kurutma-tesisi-2026.jpg",
+      "gorselKucuk": "assets/iha/artvin-oruclu-tuneli-istiridye-mantari-coruh-hurmasi-kurutma-tesisi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kars-gece-eksi-23-gunduz-eksi-17-agaclar-kiragi-tuttu-2026",
