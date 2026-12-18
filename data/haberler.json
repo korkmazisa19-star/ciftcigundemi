@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T15:12:00+03:00",
+  "guncelleme": "2026-12-18T20:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "malatya-88-coban-evi-982-ari-kovani-dagitildi-2027de-250-coban-evi-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-18",
+      "eklenme": "2026-12-18T20:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Malatya'da üreticilere 88 çoban evi ve 982 arı kovanı verildi, 2027'de 250 çoban evi daha planlanıyor",
+      "manset": "Göçer çobana \"çoban evi\" desteği",
+      "ozet": "Malatya İl Tarım ve Orman Müdürlüğünün düzenlediği dağıtım programında üreticilere 88 çoban evi, 150 akıllı yemlik, 366 metal sıvat, 30 ton yem bitkisi tohumu ve 982 arı kovanı teslim edildi. İl Müdürü Osman Akar, yaylalarda göçer hayvancılık yapanların yaşam koşullarını iyileştirmeye yönelik projede bu yıl dağıtılan çoban evi sayısının 188'e çıktığını söyledi. Akar ayrıca 2026'da zirai don desteği dışında çiftçilerin hesaplarına yaklaşık 1 milyar 200 milyon TL doğrudan destek aktarıldığını belirtti. Bakanlığın Çayır, Mera ve Yem Bitkileri Daire Başkanı Mesut Arı, yalnızca Malatya'da uygulanan proje kapsamında 2027'de yaklaşık 250 çoban evinin daha dağıtılmasının planlandığını açıkladı.",
+      "neYapmali": "Yaylada göçer hayvancılık yapan Malatyalı üreticiler 2027 çoban evi dağıtımına katılım şartlarını ve başvuru takvimini ilçe tarım ve orman müdürlüklerinden öğrenebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/malatya-haberleri/malatyada-coban-evi-ve-ari-kovani-dagitildi-533239361"
+        }
+      ]
+    },
+    {
+      "id": "artvin-oruclu-tuneli-istiridye-mantari-coruh-hurmasi-kurutma-tesisi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-18",
+      "eklenme": "2026-12-18T20:09:00+03:00",
+      "motif": "sera",
+      "baslik": "Artvin'de kullanılmayan Oruçlu Tüneli mantar üretim ve hurma kurutma tesisine dönüştürüldü",
+      "manset": "Kapanan tünelde \"60 ton\" mantar",
+      "ozet": "Deriner Barajı inşaatında yol güzergâhı değişince 2019'da tamamen kapatılan 300 metrelik Oruçlu Tüneli, Artvin İli Mantar Üreticileri Birliğinin girişimiyle üretim merkezine çevrildi. Sanayi ve Teknoloji Bakanlığı ile DOKAP desteğiyle kurulan tesiste istiridye mantarı yetiştiriliyor, Çoruh hurması da kurutulup paketleniyor. Birlik Başkanı Fuat Beyaz, Artvin'de bu yıl yaklaşık 60 ton istiridye mantarı üretildiğini, tünelin yüzde 40'ının tamamlandığını ve kalan kısımda çalışmaların sürdüğünü anlattı. Beyaz'a göre köylerde bir buçuk-iki ayda kuruyan hurma tesiste bir buçuk-iki günde kuruyor; bugüne kadar yaklaşık 20 bin hurma fidanı dikildi ve ulusal marketlerden alım garantisi alındı. Tesisi Vali Yavuz Selim Akkoç ve İl Tarım ve Orman Müdürü Neşat Ulutaş 18 Aralık'ta yerinde inceledi.",
+      "neYapmali": "Mantar ya da Çoruh hurması üretmek isteyen Artvinli üreticiler fidan desteği ve birliğe üyelik için Artvin İl Tarım ve Orman Müdürlüğüne ve Artvin İli Mantar Üreticileri Birliğine başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/artvin-haberleri/atil-durumdaki-tunelde-mantar-uretim-ve-hurma-kurutma-tesisi-kuruldu-533240077"
+        }
+      ]
+    },
     {
       "id": "kars-gece-eksi-23-gunduz-eksi-17-agaclar-kiragi-tuttu-2026",
       "kategori": "Zirai Don",
@@ -3509,43 +3543,6 @@
       "gorselKucuk": "assets/iha/konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026.mp4"
-    },
-    {
-      "id": "antalya-manavgat-inegini-kaybeden-hapa-teyzeye-buyuksehirden-inek-hediyesi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-01",
-      "eklenme": "2026-12-02T08:09:00+03:00",
-      "motif": "sut",
-      "baslik": "İneğini kaybedip ağıt yakan 79 yaşındaki Hapa Teyze'ye yeni inek hediye edildi",
-      "manset": "Hapa Teyze'nin \"yeni arkadaşı\" geldi",
-      "ozet": "Manavgat'ın Altınkaya Mahallesi'nde yaşayan 79 yaşındaki Hapa Dönek, altı yıldır baktığı ineğini hastalık nedeniyle kaybetmiş, ardından yaktığı ağıt geniş kitlelerce izlenmişti. Antalya Büyükşehir Belediyesi Başkan Vekili Büşra Özdemir'in verdiği söz üzerine Tarımsal Hizmetler Dairesi ekipleri yaşlı kadına yeni bir inek teslim etti. Hapa Teyze'ye daha önce Afyonkarahisar'dan bazı vatandaşlar da inek hediye etmişti. Yeni ineğine kavuşan Dönek, ona güzel bir isim koyacağını söyledi.",
-      "neYapmali": "Küçük aile işletmelerinde hayvan kayıplarını azaltmak için hastalık belirtisi görüldüğünde gecikmeden veteriner hekime başvurun; aşı takvimini ilçe tarım ve orman müdürlüğüyle birlikte takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/antalya-haberleri/tek-gecim-kaynagini-inegini-kaybedince-yaktigi-agit-herkesi-duygulandirdi-hapa-teyzeye-inek-ustune-inek-hediyesi-524625428"
-        }
-      ],
-      "gorsel": "assets/iha/antalya-manavgat-inegini-kaybeden-hapa-teyzeye-buyuksehirden-inek-hediyesi-2026.jpg",
-      "gorselKucuk": "assets/iha/antalya-manavgat-inegini-kaybeden-hapa-teyzeye-buyuksehirden-inek-hediyesi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "tarim-sektoru-ucuncu-ceyrekte-yuzde-19-buyudu-yumakli-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-01",
-      "eklenme": "2026-12-01T23:10:00+03:00",
-      "motif": "para",
-      "baslik": "Tarım üçüncü çeyrekte yüzde 19 büyüdü: Son 24 yılın en yüksek çeyreklik artışı",
-      "manset": "Tarımda büyüme \"yüzde 19\"!",
-      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, yılın üçüncü çeyreğine ait milli gelir verilerine göre tarım sektörünün yüzde 19 büyüdüğünü açıkladı. Bakanlığa göre bu, çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesi. Yumaklı, geçen yıl zirai don ve kuraklık nedeniyle yaşanan küçülmenin telafi edildiğini, bu yıl bitkisel üretimin 143 milyon tonu aşmasının ve tarımsal hasılanın 90 milyar doları geçmesinin beklendiğini söyledi. Bakan, tarım ihracatının 32 milyar doların üzerine çıktığını ve sözleşmeli üretim ile üretim planlamasının sürdürüleceğini belirtti.",
-      "neYapmali": "Gelecek sezon desteklerinden yararlanmak isteyen üreticiler, üretim planlaması ve sözleşmeli üretim uygulamalarını il ve ilçe tarım müdürlüklerinden takip edebilir; ÇKS kayıtlarını zamanında güncellemeyi unutmamalı.",
-      "kaynaklar": [
-        {
-          "ad": "Tarım ve Orman Bakanlığı",
-          "url": "https://www.tarimorman.gov.tr/Haber/7413/Bakan-Yumakli-Yilin-Ucuncu-Ceyregine-Iliskin-Buyume-Verilerini-Degerlendirdi"
-        }
-      ]
     },
     {
       "id": "istanbul-catalca-sel-celtik-misir-tarlalari-su-altinda-2026",
