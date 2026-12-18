@@ -71,7 +71,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/tekirdag-haberleri/tekirdagda-hayvancilikta-gekis-donemi-533222152"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/tekirdag-gekis-elektronik-kupe-buzagilara-turkuaz-kupe-2026.jpg",
+      "gorselKucuk": "assets/iha/tekirdag-gekis-elektronik-kupe-buzagilara-turkuaz-kupe-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "manisa-ahmetli-karakoy-160-dekar-mera-1200-kilo-tohum-imece-2026",
@@ -88,7 +91,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/manisa-haberleri/yillardir-verim-alinmayan-mera-yeniden-yeserecek-533187486"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/manisa-ahmetli-karakoy-160-dekar-mera-1200-kilo-tohum-imece-2026.jpg",
+      "gorselKucuk": "assets/iha/manisa-ahmetli-karakoy-160-dekar-mera-1200-kilo-tohum-imece-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bursa-karacabey-karadere-tasti-120-bin-kara-lahana-su-altinda-2026",
