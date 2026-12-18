@@ -71,14 +71,17 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/eskisehir-haberleri/eskisehirde-ciftciler-yagis-ve-hasat-gecikmesi-nedeniyle-bugdayi-kar-altinda-ekti-533105977"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/eskisehir-mihaliccik-ciftciler-bugdayi-kar-altinda-ekti-2026.jpg",
+      "gorselKucuk": "assets/iha/eskisehir-mihaliccik-ciftciler-bugdayi-kar-altinda-ekti-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "duzce-marka-5-tarim-projesine-29-6-milyon-tl-destek-findik-balikcilik-2026",
       "kategori": "Destek",
       "tarih": "2026-12-18",
       "eklenme": "2026-12-18T12:10:00+03:00",
-      "motif": "para",
+      "motif": "findik",
       "baslik": "Düzce'de fındık ve balıkçılık projelerine MARKA'dan 29,6 milyon liralık destek",
       "manset": "Beş projeye \"29,6 milyon\" lira",
       "ozet": "Düzce İl Tarım ve Orman Müdürlüğü'nün hazırladığı 10 projeden 5'i, Doğu Marmara Kalkınma Ajansı'nın (MARKA) 2026 yılı Anadolu'dakiler Programı kapsamında desteğe hak kazandı. Projelerin toplam yatırım tutarı 29 milyon 603 bin 186 lira. Üç proje fındık üzerine kurulu: Çınardüzü'nde işleme ve pazarlama, Çamlı Köyü'nde değer zinciri ve Kurukavak'ı model fındık köyüne dönüştürme projelerine toplam yaklaşık 17 milyon lira ayrıldı. Akçakoca'da balıkçılık için soğuk hava deposu ve buz üretim odasını kapsayan projeye 5,9 milyon, Harmantepe'de kadın emeğine dayalı yöresel yemek ve agroturizm projesine 6,6 milyon lira kaynak sağlanacak.",
@@ -88,7 +91,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/duzce-haberleri/duzcede-5-tarim-projesine-29-6-milyon-tl-destek-533081845"
         }
-      ]
+      ],
+      "gorsel": "assets/envato/duzce-marka-5-tarim-projesine-29-6-milyon-tl-destek-findik-balikcilik-2026.jpg",
+      "gorselKucuk": "assets/envato/duzce-marka-5-tarim-projesine-29-6-milyon-tl-destek-findik-balikcilik-2026-k.jpg",
+      "gorselKaynak": "Temsili fotoğraf"
     },
     {
       "id": "bddk-kredi-karti-ihtiyac-kredisi-48-ay-yapilandirma-aralik-2026",
@@ -4746,7 +4752,6 @@
       "bugday": [],
       "don": [],
       "findik": [
-        "findik-6.jpg",
         "findik-7.jpg"
       ],
       "kovan": [],
