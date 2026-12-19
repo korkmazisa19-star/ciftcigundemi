@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T23:10:00+03:00",
+  "guncelleme": "2026-12-19T08:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "balikesir-havran-10-zirai-insansiz-hava-araci-zeytin-sinegi-2026",
+      "kategori": "Makine",
+      "tarih": "2026-12-18",
+      "eklenme": "2026-12-19T08:13:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Havran'a 10 tarım dronu kazandırıldı: Zeytin sineğiyle mücadelede havadan ilaçlama yapılacak",
+      "manset": "Zeytin sineğine \"10 dron\" ile önlem",
+      "ozet": "Balıkesir'in Havran ilçesine 17. Etap Kırsal Kalkınma Yatırım Programı kapsamında 10 adet zirai insansız hava aracı (ZİHA) kazandırıldı. Araçlar 18 Aralık'ta Havran Belediyesi hizmet binası önünde düzenlenen programla üreticilerin incelemesine sunuldu. Yetkililere göre dronlar, bölgenin en önemli ürünü olan zeytinde en büyük zararlı sayılan zeytin sineğiyle mücadelede kullanılacak ve tarımsal ilaçlamayı hızlandıracak. Programa Havran Kaymakamı Muhammed Evlice ile Belediye Başkanı Emin Ersoy da katıldı.",
+      "neYapmali": "Zeytin sineği ilaçlamasında dron hizmetinden nasıl yararlanılacağını ve uygulama takvimini Havran İlçe Tarım ve Orman Müdürlüğü'nden öğrenin; ilaçlamayı yalnızca ruhsatlı ilaç ve önerilen dozla yaptırın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/balikesir-haberleri/havrana-kazandirilan-10-adet-zirai-insansiz-hava-araci-ziha-tanitildi-533124536"
+        }
+      ]
+    },
+    {
+      "id": "kutahya-emet-saphane-ureticilere-810-asili-kizilcik-fidani-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-18",
+      "eklenme": "2026-12-19T08:12:00+03:00",
+      "motif": "tohum",
+      "baslik": "Kütahya'da Emet ve Şaphane'de üreticilere yarı yarıya katkıyla 810 kızılcık fidanı dağıtıldı",
+      "manset": "Kızılcık fidanı \"yarı fiyatına\"",
+      "ozet": "Kütahya'nın Emet ve Şaphane ilçelerinde meyveciliği yaygınlaştırmak ve çiftçinin gelirini çeşitlendirmek amacıyla kızılcık fidanı dağıtımı yapıldı. Emet İlçe Tarım ve Orman Müdürlüğü 50 üreticiye 400 aşılı kızılcık fidanı, Şaphane İlçe Tarım ve Orman Müdürlüğü ise 410 kızılcık fidanı teslim etti. Her iki ilçede de fidanlar yüzde 50 çiftçi katkısıyla verildi. Yetkililer, ürün çeşitliliğini artırmaya yönelik destek çalışmalarının süreceğini belirtti.",
+      "neYapmali": "Benzer fidan dağıtımlarından yararlanmak için ilçe tarım ve orman müdürlüğünüzün duyurularını takip edin; kızılcık dikimi için arazinizin toprak ve sulama durumunu teknik personele danışın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (Emet)",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/emette-50-ureticiye-400-asili-kizilcik-fidani-dagitildi-533157986"
+        },
+        {
+          "ad": "İHA (Şaphane)",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/saphanede-ureticilere-410-kizilcik-fidani-dagitildi-533109097"
+        }
+      ]
+    },
     {
       "id": "tekirdag-gekis-elektronik-kupe-buzagilara-turkuaz-kupe-2026",
       "kategori": "Hayvancılık",
@@ -3507,30 +3545,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "erzincan-pancar-ureticisi-sokum-avansi-ve-taban-fiyat-tepkisi-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-02",
-      "eklenme": "2026-12-02T15:10:00+03:00",
-      "motif": "pancar",
-      "baslik": "Erzincan'da pancar üreticisi söküm avansını bekliyor, fiyatın yeniden ele alınmasını istiyor",
-      "manset": "Pancarcı \"avans\" bekliyor",
-      "ozet": "Erzincan Ziraat Odası eski Başkanı Tamer Geyik, şeker pancarı için açıklanan alım fiyatının üretim maliyetini ancak karşıladığını ve çiftçiye kazanç bırakmadığını söyledi. Geyik, üreticilerin henüz ödenmeyen söküm avanslarını beklediğini, ödemenin fabrika işleme dönemi bitince yapılmasının geç kalacağını belirtti. Talepleri Erzincan Valisi Hamza Aydoğdu'ya ve Erzincan ile Erzurum şeker fabrikalarını işleten ŞUKKAR Şeker'e ilettiklerini, ancak henüz yanıt alamadıklarını aktardı. TÜRKŞEKER ise 2026-2027 üretim yılı için alım fiyatını 13 Ekim'de kota tamamlama primi dahil ton başına 3 bin 720 lira olarak açıklamış, bu geçen yılın 3 bin 100 lirasına göre yüzde 20'lik artış anlamına geliyordu.",
-      "neYapmali": "Söküm avansı bekleyen üreticiler, teslim fişlerini ve sözleşmelerini saklayarak bağlı oldukları fabrika bölge şefliğinden ve pancar ekicileri kooperatifinden ödeme takvimini sorabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/ciftcinin-emegi-tarlada-gozu-odemelerde-525123393"
-        },
-        {
-          "ad": "Bloomberg HT",
-          "url": "https://www.bloomberght.com/turkseker-seker-pancari-alim-fiyatini-acikladi-3791252"
-        }
-      ],
-      "gorsel": "assets/iha/erzincan-pancar-ureticisi-sokum-avansi-ve-taban-fiyat-tepkisi-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-pancar-ureticisi-sokum-avansi-ve-taban-fiyat-tepkisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026",
       "kategori": "Zirai Don",
       "tarih": "2026-12-02",
@@ -4233,26 +4247,6 @@
       "manset": "Arıcılıkta başvuru \"6 Kasım'a\" uzadı"
     },
     {
-      "id": "malatya-su-urunleri",
-      "kategori": "Destek",
-      "tarih": "2026-11-02",
-      "baslik": "Su ürünleri yetiştiriciliği desteğinde başvuru dönemi açıldı",
-      "ozet": "Malatya İl Tarım ve Orman Müdürlüğü, su ürünleri yetiştiriciliği desteklemesi için başvuruların 2 Kasım–18 Aralık arasında alınacağını duyurdu. Başvurular ilçe tarım ve orman müdürlüklerine yapılıyor. Satış belgeleri ve hasat tespit tutanakları için son tarih 8 Ocak 2027.",
-      "neYapmali": "Başka illerde de benzer takvim uygulanıyor. Kendi ilinizdeki tarihleri ilçe müdürlüğünüzden teyit edin.",
-      "kaynaklar": [
-        {
-          "ad": "Gazete Vatan",
-          "url": "https://www.gazetevatan.com/sehirler/malatya/malatyada-ureticilere-destek-firsati-basvurular-18-aralika-kadar-2446521"
-        }
-      ],
-      "motif": "balik",
-      "eklenme": "2026-11-04T07:29:00+03:00",
-      "gorsel": "assets/envato/malatya-su-urunleri.jpg",
-      "gorselKucuk": "assets/envato/malatya-su-urunleri-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf: Envato",
-      "manset": "Su ürünlerinde \"başvuru dönemi\" açıldı"
-    },
-    {
       "id": "tzob-ekim-2026-uretici-market-fiyatlari",
       "kategori": "Piyasa",
       "tarih": "2026-10-31",
@@ -4298,12 +4292,6 @@
     }
   ],
   "takvim": [
-    {
-      "tarih": "2026-12-18",
-      "baslik": "Su ürünleri yetiştiriciliği desteği",
-      "kapsam": "Malatya",
-      "haber": "malatya-su-urunleri"
-    },
     {
       "tarih": "2026-12-25",
       "baslik": "Gaziantep Akıllı Meyve Sebze Hali dükkân ön başvurusu son gün",
