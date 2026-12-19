@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T15:13:00+03:00",
+  "guncelleme": "2026-12-19T20:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "bati-karadeniz-istavrit-cinekop-24-bin-ton-balikci-zarar-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-19",
+      "eklenme": "2026-12-19T20:10:00+03:00",
+      "motif": "balik",
+      "baslik": "Batı Karadeniz'de 1,5 ayda 24 bin ton istavrit ve çinekop avlandı, balıkçı bolluğa rağmen kazanamıyor",
+      "manset": "Ağlar dolu, kazanç \"sıfır\"",
+      "ozet": "Batı Karadeniz'de kasımda açılan av sezonunun ilk 1,5 ayında Kefken'den Kurucaşile'ye kadar uzanan limanlara yaklaşık 24 bin ton istavrit ve çinekop çıkarıldı. Avlanan balığın büyük bölümü İstanbul ve İzmir başta olmak üzere büyük kentlerin tezgâhlarına gönderildi. Su Ürünleri Kooperatifler Birliği Batı Karadeniz Temsilcisi Bülent Aksu, bol avlanmaya karşın akaryakıt ve işçilik gibi giderlerin yüksek, satış fiyatlarının ise düşük kaldığını, bu nedenle balıkçının zarar ettiğini söyledi. Aksu, aralıktan sonra hamsi avından umutlu olduklarını ve mezgit avcılığının da süreceğini belirtti.",
+      "neYapmali": "Balıkçılar mazot ve yem gibi gider kalemlerine yönelik destekler için bağlı oldukları su ürünleri kooperatifine ve il tarım ve orman müdürlüğüne danışabilir; tüketiciler bu dönemde istavrit ve çinekopu uygun fiyata bulabiliyor.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/zonguldak-haberleri/bati-karadenizde-balik-avi-24-bin-tona-ulasti-533619157"
+        }
+      ]
+    },
+    {
+      "id": "kocaeli-iki-kooperatife-31-sut-sogutma-tanki-teslim-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-19",
+      "eklenme": "2026-12-19T20:09:00+03:00",
+      "motif": "sut",
+      "baslik": "Kocaeli'de iki kooperatife 31 süt soğutma tankı verildi: Süt sağımdan sonra hemen soğutulacak",
+      "manset": "Üreticiye \"31\" soğutma tankı",
+      "ozet": "Kocaeli Büyükşehir Belediyesi, Fikir Sizden Destek Bizden Projesi kapsamında iki kooperatife toplam 31 süt soğutma tankı teslim etti. Çavuşlu Tarımsal Kalkınma Kooperatifi 100 litrelik 14 ve 200 litrelik 15 tank alırken, Kocaeli Üreten Kadın Girişimi Üretim ve İşletme Kooperatifine 100 ve 200 litrelik birer tank verildi. Tanklarla sütün sağımın hemen ardından üretim noktasında soğutulması ve işleme tesisine ulaşana kadar kalitesini koruması amaçlanıyor. Belediye, yem maliyetlerini azaltmaya yönelik destekler başta olmak üzere süt üretiminin farklı aşamalarında üreticilere katkı vermeyi sürdürdüğünü bildirdi.",
+      "neYapmali": "Kocaeli'deki süt üreticileri benzer destekler için üyesi oldukları kooperatif aracılığıyla Büyükşehir Belediyesi Tarım ve Kırsal Hizmetler birimine başvurabilir; çiğ sütün sağımdan sonra kısa sürede soğutulması mikroorganizma çoğalma riskini azaltarak kaliteyi korumaya yardımcı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kocaeli-haberleri/sut-ureticilerine-sogutma-tanki-destegi-533581607"
+        }
+      ]
+    },
     {
       "id": "bakan-yumakli-mus-van-lisansli-depo-bugday-ciftci-kamu-zarari-yok-320-milyon-2026",
       "kategori": "Piyasa",
@@ -3510,46 +3544,6 @@
       ],
       "gorsel": "assets/envato/gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026.jpg",
       "gorselKucuk": "assets/envato/gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mus-varto-siste-kaybolan-11-buyukbas-drone-ile-bulundu-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-02",
-      "eklenme": "2026-12-03T08:10:00+03:00",
-      "motif": "sut",
-      "baslik": "Muş Varto'da siste kaybolan 11 büyükbaş hayvan drone ile bulundu",
-      "manset": "Siste kaybolan \"11 büyükbaş\" bulundu!",
-      "ozet": "Muş'un Varto ilçesinde yoğun sis ve olumsuz hava koşulları nedeniyle bir üreticinin 11 büyükbaş hayvanı kayboldu. Hayvan sahibi durumu Çaylar Jandarma Karakolu'na bildirdi. Muş Valiliğinin açıklamasına göre jandarma ekipleri devriye ve drone ile yürüttükleri arama sonunda hayvanları Dallıöz köyü kırsalında buldu. Hayvanların tamamı sahibine teslim edildi.",
-      "neYapmali": "Sisli ve karlı günlerde hayvanları meraya salmadan önce hava tahminini kontrol edin, sürüyü gözetimsiz bırakmayın. Hayvan kaybolursa vakit kaybetmeden en yakın jandarma karakoluna ya da 112 Acil Çağrı Merkezi'ne haber verin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mus-haberleri/musta-kaybolan-11-buyukbas-hayvan-drone-destekli-calismayla-bulundu-525184081"
-        }
-      ],
-      "gorsel": "assets/envato/mus-varto-siste-kaybolan-11-buyukbas-drone-ile-bulundu-2026.jpg",
-      "gorselKucuk": "assets/envato/mus-varto-siste-kaybolan-11-buyukbas-drone-ile-bulundu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "konya-beysehir-kar-altinda-serada-cilek-hasadi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-02",
-      "eklenme": "2026-12-03T08:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Beyşehir'de kar yağarken serada çilek hasadı sürüyor",
-      "manset": "Dışarıda kar, serada \"çilek\" var!",
-      "ozet": "Konya'nın Beyşehir ilçesinde kar yağışı araziyi beyaza bürürken Kurucuova Mahallesi'ndeki üreticiler örtü altında çilek üretimini sürdürüyor. Beyşehir Gölü kıyısındaki mahallede kardeşiyle birlikte üretim yapan Mehmet Evli, 4 bin 200 metrekarelik tam otomasyonlu serada kış boyunca hasada devam ettiklerini anlattı. Karla kaplı tarlaların ortasındaki seralarda olgunlaşan çilekler dikkat çekici görüntüler oluşturdu. Evli, kış döneminde üretim yapan tüm yetiştiricilere bereketli bir sezon diledi.",
-      "neYapmali": "Kışın örtü altında üretime geçmek isteyen üreticiler, sera yatırımlarına yönelik hibe çağrılarını il ya da ilçe tarım ve orman müdürlüğünden sorabilir. Karlı günlerde sera çatılarında biriken karı düzenli kontrol edip temizlemek yapıya gelecek zararı önler.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/konya-haberleri/beysehirde-kar-altinda-cilek-bereketi-525223430"
-        }
-      ],
-      "gorsel": "assets/envato/konya-beysehir-kar-altinda-serada-cilek-hasadi-2026.jpg",
-      "gorselKucuk": "assets/envato/konya-beysehir-kar-altinda-serada-cilek-hasadi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
