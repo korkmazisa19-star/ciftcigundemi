@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T08:13:00+03:00",
+  "guncelleme": "2026-12-19T12:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "giresun-manda-yetistiricilerine-20-milyon-tl-destek-odemesi-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-19",
+      "eklenme": "2026-12-19T12:11:00+03:00",
+      "motif": "sut",
+      "baslik": "Giresun'da manda yetiştiricilerinin 2026 desteği yattı: 273 işletmeye toplam 20 milyon lira",
+      "manset": "Manda üreticisine \"20 milyon lira\"",
+      "ozet": "Giresun'da manda yetiştiriciliği için 2026 yılı destekleme ödemeleri tamamlandı. Giresun İli Damızlık Manda Yetiştiricileri Birliği Başkanı Ahmet Geldi'nin açıklamasına göre 273 işletmedeki 1.232 manda ile 428 malak için toplam 20 milyon lira üreticilerin hesaplarına geçti. Geldi, destek tutarının önceki döneme göre yüzde 60 arttığını, yem ve işletme giderlerinin yükseldiği dönemde ödemenin üreticiye nefes aldıracağını söyledi. 2012'de kurulan birlik, bugüne kadar yaklaşık 65 milyon liralık desteği üyelerine ulaştırdığını ve manda sütü ürünleri için kurduğu tesisle pazarlamaya da ağırlık verdiğini belirtiyor.",
+      "neYapmali": "Giresun'daki manda yetiştiricileri ödemenin hesaplarına geçip geçmediğini bankadan kontrol etmeli; eksik ya da hatalı ödeme varsa Damızlık Manda Yetiştiricileri Birliği'ne ve il tarım ve orman müdürlüğüne başvurmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/giresun-haberleri/giresunda-manda-yetistiricilerine-20-milyon-tl-destek-odemesi-533570330"
+        }
+      ]
+    },
+    {
+      "id": "denizli-buldan-tmo-kuru-uzum-alimi-tamamlandi-1500-uretici-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-19",
+      "eklenme": "2026-12-19T12:10:00+03:00",
+      "motif": "para",
+      "baslik": "Buldan'da TMO kuru üzüm alımı tamamlandı: 1.500'e yakın üretici ürününü teslim etti",
+      "manset": "Üreticinin elinde \"üzüm kalmadı\"",
+      "ozet": "Denizli'nin Buldan ilçesinde Toprak Mahsulleri Ofisi'nin Çekirdeksiz Sultaniye kuru üzüm alımı sona erdi. Son gün ilçe merkezi ve çevre köylerden gelen üreticiler, ellerinde kalan ürünleri TMO alım merkezine teslim etti. Buldan Ziraat Odası Başkanı Muammer Al, ilçede 1.500'e yakın üreticinin üzümünü kurutarak TMO'ya verdiğini ve üreticinin elinde ürün kalmadığını söyledi. Al, TMO'nun alım fiyatını geç açıklamasına rağmen üreticinin kurutmaya yöneldiğini hatırlatarak gelecek sezon için taban fiyat belirlenmesini istedi.",
+      "neYapmali": "Ürününü TMO'ya teslim eden üreticiler ödeme takvimini TMO alım merkezinden ya da ziraat odasından takip etmeli; gelecek sezon için ÇKS kaydını 31 Aralık'a kadar güncel tutmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/denizli-haberleri/buldanda-ureticinin-elinde-kalan-mahsulu-tmo-aldi-533599483"
+        }
+      ]
+    },
     {
       "id": "balikesir-havran-10-zirai-insansiz-hava-araci-zeytin-sinegi-2026",
       "kategori": "Makine",
@@ -3508,46 +3542,6 @@
       ],
       "gorsel": "assets/envato/aydin-kocarli-cam-fistigi-hasadi-basladi-kilosu-4-bin-lira-2026.jpg",
       "gorselKucuk": "assets/envato/aydin-kocarli-cam-fistigi-hasadi-basladi-kilosu-4-bin-lira-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-02",
-      "eklenme": "2026-12-02T20:10:00+03:00",
-      "motif": "koyun",
-      "baslik": "Muratlı'da koyun-keçi vebası: Bir işletmede 160 kuzu ve 26 koyunun telef olduğu bildirildi",
-      "manset": "Sürüde veba: \"160 kuzu\" telef",
-      "ozet": "Tekirdağ'ın Muratlı ilçesine bağlı Ballıhoca Mahallesi'ndeki bir hayvancılık işletmesinde koyun-keçi vebası (PPR) görüldü. İşletme sahibi İsa Can Yıldırım, ilk iki kuzunun ölmesi üzerine İlçe Tarım ve Orman Müdürlüğü'ne haber verdiklerini, alınan örneklerin 10 Kasım'da pozitif çıktığını anlattı. Aynı gün hayvanların aşılandığı, işletmenin üç haftadır karantinada tutulduğu ve günlük kontrollerin sürdüğü bildirildi. Şimdiye kadar yaklaşık 150-160 merinos kuzusu ile 26 anaç koyunun telef olduğu, ardından 15 kuzunun daha öldüğü belirtildi. Köy yolları dezenfekte edilirken 2 Aralık'ta ölen 10 hayvanın leşi jandarma ve belediye ekiplerince kireçlenerek gömüldü.",
-      "neYapmali": "Sürüsünde ateş, ağız ve burunda yara, ishal ya da ani kuzu ölümü gören yetiştiriciler hayvan hareketini durdurup vakit kaybetmeden il/ilçe tarım ve orman müdürlüğüne ya da ALO 180 hattına bildirmeli; aşı takvimini resmî veteriner hekimle kontrol etmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/tekirdag-haberleri/tekirdagda-bir-isletmede-hastalanan-160-kuzu-ve-26-koyun-telef-oldu-525203028"
-        }
-      ],
-      "gorsel": "assets/iha/tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026.jpg",
-      "gorselKucuk": "assets/iha/tekirdag-muratli-ppr-koyun-keci-vebasi-160-kuzu-telef-karantina-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adana-yuregir-ziraat-odasi-narenciye-kilo-basina-5-tl-destek-cagrisi-2026",
-      "kategori": "Destek",
-      "tarih": "2026-12-02",
-      "eklenme": "2026-12-02T20:09:00+03:00",
-      "motif": "narenciye",
-      "baslik": "Yüreğir Ziraat Odası: Narenciye üreticisine kilogram başına en az 5 lira destek verilmeli",
-      "manset": "Narenciyeye kiloda \"5 lira\" destek çağrısı",
-      "ozet": "Adana Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan, narenciye üreticilerinin kredi taksitlerini ve tedarikçi borçlarını ödemekte zorlandığını söyledi. Doğan'a göre mazot, gübre, ilaç, elektrik ve işçilik giderleri artınca üreticilerin çoğu borçla üretim yaptı; erkenci limon ve mandalinanın önemli kısmı ise satılamayıp dalda kaldı. İhracattaki navlun sorunlarının da sektörü sıkıştırdığını belirten Doğan, destek gelmezse bahçe bakımının aksayacağını ve ağaçların sökülebileceğini savundu. Başta Tarım ve Orman Bakanlığı olmak üzere yetkili kurumlardan kilogram başına en az 5 lira destek ve borç yükünü hafifletecek adımlar istedi. Bakanlıktan bu çağrıya ilişkin bir açıklama henüz yapılmadı.",
-      "neYapmali": "Narenciye üreticileri ürün ve borç durumlarını belgeleyerek bağlı oldukları ziraat odasına bildirebilir; kredi taksidinde zorlananlar yapılandırma imkânları için Ziraat Bankası ya da Tarım Kredi şubesine başvurabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/ziraat-odasi-baskani-dogandan-narenciye-ureticisi-icin-destek-cagrisi-525239659"
-        }
-      ],
-      "gorsel": "assets/iha/adana-yuregir-ziraat-odasi-narenciye-kilo-basina-5-tl-destek-cagrisi-2026.jpg",
-      "gorselKucuk": "assets/iha/adana-yuregir-ziraat-odasi-narenciye-kilo-basina-5-tl-destek-cagrisi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
