@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T20:10:00+03:00",
+  "guncelleme": "2026-12-19T23:12:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "izmir-odemis-bozdag-cobanlar-vahsi-hayvan-saldirisi-kuzu-kaybi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-19",
+      "eklenme": "2026-12-19T23:12:00+03:00",
+      "motif": "koyun",
+      "baslik": "Ödemiş'te çobanlar vahşi hayvan saldırılarından bıktı: 4-5 köpek bile sürüyü korumaya yetmiyor",
+      "manset": "Çoban isyanda: \"Meslek biter\"!",
+      "ozet": "İzmir'in Ödemiş ilçesinde Bozdağ eteklerindeki Köfündere ve Uzundere mahallelerinde küçükbaş yetiştiren üreticiler, meralarda artan vahşi hayvan saldırılarından yakınıyor. Çobanlar, her otlatma dönüşünde birkaç kuzu ya da koyunun eksildiğini, kısa süre önce bir üreticinin sürüsünden tek seferde beş hayvan kaybedildiğini anlatıyor. Sürüyü 4-5 çoban köpeğiyle meraya çıkarsalar da kayıpların önlenemediğini belirten üreticiler, bölgede kurt, çakal ve vaşak olabileceğini düşündükleri büyük kedilerin dolaştığını söylüyor. 44 yaşındaki çoban Gökhan Tekeli, durum böyle sürerse bölgede çobanlığın sürdürülemeyeceğini dile getirdi.",
+      "neYapmali": "Yaban hayvanı kaynaklı kayıplarınızı fotoğraf ve tarihle kayıt altına alıp muhtarlık ve ilçe tarım ve orman müdürlüğüne bildirin; TARSİM küçükbaş hayvan hayat sigortasının yaban hayvanı saldırısını kapsayıp kapsamadığını poliçenizden kontrol edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/izmir-haberleri/vahsi-hayvan-saldirilari-cobani-isyan-ettirdi-boyle-giderse-meslek-yapilamaz-hale-gelecek-533676243"
+        }
+      ]
+    },
+    {
+      "id": "samsun-hamsi-kilosu-150-liraya-dustu-mezgit-istavrit-100-lira-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-19",
+      "eklenme": "2026-12-19T23:11:00+03:00",
+      "motif": "balik",
+      "baslik": "Samsun'da hamsi 400 liradan 150 liraya indi: Tezgâhlarda yeniden bolluk, vatandaş 3-5 kilo alıyor",
+      "manset": "Hamsi tezgâhta \"150 lira\"!",
+      "ozet": "Samsun'da balık tezgâhlarında hamsinin kilosu 150 liraya geriledi. Soğuk hava döneminde 300 ile 400 lira arasında satılan hamsi, havaların yumuşaması ve Karadeniz'de bol miktarda avlanmasıyla ucuzladı. Balık satıcısı Onurcan Köse, palamudun tanesinin 90 liradan satıldığını, mezgit ve istavritin kilosunun 100, barbunun 200, çinekopun ise 300 liradan alıcı bulduğunu aktardı. Satıcılar vatandaşların hamsiyi 3-5 kilo birden aldığını, kırmızı ve beyaz ete göre ucuz kalmasının talebi artırdığını belirtiyor.",
+      "neYapmali": "Balıkçılar ve satıcılar bolluk dönemindeki fiyat düşüşünü dikkate alarak soğuk zincir ve depolama planı yapmalı; tüketiciler balığı ruhsatlı tezgâhlardan, tazeliğini (parlak göz, kırmızı solungaç) kontrol ederek almalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/karadeniz-hamsisi-150-tlden-kapis-kapis-gidiyor-533654721"
+        }
+      ]
+    },
     {
       "id": "bati-karadeniz-istavrit-cinekop-24-bin-ton-balikci-zarar-2026",
       "kategori": "Piyasa",
@@ -3510,46 +3544,6 @@
       ],
       "gorsel": "assets/iha/erzincan-cilek-iyi-tarim-3-ureticiye-32-dekar-yuzde-100-hibe-2026.jpg",
       "gorselKucuk": "assets/iha/erzincan-cilek-iyi-tarim-3-ureticiye-32-dekar-yuzde-100-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kayseri-kocasinan-jeotermal-sera-otb-15-kuyu-sicak-su-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-03",
-      "eklenme": "2026-12-03T12:09:00+03:00",
-      "motif": "sera",
-      "baslik": "Kayseri'nin jeotermal sera bölgesinde 15. kuyuda sıcak suya ulaşıldı, sera inşaatları yıl sonunda başlıyor",
-      "manset": "\"15. kuyuda\" sıcak su çıktı!",
-      "ozet": "Kayseri Ticaret Borsası Başkanı Recep Bağlamış, Kocasinan Jeotermal Kaynaklı Sera Organize Tarım Bölgesi'nde açılan 15. kuyuda sıcak suya ulaşıldığını duyurdu. Elmalı'daki sahada ısı merkezi imalatlarının yüzde 95'i tamamlandı. Kuyuları ısı merkezine, ısı merkezini de sera parsellerine bağlayacak hatların yapımı sürüyor. Bağlamış, bazı yatırımcıların yıl bitmeden sera inşaatına başlayacağını söyledi.",
-      "neYapmali": "Bölgede sera yatırımı düşünen girişimciler parsel ve altyapı bilgisi için Kayseri Ticaret Borsası ile il tarım ve orman müdürlüğüne başvurabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kayseri-haberleri/kocasinanda-15-kuyuda-sicak-suya-ulasildi-sera-yatirimlari-basliyor-525621383"
-        }
-      ],
-      "gorsel": "assets/envato/kayseri-kocasinan-jeotermal-sera-otb-15-kuyu-sicak-su-2026.jpg",
-      "gorselKucuk": "assets/envato/kayseri-kocasinan-jeotermal-sera-otb-15-kuyu-sicak-su-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-03",
-      "eklenme": "2026-12-03T12:08:00+03:00",
-      "motif": "balik",
-      "baslik": "Gümüşhane'nin Torul Baraj Gölü'nde üretilen alabalık Rusya'dan Japonya'ya ihraç ediliyor",
-      "manset": "Denize uzak ilden \"830 ton\" balık",
-      "ozet": "Gümüşhane'nin Torul ilçesindeki baraj gölünde kurulu 12 kafes tesisinde gökkuşağı alabalığı yetiştiriliyor. Tesislerde geçen yıl 763 ton üretim yapıldı, bu yıl üretimin 830 tona çıkması bekleniyor. Balıkların bir kısmı porsiyonluk olarak çevre illerdeki otel, restoran ve hallere satılıyor. Diğer kısmı Karadeniz kıyısındaki kafeslerde 4-5 kiloya kadar büyütülüp Türk somonu adıyla Rusya, Japonya, Vietnam, Avrupa ve Amerika'ya gönderiliyor.",
-      "neYapmali": "Baraj göllerinde kafes yetiştiriciliği yapmak isteyen üreticiler kiralama ve proje şartları için il tarım ve orman müdürlüğünün su ürünleri birimine başvurabilir; alabalık yetiştiriciliği bakanlık destekleri kapsamındaki türler arasında yer alıyor.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/gumushane-haberleri/denize-120-kilometre-uzakliktaki-gumushaneden-dunyaya-balik-ihracati-525580839"
-        }
-      ],
-      "gorsel": "assets/envato/gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026.jpg",
-      "gorselKucuk": "assets/envato/gumushane-torul-baraj-golu-alabalik-830-ton-ihracat-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
