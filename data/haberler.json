@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T12:11:00+03:00",
+  "guncelleme": "2026-12-19T15:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "bakan-yumakli-mus-van-lisansli-depo-bugday-ciftci-kamu-zarari-yok-320-milyon-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-19",
+      "eklenme": "2026-12-19T15:13:00+03:00",
+      "motif": "bugday",
+      "baslik": "Bakan Yumaklı'dan lisanslı depo açıklaması: Muş ve Van'daki buğday açığında çiftçinin ve TMO'nun zararı yok",
+      "manset": "Çiftçinin \"tek kuruş\" kaybı yok",
+      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, Muş ve Van'daki lisanslı depolarda ortaya çıkan buğday eksikliğine ilişkin üreticinin ve kamunun zarar görmediğini açıkladı. Yumaklı'ya göre söz konusu ürünler TMO'nun bu yıl aldığı 13 milyon tonun içinde yer alıyor ve yaklaşık 320 milyon liralık bedel, depo şirketinin teminat mektuplarından ve lisanslı depo şirketlerinin oluşturduğu Tazmin Fonu'ndan karşılanıyor. Bakan, açığın Ticaret Bakanlığı ile TMO'nun düzenli denetimlerinde tespit edildiğini ve iki kurumun savcılığa suç duyurusunda bulunduğunu belirtti. Türkiye'de 380 lisanslı depo bulunduğunu hatırlatan Yumaklı, kurallara uyan işletmelerin bu olaydan ayrı değerlendirilmesi gerektiğini söyledi.",
+      "neYapmali": "Ürününü lisanslı depoya teslim eden üreticiler ELÜS kayıtlarını ve ürün senetlerini düzenli kontrol etmeli; tereddüt halinde deponun bağlı olduğu Ticaret Bakanlığı birimine ya da TMO'ya başvurmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/bakan-yumakli-mus-ve-vandaki-lisansli-depolardan-bugday-calma-olayinda-ciftcinin-ve-kamunun-zararinin-olmadigini-soyledi-533661047"
+        }
+      ]
+    },
+    {
+      "id": "ardahan-gole-eksi-31-2-derece-turkiyenin-en-soguk-yeri-kiragi-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-19",
+      "eklenme": "2026-12-19T15:12:00+03:00",
+      "motif": "don",
+      "baslik": "Göle eksi 31,2 dereceyle Türkiye'nin en soğuk yeri oldu: Ağaçlar ve bitkiler kırağıyla kaplandı",
+      "manset": "Göle'de termometre \"eksi 31,2\"",
+      "ozet": "Ardahan'ın Göle ilçesinde gece saatlerinde hava sıcaklığı eksi 31,2 dereceye kadar indi ve ilçe ülkenin en soğuk yerleşim yeri olarak kayda geçti. Soğuk hava boyunca ağaçlar ile bitkilerin üzeri kırağıyla kaplandı, açık alanlarda buzlanma görüldü. Araç camları buz tutarken çatılarda buz sarkıtları oluştu. İlçe sakinleri, özellikle gece ve sabah saatlerinde dondurucu soğuğun günlük işleri zorlaştırdığını anlattı.",
+      "neYapmali": "Bölgedeki yetiştiriciler ahırların kapı ve pencerelerini rüzgâra karşı kapatmalı, hayvanların içme suyunun donmamasına dikkat etmeli; Meteoroloji'nin il bazlı don uyarılarını mgm.gov.tr üzerinden takip etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ardahan-haberleri/gole-eksi-31-2-dereceyle-turkiyenin-en-soguk-yeri-oldu-533619156"
+        },
+        {
+          "ad": "İHA Video",
+          "url": "https://www.iha.com.tr/video-gole-eksi-31-2-dereceyle-turkiyenin-en-soguk-yeri-oldu"
+        }
+      ]
+    },
     {
       "id": "giresun-manda-yetistiricilerine-20-milyon-tl-destek-odemesi-2026",
       "kategori": "Destek",
@@ -3508,46 +3546,6 @@
       ],
       "gorsel": "assets/envato/konya-beysehir-kar-altinda-serada-cilek-hasadi-2026.jpg",
       "gorselKucuk": "assets/envato/konya-beysehir-kar-altinda-serada-cilek-hasadi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mersin-mut-zeytin-hasadina-1-hafta-ara-cagrisi-fabrika-yogunlugu-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-02",
-      "eklenme": "2026-12-02T23:09:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Mut'ta fabrikalar doldu, bekleyen zeytin kızıştı: Üreticiye hasada 1 hafta ara çağrısı",
-      "manset": "Zeytini dalda tutun, \"1 hafta\" bekleyin",
-      "ozet": "Mersin'in Mut ilçesinde yağlık zeytin hasadı yoğun geçince zeytinyağı fabrikalarında sıkım kapasitesi aşıldı ve fabrika önlerinde uzun sıralar oluştu. Sırada çuvallarda ya da yığın halinde bekleyen zeytinlerde kızışma ve çürüme görüldü; bu durum yağın asitliğini yükseltip kalitesini düşürüyor. Mut İlçe Tarım ve Orman Müdürlüğü, coğrafi işaretli Mut zeytinyağının kalitesini korumak için üreticilerden yağlık zeytin hasadına 1 hafta ara vermelerini istedi.",
-      "neYapmali": "Hasattan önce fabrikadan sıkım randevusu alın; zeytini naylon çuval yerine hava alan plastik kasalarla taşıyın ve topladığınız ürünü en geç 24 saat içinde sıkıma götürün.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/mutta-zeytin-ureticilerine-hasada-1-hafta-ara-verme-cagrisi-525200364"
-        }
-      ],
-      "gorsel": "assets/envato/mersin-mut-zeytin-hasadina-1-hafta-ara-cagrisi-fabrika-yogunlugu-2026.jpg",
-      "gorselKucuk": "assets/envato/mersin-mut-zeytin-hasadina-1-hafta-ara-cagrisi-fabrika-yogunlugu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "aydin-kocarli-cam-fistigi-hasadi-basladi-kilosu-4-bin-lira-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-02",
-      "eklenme": "2026-12-02T23:08:00+03:00",
-      "motif": "tohum",
-      "baslik": "Aydın'da çam fıstığı hasadı başladı: Üreticide kilosu 4 bin liraya kadar çıktı",
-      "manset": "Çam fıstığının kilosu \"4 bin lira\"",
-      "ozet": "Türkiye'deki çam fıstığı üretiminin yaklaşık yüzde 60'ının karşılandığı Aydın'da yeni hasat sezonu Koçarlı'nın Çallı Mahallesi'nde açıldı. Ürünün üretici satışlarında kilogram fiyatı 4 bin liraya kadar yükseldi, hasadın yüzde 80'i ise yurt dışına satılıyor. Büyük kısmı orman alanında olmak üzere yaklaşık 100 bin dekarda yetiştirilen ve menşe adıyla tescilli Aydın çam fıstığı, AB Resmi Gazetesi'nde de yayımlanarak tescil sürecinde ilerledi. Açılışa katılan Vali Osman Varol, ürünün toplanması ve işlenmesinin oldukça zahmetli olduğuna dikkat çekti.",
-      "neYapmali": "Kozalak toplamada iş güvenliği önlemlerini ihmal etmeyin; satış öncesinde güncel fiyatı Aydın Ticaret Borsası'ndan takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/kocarlida-cam-fistigi-hasadi-basladi-vali-varol-ureticilerle-bulustu-525200365"
-        }
-      ],
-      "gorsel": "assets/envato/aydin-kocarli-cam-fistigi-hasadi-basladi-kilosu-4-bin-lira-2026.jpg",
-      "gorselKucuk": "assets/envato/aydin-kocarli-cam-fistigi-hasadi-basladi-kilosu-4-bin-lira-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
