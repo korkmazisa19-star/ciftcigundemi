@@ -71,7 +71,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/giresun-haberleri/giresunda-manda-yetistiricilerine-20-milyon-tl-destek-odemesi-533570330"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/giresun-manda-yetistiricilerine-20-milyon-tl-destek-odemesi-2026.jpg",
+      "gorselKucuk": "assets/iha/giresun-manda-yetistiricilerine-20-milyon-tl-destek-odemesi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "denizli-buldan-tmo-kuru-uzum-alimi-tamamlandi-1500-uretici-2026",
@@ -88,7 +91,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/denizli-haberleri/buldanda-ureticinin-elinde-kalan-mahsulu-tmo-aldi-533599483"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/denizli-buldan-tmo-kuru-uzum-alimi-tamamlandi-1500-uretici-2026.jpg",
+      "gorselKucuk": "assets/iha/denizli-buldan-tmo-kuru-uzum-alimi-tamamlandi-1500-uretici-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "balikesir-havran-10-zirai-insansiz-hava-araci-zeytin-sinegi-2026",
