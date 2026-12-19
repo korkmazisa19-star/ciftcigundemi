@@ -92,7 +92,11 @@
           "ad": "İHA Video",
           "url": "https://www.iha.com.tr/video-gole-eksi-31-2-dereceyle-turkiyenin-en-soguk-yeri-oldu"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/ardahan-gole-eksi-31-2-derece-turkiyenin-en-soguk-yeri-kiragi-2026.jpg",
+      "gorselKucuk": "assets/iha/ardahan-gole-eksi-31-2-derece-turkiyenin-en-soguk-yeri-kiragi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/ardahan-gole-eksi-31-2-derece-turkiyenin-en-soguk-yeri-kiragi-2026.mp4"
     },
     {
       "id": "giresun-manda-yetistiricilerine-20-milyon-tl-destek-odemesi-2026",
