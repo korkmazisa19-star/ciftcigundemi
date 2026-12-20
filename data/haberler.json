@@ -71,7 +71,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/balikesir-haberleri/kazdaglarinin-sifasini-havranda-dogal-sabuna-donusturuyor-1000016087"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/balikesir-havran-zeytinyagi-kazdagi-bitkileri-dogal-sabun-sifir-atik-2026.jpg",
+      "gorselKucuk": "assets/iha/balikesir-havran-zeytinyagi-kazdagi-bitkileri-dogal-sabun-sifir-atik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/balikesir-havran-zeytinyagi-kazdagi-bitkileri-dogal-sabun-sifir-atik-2026.mp4"
     },
     {
       "id": "hatay-defne-biberonla-sut-icip-cizgi-film-izleyen-buzagi-ciftligin-maskotu-2026",
@@ -88,7 +92,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/hatay-haberleri/cizgi-film-izleyerek-biberonla-sut-icen-buzagi-bir-an-olsun-sahibinin-pesinden-ayrilmiyor-1000016061"
         }
-      ]
+      ],
+      "gorsel": "assets/iha/hatay-defne-biberonla-sut-icip-cizgi-film-izleyen-buzagi-ciftligin-maskotu-2026.jpg",
+      "gorselKucuk": "assets/iha/hatay-defne-biberonla-sut-icip-cizgi-film-izleyen-buzagi-ciftligin-maskotu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/hatay-defne-biberonla-sut-icip-cizgi-film-izleyen-buzagi-ciftligin-maskotu-2026.mp4"
     },
     {
       "id": "van-muradiye-5-7-deprem-5-yarali-ahirlar-yikildi-hayvan-telef-2026",
