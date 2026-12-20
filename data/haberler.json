@@ -74,11 +74,16 @@
         {
           "ad": "İHA",
           "url": "https://www.iha.com.tr/van-haberleri/vanda-depremin-ardindan-39-artci-sarsinti-kaydedildi-ahirlar-yikildi-hayvanlar-telef-oldu-534010408"
+        },
+        {
+          "ad": "İHA (Son Dakika)",
+          "url": "https://www.sondakika.com/haber/haber-vandaki-depremde-39-artci-ahirlar-coktu-hayvanlar-20543111/"
         }
       ],
       "gorsel": "assets/iha/van-muradiye-5-7-deprem-5-yarali-ahirlar-yikildi-hayvan-telef-2026.jpg",
       "gorselKucuk": "assets/iha/van-muradiye-5-7-deprem-5-yarali-ahirlar-yikildi-hayvan-telef-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/van-muradiye-5-7-deprem-5-yarali-ahirlar-yikildi-hayvan-telef-2026.mp4"
     },
     {
       "id": "elazig-palu-gulluce-ayi-ari-kovanlarina-saldirdi-3-kovan-parcalandi-2026",
