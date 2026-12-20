@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-20T15:09:00+03:00",
+  "guncelleme": "2026-12-20T20:18:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,47 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "trabzon-istavrit-kilosu-100-150-lira-hamsi-250-palamut-azaldi-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-20",
+      "eklenme": "2026-12-20T20:17:00+03:00",
+      "motif": "balik",
+      "baslik": "Trabzon'da palamut azaldı, tezgâhları istavrit doldurdu: Kilosu 100-150 lira, yerli hamsi de geldi",
+      "manset": "İstavrit bolluğu: Kilosu \"100 lira\"",
+      "ozet": "Trabzon Ortahisar'daki Moloz mevkisinde balık tezgâhlarında istavrit bolluğu yaşanıyor; istavritin kilosu 100 ile 150 lira arasında satılıyor. Aynı tezgâhlarda hamsinin kilosu 250, mezgit 300, çinekop 400, somon 450, levrek ve barbunun kilosu 500 lira; palamudun tanesi ise 125 ile 250 lira arasında değişiyor. Balıkçılar, palamudun azalmasıyla birlikte istavrit ve mezgitin öne çıktığını, birkaç gündür yerli hamsinin de tezgâha gelmeye başladığını anlatıyor. Alışverişe gelen vatandaşlar da en çok hamsi ve istavriti tercih ettiklerini söylüyor.",
+      "neYapmali": "Balık alırken gözlerin parlak, solungaçların kırmızı ve etin sert olmasına dikkat edin; fiyatlar tezgâha ve güne göre değiştiği için birkaç tezgâhı karşılaştırın. Balıkçılar av yasağı ve boy sınırı kurallarını il tarım ve orman müdürlüğünden takip etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-trabzon-da-balikci-tezgahlarinda-istavrit-bol-20544383/"
+        }
+      ],
+      "gorsel": "assets/ajans/trabzon-istavrit-kilosu-100-150-lira-hamsi-250-palamut-azaldi-2026.jpg",
+      "gorselKucuk": "assets/ajans/trabzon-istavrit-kilosu-100-150-lira-hamsi-250-palamut-azaldi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/trabzon-istavrit-kilosu-100-150-lira-hamsi-250-palamut-azaldi-2026.mp4"
+    },
+    {
+      "id": "tzob-bayraktar-ciftci-kredi-borclari-faizsiz-1-yil-ertelensin-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-20",
+      "eklenme": "2026-12-20T20:16:00+03:00",
+      "motif": "para",
+      "baslik": "TZOB'dan kredi çağrısı: Çiftçinin Ziraat Bankası ve Tarım Kredi borçları faizsiz en az 1 yıl ertelensin",
+      "manset": "Çiftçi borcu \"1 yıl faizsiz\" ertelensin",
+      "ozet": "TZOB Genel Başkanı Şemsi Bayraktar, yeni sezon öncesinde faiz indirimli tarımsal kredilere ilişkin taleplerini açıkladı. Bayraktar, çiftçilerin Ziraat Bankası ve Tarım Kredi Kooperatiflerine olan borçlarının faizsiz olarak en az bir yıl ertelenmesini, 2027'de kredi üst limitlerinin yükseltilmesini ve kredi kullanımında vergi ile SGK prim borcu şartının kaldırılmasını istedi. BDDK verilerine dayanarak tarım sektörünün nakdi kredi bakiyesinin Ekim 2026 itibarıyla bir yılda yüzde 36,6 artışla 1,6 trilyon liraya ulaştığını belirtti. Bayraktar, zirai don, kuraklık ve düşük ürün fiyatları nedeniyle birçok çiftçinin önceki yılın kredisini kapatamadığını, gübre ve mazot fiyatlarının da yüksek seyrettiğini vurguladı.",
+      "neYapmali": "Kredi borcu bulunan üreticiler yıl sonunda açıklanacak faiz indirimli tarımsal kredi kararını takip etmeli; vade ve yapılandırma seçenekleri için Ziraat Bankası şubesine ya da bağlı oldukları Tarım Kredi Kooperatifine danışmalı. Yeni kredi başvurusu öncesinde ÇKS kaydının güncel olduğu kontrol edilmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/tzob-baskani-bayraktardan-tarimsal-krediler-uzerine-aciklama-1000016106"
+        }
+      ],
+      "gorsel": "assets/iha/tzob-bayraktar-ciftci-kredi-borclari-faizsiz-1-yil-ertelensin-2026.jpg",
+      "gorselKucuk": "assets/iha/tzob-bayraktar-ciftci-kredi-borclari-faizsiz-1-yil-ertelensin-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "antalya-serik-yesilyurt-kokteyl-domates-ilk-hasat-gece-soba-don-mucadelesi-2026",
       "kategori": "Bitkisel Üretim",
@@ -3479,26 +3520,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "kutahya-87-ureticiye-yuzde-50-hibeyle-17-ton-sera-ortusu-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-04",
-      "eklenme": "2026-12-04T12:08:00+03:00",
-      "motif": "para",
-      "baslik": "Kütahya'da 87 üreticiye yüzde 50 hibeyle 17,7 ton sera örtüsü dağıtıldı",
-      "manset": "Seralara \"yüzde 50\" hibeli örtü",
-      "ozet": "Kütahya İl Tarım ve Orman Müdürlüğü'nün yürüttüğü seraların rehabilitasyonu projesi kapsamında 87 üreticiye toplam 17 bin 700 kilogram sera örtüsü teslim edildi. Örtülerin bedelinin yarısı hibe olarak karşılandı ve üreticilere sağlanan destek 1 milyon 600 bin TL'ye ulaştı. Proje Merkez, Domaniç, Emet, Gediz, Hisarcık, Pazarlar, Simav, Şaphane ve Tavşanlı olmak üzere 9 ilçeyi kapsıyor. Amaç eskiyen seraları yenileyerek verimi ve ürün kalitesini artırmak, örtü altı üretimi yaygınlaştırmak.",
-      "neYapmali": "Kütahya'da serası olan üreticiler, projenin yeni dönemi ve başvuru koşulları için ilçe tarım ve orman müdürlüklerine danışabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-87-ureticiye-1-6-milyon-tllik-sera-ortusu-destegi-526151164"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-87-ureticiye-yuzde-50-hibeyle-17-ton-sera-ortusu-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-87-ureticiye-yuzde-50-hibeyle-17-ton-sera-ortusu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "rize-palamut-bollugu-hamsi-tezgaha-gelmedi-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-04",
@@ -3518,23 +3539,6 @@
       "gorselKucuk": "assets/iha/rize-palamut-bollugu-hamsi-tezgaha-gelmedi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/rize-palamut-bollugu-hamsi-tezgaha-gelmedi-2026.mp4"
-    },
-    {
-      "id": "adana-kozan-zeytinyagi-sikim-ucreti-kilo-basi-4-lira-tavsiye-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-03",
-      "eklenme": "2026-12-04T08:09:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Kozan'da zeytinyağı sıkım ücreti için tavsiye 4 lira oldu, fabrikalara kasa ve hijyen kuralı geldi",
-      "manset": "Sıkım ücreti kilosu \"4 lira\"",
-      "ozet": "Adana'nın Kozan ilçesinde zeytinyağı fabrikalarında uygulanacak sıkım ücreti için kilogram başına 4 lira tavsiye edildi; ücret daha önce 5 lira seviyesindeydi. Karar, 3 Aralık'ta İlçe Tarım ve Orman Müdürlüğü koordinasyonunda İlçe Tarım ve Orman Müdürü, OSB müdürü ve fabrika temsilcilerinin katıldığı toplantıda alındı. Toplantıda zeytinin çuvalda bekletilmemesi, temiz ve hava alan kasalarla taşınması, fabrikaların çuval yerine büyük kasalara en geç 1 Eylül 2027'ye kadar geçmesi kararlaştırıldı. Ayrıca sıkım öncesi zeytinin yıkanması, yağın gıdaya uygun tanklarda saklanması ve üretim alanlarına dışarıdan kişilerin alınmaması gibi hijyen kuralları da oybirliğiyle kabul edildi.",
-      "neYapmali": "Kozanlı üreticiler zeytini fabrikaya götürmeden önce sıkım ücretini teyit etmeli, ürünü çuvalda bekletmeden hava alan kasalarla taşımalı. Ayrıntılar için Kozan İlçe Tarım ve Orman Müdürlüğü'ne başvurulabilir.",
-      "kaynaklar": [
-        {
-          "ad": "Kozan Ekspres",
-          "url": "https://kozanekspres.com/haber/kozan-zeytinyagi-sikim-ucreti-tavsiye-karari-8666"
-        }
-      ]
     },
     {
       "id": "corum-iskilip-5-5-deprem-7-ilde-hissedildi-2026",
