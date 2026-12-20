@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T23:12:00+03:00",
+  "guncelleme": "2026-12-20T08:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "van-muradiye-5-7-deprem-5-yarali-ahirlar-yikildi-hayvan-telef-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-20",
+      "eklenme": "2026-12-20T08:14:00+03:00",
+      "motif": "para",
+      "baslik": "Van Muradiye'de 5,7 büyüklüğünde deprem: 5 kişi yaralandı, Uluşar'da ahırlar çöktü",
+      "manset": "Muradiye \"5,7\" ile sarsıldı",
+      "ozet": "Van'ın Muradiye ilçesinde 20 Aralık gecesi saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi. İçişleri Bakanı Mustafa Çiftçi'nin sabah yaptığı açıklamaya göre can kaybı yok; Uluşar Mahallesi'nden 5 kişi yaralandı ve hastanede tedavi görüyor, Zincirli mezrasında da 2 evde kısmi hasar tespit edildi. Bakan, ana depremin ardından 74 artçı sarsıntı kaydedildiğini, Ağrı, Iğdır, Hakkari ve Bitlis'te olumsuz bir durum bulunmadığını ve iletişimle ulaşımda aksama yaşanmadığını bildirdi. Hayvancılıkla geçinen Uluşar Mahallesi'nde bazı ahır ve barınaklar çöktü; enkaz altında kalan küçükbaş hayvanların bir kısmı telef olurken çok sayıda hayvan köylülerin çabasıyla sağ çıkarıldı.",
+      "neYapmali": "Artçı sarsıntılar sürdüğü için hasarlı ev, ahır ve ağıllara girmeyin; acil durumları 112'ye, hayvan ve barınak kayıplarını ilçe tarım ve orman müdürlüğüne bildirin. Resmî duyuruları AFAD ve Van Valiliği hesaplarından takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/bakan-ciftci-vanda-meydana-gelen-57-buyuklugundeki-depremde-5-kisi-yaralandi-534045590"
+        },
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/van-haberleri/vanda-depremin-ardindan-39-artci-sarsinti-kaydedildi-ahirlar-yikildi-hayvanlar-telef-oldu-534010408"
+        }
+      ]
+    },
+    {
+      "id": "elazig-palu-gulluce-ayi-ari-kovanlarina-saldirdi-3-kovan-parcalandi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-19",
+      "eklenme": "2026-12-20T08:13:00+03:00",
+      "motif": "kovan",
+      "baslik": "Elazığ Palu'da ayı arılığa daldı: 3 kovan parçalandı, çok sayıda kovan hasar gördü",
+      "manset": "Ayı arılığa daldı, \"3 kovan\" gitti",
+      "ozet": "Elazığ'ın Palu ilçesine bağlı Güllüce köyünde bir ayı, arıcılık yapılan alana girerek kovanları dağıttı. Ayının saldırısında 3 kovan tamamen parçalanıp kullanılamaz hale gelirken çok sayıda kovanda da maddi hasar oluştu. Zararı, kovanlarını kontrol etmek için alana giden üretici fark etti. Olay İHA tarafından 19 Aralık'ta duyuruldu.",
+      "neYapmali": "Kovanları mümkünse çitle ya da elektrikli çitle korunan, yerleşime yakın alanlara alın. Yaban hayvanı zararını muhtarlığa ve ilçe tarım ve orman müdürlüğüne bildirin; arıcılık sigortanız varsa poliçenin bu tür zararı kapsayıp kapsamadığını TARSİM'den öğrenin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-ayi-ari-kovanlarina-zarar-verdi-533588806"
+        }
+      ]
+    },
     {
       "id": "izmir-odemis-bozdag-cobanlar-vahsi-hayvan-saldirisi-kuzu-kaybi-2026",
       "kategori": "Hayvancılık",
@@ -3484,26 +3522,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "mersin-mtb-organize-besi-bolgesi-arazi-arayisi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-03",
-      "eklenme": "2026-12-03T20:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Mersin Ticaret Borsası, kente Organize Besi Bölgesi kurmak için arazi arıyor",
-      "manset": "Besi bölgesi için \"arazi\" aranıyor",
-      "ozet": "Mersin Ticaret Borsası Yönetim Kurulu Başkanı Münir Şen, kentte büyükbaş ve küçükbaş besiciliğin bir arada yapılacağı bir Organize Besi Bölgesi için uygun alan aramaya başladıklarını açıkladı. Planlanan bölgede et üretimi, yem depolama, gübre işleme ve biyogaz gibi hayvansal atıkları değerlendiren tesislerin yer alması hedefleniyor. Şen, Mersin'deki oda ve borsaların ortak toplantısında narenciye ve zeytindeki yüksek rekoltenin fiyatları düşürdüğünü, depolama ile işleme kapasitesine yatırım gerektiğini de söyledi. Borsa, 17-20 Aralık'ta düzenlenecek Mersin Tarım Fuarı için de oda ve borsalardan destek istedi.",
-      "neYapmali": "Bölgede yer almak isteyen Mersinli besiciler proje sürecini Mersin Ticaret Borsası ve il tarım ve orman müdürlüğünden takip edebilir; 17-20 Aralık'taki Mersin Tarım Fuarı da yeni yatırımları görmek için bir fırsat.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/mtb-mersine-organize-besi-bolgesi-kazandirmak-icin-harekete-gecti-525740609"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-mtb-organize-besi-bolgesi-arazi-arayisi-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-mtb-organize-besi-bolgesi-arazi-arayisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "corum-iskilip-5-5-deprem-7-ilde-hissedildi-2026",
       "kategori": "Gündem",
       "tarih": "2026-12-03",
@@ -3531,26 +3549,6 @@
       "gorselKucuk": "assets/iha/corum-iskilip-5-5-deprem-7-ilde-hissedildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/corum-iskilip-5-5-deprem-7-ilde-hissedildi-2026.mp4"
-    },
-    {
-      "id": "erzincan-cilek-iyi-tarim-3-ureticiye-32-dekar-yuzde-100-hibe-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-03",
-      "eklenme": "2026-12-03T18:32:00+03:00",
-      "motif": "tohum",
-      "baslik": "Erzincan'da çilek üreticilerine iyi tarım projesiyle tam hibeli damla sulama ve gübre desteği",
-      "manset": "Çilek üreticisine \"yüzde 100\" hibe",
-      "ozet": "Erzincan İl Tarım ve Orman Müdürlüğü, çilekte kaliteyi yükseltmek için yürüttüğü Çilek Üretiminde İyi Tarım Uygulamaları Projesi'nde 3 üreticiye tam hibeli destek verdi. Proje, Tatlısu köyünde iki ve Elmaköy'de bir üreticinin toplam 32 dekarlık çilek alanında uygulanıyor. Üreticilerin kontrol ve sertifikasyon ücretleri, damla sulama boruları ve kimyevi gübre ihtiyacı hibeyle karşılandı, malzemeler üreticilere dağıtıldı. Müdürlük, amacın girdi maliyetlerini azaltmak ve iyi tarım uygulamalarını yaygınlaştırmak olduğunu bildirdi.",
-      "neYapmali": "Benzer projelere katılmak isteyen Erzincanlı çilek üreticileri il ya da ilçe tarım ve orman müdürlüğüne başvurarak yeni dönem proje başvurularını sorabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-cilek-ureticilerine-yuzde-100-hibe-destegi-525719409"
-        }
-      ],
-      "gorsel": "assets/iha/erzincan-cilek-iyi-tarim-3-ureticiye-32-dekar-yuzde-100-hibe-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-cilek-iyi-tarim-3-ureticiye-32-dekar-yuzde-100-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "konya-kar-yagisi-yollar-kapandi-12-ilcede-okullar-tatil-buzlanma-2026",
