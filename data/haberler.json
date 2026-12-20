@@ -4590,43 +4590,43 @@
     }
   ],
   "hava": {
-    "donem": "20-24 Aralık",
-    "genel": "MGM'nin 20-24 Aralık tahmininde, izlenen 36 ilin 15 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il −24°C ile Ardahan olurken Kars'ta −20°C, Erzurum'da −19°C, Sivas'ta −10°C öngörülüyor.",
+    "donem": "21-25 Aralık",
+    "genel": "MGM'nin 21-25 Aralık tahmininde, izlenen 36 ilin 13 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il −21°C ile Ardahan olurken Kars'ta −18°C, Erzurum'da −17°C, Erzincan'da −8°C öngörülüyor.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -19,
-        "not": "en soğuk 20 Aralık, −19°C"
+        "min": -17,
+        "not": "en soğuk 21 Aralık, −17°C"
       },
       {
         "il": "Kars",
-        "min": -20,
-        "not": "en soğuk 20 Aralık, −20°C"
+        "min": -18,
+        "not": "en soğuk 21 Aralık, −18°C"
       },
       {
         "il": "Ardahan",
-        "min": -24,
-        "not": "en soğuk 20 Aralık, −24°C"
+        "min": -21,
+        "not": "en soğuk 21 Aralık, −21°C"
       },
       {
         "il": "Van",
-        "min": -8,
-        "not": "en soğuk 20 Aralık, −8°C"
+        "min": -6,
+        "not": "en soğuk 21 Aralık, −6°C"
       },
       {
         "il": "Sivas",
-        "min": -10,
-        "not": "en soğuk 20 Aralık, −10°C"
+        "min": -5,
+        "not": "en soğuk 21 Aralık, −5°C"
       },
       {
         "il": "Erzincan",
         "min": -8,
-        "not": "en soğuk 20 Aralık, −8°C"
+        "not": "en soğuk 21 Aralık, −8°C"
       },
       {
         "il": "Kayseri",
         "min": -2,
-        "not": "en soğuk 20 Aralık, −2°C"
+        "not": "en soğuk 21 Aralık, −2°C"
       },
       {
         "il": "Konya",
@@ -4638,12 +4638,11 @@
       },
       {
         "il": "Afyonkarahisar",
-        "min": 0
+        "min": 1
       },
       {
         "il": "Eskişehir",
-        "min": -1,
-        "not": "en soğuk 20 Aralık, −1°C"
+        "min": 1
       },
       {
         "il": "Kütahya",
@@ -4651,7 +4650,7 @@
       },
       {
         "il": "Uşak",
-        "min": 1
+        "min": 3
       },
       {
         "il": "Isparta",
@@ -4659,13 +4658,13 @@
       },
       {
         "il": "Malatya",
-        "min": -4,
-        "not": "en soğuk 20 Aralık, −4°C"
+        "min": -3,
+        "not": "en soğuk 21 Aralık, −3°C"
       },
       {
         "il": "Yozgat",
-        "min": -2,
-        "not": "en soğuk 20 Aralık, −2°C"
+        "min": -1,
+        "not": "en soğuk 21 Aralık, −1°C"
       },
       {
         "il": "Çorum",
@@ -4677,7 +4676,7 @@
       },
       {
         "il": "Edirne",
-        "min": 6
+        "min": 8
       },
       {
         "il": "Kırklareli",
@@ -4685,7 +4684,7 @@
       },
       {
         "il": "Tekirdağ",
-        "min": 7
+        "min": 8
       },
       {
         "il": "Çanakkale",
@@ -4701,15 +4700,15 @@
       },
       {
         "il": "Manisa",
-        "min": 8
+        "min": 7
       },
       {
         "il": "İzmir",
-        "min": 9
+        "min": 8
       },
       {
         "il": "Aydın",
-        "min": 8
+        "min": 9
       },
       {
         "il": "Denizli",
@@ -4717,19 +4716,19 @@
       },
       {
         "il": "Kocaeli",
-        "min": 8
-      },
-      {
-        "il": "Sakarya",
-        "min": 5
-      },
-      {
-        "il": "Samsun",
         "min": 9
       },
       {
+        "il": "Sakarya",
+        "min": 7
+      },
+      {
+        "il": "Samsun",
+        "min": 10
+      },
+      {
         "il": "Trabzon",
-        "min": 5
+        "min": 7
       },
       {
         "il": "Antalya",
@@ -4737,18 +4736,18 @@
       },
       {
         "il": "Adana",
-        "min": 2
+        "min": 3
       },
       {
         "il": "Şanlıurfa",
-        "min": 3
+        "min": 2
       },
       {
         "il": "İstanbul",
         "min": 7
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (19 Aralık 2026 20:15 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (20 Aralık 2026 20:25 itibarıyla)",
     "haber": "ardahan-gole-eksi-31-2-derece-turkiyenin-en-soguk-yeri-kiragi-2026"
   },
   "fotograflar": {
