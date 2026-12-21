@@ -371,7 +371,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/ankara-haberleri/bakan-yumakli-mus-ve-vandaki-lisansli-depolardan-bugday-calma-olayinda-ciftcinin-ve-kamunun-zararinin-olmadigini-soyledi-533661047"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/bakan-yumakli-mus-van-lisansli-depo-bugday-ciftci-kamu-zarari-yok-320-milyon-2026.jpg",
+      "gorselKucuk": "assets/ajans/bakan-yumakli-mus-van-lisansli-depo-bugday-ciftci-kamu-zarari-yok-320-milyon-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "ardahan-gole-eksi-31-2-derece-turkiyenin-en-soguk-yeri-kiragi-2026",
@@ -664,9 +667,9 @@
           "url": "https://www.iha.com.tr/duzce-haberleri/duzcede-5-tarim-projesine-29-6-milyon-tl-destek-533081845"
         }
       ],
-      "gorsel": "assets/envato/duzce-marka-5-tarim-projesine-29-6-milyon-tl-destek-findik-balikcilik-2026.jpg",
-      "gorselKucuk": "assets/envato/duzce-marka-5-tarim-projesine-29-6-milyon-tl-destek-findik-balikcilik-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf"
+      "gorsel": "assets/ajans/duzce-marka-5-tarim-projesine-29-6-milyon-tl-destek-findik-balikcilik-2026.jpg",
+      "gorselKucuk": "assets/ajans/duzce-marka-5-tarim-projesine-29-6-milyon-tl-destek-findik-balikcilik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bddk-kredi-karti-ihtiyac-kredisi-48-ay-yapilandirma-aralik-2026",
@@ -3386,7 +3389,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/erzurum-haberleri/erzurumda-hayvan-pazarinda-sap-karantinasi-kalkiyor-526652405"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/erzurum-palandoken-hayvan-pazari-sap-karantinasi-hafta-basi-kalkiyor-2026.jpg",
+      "gorselKucuk": "assets/ajans/erzurum-palandoken-hayvan-pazari-sap-karantinasi-hafta-basi-kalkiyor-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "artvin-yusufeli-butko-zeytinyagi-litresi-1500-lira-2026",
