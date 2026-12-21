@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T20:23:00+03:00",
+  "guncelleme": "2026-12-21T23:14:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,59 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "bolu-mudurnu-taskesti-gencler-traktorle-4-koyun-yayla-yolunu-acti-2026",
+      "kategori": "Makine",
+      "tarih": "2026-12-21",
+      "eklenme": "2026-12-21T23:14:00+03:00",
+      "motif": "traktor",
+      "baslik": "Mudurnu'da köy gençleri traktörlerini kara sürdü: 4 köyün yayla yolu açıldı",
+      "manset": "Traktörle \"1 metre\" karı yardılar!",
+      "ozet": "Bolu'nun Mudurnu ilçesindeki Taşkesti beldesinde köy gençleri, karla kapanan yayla yollarını kendi traktörleriyle açtı. Yeğenderesi köyünden yola çıkan ekip Hera, Yeğenderesi, Ortaköy ve Pürenli köylerinin yayla güzergâhlarına girdi. Kar, yolun bazı kesimlerinde 1 metreyi geçiyordu. Kara saplanan traktörleri arkadan gelenler zincirle çekip çıkardı. Çalışma bitince dört köyün yayla yolu yeniden araçların geçebileceği hale geldi.",
+      "neYapmali": "Karlı yayla yoluna tek traktörle çıkmayın; yanınıza çekme zinciri ve kürek alın, gideceğiniz güzergâhı köydekilere haber verin. Mahsur kalırsanız 112'yi, kapalı köy yolları için il özel idaresini ya da belediyeyi arayın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bolu-haberleri/traktorlerle-1-metreyi-asan-karda-off-road-tadinda-yol-acma-mesaisi-1000017162"
+        },
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/cevre/haber-kar-nedeniyle-kapanan-4-koyun-yayla-yolu-mudurnu-20547390/"
+        }
+      ],
+      "gorsel": "assets/ajans/bolu-mudurnu-taskesti-gencler-traktorle-4-koyun-yayla-yolunu-acti-2026.jpg",
+      "gorselKucuk": "assets/ajans/bolu-mudurnu-taskesti-gencler-traktorle-4-koyun-yayla-yolunu-acti-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/bolu-mudurnu-taskesti-gencler-traktorle-4-koyun-yayla-yolunu-acti-2026.mp4"
+    },
+    {
+      "id": "bursa-yenisehir-100-kadin-ureticiye-5-ton-yulaf-tohumu-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-21",
+      "eklenme": "2026-12-21T23:13:00+03:00",
+      "motif": "tohum",
+      "baslik": "Bursa Yenişehir'de hayvancılık yapan 100 kadına 50'şer kilo yulaf tohumu hibe edildi",
+      "manset": "100 kadın üreticiye \"5 ton\" tohum",
+      "ozet": "Bursa'da Yenişehir Belediyesi, büyükbaş ve küçükbaş hayvan yetiştiren 100 kadın üreticiye hibe yulaf tohumu dağıttı. HAGEL'in katkısıyla yapılan dağıtımda her üretici 50 kilo tohum aldı, toplam miktar 5 tonu buldu. Belediye Başkanı Ercan Özel, amacın kadınların kendi kaba yemini yetiştirmesi ve yem giderinin azalması olduğunu söyledi. Yenişehir Ziraat Odası Başkanı Sadi Aktaş'ın verdiği bilgiye göre ilçede yaklaşık 480 bin dönüm tarım arazisi var ve aynı tarladan yılda iki ila üç ürün alınabiliyor.",
+      "neYapmali": "Yulafı kaba yem için ekecekseniz ekim zamanını ve dekara atılacak tohum miktarını ilçe tarım müdürlüğüne danışın. Benzer tohum desteklerini belediyenizden ve ziraat odanızdan sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bursa-haberleri/yenisehirde-100-kadin-ureticiye-5-ton-yulaf-tohumu-destegi-1000016946"
+        },
+        {
+          "ad": "Bursa Hakimiyet",
+          "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-yenisehir-de-100-kadin-ureticiye-5-ton-yulaf-tohumu-destegi-1778339"
+        },
+        {
+          "ad": "İGF Haber",
+          "url": "https://www.igfhaber.com/yasam/bursa-yenisehir-de-100-kadin-ureticiye-5-ton-yulaf-tohumu-destegi-625205"
+        }
+      ],
+      "gorsel": "assets/ajans/bursa-yenisehir-100-kadin-ureticiye-5-ton-yulaf-tohumu-2026.jpg",
+      "gorselKucuk": "assets/ajans/bursa-yenisehir-100-kadin-ureticiye-5-ton-yulaf-tohumu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "van-muradiye-5-4-deprem-binalar-hasar-gordu-okullar-tatil-2026",
       "kategori": "Gündem",
@@ -3523,46 +3576,6 @@
       ],
       "gorsel": "assets/iha/artvin-yusufeli-butko-zeytinyagi-litresi-1500-lira-2026.jpg",
       "gorselKucuk": "assets/iha/artvin-yusufeli-butko-zeytinyagi-litresi-1500-lira-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mugla-ege-su-urunleri-ihracati-kasimda-175-milyon-dolar-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-05",
-      "eklenme": "2026-12-05T08:08:00+03:00",
-      "motif": "balik",
-      "baslik": "Ege'nin su ürünleri ihracatı kasımda yüzde 7 arttı, Muğla öne çıktı",
-      "manset": "Su ürünleri ihracatı \"175,2 milyon dolar\"",
-      "ozet": "Ege Su Ürünleri ve Hayvansal Mamuller İhracatçıları Birliği'nin kasım ayı ihracatı, geçen yılın aynı ayındaki 164 milyon dolardan yüzde 7 artışla 175,2 milyon dolara yükseldi. Eylül ve ekimde Ege İhracatçı Birlikleri içinde ilk sırada olan birlik, kasımda ikinci oldu. Levrek ve çipura yetiştiriciliğinde Türkiye'nin önde gelen merkezi olan Muğla, bölgedeki bu performansın taşıyıcılarından biri olarak gösterildi. EİB Koordinatör Başkanı Muhammet Öztürk, son 12 aylık ihracatın 19 milyar 389 milyon dolara ulaştığını ve 2027'de 20 milyar doları aşmayı hedeflediklerini açıkladı.",
-      "neYapmali": "Su ürünleri yetiştiricileri ve ihracata ürün veren üreticiler, ihracat destekleri ve pazar bilgisi için bağlı oldukları ihracatçı birliğiyle ve il tarım müdürlüğünün su ürünleri birimiyle iletişimde kalabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mugla-haberleri/muglanin-su-urunleri-ihracati-egenin-ihracatina-guc-katti-526584607"
-        }
-      ],
-      "gorsel": "assets/iha/mugla-ege-su-urunleri-ihracati-kasimda-175-milyon-dolar-2026.jpg",
-      "gorselKucuk": "assets/iha/mugla-ege-su-urunleri-ihracati-kasimda-175-milyon-dolar-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "istanbul-akom-sari-kod-kar-uyarisi-sibirya-soguk-hava-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-12-04",
-      "eklenme": "2026-12-05T08:07:00+03:00",
-      "motif": "don",
-      "baslik": "İstanbul'a sarı kodlu kar uyarısı: Sibirya soğuğu pazartesi kente iniyor",
-      "manset": "İstanbul'da sıcaklık \"0 dereceye\" iniyor",
-      "ozet": "İstanbul Büyükşehir Belediyesi Afet Koordinasyon Merkezi (AKOM), Sibirya kaynaklı soğuk hava dalgası nedeniyle kent için sarı kodlu kar uyarısı yayımladı. Şu an 5-8 derece civarında olan sıcaklığın pazar gecesinden itibaren 0-4 dereceye düşmesi bekleniyor. Pazar günü yer yer kuvvetli yağmurun önce yüksek kesimlerde, ardından kent genelinde kara dönmesi öngörülüyor. Kar yağışının pazartesi ve salı sabah saatlerinde yer yer kuvvetli olabileceği, saatte 40-60 kilometre hızla esen rüzgârın eşlik edebileceği ve etkisinin salı akşamına kadar süreceği bildirildi.",
-      "neYapmali": "Çatalca, Silivri ve Şile gibi kırsal ilçelerdeki üreticiler sera örtülerini ve ısıtma sistemlerini kontrol etmeli, açıktaki fide ve sebzeleri korumaya almalı, hayvan barınaklarında su hatlarını donmaya karşı yalıtmalıdır. Güncel uyarılar için AKOM ve Meteoroloji duyurularını takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/istanbul-haberleri/akomdan-istanbula-sari-kodlu-kar-uyarisi-526270992"
-        }
-      ],
-      "gorsel": "assets/iha/istanbul-akom-sari-kod-kar-uyarisi-sibirya-soguk-hava-2026-gercek.jpg",
-      "gorselKucuk": "assets/iha/istanbul-akom-sari-kod-kar-uyarisi-sibirya-soguk-hava-2026-gercek-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
