@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T15:22:00+03:00",
+  "guncelleme": "2026-12-21T20:23:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,68 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "van-muradiye-5-4-deprem-binalar-hasar-gordu-okullar-tatil-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-21",
+      "eklenme": "2026-12-21T20:23:00+03:00",
+      "motif": "para",
+      "baslik": "Van Muradiye bu kez 5,4 ile sarsıldı: Binalar hasar gördü, okullar hafta sonuna kadar kapalı",
+      "manset": "Muradiye bu kez \"5,4\" ile sarsıldı",
+      "ozet": "Van'ın Muradiye ilçesinde 21 Aralık günü saat 15.40'ta 5,4 büyüklüğünde deprem oldu; AFAD derinliği 13 kilometre olarak açıkladı. 20 Aralık'taki 5,7'lik depremin ardından gelen sarsıntı Ağrı, Iğdır, Hakkâri ve Bitlis'te de hissedildi. İçişleri Bakanı Mustafa Çiftçi, 112'ye gelen 166 ihbarın tamamının değerlendirildiğini ve arama kurtarma gerektiren bir durum bulunmadığını bildirdi. Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum'un aynı gün paylaştığı hasar tespitine göre 7 bağımsız bölüm yıkıldı, 103 bağımsız bölüm ağır hasar aldı. Yumaklı Mahallesi'nde bazı ahırlar çöktü; ilçedeki okullarda 22-25 Aralık'ta ders yapılmayacak.",
+      "neYapmali": "Ağır hasarlı ev, ahır ve ağıllara eşya ya da hayvan almak için bile girmeyin; acil durumda 112'yi arayın, hayvan ve barınak kayıplarını ilçe tarım ve orman müdürlüğüne bildirin. Duyuruları AFAD, Van Valiliği ve Muradiye Kaymakamlığı hesaplarından izleyin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/van-haberleri/vanda-5-4-buyuklugundeki-depremde-bazi-binalar-hasar-gordu-1000017261"
+        },
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/van-haberleri/muradiye-ikinci-depremle-sarsildi-1000017202"
+        },
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-van-muradiye-depreminde-arama-kurtarma-gerekmedigi-20547486/"
+        },
+        {
+          "ad": "DHA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-van-muradiye-de-deprem-yumakli-da-bazi-ahirlar-20547589/"
+        },
+        {
+          "ad": "İstanbul Ticaret Gazetesi",
+          "url": "https://istanbulticaretgazetesi.com/van-depremi-son-dakika-bakan-kurum-duyurdu-7-bagimsiz-bolum-yikildi-103-bagimsiz-bolum-agir-hasarli"
+        }
+      ],
+      "gorsel": "assets/ajans/van-muradiye-5-4-deprem-binalar-hasar-gordu-okullar-tatil-2026.jpg",
+      "gorselKucuk": "assets/ajans/van-muradiye-5-4-deprem-binalar-hasar-gordu-okullar-tatil-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/van-muradiye-5-4-deprem-binalar-hasar-gordu-okullar-tatil-2026.mp4"
+    },
+    {
+      "id": "zeytinyagi-520-bin-ton-uretim-beklentisi-ihracat-depolama-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-20",
+      "eklenme": "2026-12-21T20:22:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Zeytinyağında 520 bin ton üretim bekleniyor: Ürün bol, sektör ihracat ve depo derdinde",
+      "manset": "Zeytinyağında \"520 bin ton\" bekleniyor",
+      "ozet": "Uluslararası Zeytin Konseyi verilerine göre Türkiye'nin zeytinyağı üretiminin 2026-2027 sezonunda yüzde 67,7 artarak 520 bin tona çıkması bekleniyor; iç tüketim ise yılda yaklaşık 200 bin ton. Ege Zeytin ve Zeytinyağı İhracatçıları Birliği Başkanı Mehmet Emre Uygun, rakip ülkelerde de ürün bol olduğu için dış fiyatların düştüğünü, alıcıların beklemeye geçtiğini ve 100-150 bin ton ihracat yapılması gerektiğini söyledi. İzmir Ticaret Borsası Meclis Üyesi Mehmet Alp, devreden stokla birlikte toplam arzın 600 bin tona ulaşabileceğini öngörüyor. Alp, üreticinin yağını koruyabilmesi için krom nikel tank alımına yüzde 50 devlet desteği verilmesini önerdi; bu şimdilik sektörün talebi, açıklanmış bir destek değil.",
+      "neYapmali": "Yağınızı hemen satmayacaksanız plastik bidonda bekletmeyin; krom nikel tankta, havayla temasını keserek saklayın, çünkü kalitesi düşen yağ sızma yerine daha ucuza rafinajlık olarak alıcı buluyor. Satıştan önce asitlik analizi yaptırıp ticaret borsası ve kooperatif fiyatlarını karşılaştırın.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-zeytinyaginda-520-bin-tonluk-uretim-beklentisi-20543615/"
+        },
+        {
+          "ad": "Hürriyet Daily News",
+          "url": "https://hurriyetdailynews.com/turkiyes-olive-oil-output-expected-to-surge-68-percent-to-520-000-tons-230377"
+        }
+      ],
+      "gorsel": "assets/ajans/zeytinyagi-520-bin-ton-uretim-beklentisi-ihracat-depolama-2026.jpg",
+      "gorselKucuk": "assets/ajans/zeytinyagi-520-bin-ton-uretim-beklentisi-ihracat-depolama-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/zeytinyagi-520-bin-ton-uretim-beklentisi-ihracat-depolama-2026.mp4"
+    },
     {
       "id": "batman-gercus-kurt-saldirisi-agilda-160-koyun-telef-2026",
       "kategori": "Hayvancılık",
@@ -3504,46 +3566,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "samsun-bafra-sera-otb-iki-projeye-38-milyon-tl-hibe-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-04",
-      "eklenme": "2026-12-04T23:10:00+03:00",
-      "motif": "sera",
-      "baslik": "Bafra Sera OTB'de iki projeye 38,6 milyon liralık hibe: Topraksız sera yenilenecek, yeni sera kurulacak",
-      "manset": "İki seraya \"38,6 milyon lira\" hibe",
-      "ozet": "Kırsal Kalkınma Yatırım Programı'nın 17. etabında Samsun'daki iki sera projesi için hibe sözleşmeleri İl Tarım ve Orman Müdürü Kemal Yılmaz tarafından imzalandı. Projelerin ikisi de Bafra Sera Organize Tarım Bölgesi'nde hayata geçecek. Birinde mevcut topraksız seranın LED aydınlatma ve sulama sistemleriyle modernizasyonu için 25,2 milyon liralık yatırıma 17,64 milyon lira hibe verilecek. Diğerinde 20 bin 331 metrekarelik yeni sera için yaklaşık 43,9 milyon liralık yatırıma 21 milyon lira destek sağlanacak. İki projenin toplam yatırımı 69 milyon lirayı, hibe tutarı 38 milyon 640 bin lirayı buluyor.",
-      "neYapmali": "Sera kurmak ya da mevcut serasını yenilemek isteyen üreticiler, Kırsal Kalkınma Yatırım Programı'nın yeni etap duyurularını il tarım ve orman müdürlüğünden takip edebilir; başvuru dosyası için proje ve maliyet hazırlığına şimdiden başlamak avantaj sağlar.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/samsunda-sera-yatirimlarina-38-6-milyon-tl-hibe-destegi-526212128"
-        }
-      ],
-      "gorsel": "assets/iha/samsun-bafra-sera-otb-iki-projeye-38-milyon-tl-hibe-2026.jpg",
-      "gorselKucuk": "assets/iha/samsun-bafra-sera-otb-iki-projeye-38-milyon-tl-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "elazig-keban-trabzon-hurmasi-hasadi-310-ton-rekolte-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-04",
-      "eklenme": "2026-12-04T23:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Elazığ'da Trabzon hurması hasadı: Donlu geçen yılın ardından rekolte üç katını aşacak",
-      "manset": "Hurmada rekolte \"310 ton\" bekleniyor",
-      "ozet": "Elazığ'ın Keban ilçesine bağlı Çalık köyü Yukarı Soğanlı mezrasında üretici Fethi Özdemir, 17 dekarlık bahçesinde Trabzon hurmasının ilk hasadını yaptı. Kentte merkezin yanı sıra Arıcak, Baskil ve Keban'da yetiştirilen ürün taze ve kurutularak değerlendiriliyor. İl Tarım ve Orman Müdürlüğü, 10 yetiştiriciye 20 dekarda dikilmek üzere yüzde 75 hibeli 800 fidan dağıttı. Geçen yıl dondan etkilenen hurmada 452 dekardan 91 ton ürün alınmıştı; bu yıl 511 dekarda 310,6 ton rekolte bekleniyor.",
-      "neYapmali": "Trabzon hurması dikmeyi düşünen Elazığlı üreticiler, hibeli fidan programları için il ve ilçe tarım müdürlüklerine başvurabilir; don riski yüksek alanlarda bahçe yeri seçiminde teknik personelden görüş almak faydalı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-trabzon-hurma-hasadi-gerceklestirildi-526235627"
-        }
-      ],
-      "gorsel": "assets/iha/elazig-keban-trabzon-hurmasi-hasadi-310-ton-rekolte-2026.jpg",
-      "gorselKucuk": "assets/iha/elazig-keban-trabzon-hurmasi-hasadi-310-ton-rekolte-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "rize-palamut-bollugu-hamsi-tezgaha-gelmedi-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-04",
@@ -4614,51 +4636,52 @@
     }
   ],
   "hava": {
-    "donem": "21-25 Aralık",
-    "genel": "MGM'nin 21-25 Aralık tahmininde, izlenen 36 ilin 13 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il −21°C ile Ardahan olurken Kars'ta −18°C, Erzurum'da −17°C, Erzincan'da −8°C öngörülüyor.",
+    "donem": "22-26 Aralık",
+    "genel": "MGM'nin 22-26 Aralık tahmininde, izlenen 36 ilin 12 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il −16°C ile Ardahan olurken Kars'ta −15°C, Erzurum'da −12°C, Van ve Sivas'ta −6°C öngörülüyor.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -17,
-        "not": "en soğuk 21 Aralık, −17°C"
+        "min": -12,
+        "not": "en soğuk 22 Aralık, −12°C"
       },
       {
         "il": "Kars",
-        "min": -18,
-        "not": "en soğuk 21 Aralık, −18°C"
+        "min": -15,
+        "not": "en soğuk 22 Aralık, −15°C"
       },
       {
         "il": "Ardahan",
-        "min": -21,
-        "not": "en soğuk 21 Aralık, −21°C"
+        "min": -16,
+        "not": "en soğuk 22 Aralık, −16°C"
       },
       {
         "il": "Van",
         "min": -6,
-        "not": "en soğuk 21 Aralık, −6°C"
+        "not": "en soğuk 22 Aralık, −6°C"
       },
       {
         "il": "Sivas",
-        "min": -5,
-        "not": "en soğuk 21 Aralık, −5°C"
+        "min": -6,
+        "not": "en soğuk 22 Aralık, −6°C"
       },
       {
         "il": "Erzincan",
-        "min": -8,
-        "not": "en soğuk 21 Aralık, −8°C"
+        "min": -5,
+        "not": "en soğuk 22 Aralık, −5°C"
       },
       {
         "il": "Kayseri",
-        "min": -2,
-        "not": "en soğuk 21 Aralık, −2°C"
+        "min": -4,
+        "not": "en soğuk 22 Aralık, −4°C"
       },
       {
         "il": "Konya",
-        "min": 0
+        "min": 1
       },
       {
         "il": "Ankara",
-        "min": 0
+        "min": -1,
+        "not": "en soğuk 22 Aralık, −1°C"
       },
       {
         "il": "Afyonkarahisar",
@@ -4670,25 +4693,25 @@
       },
       {
         "il": "Kütahya",
-        "min": 1
+        "min": 2
       },
       {
         "il": "Uşak",
-        "min": 3
+        "min": 2
       },
       {
         "il": "Isparta",
-        "min": 4
+        "min": 3
       },
       {
         "il": "Malatya",
         "min": -3,
-        "not": "en soğuk 21 Aralık, −3°C"
+        "not": "en soğuk 22 Aralık, −3°C"
       },
       {
         "il": "Yozgat",
-        "min": -1,
-        "not": "en soğuk 21 Aralık, −1°C"
+        "min": -2,
+        "not": "en soğuk 22 Aralık, −2°C"
       },
       {
         "il": "Çorum",
@@ -4700,19 +4723,19 @@
       },
       {
         "il": "Edirne",
-        "min": 8
+        "min": 5
       },
       {
         "il": "Kırklareli",
-        "min": 7
+        "min": 4
       },
       {
         "il": "Tekirdağ",
-        "min": 8
+        "min": 6
       },
       {
         "il": "Çanakkale",
-        "min": 9
+        "min": 7
       },
       {
         "il": "Balıkesir",
@@ -4728,11 +4751,11 @@
       },
       {
         "il": "İzmir",
-        "min": 8
+        "min": 9
       },
       {
         "il": "Aydın",
-        "min": 9
+        "min": 8
       },
       {
         "il": "Denizli",
@@ -4744,7 +4767,7 @@
       },
       {
         "il": "Sakarya",
-        "min": 7
+        "min": 8
       },
       {
         "il": "Samsun",
@@ -4752,7 +4775,7 @@
       },
       {
         "il": "Trabzon",
-        "min": 7
+        "min": 8
       },
       {
         "il": "Antalya",
@@ -4764,14 +4787,14 @@
       },
       {
         "il": "Şanlıurfa",
-        "min": 2
+        "min": 3
       },
       {
         "il": "İstanbul",
         "min": 7
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (20 Aralık 2026 20:25 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (21 Aralık 2026 20:10 itibarıyla)",
     "haber": "ardahan-gole-eksi-31-2-derece-turkiyenin-en-soguk-yeri-kiragi-2026"
   },
   "fotograflar": {
