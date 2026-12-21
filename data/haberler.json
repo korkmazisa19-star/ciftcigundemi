@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-20T20:18:00+03:00",
+  "guncelleme": "2026-12-21T12:24:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,52 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "aydin-nazilli-portakal-kilosu-4-lira-suluk-dalinda-kaldi-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-21",
+      "eklenme": "2026-12-21T12:24:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Nazilli'de portakal dalında kaldı: Fabrika kilosuna 4 lira veriyor, toplama maliyeti 2,5 lira",
+      "manset": "Fabrika portakala \"4 lira\" veriyor!",
+      "ozet": "Aydın'ın Nazilli ilçesindeki Bereketli Mahallesi'nde portakal üreticileri ürünlerine alıcı bulamıyor. Önceki yıllarda bahçeden ağaç başında alım yapan tüccar bu yıl gelmeyince ürünün büyük bölümü dalında kaldı; meyve suyu fabrikaları kilogram için 4 lira ödüyor. Üreticilerin verdiği bilgiye göre yalnızca toplamanın maliyeti kiloda 2,5 lirayı buluyor, işçi yevmiyesi de 1.800 ile 2 bin lira arasında. Yaklaşık 30 dekar narenciye bahçesi olan 76 yaşındaki bir çiftçi, geçen yıl aynı dönemde ağaç başında 16-17 lira aldığını, bu yıl ürününü satamadığını ve yonca ekmeyi düşündüğünü söylüyor. Bölgede don da bazı bahçelerde ürün kaybına yol açtı; üreticiler devletten destek bekliyor.",
+      "neYapmali": "Satıştan önce toplama, kasa ve nakliye giderini kilo başına hesaplayıp fabrika, hal ve kooperatif fiyatlarını karşılaştırın. Don zararı gören ve sigortalı olan bahçeler için hasat etmeden önce gecikmeden TARSİM'e hasar ihbarı yapın, zararı ilçe tarım ve orman müdürlüğüne de bildirin.",
+      "kaynaklar": [
+        {
+          "ad": "ANKA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-aydin-nazilli-de-portakal-ureticisi-4-liralik-20546053/"
+        }
+      ],
+      "gorsel": "assets/ajans/aydin-nazilli-portakal-kilosu-4-lira-suluk-dalinda-kaldi-2026.jpg",
+      "gorselKucuk": "assets/ajans/aydin-nazilli-portakal-kilosu-4-lira-suluk-dalinda-kaldi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: ANKA",
+      "video": "assets/video/aydin-nazilli-portakal-kilosu-4-lira-suluk-dalinda-kaldi-2026.mp4"
+    },
+    {
+      "id": "kastamonu-kure-kurbanlik-prenses-inek-genc-ciftci-30-buyukbas-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-21",
+      "eklenme": "2026-12-21T12:23:00+03:00",
+      "motif": "sut",
+      "baslik": "Kurbanlık aldığı ineğe kıyamadı, İstanbul'dan köye döndü: Küre'de genç çiftin sürüsü 30 başa ulaştı",
+      "manset": "Kesmeye kıyamadı, sürüsü \"30 baş\" oldu!",
+      "ozet": "İstanbul'da marangozluk yapan 26 yaşındaki Harun Oral, 2019'da Kastamonu'nun Küre ilçesine bağlı Camili köyünden kurbanlık olarak aldığı ineğe alışınca onu kesmekten vazgeçti ve hayvana \"Prenses\" adını verdi. Kurbanlığı satan ailenin kızı Reyhan Oral ile evlenen genç, 2024'te eşiyle birlikte köye yerleşerek hayvancılığa başladı. Prenses'in yavrularıyla büyüyen sürü bugün 30 büyükbaşa ulaştı. Yem, sağım, buzağı bakımı ve tarla işlerini birlikte yürüten çift, hastalıkların ve ağır kış şartlarının işi zorlaştırdığını, yine de kararlarından memnun olduklarını anlatıyor.",
+      "neYapmali": "Köye dönüp hayvancılığa başlamak isteyenler önce ahır, yem ve veteriner giderini hesaplamalı, işletme kaydı ve hayvanların küpelenmesi için ilçe tarım ve orman müdürlüğüne başvurmalı. Genç çiftçilere ve damızlık hayvana yönelik güncel destek ve kredi şartlarını da aynı müdürlükten ve Ziraat Bankası'ndan öğrenebilirsiniz.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kastamonu-haberleri/kurbanlik-olarak-aldigi-prenses-hayatini-degistirdi-tek-inekle-basladi-ciftlik-sahibi-oldu-1000016749"
+        },
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-inegini-kesmeyip-koye-yerlesen-genc-ciftci-hayvan-20545851/"
+        }
+      ],
+      "gorsel": "assets/ajans/kastamonu-kure-kurbanlik-prenses-inek-genc-ciftci-30-buyukbas-2026.jpg",
+      "gorselKucuk": "assets/ajans/kastamonu-kure-kurbanlik-prenses-inek-genc-ciftci-30-buyukbas-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/kastamonu-kure-kurbanlik-prenses-inek-genc-ciftci-30-buyukbas-2026.mp4"
+    },
     {
       "id": "trabzon-istavrit-kilosu-100-150-lira-hamsi-250-palamut-azaldi-2026",
       "kategori": "Piyasa",
@@ -3477,46 +3523,6 @@
       ],
       "gorsel": "assets/iha/sirnak-silopi-tavuk-olumleri-tarim-mudurlugu-saha-calismasi-2026.jpg",
       "gorselKucuk": "assets/iha/sirnak-silopi-tavuk-olumleri-tarim-mudurlugu-saha-calismasi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "manisa-207-yatirimci-ve-ureticiye-190-milyon-lira-hibe-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-04",
-      "eklenme": "2026-12-04T15:08:00+03:00",
-      "motif": "para",
-      "baslik": "Manisa'da 207 yatırımcı ve üreticiyle hibe sözleşmesi imzalandı: Toplam destek 190,1 milyon lira",
-      "manset": "207 kişiye \"190 milyon lira\" hibe",
-      "ozet": "Manisa Valiliği ve İl Tarım ve Orman Müdürlüğü, 2026 yılı hibe programlarında hak kazananlarla 4 Aralık'ta sözleşme imzaladı. Kırsal Kalkınma Yatırım Programı'nda 19 yatırımcının toplam 196 milyon liralık projelerine, işler tamamlandığında 116,6 milyon lira hibe ödenecek. Tasarruflu tarımsal sulama sistemleri desteğinde ise 188 üreticinin 132,8 milyon liralık projelerine 73,5 milyon lira verilecek. İki programın toplamı 207 kişiye 190,1 milyon lira hibe ediyor. İl müdürlüğü verilerine göre 2006'dan bu yana Manisa'da 401 kırsal kalkınma projesine 1,96 milyar lira hibe sağlandı.",
-      "neYapmali": "Sözleşme imzalayan yatırımcı ve üreticiler, hibe ödemesinin projenin tamamlanmasına bağlı olduğunu unutmadan iş takvimini il tarım müdürlüğüyle birlikte takip etmeli. Gelecek dönem başvurularını kaçırmak istemeyenler Bakanlığın kırsal kalkınma ve sulama hibe duyurularını izleyebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/manisa-haberleri/manisa-tarimina-190-milyon-liralik-hibe-destegi-526212130"
-        }
-      ],
-      "gorsel": "assets/iha/manisa-207-yatirimci-ve-ureticiye-190-milyon-lira-hibe-2026.jpg",
-      "gorselKucuk": "assets/iha/manisa-207-yatirimci-ve-ureticiye-190-milyon-lira-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "giresun-findik-170-lirada-sabit-yilbasina-kadar-degisim-beklenmiyor-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-04",
-      "eklenme": "2026-12-04T15:07:00+03:00",
-      "motif": "findik",
-      "baslik": "Giresun'da serbest piyasada fındık 170 lirada kaldı: Tüccar yılbaşına kadar fiyat hareketi beklemiyor",
-      "manset": "Fındıkta \"170 lira\" durgunluğu",
-      "ozet": "Giresun'da serbest piyasada fındığın kilosu bir süredir 170 lira seviyesinde alıcı buluyor. Sezonu 190 lira civarında açan fiyat zamanla bu düzeye indi ve yıl sonu yaklaşırken yerinde saydı. Fındık tüccarı Sezgin Kumaş, Avrupa'daki alıcıların yılbaşı tatiline girmesi nedeniyle ocak ayına kadar fiyatta değişiklik beklemediklerini söyledi. Kumaş'a göre yeni yılda arz-talep dengesi, şubat ortasından itibaren de hava koşulları ve karanfil sayımlarına dayanan rekolte beklentileri fiyatı belirleyecek.",
-      "neYapmali": "Elinde fındık bulunan üreticiler satış zamanlamasını yaparken TMO ve borsa fiyatlarını serbest piyasayla birlikte izlemeli. Şubattan itibaren bahçede karanfil gelişimini takip etmek yeni sezon beklentisini değerlendirmeye yardımcı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/giresun-haberleri/giresunda-findik-fiyati-170-lirada-sabitlendi-yilbasina-kadar-degisim-beklenmiyor-526216005"
-        }
-      ],
-      "gorsel": "assets/iha/giresun-findik-170-lirada-sabit-yilbasina-kadar-degisim-beklenmiyor-2026.jpg",
-      "gorselKucuk": "assets/iha/giresun-findik-170-lirada-sabit-yilbasina-kadar-degisim-beklenmiyor-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
