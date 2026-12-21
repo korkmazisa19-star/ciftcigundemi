@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T12:24:00+03:00",
+  "guncelleme": "2026-12-21T15:22:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,55 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "batman-gercus-kurt-saldirisi-agilda-160-koyun-telef-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-21",
+      "eklenme": "2026-12-21T15:22:00+03:00",
+      "motif": "koyun",
+      "baslik": "Batman Gercüş'te kurtlar ağıla girdi: 160 koyun telef oldu",
+      "manset": "Kurtlar ağıla girdi: \"160 koyun\" telef",
+      "ozet": "Batman'ın Gercüş ilçesinde Kömürcü ve Kantar köylerinin kırsalında kurtlar bir ağıla girerek 160 koyunun telef olmasına yol açtı. Bölgede çadır kurup hayvancılık yapan Davut Ekin, sisli havada akşam saatlerinde ağıldan alışılmadık sesler gelince kontrole gitti ve sürüsünün saldırıya uğradığını gördü. Yetiştiricinin büyük maddi kayba uğradığı bildirildi. Olay yerine gelen ekipler hasar tespiti yaptı.",
+      "neYapmali": "Devlet destekli küçükbaş hayvan hayat sigortası, genel şartlardaki istisnalar dışında vahşi hayvan saldırısını da kapsıyor ve primin yarısını devlet karşılıyor; poliçe koşullarını acentenize sorun. Sisli ve karlı gecelerde ağılın açıklıklarını kapatın, saldırı olursa telef olan hayvanları kaldırmadan ilçe tarım ve orman müdürlüğüne ve sigortanıza haber verin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/batman-haberleri/gercuste-kurt-koyun-surusune-saldirdi-160-koyun-telef-oldu-1000017038"
+        },
+        {
+          "ad": "Ziraat Bankası (sigorta kapsamı)",
+          "url": "https://www.ziraatbank.com.tr/tr/ticari/sigorta-emeklilik/tarim-sigortalari/devlet-destekli-tarim-ve-hayvan-hayat-sigortalari/devlet-destekli-kucukbas-hayvan-hayat-sigortasi"
+        }
+      ],
+      "gorsel": "assets/ajans/batman-gercus-kurt-saldirisi-agilda-160-koyun-telef-2026.jpg",
+      "gorselKucuk": "assets/ajans/batman-gercus-kurt-saldirisi-agilda-160-koyun-telef-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
+    {
+      "id": "osmaniye-duzici-aralikta-karpuz-hasadi-40-donumden-200-ton-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-21",
+      "eklenme": "2026-12-21T15:21:00+03:00",
+      "motif": "tohum",
+      "baslik": "Düziçi'nde aralık ayında karpuz hasadı: 40 dönümden 200 tonun üzerinde ürün aldı",
+      "manset": "Kışın ortasında \"200 ton\" karpuz!",
+      "ozet": "Osmaniye'nin Düziçi ilçesinde çiftçilik yapan Adem Okuşlu, temmuz sonunda karpuz ektiği 40 dönümlük tarlasında hasada 15 Aralık'ta girdi. Tarladan 200 tonu aşan ürün çıktı; üretici karpuzları kendi pikabına yükleyip ilçe sokaklarında doğrudan satıyor. Okuşlu, kimyasal gübre kullanmadığını, çiftliğindeki koyun ve ineklerin yanmış gübresini tarlaya taşıdığını, yalnızca yaprakları korumak için ilaç attığını anlatıyor. Soğuğa ve dona karşı da hayvan gübresinden yararlandığını söyleyen üretici, verimden memnun. Aralıkta karpuz gören müşterilerin önce şaşırdığını, tadına bakanların ise yeniden almaya geldiğini belirtiyor.",
+      "neYapmali": "Geç dönem karpuz düşünüyorsanız ekim tarihini ve çeşidi, bölgenizin ilk don tarihine göre ilçe tarım ve orman müdürlüğüne danışarak seçin. Hayvan gübresini tarlaya yanmış halde verin ve miktarını toprak analizine göre belirleyin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/osmaniye-haberleri/osmaniyede-kis-ayinda-hasat-edilen-karpuz-tezgahta-yerini-aldi-1000016788"
+        },
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/cevre/haber-aralikta-karpuz-hasadi-yapan-duzicili-ciftci-200-20546011/"
+        }
+      ],
+      "gorsel": "assets/ajans/osmaniye-duzici-aralikta-karpuz-hasadi-40-donumden-200-ton-2026.jpg",
+      "gorselKucuk": "assets/ajans/osmaniye-duzici-aralikta-karpuz-hasadi-40-donumden-200-ton-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/osmaniye-duzici-aralikta-karpuz-hasadi-40-donumden-200-ton-2026.mp4"
+    },
     {
       "id": "aydin-nazilli-portakal-kilosu-4-lira-suluk-dalinda-kaldi-2026",
       "kategori": "Piyasa",
@@ -3492,43 +3541,6 @@
       ],
       "gorsel": "assets/iha/elazig-keban-trabzon-hurmasi-hasadi-310-ton-rekolte-2026.jpg",
       "gorselKucuk": "assets/iha/elazig-keban-trabzon-hurmasi-hasadi-310-ton-rekolte-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "istanbul-yas-sebze-meyve-fiyat-manipulasyonu-41-supheli-iddianame-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-04",
-      "eklenme": "2026-12-04T20:08:00+03:00",
-      "motif": "para",
-      "baslik": "Yaş sebze ve meyvede fahiş fiyat soruşturması bitti: 41 şüpheli için iddianame hazırlandı",
-      "manset": "Sebze-meyve fiyatına \"41 şüpheli\" iddianamesi",
-      "ozet": "İstanbul Cumhuriyet Başsavcılığı, yaş sebze ve meyve piyasasındaki fiyat artışlarıyla ilgili yürüttüğü soruşturmayı tamamlayarak iddianame hazırladı. İddianamede 39'u tutuklu 41 şüpheli için fiyatları etkileme, özel belgede sahtecilik, vergi kanununa muhalefet ve suç gelirini aklama suçlamalarıyla 13 yıldan 34 yıl 6 aya kadar hapis istendi. Dosyada Vergi Denetim Kurulunun incelemesi de yer aldı; müstahsil makbuzuyla yüksek tutarlı alım yapan 207 firma riskli bulunarak incelenmiş, bunlardan 41'i hakkında ayrıntılı inceleme yapılmış. Firmaların önemli kısmının zincir marketlere düzenli ürün sağladığı, bu nedenle tedarik zincirindeki belge, maliyet ve fiyat oluşumunun da incelendiği belirtildi. Dava süreci mahkemede sürecek; şüpheliler hakkında karar yargılama sonunda verilecek.",
-      "neYapmali": "Ürününü tüccara ya da komisyoncuya satan üreticiler, müstahsil makbuzundaki miktar ve tutarın gerçek satışla birebir uyuştuğunu kontrol etmeli, kendi adlarına düzenlenen belgelerin bir kopyasını saklamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/istanbul-haberleri/yas-sebze-ve-meyve-piyasasinda-fiyat-manipulasyonu-iddiasiyla-41-supheli-hakkinda-iddianame-hazirlandi-526268719"
-        }
-      ]
-    },
-    {
-      "id": "sirnak-silopi-tavuk-olumleri-tarim-mudurlugu-saha-calismasi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-04",
-      "eklenme": "2026-12-04T20:07:00+03:00",
-      "motif": "traktor",
-      "baslik": "Silopi'de art arda tavuk ölümleri: Veteriner hekimler işletmelerde inceleme başlattı",
-      "manset": "Kümeste peş peşe ölüm, \"nekropsi\" yapıldı",
-      "ozet": "Şırnak'ın Silopi ilçesinde bir yetiştiricinin tavuklarında art arda ölümler görülmesi ve çevredeki başka yetiştiricilerden de benzer bildirimler gelmesi üzerine İlçe Tarım ve Orman Müdürlüğü harekete geçti. Veteriner hekimler ölümlerin nedenini bulmak ve olası bulaşıcı hastalıkları araştırmak için işletmeye giderek sürüden alınan 2 tavukta ölüm sonrası muayene (nekropsi) yaptı. Müdürlük, ilçedeki kanatlı işletmelerinde saha kontrollerinin sürdüğünü bildirdi. Ölümlerin nedenine ilişkin bir sonuç henüz açıklanmadı.",
-      "neYapmali": "Kümesinde ani ölüm ya da olağan dışı belirti gören yetiştiriciler vakit kaybetmeden ilçe tarım ve orman müdürlüğüne haber vermeli; ölen hayvanları gelişigüzel atmamalı, kümese dışarıdan giriş-çıkışı sınırlamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sirnak-haberleri/silopide-tavuk-olumlerine-karsi-saha-calismasi-baslatildi-526303499"
-        }
-      ],
-      "gorsel": "assets/iha/sirnak-silopi-tavuk-olumleri-tarim-mudurlugu-saha-calismasi-2026.jpg",
-      "gorselKucuk": "assets/iha/sirnak-silopi-tavuk-olumleri-tarim-mudurlugu-saha-calismasi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
