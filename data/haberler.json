@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T23:14:00+03:00",
+  "guncelleme": "2026-12-22T08:15:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -56,6 +56,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "konya-karatay-6-katli-bina-kismen-coktu-1-olu-9-kisi-kurtarildi-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-22T08:15:00+03:00",
+      "motif": "para",
+      "baslik": "Konya Karatay'da 6 katlı bina kısmen çöktü: 1 kişi hayatını kaybetti, 9 kişi sağ kurtarıldı",
+      "manset": "Enkazda \"3 kişi\" aranıyor",
+      "ozet": "Konya'nın Karatay ilçesi Kalenderhane Mahallesi'ndeki Talha Sitesi'nde bulunan 6 katlı binanın bir bölümü 21 Aralık gecesi saat 23.30 sıralarında çöktü. Güçlendirme çalışması nedeniyle büyük ölçüde boşaltıldığı belirtilen binada Sağlık Bakanı Kemal Memişoğlu 1 kişinin hayatını kaybettiğini açıkladı. İHA'nın aktardığına göre 22 Aralık sabahına kadar 9 kişi enkazdan sağ çıkarıldı, enkaz altında olduğu değerlendirilen 3 kişiye ulaşma çalışması sürüyor. AFAD Başkanı Önder Bozkurt, binanın yaklaşık üçte birinin çöktüğünü ve 836 personel ile 260'a yakın iş makinesiyle titiz bir arama yürütüldüğünü belirtti. Adalet Bakanı Akın Gürlek de olayla ilgili soruşturma başlatıldığını ve 3 Cumhuriyet savcısının görevlendirildiğini bildirdi.",
+      "neYapmali": "Bölgedeki vatandaşlar arama kurtarma alanından uzak durmalı ve gelişmeleri Konya Valiliği ile AFAD'ın resmî açıklamalarından takip etmeli. Binasında çatlak ya da hasar fark edenler belediyeye başvurarak yapı kontrolü isteyebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/konya-haberleri/konyada-6-katli-bina-kismen-coktu-1000017343"
+        },
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/konya-haberleri/coken-binada-bir-kisi-daha-enkazdan-cikarildi-1000017374"
+        }
+      ]
+    },
+    {
+      "id": "erzincan-akyazi-tkdk-hibesiyle-440-bas-besi-isletmesi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-21",
+      "eklenme": "2026-12-22T08:14:00+03:00",
+      "motif": "sut",
+      "baslik": "Erzincan'da TKDK hibesiyle 440 baş kapasiteli besi işletmesi kuruldu",
+      "manset": "TKDK hibesiyle \"440 başlık\" ahır",
+      "ozet": "Erzincan'ın Akyazı Mahallesi'nde Tarım ve Kırsal Kalkınmayı Destekleme Kurumu (TKDK) hibesiyle kurulan 440 baş kapasiteli besi işletmesi, İl Tarım ve Orman Müdürü Alper Koçaker tarafından yerinde incelendi. Elif Aldemir'e ait tesiste Koçaker, işletmenin faaliyetleri ve üretim kapasitesi hakkında bilgi aldı. Koçaker, hayvancılığın geliştirilmesi ve yetiştiricilerin desteklenmesi için Bakanlık desteklerinin sürdüğünü vurguladı. İl müdürlüğü, kentte modern hayvancılık işletmelerini yaygınlaştırma çalışmalarının devam ettiğini bildirdi.",
+      "neYapmali": "Besi işletmesi kurmayı ya da büyütmeyi düşünen yetiştiriciler, TKDK il koordinatörlüğünden açık çağrı takvimini ve hibe oranlarını öğrenebilir. Proje hazırlığı öncesinde il tarım ve orman müdürlüğüne danışmak başvuruyu kolaylaştırır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-tkdk-destegiyle-440-bas-kapasiteli-besi-isletmesi-kuruldu-1000017129"
+        }
+      ]
+    },
     {
       "id": "bolu-mudurnu-taskesti-gencler-traktorle-4-koyun-yayla-yolunu-acti-2026",
       "kategori": "Makine",
@@ -4309,46 +4347,6 @@
       "gorselKucuk": "assets/iha/ordu-findik-serbest-piyasa-160-170-tl-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA (temsili)",
       "manset": "Ordu'da fındık \"160-170 liraya\" geriledi"
-    },
-    {
-      "id": "aricilik-son-gun-6-kasim",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-11-02",
-      "baslik": "Arıcılık desteğinde başvuru süresi 6 Kasım'a uzatıldı",
-      "ozet": "Tarım ve Orman Bakanlığı 2026 arıcılık destekleme takvimini güncelledi. Destek başvuruları 7 Eylül–6 Kasım arasında alınıyor, yani son gün 6 Kasım Cuma. Birlikler başvuru dilekçelerini 9-13 Kasım arasında il ve ilçe tarım ve orman müdürlüklerine teslim edecek.",
-      "neYapmali": "Henüz başvurmadıysanız bağlı olduğunuz arı yetiştiricileri birliğiyle bu hafta içinde görüşün. Kovan tespiti ve belgeler için il veya ilçe müdürlüğünüzden bilgi alın.",
-      "kaynaklar": [
-        {
-          "ad": "Aksiyon",
-          "url": "https://www.aksiyon.com.tr/aricilik-destek-basvurularinda-sure-uzatildi-son-basvuru-6-kasim-2026-385025"
-        }
-      ],
-      "motif": "kovan",
-      "eklenme": "2026-11-04T07:32:00+03:00",
-      "gorsel": "assets/envato/aricilik-son-gun-6-kasim.jpg",
-      "gorselKucuk": "assets/envato/aricilik-son-gun-6-kasim-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf: Envato",
-      "manset": "Arıcılıkta başvuru \"6 Kasım'a\" uzadı"
-    },
-    {
-      "id": "tzob-ekim-2026-uretici-market-fiyatlari",
-      "kategori": "Piyasa",
-      "tarih": "2026-10-31",
-      "motif": "domates",
-      "baslik": "TZOB: Ekimde markette domates yüzde 62,9 zamlandı, limonda tarla-raf farkı 11 kat",
-      "ozet": "TZOB Genel Başkanı Şemsi Bayraktar'ın açıkladığı ekim ayı verilerine göre markette izlenen 36 ürünün 25'inde fiyat arttı, 11'inde düştü. En yüksek artış yüzde 62,9 ile domateste görüldü; üreticide de domates yüzde 76,1 zamlandı. Üretici ile market arasındaki en büyük fark limonda oluştu: tarlada 3,90 lira olan limon markette 42,87 liradan satıldı. Bayraktar, mazot fiyatının bir yılda yüzde 73,4, amonyum nitrat gübresinin yüzde 67,7 arttığını belirterek zeytinyağı, fındık ve Antep fıstığında üretici fiyatlarının baskılandığını söyledi.",
-      "neYapmali": "Girdi alımlarınızı planlarken gübre ve mazottaki yıllık artışı maliyet hesabınıza katın; ürününüzü satarken tek alıcıya bağlı kalmamak için kooperatif ve borsa seçeneklerini değerlendirin.",
-      "kaynaklar": [
-        {
-          "ad": "Milliyet Uzmanpara",
-          "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/tzob-genel-baskani-bayraktar-market-fiyatlarini-degerlendirdi-7691337"
-        }
-      ],
-      "eklenme": "2026-11-04T07:25:00+03:00",
-      "gorsel": "assets/envato/tzob-ekim-2026-uretici-market-fiyatlari.jpg",
-      "gorselKucuk": "assets/envato/tzob-ekim-2026-uretici-market-fiyatlari-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf: Envato",
-      "manset": "Domates markette \"yüzde 62,9\" zamlandı"
     },
     {
       "id": "cks-2027-son-gun-31-aralik",
