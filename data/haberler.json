@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T12:21:00+03:00",
+  "guncelleme": "2026-12-22T15:22:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -55,6 +55,40 @@
   "surmanset": [],
   "haberler": [
     {
+      "id": "adana-kozan-seralarda-domates-hasadi-don-nobeti-15-ton-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-22T15:22:00+03:00",
+      "motif": "domates",
+      "baslik": "Kozan'da don nöbetinin ardından serada kış domatesi hasadı başladı: Üretici 15 ton bekliyor",
+      "manset": "Seradan kilosu \"60-80 lira\"",
+      "ozet": "Adana'nın Kozan ilçesinde seralarda kış domatesinin hasadına başlandı. Ferhatlı Mahallesi'nde 2 dönümlük serada üretim yapan İbrahim Erkek, geçen hafta etkili olan soğuklarda domatesi dondan korumak için sabaha kadar nöbet tuttuklarını, buna rağmen yapraklarda zarar oluştuğunu anlattı. Güneşli havaların kaliteyi artırdığını söyleyen üretici, soğukların etkisiyle bu sezon yaklaşık 15 ton ürün beklediğini, don yaşanmazsa rekoltenin daha yüksek olabileceğini belirtti. Hasadın müşteri talebine göre yapıldığını ve ürünün büyük kısmının doğrudan seradan satıldığını ifade eden Erkek, kilo fiyatının çeşide göre 60 ile 80 lira arasında değiştiğini söyledi.",
+      "neYapmali": "Seracılar soğuk gecelerde ısıtma ve örtü sistemlerini kontrol etmeli, Meteoroloji'nin zirai don uyarılarını takip etmeli. Dondan zarar gören TARSİM sigortalı üreticiler hasarı süresi içinde TARSİM'e bildirmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-kozan-da-soguklarin-ardindan-seralarda-domates-20549513/"
+        }
+      ]
+    },
+    {
+      "id": "elazig-palu-seydilli-pancar-hasadi-eksi-5-derecede-geceleri-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-22T15:21:00+03:00",
+      "motif": "pancar",
+      "baslik": "Palu'da tarlada kalan şeker pancarı eksi 5 derecede gece söküldü: Çiftçiler ateş yakarak ısındı",
+      "manset": "Pancar sökümü \"eksi 5\" derecede",
+      "ozet": "Elazığ'ın Palu ilçesine bağlı Seydilli köyünde hasat döneminde tarladan çıkarılamayan şeker pancarları, aralık ayının dondurucu soğuğunda gece saatlerinde sökülüyor. Hava sıcaklığının eksi 5 dereceye kadar düştüğü bölgede çiftçiler traktör ışıkları altında çalışıyor. Soğuktan korunmak için tarlada ateş yakan üreticiler, zor şartlara rağmen emeklerinin karşılığını almak için hasadı tamamlamaya çalışıyor.",
+      "neYapmali": "Pancarı tarlada kalan üreticiler söküm ve teslim takvimini bağlı oldukları şeker fabrikasıyla görüşmeli; donmuş pancarın kalite kesintisine yol açabileceğini göz önünde bulundurmalı. Gece çalışmalarında soğuğa ve ateş kaynaklı yanık riskine karşı dikkatli olunmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-elazig-palu-da-pancar-ureticileri-eksi-5-dereceye-20548824/"
+        }
+      ]
+    },
+    {
       "id": "bursa-karacabey-serayi-su-basti-10-bin-marulun-5-bini-telef-2026",
       "kategori": "Zirai Don",
       "tarih": "2026-12-22",
@@ -98,9 +132,9 @@
       "tarih": "2026-12-22",
       "eklenme": "2026-12-22T08:15:00+03:00",
       "motif": "para",
-      "baslik": "Konya Karatay'da 6 katlı bina kısmen çöktü: 1 kişi hayatını kaybetti, 9 kişi sağ kurtarıldı",
-      "manset": "Enkazda \"3 kişi\" aranıyor",
-      "ozet": "Konya'nın Karatay ilçesi Kalenderhane Mahallesi'ndeki Talha Sitesi'nde bulunan 6 katlı binanın bir bölümü 21 Aralık gecesi saat 23.30 sıralarında çöktü. Güçlendirme çalışması nedeniyle büyük ölçüde boşaltıldığı belirtilen binada Sağlık Bakanı Kemal Memişoğlu 1 kişinin hayatını kaybettiğini açıkladı. İHA'nın aktardığına göre 22 Aralık sabahına kadar 9 kişi enkazdan sağ çıkarıldı, enkaz altında olduğu değerlendirilen 3 kişiye ulaşma çalışması sürüyor. AFAD Başkanı Önder Bozkurt, binanın yaklaşık üçte birinin çöktüğünü ve 836 personel ile 260'a yakın iş makinesiyle titiz bir arama yürütüldüğünü belirtti. Adalet Bakanı Akın Gürlek de olayla ilgili soruşturma başlatıldığını ve 3 Cumhuriyet savcısının görevlendirildiğini bildirdi.",
+      "baslik": "Konya Karatay'da çöken binada arama tamamlandı: 2 kişi hayatını kaybetti, 11 kişi kurtarıldı",
+      "manset": "Enkazdan \"11 kişi\" sağ çıkarıldı",
+      "ozet": "Konya'nın Karatay ilçesi Kalenderhane Mahallesi'ndeki Talha Sitesi'nde bulunan 6 katlı binanın bir bölümü 21 Aralık gecesi saat 23.30 sıralarında çöktü. 22 Aralık öğleden sonra tamamlanan arama kurtarma çalışmalarında enkaz altında kalan 13 kişinin tamamına ulaşıldı; aralarında 7 yaşında bir çocuğun da bulunduğu 11 kişi sağ kurtarılırken 2 kişi hayatını kaybetti. Çalışmalara 836 personel ve 260'a yakın iş makinesi katıldı. Konya Valisi İbrahim Akın'ın açıklamasına göre 18 daireli binaya 25 Eylül'de güçlendirme ruhsatı verilmişti ve dairelerin 14'ü boşaltılmıştı. Konya Cumhuriyet Başsavcılığı olayla ilgili soruşturma başlattı; çökmenin nedeni teknik incelemeyle belirlenecek.",
       "neYapmali": "Bölgedeki vatandaşlar arama kurtarma alanından uzak durmalı ve gelişmeleri Konya Valiliği ile AFAD'ın resmî açıklamalarından takip etmeli. Binasında çatlak ya da hasar fark edenler belediyeye başvurarak yapı kontrolü isteyebilir.",
       "kaynaklar": [
         {
@@ -110,6 +144,10 @@
         {
           "ad": "İHA",
           "url": "https://www.iha.com.tr/konya-haberleri/coken-binada-bir-kisi-daha-enkazdan-cikarildi-1000017374"
+        },
+        {
+          "ad": "Sondakika.com",
+          "url": "https://www.sondakika.com/guncel/haber-konyada-coken-binada-can-kaybi-2ye-yukseldi-20550499/"
         }
       ],
       "gorsel": "assets/ajans/konya-karatay-6-katli-bina-kismen-coktu-1-olu-9-kisi-kurtarildi-2026.jpg",
@@ -3577,46 +3615,6 @@
       ],
       "gorsel": "assets/iha/aydin-efeler-dalama-hayvan-pazari-6-aralikta-aciliyor-2026.jpg",
       "gorselKucuk": "assets/iha/aydin-efeler-dalama-hayvan-pazari-6-aralikta-aciliyor-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "karaman-karla-kaplanan-bahcelerde-son-elma-hasadi-800-bin-ton-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-05",
-      "eklenme": "2026-12-05T15:09:00+03:00",
-      "motif": "elma",
-      "baslik": "Karaman'da sezonun son elması kar altındaki bahçeden toplandı",
-      "manset": "Karda hasat, rekolte \"800 bin ton\"",
-      "ozet": "Eylül başında başlayan Karaman elma hasadı, aralığın ilk haftasında karla örtülü bir bahçede Pink Lady çeşidinin toplanmasıyla tamamlandı. Karaman Ziraat Odası Başkanı Mehmet Bayram, geçen yılki zirai don felaketinin ardından bu sezon rekoltenin 800 bin tonu aştığını ve son yılların en bereketli dönemlerinden birinin yaşandığını açıkladı. Bayram'a göre bolluk pazarlama sorununu da beraberinde getirdi; özellikle ikinci kalite ve meyve suyuna giden elmalar satılamadığı için bazı bahçelerde ürün dalda kaldı. Hasat boyunca her gün yaklaşık 15 bin işçinin bin 500 servis aracıyla bahçelere taşındığını belirten Bayram, sezonun yalnızca işçilik yoluyla kente yaklaşık 2 milyar liralık katkı sağladığını söyledi.",
-      "neYapmali": "Ürününü satamayan üreticiler, soğuk hava deposu kapasitesi ve sanayilik elma alımları için ziraat odası ve il tarım müdürlüğüyle görüşebilir. Depolanan elmalarda sıcaklık ve nem düzenli kontrol edilmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/karaman-haberleri/karla-kaplanan-bahcelerde-yilin-son-elma-hasadi-yapildi-526675383"
-        }
-      ],
-      "gorsel": "assets/iha/karaman-karla-kaplanan-bahcelerde-son-elma-hasadi-800-bin-ton-2026.jpg",
-      "gorselKucuk": "assets/iha/karaman-karla-kaplanan-bahcelerde-son-elma-hasadi-800-bin-ton-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kutahya-meralara-28-bin-tuz-calisi-fidani-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-04",
-      "eklenme": "2026-12-05T15:08:00+03:00",
-      "motif": "koyun",
-      "baslik": "Kütahya'da kuraklığa dayanıklı tuz çalısı meralara dikiliyor",
-      "manset": "Meralara \"28 bin\" tuz çalısı",
-      "ozet": "Kütahya İl Tarım ve Orman Müdürlüğü, Mera Islah ve Amenajman Projeleri kapsamında Merkez ilçeye bağlı Kumluyurt köyünde 150 dekarlık meraya 12 bin tuz çalısı fidanı dikti. Kuraklığa dayanıklı ve besin değeri yüksek bu bitkiyle hayvanlar için doğal yem kaynağının artırılması amaçlanıyor. Fidanların tutması için alana su tankeri, güneş enerjisi paketi ve sondajla sulama altyapısı kuruldu. Bakanlıkça onaylanan 2027 projeleriyle Kepez ve Yakaca köylerinde 200 dekarlık alana 16 bin fidan daha dikilecek; böylece üç köyde 350 dekar meraya toplam 28 bin fidan kazandırılmış olacak.",
-      "neYapmali": "Köyünün merasında ıslah çalışması isteyen üreticiler muhtarlık aracılığıyla il ve ilçe tarım müdürlüklerine başvurabilir. Fidan dikilen alanlarda otlatma yasağı ve süresine uyulmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-meralar-icin-28-bin-tuz-calisi-fidani-dikilecek-526168056"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-meralara-28-bin-tuz-calisi-fidani-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-meralara-28-bin-tuz-calisi-fidani-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
