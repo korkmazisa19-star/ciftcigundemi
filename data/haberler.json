@@ -62,7 +62,7 @@
       "motif": "para",
       "baslik": "2027 asgari ücreti açıklandı: Net tutar 36 bin 521 lira oldu",
       "manset": "Asgari ücret \"36 bin 521 lira\"",
-      "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının ardından 2027 yılında uygulanacak net asgari ücretin 36 bin 521 lira olduğunu duyurdu. Yaklaşık 4 saat süren toplantıya hükümet ve işveren tarafları katıldı. Bakan Işıkhan, işverenlere verilecek asgari ücret desteğinin 2027'de aylık 2 bin 270 lira olarak uygulanacağını ve yeni tutarın bir önceki döneme göre yaklaşık yüzde 30 artış anlamına geldiğini söyledi.",
+      "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının ardından 2027 yılında uygulanacak net asgari ücretin 36 bin 521 lira olduğunu duyurdu. Yaklaşık 4 saat süren toplantıya hükümet ve işveren tarafları katıldı. Bakan Işıkhan, işverenlere verilecek asgari ücret desteğinin 2027'de aylık 2 bin 270 lira olarak uygulanacağını ve yeni tutarın bir önceki döneme göre yaklaşık yüzde 30 artış anlamına geldiğini söyledi. Komisyon çalışmalarına katılmayan TÜRK-İŞ ise açıklanan tutarın çalışanların beklentisini karşılamadığını savunarak komisyonun yapısının değiştirilmesini istedi.",
       "neYapmali": "Tarımda daimi ya da mevsimlik işçi çalıştıran üreticiler 2027 işçilik ve SGK maliyetlerini yeni tutara göre yeniden hesaplamalı. Uygulamaya ilişkin ayrıntılar için Çalışma ve Sosyal Güvenlik Bakanlığı'nın resmî duyurularını takip edin.",
       "kaynaklar": [
         {
@@ -72,8 +72,15 @@
         {
           "ad": "İHA",
           "url": "https://www.iha.com.tr/ankara-haberleri/calisma-ve-sosyal-guvenlik-bakani-isikhan-2027-yili-asgari-ucretin-36-bin-521-lira-oldugunu-acikladi-1000018194"
+        },
+        {
+          "ad": "sondakika.com",
+          "url": "https://www.sondakika.com/haber/haber-turk-isten-36-bin-521-tllik-asgari-ucrete-sert-20551898/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/asgari-ucret-2027-net-36-bin-521-lira-2026.jpg",
+      "gorselKucuk": "assets/ajans/asgari-ucret-2027-net-36-bin-521-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "sinop-hamsi-agindan-7-6-kiloluk-levrek-kilosu-2-bin-lira-2026",
@@ -90,7 +97,11 @@
           "ad": "ANKA (sondakika.com)",
           "url": "https://www.sondakika.com/yerel/haber-sinop-ta-hamsi-agindan-cikan-levrek-kilosu-2-bin-20551056/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/sinop-hamsi-agindan-7-6-kiloluk-levrek-kilosu-2-bin-lira-2026.jpg",
+      "gorselKucuk": "assets/ajans/sinop-hamsi-agindan-7-6-kiloluk-levrek-kilosu-2-bin-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: ANKA",
+      "video": "assets/video/sinop-hamsi-agindan-7-6-kiloluk-levrek-kilosu-2-bin-lira-2026.mp4"
     },
     {
       "id": "agri-patnos-12-bin-ton-seker-pancari-kar-altinda-2026",
