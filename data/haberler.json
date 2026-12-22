@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T08:15:00+03:00",
+  "guncelleme": "2026-12-22T12:21:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -46,16 +46,48 @@
     "ciftci-destek-9-ay-115-5-milyar",
     "bir-suru-olsun-basvuru-4-13-kasim",
     "zirai-don-uyarisi-4-9-kasim",
-    "aricilik-son-gun-6-kasim",
     "ordu-findik-serbest-piyasa-160-170-tl",
     "mersin-zeytinyagi-litre-200-tl",
-    "tzob-ekim-2026-uretici-market-fiyatlari",
     "fethiye-sel",
     "kizilinler",
     "mersin-sel-ciftci-destek-belirsiz"
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "bursa-karacabey-serayi-su-basti-10-bin-marulun-5-bini-telef-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-22T12:21:00+03:00",
+      "motif": "sera",
+      "baslik": "Karacabey'de sağanak sonrası serayı su bastı: 10 bin marulun yarısı sular altında kaldı",
+      "manset": "10 bin marulun \"5 bini\" gitti",
+      "ozet": "Bursa'da aralık ayında etkili olan sağanak yağışların ardından Karacabey'de çukur kesimlerdeki sebze arazilerini su bastı. Ay başından bu yana Karacabey'e metrekareye 107,5, Mustafakemalpaşa'ya 109,1, il merkezine ise 77,2 kilogram yağış düştü; kentin aralık ortalaması 93,2 kilogram. Dereler ve drenaj kanalları dolduğu için tahliye edilemeyen su, örtü altı ve açıkta yetiştirilen marul ile maydanoz tarlalarının alt kısımlarını kapladı. Üretici Hasan Karaca, 10 bin marulunun 5 bininin zarar gördüğünü, yalnızca damlama sulama, fide ve gübreye 45 bin lira civarında harcama yaptığını anlattı.",
+      "neYapmali": "Sel ve su baskınından zarar gören üreticiler, zararı gecikmeden ilçe tarım ve orman müdürlüğüne bildirmeli; ürünü TARSİM sigortalıysa hasar ihbarını süresi içinde yapmalı. Çukur arazilerde sera kenarlarına tahliye kanalı açmak sonraki yağışlarda zararı azaltabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bursa-haberleri/bursada-serayi-su-basti-10-bin-marulun-5-bini-cop-oldu-1000017528"
+        }
+      ]
+    },
+    {
+      "id": "tuik-tarim-gfe-ekim-2026-yillik-yuzde-34-43",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-22T12:20:00+03:00",
+      "motif": "para",
+      "baslik": "TÜİK: Tarımsal girdi fiyatları ekimde yıllık yüzde 34,43 yükseldi, en sert artış enerjide",
+      "manset": "Enerji girdisinde \"yüzde 60,58\" artış",
+      "ozet": "Türkiye İstatistik Kurumu'nun ekim ayına ait Tarımsal Girdi Fiyat Endeksi verilerine göre çiftçinin kullandığı girdilerin fiyatı bir önceki yılın aynı ayına göre yüzde 34,43 arttı. Endeks eylüle göre yüzde 3,64, geçen yılın aralık ayına göre ise yüzde 30,30 yükseldi. Tarımda kullanılan mal ve hizmetlerde yıllık artış yüzde 36,47, tarımsal yatırıma katkı sağlayan mal ve hizmetlerde yüzde 21,94 oldu. Yıllık bazda en yüksek artış yüzde 60,58 ile enerji ve yağlayıcılarda, aylık bazda en yüksek artış ise yüzde 5,51 ile hayvan yeminde görüldü.",
+      "neYapmali": "Yem ve akaryakıt maliyetinin hızla arttığı bu dönemde üreticiler girdi alımlarını önceden planlayıp kooperatif ve birlik üzerinden toplu alım imkânlarını araştırabilir. Endeksin ayrıntılı tablosu TÜİK'in veri portalında yayımlanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/istanbul-haberleri/tarim-gfe-yillik-yuzde-34-43-artti-1000017533"
+        }
+      ]
+    },
     {
       "id": "konya-karatay-6-katli-bina-kismen-coktu-1-olu-9-kisi-kurtarildi-2026",
       "kategori": "Gündem",
@@ -3581,46 +3613,6 @@
       ],
       "gorsel": "assets/iha/kutahya-meralara-28-bin-tuz-calisi-fidani-2026.jpg",
       "gorselKucuk": "assets/iha/kutahya-meralara-28-bin-tuz-calisi-fidani-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzurum-palandoken-hayvan-pazari-sap-karantinasi-hafta-basi-kalkiyor-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-05",
-      "eklenme": "2026-12-05T12:10:00+03:00",
-      "motif": "sut",
-      "baslik": "Erzurum'daki hayvan pazarında şap karantinası yeni vaka çıkmazsa hafta başında kalkıyor",
-      "manset": "Şap kordonu \"hafta başı\" kalkıyor",
-      "ozet": "Erzurum Valiliği, Palandöken'deki canlı hayvan satış yerinde 21 Ekim'de şap hastalığı görülmesi üzerine uygulanan karantina ve kordon tedbirlerinin, yeni vaka tespit edilmemesi durumunda hafta başında kaldırılmasının planlandığını duyurdu. Satış yeri merkez alınarak 10 kilometrelik alandaki tüm mahallelerde hastalığa duyarlı hayvanların hareketi kısıtlanmıştı. Valiliğe göre odak çevresindeki mahallelerde aşılama tamamlandı, il genelinde ise sürüyor. Pazardaki hayvanlar veteriner hekimlerce haftada iki kez kontrol ediliyor. Pazarın batı illerine de hayvan sağlayan önemli bir merkez olması nedeniyle tedbirlerin yayılmayı önlemek için zorunlu olduğu vurgulandı.",
-      "neYapmali": "Pazara hayvan götürmeyi ya da almayı planlayan yetiştiriciler, kordonun kalktığına dair resmî duyuruyu Erzurum Valiliği ve il tarım müdürlüğünden teyit etmeli. Şap aşısı yapılmamış hayvanlar için ilçe tarım müdürlüğüne başvurulmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzurum-haberleri/erzurumda-hayvan-pazarinda-sap-karantinasi-kalkiyor-526652405"
-        }
-      ],
-      "gorsel": "assets/ajans/erzurum-palandoken-hayvan-pazari-sap-karantinasi-hafta-basi-kalkiyor-2026.jpg",
-      "gorselKucuk": "assets/ajans/erzurum-palandoken-hayvan-pazari-sap-karantinasi-hafta-basi-kalkiyor-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "artvin-yusufeli-butko-zeytinyagi-litresi-1500-lira-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-05",
-      "eklenme": "2026-12-05T12:09:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Artvin'in Butko zeytinyağı litresi bin 500 liradan satılıyor, talep yine de karşılanamıyor",
-      "manset": "Litresi \"bin 500 lira\"!",
-      "ozet": "Artvin'in Yusufeli ilçesinde Çoruh Vadisi'nde yetişen Butko zeytininde hasat sezonu sona yaklaştı. Yaklaşık 880 dekarda 25 bin ağacın bulunduğu bölgede, boyu 8-12 metreyi bulan ağaçlardaki zeytinler merdivenle toplanıyor. Artvin Ticaret Borsası'nın üretici temsilcileriyle oluşturduğu komisyon 2026 için Butko siyah ve yeşil zeytinin kilosunu 400, çamiç zeytinin kilosunu 500, katkısız zeytinyağının litresini ise bin 500 lira olarak belirledi. Borsa, ürünün coğrafi işaret tescili için başvuru yaptı. Demirkent Köyü Muhtarı Ali Yıldırım bu yıl rekoltenin önceki yıllardan düşük kaldığını, buna rağmen talebin yüksek olduğunu söyledi.",
-      "neYapmali": "Butko zeytini üreticileri satışta Artvin Ticaret Borsası'nın belirlediği komisyon fiyatlarını esas alabilir. Coğrafi işaret sürecine ilişkin gelişmeler için borsayla iletişimde kalmak faydalı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/artvin-haberleri/turkiyenin-en-pahali-zeytinyagi-artvinde-uretiliyor-526625618"
-        }
-      ],
-      "gorsel": "assets/iha/artvin-yusufeli-butko-zeytinyagi-litresi-1500-lira-2026.jpg",
-      "gorselKucuk": "assets/iha/artvin-yusufeli-butko-zeytinyagi-litresi-1500-lira-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
