@@ -4663,86 +4663,88 @@
     }
   ],
   "hava": {
-    "donem": "22-26 Aralık",
-    "genel": "MGM'nin 22-26 Aralık tahmininde, izlenen 36 ilin 12 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il −16°C ile Ardahan olurken Kars'ta −15°C, Erzurum'da −12°C, Van ve Sivas'ta −6°C öngörülüyor.",
+    "donem": "23-27 Aralık",
+    "genel": "MGM'nin 23-27 Aralık tahmininde, izlenen 36 ilin 15 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il −18°C ile Kars olurken Ardahan'da −17°C, Erzurum'da −13°C, Erzincan'da −8°C, Van ve Sivas'ta −6°C, Malatya'da −5°C öngörülüyor.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -12,
-        "not": "en soğuk 22 Aralık, −12°C"
+        "min": -13,
+        "not": "en soğuk 23 Aralık, −13°C"
       },
       {
         "il": "Kars",
-        "min": -15,
-        "not": "en soğuk 22 Aralık, −15°C"
+        "min": -18,
+        "not": "en soğuk 23 Aralık, −18°C"
       },
       {
         "il": "Ardahan",
-        "min": -16,
-        "not": "en soğuk 22 Aralık, −16°C"
+        "min": -17,
+        "not": "en soğuk 23 Aralık, −17°C"
       },
       {
         "il": "Van",
         "min": -6,
-        "not": "en soğuk 22 Aralık, −6°C"
+        "not": "en soğuk 23 Aralık, −6°C"
       },
       {
         "il": "Sivas",
         "min": -6,
-        "not": "en soğuk 22 Aralık, −6°C"
+        "not": "en soğuk 23 Aralık, −6°C"
       },
       {
         "il": "Erzincan",
-        "min": -5,
-        "not": "en soğuk 22 Aralık, −5°C"
+        "min": -8,
+        "not": "en soğuk 23 Aralık, −8°C"
       },
       {
         "il": "Kayseri",
         "min": -4,
-        "not": "en soğuk 22 Aralık, −4°C"
+        "not": "en soğuk 23 Aralık, −4°C"
       },
       {
         "il": "Konya",
-        "min": 1
+        "min": -1,
+        "not": "en soğuk 23 Aralık, −1°C"
       },
       {
         "il": "Ankara",
         "min": -1,
-        "not": "en soğuk 22 Aralık, −1°C"
+        "not": "en soğuk 23 Aralık, −1°C"
       },
       {
         "il": "Afyonkarahisar",
-        "min": 1
+        "min": 0
       },
       {
         "il": "Eskişehir",
-        "min": 1
+        "min": 0
       },
       {
         "il": "Kütahya",
-        "min": 2
+        "min": 1
       },
       {
         "il": "Uşak",
-        "min": 2
+        "min": 1
       },
       {
         "il": "Isparta",
-        "min": 3
+        "min": 1
       },
       {
         "il": "Malatya",
-        "min": -3,
-        "not": "en soğuk 22 Aralık, −3°C"
+        "min": -5,
+        "not": "en soğuk 23 Aralık, −5°C"
       },
       {
         "il": "Yozgat",
-        "min": -2,
-        "not": "en soğuk 22 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 23 Aralık, −3°C"
       },
       {
         "il": "Çorum",
-        "min": 0
+        "min": -1,
+        "not": "en soğuk 23 Aralık, −1°C"
       },
       {
         "il": "Bolu",
@@ -4750,7 +4752,7 @@
       },
       {
         "il": "Edirne",
-        "min": 5
+        "min": 4
       },
       {
         "il": "Kırklareli",
@@ -4758,7 +4760,7 @@
       },
       {
         "il": "Tekirdağ",
-        "min": 6
+        "min": 5
       },
       {
         "il": "Çanakkale",
@@ -4770,19 +4772,19 @@
       },
       {
         "il": "Bursa",
-        "min": 6
+        "min": 5
       },
       {
         "il": "Manisa",
-        "min": 7
+        "min": 6
       },
       {
         "il": "İzmir",
-        "min": 9
+        "min": 7
       },
       {
         "il": "Aydın",
-        "min": 8
+        "min": 7
       },
       {
         "il": "Denizli",
@@ -4790,15 +4792,15 @@
       },
       {
         "il": "Kocaeli",
-        "min": 9
+        "min": 7
       },
       {
         "il": "Sakarya",
-        "min": 8
+        "min": 7
       },
       {
         "il": "Samsun",
-        "min": 10
+        "min": 8
       },
       {
         "il": "Trabzon",
@@ -4806,7 +4808,7 @@
       },
       {
         "il": "Antalya",
-        "min": 10
+        "min": 9
       },
       {
         "il": "Adana",
@@ -4818,11 +4820,11 @@
       },
       {
         "il": "İstanbul",
-        "min": 7
+        "min": 5
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (21 Aralık 2026 20:10 itibarıyla)",
-    "haber": "ardahan-gole-eksi-31-2-derece-turkiyenin-en-soguk-yeri-kiragi-2026"
+    "kaynak": "MGM 5 günlük il merkezi tahmini (22 Aralık 2026 20:15 itibarıyla)",
+    "haber": "bursa-karacabey-serayi-su-basti-10-bin-marulun-5-bini-telef-2026"
   },
   "fotograflar": {
     "klasor": "assets/foto/",
