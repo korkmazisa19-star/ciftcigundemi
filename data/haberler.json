@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T20:13:00+03:00",
+  "guncelleme": "2026-12-22T23:17:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "asgari-ucret-2027-net-36-bin-521-lira-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-22T23:16:00+03:00",
+      "motif": "para",
+      "baslik": "2027 asgari ücreti açıklandı: Net tutar 36 bin 521 lira oldu",
+      "manset": "Asgari ücret \"36 bin 521 lira\"",
+      "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının ardından 2027 yılında uygulanacak net asgari ücretin 36 bin 521 lira olduğunu duyurdu. Yaklaşık 4 saat süren toplantıya hükümet ve işveren tarafları katıldı. Bakan Işıkhan, işverenlere verilecek asgari ücret desteğinin 2027'de aylık 2 bin 270 lira olarak uygulanacağını ve yeni tutarın bir önceki döneme göre yaklaşık yüzde 30 artış anlamına geldiğini söyledi.",
+      "neYapmali": "Tarımda daimi ya da mevsimlik işçi çalıştıran üreticiler 2027 işçilik ve SGK maliyetlerini yeni tutara göre yeniden hesaplamalı. Uygulamaya ilişkin ayrıntılar için Çalışma ve Sosyal Güvenlik Bakanlığı'nın resmî duyurularını takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/bakan-isikhan-2027-yili-icin-uygulanacak-net-asgari-ucret-tutari-36-bin-521-lira-olmustur-1000018207"
+        },
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/calisma-ve-sosyal-guvenlik-bakani-isikhan-2027-yili-asgari-ucretin-36-bin-521-lira-oldugunu-acikladi-1000018194"
+        }
+      ]
+    },
+    {
+      "id": "sinop-hamsi-agindan-7-6-kiloluk-levrek-kilosu-2-bin-lira-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-22T23:15:00+03:00",
+      "motif": "balik",
+      "baslik": "Sinop'ta hamsi ağına 7,6 kiloluk deniz levreği takıldı: Kilosu 2 bin lira, alıcı çıkmadı",
+      "manset": "Tezgâhta levreğin kilosu \"2 bin lira\"",
+      "ozet": "Sinop'ta hamsi avına çıkan balıkçıların ağından 7 kilo 600 gram ağırlığında doğal deniz levreği çıktı. Balık tezgâhında kilosu 2 bin liradan satışa konan levreğin toplam fiyatı 15 bin lirayı aşıyor. Balıkçılar bu boyutta levreğin nadir görüldüğünü, merak edenin çok olduğunu ancak henüz alıcı çıkmadığını anlattı. Böyle değerli balıkları genellikle Ankara'daki restoranlara gönderdiklerini belirten balıkçılar, tezgâhta hamsinin kilosunun ise 250 lira olduğunu hatırlattı.",
+      "neYapmali": "Balık alırken etiketteki türün yetiştirme mi doğal av mı olduğunu sorun; fiyat farkı büyük olabilir. Hamsi gibi bol çıkan mevsim balıkları şu an daha uygun fiyatlı seçenek.",
+      "kaynaklar": [
+        {
+          "ad": "ANKA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-sinop-ta-hamsi-agindan-cikan-levrek-kilosu-2-bin-20551056/"
+        }
+      ]
+    },
     {
       "id": "agri-patnos-12-bin-ton-seker-pancari-kar-altinda-2026",
       "kategori": "Bitkisel Üretim",
@@ -3585,46 +3623,6 @@
       "gorselKucuk": "assets/iha/bursa-inegol-saripinar-samanlik-yangini-2026-k.jpg",
       "video": "assets/video/bursa-inegol-saripinar-samanlik-yangini-2026.mp4",
       "gorselKaynak": "Fotoğraf/Video: İHA"
-    },
-    {
-      "id": "samsun-hamsi-kilosu-250-lira-palamut-tanesi-90-lira-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-05",
-      "eklenme": "2026-12-05T23:08:00+03:00",
-      "motif": "balik",
-      "baslik": "Samsun'da hamsi tezgâhta ama ucuz değil: Kilosu 250 lira, palamut tanesi 90 lira",
-      "manset": "Hamsi bu yıl \"ucuz\" yok!",
-      "ozet": "Samsun'da fırtına ve soğuk nedeniyle teknelerin denize açılamaması tezgâhtaki küçük balıkların fiyatını yukarı itti. Karadeniz hamsisinin kilosu 250 liradan satılırken 1 kiloyu aşan palamutların tanesi 90 liradan alıcı buluyor. Balık satıcısı Onurcan Köse, bu sezon hamsinin 200 ile 300 lira arasında seyredeceğini, geçen yılki kadar bol ve ucuz olmayacağını söyledi. Tezgâhlarda istavritin kilosu 150, mezgitin 400, levrek ve çipuranın 500 lira olarak açıklandı.",
-      "neYapmali": "Balıkçılar ve tüketiciler hava durumunu takip etmeli; fırtınalı günlerde av azaldığından fiyatlar kısa süreli yükselebiliyor. Bol avlanan palamut bu dönemde daha uygun bir seçenek olarak öne çıkıyor.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/hamsi-bu-sezon-kendini-agirdan-satiyor-526706981"
-        }
-      ],
-      "gorsel": "assets/iha/samsun-hamsi-kilosu-250-lira-palamut-tanesi-90-lira-2026.jpg",
-      "gorselKucuk": "assets/iha/samsun-hamsi-kilosu-250-lira-palamut-tanesi-90-lira-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kutahya-emet-38-yetistiriciye-sut-sigirciligi-kursu-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-05",
-      "eklenme": "2026-12-05T23:07:00+03:00",
-      "motif": "sut",
-      "baslik": "Emet'te süt sığırcılığı kursu bitti: 38 yetiştirici 80 saat eğitim aldı",
-      "manset": "Ahırda hijyen için \"80 saat\" ders",
-      "ozet": "Kütahya'nın Emet ilçesinde süt sığırı yetiştiricilerine yönelik açılan kurs tamamlandı. Emet İlçe Tarım ve Orman Müdürlüğü ile Halk Eğitimi Merkezi'nin birlikte düzenlediği 80 saatlik programa 38 yetiştirici katıldı. Dersleri ilçe müdürlüğündeki veteriner hekimler verdi. Eğitimde süt sığırcılığının temel konuları, süt hayvanlarında sık görülen meme iltihabı (mastitis) ve işletmede hijyenin insan sağlığı açısından önemi anlatıldı.",
-      "neYapmali": "Benzer kurslara katılmak isteyen yetiştiriciler ilçe tarım ve orman müdürlüğüne ya da halk eğitimi merkezine başvurabilir. Sağımda meme temizliği ve ekipman hijyeni mastitis riskini azaltmanın temel adımıdır.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/emette-38-yetistiriciye-80-saatlik-sut-sigirciligi-egitimi-526636800"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-emet-38-yetistiriciye-sut-sigirciligi-kursu-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-emet-38-yetistiriciye-sut-sigirciligi-kursu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "rize-palamut-bollugu-hamsi-tezgaha-gelmedi-2026",
