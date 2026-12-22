@@ -75,7 +75,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/konya-haberleri/coken-binada-bir-kisi-daha-enkazdan-cikarildi-1000017374"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/konya-karatay-6-katli-bina-kismen-coktu-1-olu-9-kisi-kurtarildi-2026.jpg",
+      "gorselKucuk": "assets/ajans/konya-karatay-6-katli-bina-kismen-coktu-1-olu-9-kisi-kurtarildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/konya-karatay-6-katli-bina-kismen-coktu-1-olu-9-kisi-kurtarildi-2026.mp4"
     },
     {
       "id": "erzincan-akyazi-tkdk-hibesiyle-440-bas-besi-isletmesi-2026",
@@ -92,7 +96,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-tkdk-destegiyle-440-bas-kapasiteli-besi-isletmesi-kuruldu-1000017129"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/erzincan-akyazi-tkdk-hibesiyle-440-bas-besi-isletmesi-2026.jpg",
+      "gorselKucuk": "assets/ajans/erzincan-akyazi-tkdk-hibesiyle-440-bas-besi-isletmesi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bolu-mudurnu-taskesti-gencler-traktorle-4-koyun-yayla-yolunu-acti-2026",
