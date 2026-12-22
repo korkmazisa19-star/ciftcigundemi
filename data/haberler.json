@@ -69,7 +69,11 @@
           "ad": "İHA (sondakika.com)",
           "url": "https://www.sondakika.com/ekonomi/haber-kozan-da-soguklarin-ardindan-seralarda-domates-20549513/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/adana-kozan-seralarda-domates-hasadi-don-nobeti-15-ton-2026.jpg",
+      "gorselKucuk": "assets/ajans/adana-kozan-seralarda-domates-hasadi-don-nobeti-15-ton-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/adana-kozan-seralarda-domates-hasadi-don-nobeti-15-ton-2026.mp4"
     },
     {
       "id": "elazig-palu-seydilli-pancar-hasadi-eksi-5-derecede-geceleri-2026",
@@ -86,7 +90,11 @@
           "ad": "İHA (sondakika.com)",
           "url": "https://www.sondakika.com/yerel/haber-elazig-palu-da-pancar-ureticileri-eksi-5-dereceye-20548824/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/elazig-palu-seydilli-pancar-hasadi-eksi-5-derecede-geceleri-2026.jpg",
+      "gorselKucuk": "assets/ajans/elazig-palu-seydilli-pancar-hasadi-eksi-5-derecede-geceleri-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/elazig-palu-seydilli-pancar-hasadi-eksi-5-derecede-geceleri-2026.mp4"
     },
     {
       "id": "bursa-karacabey-serayi-su-basti-10-bin-marulun-5-bini-telef-2026",
