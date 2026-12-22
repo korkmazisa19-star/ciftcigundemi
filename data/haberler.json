@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T15:22:00+03:00",
+  "guncelleme": "2026-12-22T20:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,47 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "agri-patnos-12-bin-ton-seker-pancari-kar-altinda-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-22T20:13:00+03:00",
+      "motif": "pancar",
+      "baslik": "Patnos'ta söküm yetişmedi: Yaklaşık 12 bin ton şeker pancarı kar altında kaldı",
+      "manset": "Tarlada \"12 bin ton\" pancar karda",
+      "ozet": "Ağrı'nın Patnos ilçesinde bu yıl 12 bin 500 dönümü aşkın alana şeker pancarı ekildi. Üreticilerin aktardığına göre şimdiye kadar yaklaşık 8 bin ton ürün sökülebildi, kalan 12 bin ton civarındaki pancar ise kar ve dondurucu soğuk nedeniyle tarlada kaldı. Çiftçiler karlı tarlalarda sökümü sürdürmeye çalışıyor ancak gecikmenin ürün kaybına yol açmasından endişe ediyor. Gübre, mazot, sulama, işçilik ve nakliye giderlerinin arttığını belirten üreticiler, kilogram başına alım fiyatının maliyeti karşılamadığını söylüyor. Çiftçiler, tarlaların yerinde incelenmesini ve hasadın tamamlanması için kolaylık sağlanmasını istiyor.",
+      "neYapmali": "Pancarı tarlada kalan üreticiler sözleşmeli oldukları şeker fabrikasıyla ve ilçe tarım müdürlüğüyle görüşerek söküm ve teslim takvimini netleştirmeli; TARSİM poliçesi olanlar don ve kar kaynaklı zararı süresi içinde bildirmeli.",
+      "kaynaklar": [
+        {
+          "ad": "ANKA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-patnos-ta-hasat-edilemeyen-12-bin-ton-civarinda-20551308/"
+        }
+      ],
+      "gorsel": "assets/ajans/agri-patnos-12-bin-ton-seker-pancari-kar-altinda-2026.jpg",
+      "gorselKucuk": "assets/ajans/agri-patnos-12-bin-ton-seker-pancari-kar-altinda-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: ANKA",
+      "video": "assets/video/agri-patnos-12-bin-ton-seker-pancari-kar-altinda-2026.mp4"
+    },
+    {
+      "id": "kocaeli-aricilara-yuzde-50-hibeli-ari-yemi-son-basvuru-24-aralik-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-22T20:12:00+03:00",
+      "motif": "kovan",
+      "baslik": "Kocaeli'de arıcılara yüzde 50 hibeli arı yemi: Başvurular 24 Aralık'ta kapanıyor",
+      "manset": "Arı yemine \"yüzde 50\" hibe",
+      "ozet": "Kocaeli Büyükşehir Belediyesi, Arıcılığı Geliştirme Projesi kapsamında yetiştiricilere yarı fiyatına arı yemi veriyor. Destek, kışın doğal besin kaynakları azaldığında kolonilerin güçlü kalmasını ve ilkbahara sağlıklı arılarla girilmesini amaçlıyor. Başvurular 24 Aralık Perşembe günü mesai bitimine kadar Büyükşehir Belediyesi Muhtarlık İşleri Dairesi Başkanlığı binasında alınıyor ve güncel 2026 Arıcılık Kayıt Sistemi (AKS) belgesi isteniyor. Verilecek yem miktarı kovan sayısına göre belirleniyor; başvuru ve ödemesini tamamlayan arıcılar yemlerini teslim almaya başladı. Üreticiler başvurularını belediyenin KODİTAP mobil uygulamasından da takip edebiliyor.",
+      "neYapmali": "Kocaeli'deki arıcılar güncel 2026 AKS belgeleriyle 24 Aralık mesai bitimine kadar Büyükşehir Belediyesi Muhtarlık İşleri Dairesi Başkanlığı'na başvurmalı; başvuru durumunu KODİTAP uygulamasından izleyebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kocaeli-haberleri/aricilara-yuzde-50-hibeli-ari-yemi-destegi-son-tarih-24-aralik-1000018028"
+        }
+      ],
+      "gorsel": "assets/ajans/kocaeli-aricilara-yuzde-50-hibeli-ari-yemi-son-basvuru-24-aralik-2026.jpg",
+      "gorselKucuk": "assets/ajans/kocaeli-aricilara-yuzde-50-hibeli-ari-yemi-son-basvuru-24-aralik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "adana-kozan-seralarda-domates-hasadi-don-nobeti-15-ton-2026",
       "kategori": "Bitkisel Üretim",
@@ -3586,46 +3627,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "mus-ovasi-camurlu-tarlalarda-pancar-sokumu-iki-ayi-asti-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-05",
-      "eklenme": "2026-12-05T20:08:00+03:00",
-      "motif": "pancar",
-      "baslik": "Muş Ovası'nda sağanak tarlaları göle çevirdi, pancar sökümü iki ayı aştı",
-      "manset": "Pancar hasadı \"iki aydır\" çamurda",
-      "ozet": "Muş Ovası'nda süren yağışlar şeker pancarı tarlalarını su ve çamurla kapladı; uzaktan bakıldığında araziler çeltik tarlasını andırıyor. Normalde 15-20 günde biten söküm bu yıl iki ayı geçti. İş makinelerinin giremediği parsellerde üreticiler pancarı elle ve imece usulüyle çıkarıyor. Üretici Abdullah Balkaya, tarlada hâlâ 400-500 ton pancarlarının beklediğini ve 50 dönümün daha sökülmeyi beklediğini anlattı.",
-      "neYapmali": "Söküm ve teslimde gecikme yaşayan üreticiler, kantar ve teslim takvimi için bağlı oldukları şeker fabrikası bölge şefliğiyle görüşmeli; ürün kaybı varsa ilçe tarım müdürlüğüne bildirmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mus-haberleri/musta-pancar-tarlalari-pirinc-tarlasini-andiriyor-526813987"
-        }
-      ],
-      "gorsel": "assets/iha/mus-ovasi-camurlu-tarlalarda-pancar-sokumu-iki-ayi-asti-2026.jpg",
-      "gorselKucuk": "assets/iha/mus-ovasi-camurlu-tarlalarda-pancar-sokumu-iki-ayi-asti-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "aydin-efeler-dalama-hayvan-pazari-6-aralikta-aciliyor-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-05",
-      "eklenme": "2026-12-05T20:07:00+03:00",
-      "motif": "sut",
-      "baslik": "Aydın'da Dalama Hayvan Pazarı pazar sabahı yeniden açılıyor",
-      "manset": "Küpesiz hayvan \"pazara giremez\"",
-      "ozet": "Aydın'ın Efeler ilçesindeki Dalama Hayvan Pazarı, 6 Aralık Pazar günü saat 06.00'da yeniden hizmet vermeye başlayacak. Açılış, Aydın Kasaplar ve Celepler Odası'nın duyurusuyla ilan edildi. Pazara yalnızca küpeli ve evrakı tam hayvanlar alınacak. Kural hem büyükbaş hem küçükbaş hayvanlar için geçerli olacak.",
-      "neYapmali": "Hayvan getirecek üreticiler küpelerin takılı olduğunu ve hayvan pasaportu ile sevk belgelerinin yanlarında bulunduğunu önceden kontrol etmeli; eksik evrak için ilçe tarım müdürlüğüne başvurmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/dalama-hayvan-pazari-6-aralikta-aciliyor-526789789"
-        }
-      ],
-      "gorsel": "assets/iha/aydin-efeler-dalama-hayvan-pazari-6-aralikta-aciliyor-2026.jpg",
-      "gorselKucuk": "assets/iha/aydin-efeler-dalama-hayvan-pazari-6-aralikta-aciliyor-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "rize-palamut-bollugu-hamsi-tezgaha-gelmedi-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-04",
@@ -4383,6 +4384,12 @@
     }
   ],
   "takvim": [
+    {
+      "tarih": "2026-12-24",
+      "baslik": "Kocaeli'de yüzde 50 hibeli arı yemi başvurusu son gün",
+      "kapsam": "Kocaeli",
+      "haber": "kocaeli-aricilara-yuzde-50-hibeli-ari-yemi-son-basvuru-24-aralik-2026"
+    },
     {
       "tarih": "2026-12-25",
       "baslik": "Gaziantep Akıllı Meyve Sebze Hali dükkân ön başvurusu son gün",
