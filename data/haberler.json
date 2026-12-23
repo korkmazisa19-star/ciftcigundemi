@@ -73,7 +73,11 @@
           "ad": "Tarım ve Orman Bakanlığı Gıda ve Kontrol Genel Müdürlüğü",
           "url": "https://www.tarimorman.gov.tr/GKGM/Haber/789/Turk-Gida-Kodeksi-Gida-Etiketleme-Ve-Tuketicileri-Bilgilendirme-Yonetmeliginde-Degisiklik-Yapilmistir"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/yumurta-etiketinde-koy-dogal-gezen-tavuk-ifadesi-1-ocak-2027de-bitiyor.jpg",
+      "gorselKucuk": "assets/ajans/yumurta-etiketinde-koy-dogal-gezen-tavuk-ifadesi-1-ocak-2027de-bitiyor-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/yumurta-etiketinde-koy-dogal-gezen-tavuk-ifadesi-1-ocak-2027de-bitiyor.mp4"
     },
     {
       "id": "sivas-430-ureticiye-sac-sivat-merada-suya-erisim-2026",
@@ -90,7 +94,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/sivas-haberleri/sivasta-430-ureticiye-sac-sivat-dagitildi-1000018989"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/sivas-430-ureticiye-sac-sivat-merada-suya-erisim-2026.jpg",
+      "gorselKucuk": "assets/ajans/sivas-430-ureticiye-sac-sivat-merada-suya-erisim-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "tkdk-ipard-iii-13-cagri-yuzde-60-70-hibe-son-basvuru-19-subat-2027",
