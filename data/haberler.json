@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-23T15:17:00+03:00",
+  "guncelleme": "2026-12-23T20:23:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "yumurta-etiketinde-koy-dogal-gezen-tavuk-ifadesi-1-ocak-2027de-bitiyor",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-23",
+      "eklenme": "2026-12-23T20:23:00+03:00",
+      "motif": "para",
+      "baslik": "Yumurta ambalajlarında \"köy\", \"doğal\" ve \"gezen tavuk\" dönemi 1 Ocak 2027'de bitiyor",
+      "manset": "Ambalajda \"köy yumurtası\" bitiyor",
+      "ozet": "Gıda etiketleme yönetmeliğinde 2024'te yapılan değişiklikler için tanınan uyum süresi 31 Aralık 2026'da doluyor. Türkiye Yumurta Üreticileri Merkez Birliği (YUM-BİR) Başkanı İbrahim Afyon, 1 Ocak 2027'den itibaren yumurta etiketlerinde ve beyanlarda \"köy\", \"doğal\" ya da \"gezen tavuk\" gibi nitelemelerin yer almayacağını AA'ya anlattı. Afyon, açık renkli kabuğun ırktan kaynaklandığını, bu tür yumurtaların pazarlarda \"köy yumurtası\" diye yüksek fiyata satılarak tüketicinin yanıltıldığını söyledi. Etiket kullanılmayan pazar satışlarının tespitinin zor olduğunu belirten Afyon, Bakanlıktan denetimlerde kümes kapasite raporlarının da istenmesini ve üretilen hayvan sayısını aşan satışların çapraz denetimle araştırılmasını beklediklerini ifade etti.",
+      "neYapmali": "Ambalajlı yumurta satan üreticiler, 1 Ocak 2027'den önce etiket ve kolilerdeki \"köy\", \"doğal\", \"gezen tavuk\" gibi ifadeleri yönetmeliğe göre gözden geçirmeli; tereddütte kalanlar il tarım ve orman müdürlüğünün gıda kontrol birimine danışabilir.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-yum-bir-baskani-afyon-yumurtada-yaniltici-20553212/"
+        },
+        {
+          "ad": "Tarım ve Orman Bakanlığı Gıda ve Kontrol Genel Müdürlüğü",
+          "url": "https://www.tarimorman.gov.tr/GKGM/Haber/789/Turk-Gida-Kodeksi-Gida-Etiketleme-Ve-Tuketicileri-Bilgilendirme-Yonetmeliginde-Degisiklik-Yapilmistir"
+        }
+      ]
+    },
+    {
+      "id": "sivas-430-ureticiye-sac-sivat-merada-suya-erisim-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-23",
+      "eklenme": "2026-12-23T20:22:00+03:00",
+      "motif": "sut",
+      "baslik": "Sivas'ta hayvanların merada suya ulaşması için 430 üreticiye sac sıvat dağıtıldı",
+      "manset": "Meraya \"430\" sıvat",
+      "ozet": "Sivas İl Özel İdaresi Tarımsal Hizmetler Müdürlüğü, kırsal altyapıyı güçlendirme projesi kapsamında aldığı 430 sac sıvatı düzenlenen törenle üreticilere teslim etti. Sıvatlar, meradaki hayvanların suya daha kolay ulaşması için kullanılacak. Törende konuşan İl Özel İdaresi Genel Sekreteri Halil İbrahim Yeşilyurt, hayvanların merada yeterli su içmesinin et ve süt verimini artırdığını söyledi. Sivas Valisi Oktay Çağatay ise gıda teminin giderek önem kazandığını belirterek üreticilere desteğin süreceğini ifade etti; sıvatları üreticilere Vali Çağatay teslim etti.",
+      "neYapmali": "Sivas'ta mera hayvancılığı yapan ve benzer altyapı desteğinden yararlanmak isteyen üreticiler, sonraki dağıtımlar için İl Özel İdaresi Tarımsal Hizmetler Müdürlüğü ile muhtarlıklar ve Sivas Ziraat Odası aracılığıyla bilgi alabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sivas-haberleri/sivasta-430-ureticiye-sac-sivat-dagitildi-1000018989"
+        }
+      ]
+    },
     {
       "id": "tkdk-ipard-iii-13-cagri-yuzde-60-70-hibe-son-basvuru-19-subat-2027",
       "kategori": "Hibe",
@@ -3568,46 +3606,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "canakkale-biga-20-bugday-cesidi-demonstrasyon-ekimi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-06",
-      "eklenme": "2026-12-06T23:09:00+03:00",
-      "motif": "bugday",
-      "baslik": "Biga'da 20 buğday çeşidi yan yana ekildi: Bölgeye en uygun tohum tarlada belirlenecek",
-      "manset": "Aynı tarlada \"20 çeşit\" buğday",
-      "ozet": "Çanakkale İl Tarım ve Orman Müdürlüğü, Biga ilçesinde buğday çeşitlerini karşılaştırmak için bir demonstrasyon tarlası kurdu. Trakya, Ege ve Sakarya'daki tarımsal araştırma enstitülerinden getirilen, bölgenin iklimine uygun ve yüksek verim potansiyeli taşıyan 20 farklı çeşidin tohumu aynı sahada toprağa verildi. Ekim, il ve ilçe müdürlüğü teknik ekiplerinin gözetiminde, üretici ile sanayiciyi bir araya getiren bir iş birliği modeliyle yapıldı. Çalışmayla Çanakkale'nin toprak ve iklim koşullarında en iyi sonuç veren çeşitlerin belirlenmesi ve çiftçinin tohum seçimine yol gösterilmesi amaçlanıyor.",
-      "neYapmali": "Bölgede buğday eken üreticiler, gelecek sezon tohum tercihi öncesinde Biga İlçe Tarım ve Orman Müdürlüğü'nden demonstrasyon sahasındaki çeşitlerin gelişimini ve hasat sonuçlarını takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/canakkale-haberleri/20-farkli-cesitten-olusan-bugday-cesit-demonstrasyonu-canakkalede-kuruldu-527263025"
-        }
-      ],
-      "gorsel": "assets/iha/canakkale-biga-20-bugday-cesidi-demonstrasyon-ekimi-2026.jpg",
-      "gorselKucuk": "assets/iha/canakkale-biga-20-bugday-cesidi-demonstrasyon-ekimi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adana-tufanbeyli-koy-urunleri-pazari-araci-olmadan-satis-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-06",
-      "eklenme": "2026-12-06T23:08:00+03:00",
-      "motif": "sera",
-      "baslik": "Tufanbeyli'de köylü üretici tezgâhını kendi kuruyor: Fasulyeden tarhanaya aracısız satış",
-      "manset": "Tarladan tezgâha \"aracısız\"",
-      "ozet": "Adana'nın Tufanbeyli ilçesinde köylerden gelen üreticiler, yetiştirdikleri sebze ve meyveyi ve evde hazırladıkları yöresel gıdaları Köy Ürünleri Pazarı'nda doğrudan tüketiciye satıyor. Tezgâhlarda taze ürünlerin yanında tarhana ve erişte gibi ev yapımı ürünler de yer alıyor. Pınarlar Mahallesi'nden Mehmet Tokdemir, eşiyle birlikte kabak çekirdeği, ay çekirdeği ve Tufanbeyli beyaz fasulyesi satıyor. Tokdemir, pazarın yanı sıra farklı şehirlerden gelen siparişleri kargoyla gönderdiklerini anlatıyor.",
-      "neYapmali": "Ürününü aracısız satmak isteyen üreticiler, köy ürünleri pazarında tezgâh açma koşullarını ilçe belediyesinden öğrenebilir; kargo satışlarında ev yapımı gıdalar için gerekli kayıt ve belgeleri ilçe tarım ve orman müdürlüğüne sorabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/tufanbeylide-koylu-ureticiler-urunlerini-aracisiz-tuketiciyle-bulusturuyor-527162356"
-        }
-      ],
-      "gorsel": "assets/iha/adana-tufanbeyli-koy-urunleri-pazari-araci-olmadan-satis-2026.jpg",
-      "gorselKucuk": "assets/iha/adana-tufanbeyli-koy-urunleri-pazari-araci-olmadan-satis-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-06",
@@ -4436,6 +4434,12 @@
       "baslik": "Bereketli Sürüler damızlık koyun-koç başvurusu son gün",
       "kapsam": "Denizli",
       "haber": "denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026"
+    },
+    {
+      "tarih": "2026-12-31",
+      "baslik": "Yumurta etiketlerinde \"köy\", \"doğal\" ifadeleri için uyum süresi sonu",
+      "kapsam": "Türkiye geneli",
+      "haber": "yumurta-etiketinde-koy-dogal-gezen-tavuk-ifadesi-1-ocak-2027de-bitiyor"
     },
     {
       "tarih": "2027-01-05",
