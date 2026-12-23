@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-23T12:15:00+03:00",
+  "guncelleme": "2026-12-23T15:17:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,51 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "tkdk-ipard-iii-13-cagri-yuzde-60-70-hibe-son-basvuru-19-subat-2027",
+      "kategori": "Hibe",
+      "tarih": "2026-12-23",
+      "eklenme": "2026-12-23T15:17:00+03:00",
+      "motif": "para",
+      "baslik": "TKDK IPARD III 13. çağrı yayımlandı: Kırsal yatırımlara yüzde 60-70 hibe, başvurular 12 Ocak'ta başlıyor",
+      "manset": "Kırsala \"yüzde 70\" hibe kapısı",
+      "ozet": "Tarım ve Kırsal Kalkınmayı Destekleme Kurumu (TKDK), IPARD III Programı'nın 13. başvuru çağrı ilanını 18 Aralık 2026'da yayımladı. Çağrı, Çiftlik Faaliyetlerinin Çeşitlendirilmesi ve İş Geliştirme (M7) tedbirini kapsıyor ve 81 ilden proje kabul edilecek. Tıbbi-aromatik ve süs bitkileri, mantar, fide-fidancılık gibi kapalı ortamda üretim, arıcılık ürünlerinin işlenip paketlenmesi, zanaatkârlık, su ürünleri yetiştiriciliği, makine parkları ve yenilenebilir enerji yatırımları destekleniyor. Uygun harcamaların yüzde 60-70'i geri ödemesiz karşılanacak, proje başına uygun harcama üst sınırı 500 bin avro; toplam destek bütçesi 52 milyon avro olarak açıklandı. Başvurular 12 Ocak 2027 saat 09.00'da başlayıp 19 Şubat 2027 saat 18.00'de sona erecek.",
+      "neYapmali": "Yatırım düşünen üreticiler ve girişimciler, çağrı rehberini TKDK'nın sitesinden indirip uygun harcama kalemlerini şimdiden incelemeli; proje hazırlığı ve evrak için TKDK il koordinatörlüğüne danışabilir. Son gün yoğunluğuna kalmamak için başvuruyu 19 Şubat'tan önce tamamlamak gerekir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/diyarbakir-haberleri/tkdkdan-kirsal-kalkinmaya-yuzde-60-70-hibe-destegi-13-cagri-ilani-yayimlandi-1000018719"
+        },
+        {
+          "ad": "Ekonomi Gazetesi",
+          "url": "https://www.ekonomigazetesi.com/ekonomi/ipardda-13-basvuru-donemi-basladi-52-milyon-euro-hibe-saglanacak-94865"
+        }
+      ],
+      "gorsel": "assets/ajans/tkdk-ipard-iii-13-cagri-yuzde-60-70-hibe-son-basvuru-19-subat-2027.jpg",
+      "gorselKucuk": "assets/ajans/tkdk-ipard-iii-13-cagri-yuzde-60-70-hibe-son-basvuru-19-subat-2027-k.jpg",
+      "gorselKaynak": "Görsel: TKDK (İHA)"
+    },
+    {
+      "id": "samsun-manda-calistayi-delta-sutu-sagilamiyor-oka-200-milyon-tl-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-23",
+      "eklenme": "2026-12-23T15:16:00+03:00",
+      "motif": "sut",
+      "baslik": "Samsun'da manda çalıştayı: Deltadaki mandaların sütü sağılamıyor, OKA 200 milyon TL'lik program hazırlıyor",
+      "manset": "Manda çok, süt \"yok\"",
+      "ozet": "Türkiye'nin en çok mandasına sahip ili Samsun'da, manda ürünlerinden daha fazla gelir elde etmenin yollarını aramak için Manda Değer Zinciri Çalıştayı yapıldı. OKA'nın desteklediği ve Samsun İli Damızlık Manda Yetiştiricileri Birliği'nin yürüttüğü proje kapsamındaki toplantıda, Kızılırmak Deltası'nda yılda 6 ila 10 bin manda barındığı ancak hayvanlar yılın sekiz ayı açıkta kaldığı için sütün yeterince sağılamadığı dile getirildi. İl Tarım ve Orman Müdürü Kemal Yılmaz, manda eti ve sütünün avantajlarına rağmen hedeflenen noktaya ulaşılamadığını söyledi. OKA Genel Sekreteri Mehlika Dicle ise çalıştaydan çıkacak proje fikirlerine destek olmak için önümüzdeki yıl yaklaşık 200 milyon TL'lik bir mali destek programı ilan edileceğini açıkladı.",
+      "neYapmali": "Samsun ve çevresindeki manda yetiştiricileri, OKA'nın açacağı mali destek programının duyurusunu ajansın sitesinden takip edebilir; birlik ya da bireysel başvuru için Samsun İli Damızlık Manda Yetiştiricileri Birliği ile il tarım ve orman müdürlüğünden bilgi alabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/samsunun-manda-potansiyeli-katma-degere-donusecek-1000018672"
+        }
+      ],
+      "gorsel": "assets/ajans/samsun-manda-calistayi-delta-sutu-sagilamiyor-oka-200-milyon-tl-2026.jpg",
+      "gorselKucuk": "assets/ajans/samsun-manda-calistayi-delta-sutu-sagilamiyor-oka-200-milyon-tl-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/samsun-manda-calistayi-delta-sutu-sagilamiyor-oka-200-milyon-tl-2026.mp4"
+    },
     {
       "id": "bilecik-osmaneli-ayva-kilosu-250-liradan-30-80-liraya-dustu-2026",
       "kategori": "Piyasa",
@@ -3563,26 +3608,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "turuncu-kod-6-il-sel-kar-tipi-uyarisi-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-12-06",
-      "eklenme": "2026-12-06T20:10:00+03:00",
-      "motif": "don",
-      "baslik": "Altı ile turuncu kodlu uyarı: Sel, tipi ve don riskine karşı tedbir çağrısı",
-      "manset": "\"Turuncu kod\" verilen 6 il hangileri?",
-      "ozet": "Meteoroloji Genel Müdürlüğü, yurdun birçok bölgesi için kuvvetli yağmur ve yer yer yoğun kar yağışı, Marmara'nın kuzeydoğusu için de kuvvetli rüzgâr uyarısı yayımladı. İçişleri Bakanı Mustafa Çiftçi, 6 Aralık akşamı yaptığı paylaşımda turuncu kodla uyarı verilen illerin Düzce, Ordu, Giresun, Erzincan, Malatya ve Bingöl olduğunu duyurdu. Bakan, bu illerde yaşayanlardan sel, su baskını, tipi, buzlanma ve don riskine karşı azami dikkat göstermelerini istedi. Vatandaşlardan AFAD ve ilgili kurumların uyarılarını takip etmeleri istendi.",
-      "neYapmali": "Dere yataklarına yakın ahır, ağıl ve depolardaki hayvanları ve ürünleri güvenli yere alın, seraların örtü ve gergilerini kontrol edin. Güncel uyarıları MGM ve AFAD'ın resmî kanallarından takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ankara-haberleri/bakan-ciftciden-turuncu-kodla-uyarilan-6-ile-tedbir-cagrisi-527298163"
-        }
-      ],
-      "gorsel": "assets/iha/turuncu-kod-6-il-sel-kar-tipi-uyarisi-2026.jpg",
-      "gorselKucuk": "assets/iha/turuncu-kod-6-il-sel-kar-tipi-uyarisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-06",
@@ -3602,26 +3627,6 @@
       "gorselKucuk": "assets/iha/karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026.mp4"
-    },
-    {
-      "id": "gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-06",
-      "eklenme": "2026-12-06T15:07:00+03:00",
-      "motif": "elma",
-      "baslik": "Gümüşhane'de unutulmaya yüz tutan elma çeşitleri aşıyla yeniden çoğaltılıyor",
-      "manset": "24 çeşidin \"17'si\" hâlâ yaşıyor",
-      "ozet": "Bir dönem 24 çeşit elma ve 32 çeşit armudun yetiştiği Gümüşhane'de yerel meyve mirasını korumak için çalışma başlatıldı. Gümüşhane Ticaret ve Sanayi Odası, Osmanlı sarayında da sevildiği bilinen sarı ve yeşil göbek elması için coğrafi işaret başvurusu yaptı. Kentteki bazı üreticiler, yaklaşık 300 ağaçlı bahçelerde yabani elma ağaçlarına aşı yaparak göbek, gelin, misket ve İngiliz elması gibi yerel çeşitleri çoğaltıyor. İHA'ya konuşan Engin Doğru, eski 24 çeşidin 16-17'sinin bugün hâlâ bulunduğunu, ancak bahçelerin zamanla yerini yapılaşmaya bıraktığını anlattı.",
-      "neYapmali": "Yerel elma çeşidi yetiştiren üreticiler aşı kalemi ve fidan temini için il tarım ve orman müdürlüğüne danışabilir; coğrafi işaret sürecini Gümüşhane TSO'dan takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/gumushane-haberleri/24-cesit-elmanin-yetistigi-gumushane-eski-unune-kavusmak-istiyor-527145758"
-        }
-      ],
-      "gorsel": "assets/iha/gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026.jpg",
-      "gorselKucuk": "assets/iha/gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bursa-inegol-saripinar-samanlik-yangini-2026",
@@ -4437,6 +4442,12 @@
       "baslik": "Çobanlık (sürü yöneticisi) desteği başvurusu son gün",
       "kapsam": "Erzincan",
       "haber": "erzincan-cobanlik-destegi-2026-basvuru-5-ocak-2027"
+    },
+    {
+      "tarih": "2027-02-19",
+      "baslik": "TKDK IPARD III 13. çağrı (M7) son başvuru",
+      "kapsam": "Türkiye geneli",
+      "haber": "tkdk-ipard-iii-13-cagri-yuzde-60-70-hibe-son-basvuru-19-subat-2027"
     },
     {
       "tarih": "2027-04-30",
