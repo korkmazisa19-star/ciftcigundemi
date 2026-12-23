@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/bilecik-haberleri/gecen-yil-donun-vurdugu-ayvada-bu-yilki-rekolte-sasirtti-1000018374"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/bilecik-osmaneli-ayva-kilosu-250-liradan-30-80-liraya-dustu-2026.jpg",
+      "gorselKucuk": "assets/ajans/bilecik-osmaneli-ayva-kilosu-250-liradan-30-80-liraya-dustu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/bilecik-osmaneli-ayva-kilosu-250-liradan-30-80-liraya-dustu-2026.mp4"
     },
     {
       "id": "mugla-koycegiz-ipekbocegi-ureticilerine-151-bin-aski-aparati-2026",
@@ -90,7 +94,10 @@
           "ad": "İHA (Mersin Haber)",
           "url": "https://www.mersinhaber.com/haber-koycegizde-ipekbocegi-ureticilerine-ekipman-destegi-mugla/879730"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/mugla-koycegiz-ipekbocegi-ureticilerine-151-bin-aski-aparati-2026.jpg",
+      "gorselKucuk": "assets/ajans/mugla-koycegiz-ipekbocegi-ureticilerine-151-bin-aski-aparati-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kilis-musabeyli-kaybolan-30-kucukbas-jandarma-dron-buldu-2026",
