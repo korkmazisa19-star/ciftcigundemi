@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-23T08:14:00+03:00",
+  "guncelleme": "2026-12-23T12:15:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "bilecik-osmaneli-ayva-kilosu-250-liradan-30-80-liraya-dustu-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-23",
+      "eklenme": "2026-12-23T12:15:00+03:00",
+      "motif": "ayva",
+      "baslik": "Geçen yıl dondan 250 liraya çıkan Osmaneli ayvası, bol rekolteyle 30-80 lira bandına indi",
+      "manset": "Ayva \"250 liradan\" 30'a indi",
+      "ozet": "Bilecik'in Osmaneli ilçesinde yetişen ve sofralık tüketimin yanında lokum, pekmez ve reçelde de kullanılan 'ekmek ayvası', geçen yıl don nedeniyle kilosu 250 liraya kadar çıkmıştı. Bu yıl verimin yüksek olmasıyla fiyat, büyüklüğe göre kilo başına 30, 50 ve 80 lira seviyesine geriledi. Ürünün önemli kısmı Almanya, İngiltere, Hollanda ve Belçika başta olmak üzere Avrupa'ya gönderiliyor; geçen yıl ise ihracat neredeyse durmuştu. D650 kara yolu üzerinde meyve satan Rıdvan Koştur, bu yıl da don olduğunu ancak yalnızca meyve uçlarında lekelenmeye yol açtığını, miktarda kayıp yaşanmadığını söyledi. Düşen fiyatlar ise üreticiyi memnun etmedi.",
+      "neYapmali": "Ayva üreticileri ürünü boy ve kaliteye göre ayırarak satışa sunmalı; lekeli ürünler için pekmez, reçel ve lokum gibi işleme kanallarını değerlendirmek kaybı azaltabilir. İhracat bağlantıları için ilçe tarım müdürlüğü ve ziraat odasından bilgi alınabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bilecik-haberleri/gecen-yil-donun-vurdugu-ayvada-bu-yilki-rekolte-sasirtti-1000018374"
+        }
+      ]
+    },
+    {
+      "id": "mugla-koycegiz-ipekbocegi-ureticilerine-151-bin-aski-aparati-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-22",
+      "eklenme": "2026-12-23T12:14:00+03:00",
+      "motif": "para",
+      "baslik": "Köyceğiz'de ipekböceği üreticilerine yüzde 75 hibeli ekipman: 151 bin askı aparatı dağıtıldı",
+      "manset": "İpekböceğine \"yüzde 75\" hibeli ekipman",
+      "ozet": "Muğla İl Tarım ve Orman Müdürlüğü, 'Kırsaldan İpeğe Sürdürülebilir Değer Projesi' kapsamında Köyceğiz'in Pınar Mahallesi'ndeki ipekböceği üreticilerine ekipman dağıttı. Toplam bütçesi 1 milyon 333 bin 500 lira olan projede 151 bin askı aparatı ile 150 sıcaklık ve nem ölçer teslim edildi; maliyetin yüzde 75'ini Bakanlık, yüzde 25'ini üretici karşılıyor. İl Müdürü Seyfettin Baydar, 2026'da ilde 157 üreticiye yaklaşık 17,3 milyon liralık destek verildiğini, yaş koza desteğinin kilo başına 1.100 liradan 1.500 liraya çıktığını ve kadın ile genç üreticilere 600 lira ek ödemeyle bu tutarın 2.100 liraya ulaştığını belirtti. Üç yıl sürecek projenin ilk yılı ekipman, sonraki iki yılı teknik destek aşaması olacak.",
+      "neYapmali": "İpekböceği yetiştirmek isteyen üreticiler kutu ve koza destekleri ile proje koşulları için il ya da ilçe tarım ve orman müdürlüğüne, kuluçka ve kullanım bilgisi için Kozabirlik'e başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/mugla-haberleri/koycegizde-ipekbocegi-ureticilerine-ekipman-destegi-1000017974"
+        },
+        {
+          "ad": "İHA (Mersin Haber)",
+          "url": "https://www.mersinhaber.com/haber-koycegizde-ipekbocegi-ureticilerine-ekipman-destegi-mugla/879730"
+        }
+      ]
+    },
     {
       "id": "kilis-musabeyli-kaybolan-30-kucukbas-jandarma-dron-buldu-2026",
       "kategori": "Hayvancılık",
@@ -3576,46 +3614,6 @@
       ],
       "gorsel": "assets/iha/gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026.jpg",
       "gorselKucuk": "assets/iha/gumushane-24-cesit-elma-gobek-elmasi-cografi-isaret-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzincan-yillik-55-milyon-alabalik-yavrusu-3132-ton-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-06",
-      "eklenme": "2026-12-06T15:06:00+03:00",
-      "motif": "balik",
-      "baslik": "Erzincan'ın 16 tesisi yılda 55 milyon alabalık yavrusu yetiştiriyor",
-      "manset": "Yılda \"55 milyon\" yavru balık",
-      "ozet": "Erzincan'da su kaynakları üzerine kurulu 16 tesiste yılda 3 bin 132 ton alabalık ve 55 milyon 150 bin alabalık yavrusu üretiliyor. Sakaltutan bölgesindeki tesislerde yavru üretiminin yanında somon yetiştiriciliği ve genetik çalışmalar da yapılıyor. İşletmeyi üçüncü kuşak olarak yürüten Ozaner Akpolat, kuluçkahanede yaklaşık 10 gramda büyütülen balıkların barajlardan sonra Karadeniz'deki deniz çiftliklerine aktarıldığını söyledi. Akpolat'a göre üretimin yaklaşık yüzde 90'ı, Karadeniz somonu adıyla Rusya, Çin, Japonya ve Almanya'nın da aralarında bulunduğu yaklaşık 18 ülkeye gidiyor.",
-      "neYapmali": "Su ürünleri yetiştiriciliğine girmek isteyenler proje ve izin süreçleri için il tarım ve orman müdürlüğü su ürünleri birimine başvurabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-yillik-55-milyon-alabalik-yavrusu-uretiliyor-527134864"
-        }
-      ],
-      "gorsel": "assets/iha/erzincan-yillik-55-milyon-alabalik-yavrusu-3132-ton-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-yillik-55-milyon-alabalik-yavrusu-3132-ton-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "izmir-kemalpasa-zeytin-sikim-tesislerinde-10-gun-sira-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-06",
-      "eklenme": "2026-12-06T12:10:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Kemalpaşa'da zeytin sıkım tesisleri gece gündüz çalışıyor: Sıra 10 günü buldu",
-      "manset": "Sıkım için sıra \"10 gün\"",
-      "ozet": "İzmir'in Kemalpaşa ilçesinde bu yıl zeytinin var yılına denk gelmesi, yağ fabrikalarında uzun kuyruklara yol açtı. Günde 90 ile 100 ton zeytin işleyen tesisler 24 saat çalışmasına rağmen talebe yetişemiyor ve üreticilere 10 gün sonrasına sıra veriliyor. Tesis işletmecisi Hasan Bayraktar, ilçede benzer bir yoğunluğun en son 1981'de görüldüğünü söyledi. Zeytinyağının kilosu 250 liradan satılırken bir üretici 6 kilo zeytinden 1 kilo yağ aldığını, fiyatın 200 ile 250 lira arasında değiştiğini anlattı.",
-      "neYapmali": "Zeytinini henüz sıktırmamış üreticiler tesislerden önceden sıra almalı ve bekleme süresince zeytini çuval yerine kasalarda, serin ve havadar bir yerde tutmalı. Uzun bekleyen zeytin kızışıp yağın kalitesini düşürebileceği için hasat zamanını sıra tarihine göre planlamak yararlı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/izmir-haberleri/izmirde-zeytinyagi-fabrikalarinda-yogunluk-527165544"
-        }
-      ],
-      "gorsel": "assets/iha/izmir-kemalpasa-zeytin-sikim-tesislerinde-10-gun-sira-2026.jpg",
-      "gorselKucuk": "assets/iha/izmir-kemalpasa-zeytin-sikim-tesislerinde-10-gun-sira-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
