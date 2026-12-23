@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-23T20:23:00+03:00",
+  "guncelleme": "2026-12-23T23:16:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,47 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "istanbul-market-etiket-denetimi-1-milyar-lira-idari-yaptirim-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-23",
+      "eklenme": "2026-12-23T23:14:00+03:00",
+      "motif": "para",
+      "baslik": "Yılbaşı öncesi market denetimi: İstanbul'da etiket cezası 1 milyar liraya yaklaştı",
+      "manset": "Etiket cezası \"1 milyar lira\"!",
+      "ozet": "Ticaret Bakanlığı ekipleri yılbaşı ve asgari ücret artışı öncesinde haksız fiyat artışlarına karşı market denetimlerini sıklaştırdı. İstanbul Ticaret İl Müdürlüğü ekipleri 23 Aralık'ta Eyüpsultan'daki marketlerde meyve, sebze ve et reyonlarındaki fiyat etiketlerini inceledi. İl Müdürü İsmail Menteşe, İstanbul'da yalnızca etiket denetimlerinde yaklaşık 1 milyar liralık idari yaptırım uygulandığını açıkladı. Menteşe, yönetmeliğe aykırı bir etiketin cezasının 5 bin liraya çıktığını ve denetimlerin AVM, gıda toptancıları ve kafeleri de kapsadığını söyledi.",
+      "neYapmali": "Rafta yazan fiyatla kasada ödenen tutar farklıysa fişi saklayıp ALO 175 Tüketici Hattı'na ya da e-Devlet'teki Tüketici Bilgi Sistemi'ne başvurulabilir. Pazara ürün veren üreticiler de etiket ve künye bilgilerini eksiksiz tutmalı.",
+      "kaynaklar": [
+        {
+          "ad": "DHA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-market-denetimlerinde-fiyat-etiketlerine-yaklasik-20553393/"
+        }
+      ],
+      "gorsel": "assets/ajans/istanbul-market-etiket-denetimi-1-milyar-lira-idari-yaptirim-2026.jpg",
+      "gorselKucuk": "assets/ajans/istanbul-market-etiket-denetimi-1-milyar-lira-idari-yaptirim-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: DHA",
+      "video": "assets/video/istanbul-market-etiket-denetimi-1-milyar-lira-idari-yaptirim-2026.mp4"
+    },
+    {
+      "id": "kars-eksi-19da-hayvan-pazari-il-muduru-ureticiyi-dinledi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-23",
+      "eklenme": "2026-12-23T23:13:00+03:00",
+      "motif": "sut",
+      "baslik": "Kars'ta eksi 19 derecede hayvan pazarı: İl müdürü üreticilerin sorunlarını dinledi",
+      "manset": "Eksi 19'da pazar \"durmadı\"",
+      "ozet": "Kars'ta termometreler sıfırın altında 19 dereceyi gösterirken Kars Hayvan Pazarı'nda alım satım sürdü. Tarım ve Orman İl Müdürü Enver Aydın 23 Aralık'ta pazarı gezerek üretici ve yetiştiricilerle tek tek görüştü. Ziyarette hayvan hareketlerinin kontrolü, pazara gelen hayvanların sağlık takibi ve bulaşıcı hastalıklara karşı denetimler konuşuldu. Aydın, dondurucu soğukta hayvancılık yapan üreticilerin sahadaki zorluklarını not aldı.",
+      "neYapmali": "Pazara hayvan götüren üreticiler küpe ve hayvan hareket belgelerinin eksiksiz olduğundan emin olmalı; soğukta nakil sırasında hayvanları rüzgârdan korumalı. Sorunlar için Kars İl Tarım ve Orman Müdürlüğü'ne başvurulabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-kars-hayvan-pazari-ni-eksi-19-da-ziyaret-eden-20553611/"
+        }
+      ],
+      "gorsel": "assets/ajans/kars-eksi-19da-hayvan-pazari-il-muduru-ureticiyi-dinledi-2026.jpg",
+      "gorselKucuk": "assets/ajans/kars-eksi-19da-hayvan-pazari-il-muduru-ureticiyi-dinledi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "yumurta-etiketinde-koy-dogal-gezen-tavuk-ifadesi-1-ocak-2027de-bitiyor",
       "kategori": "Hayvancılık",
@@ -3562,54 +3603,6 @@
       ],
       "gorsel": "assets/iha/kutahya-324-ariciya-yuzde-50-hibeli-28-ton-ari-yemi-2026.jpg",
       "gorselKucuk": "assets/iha/kutahya-324-ariciya-yuzde-50-hibeli-28-ton-ari-yemi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kar-ve-tipi-11-ilde-egitime-1-gun-ara-2026",
-      "kategori": "Gündem",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-07T08:11:00+03:00",
-      "motif": "para",
-      "baslik": "Kar ve tipi nedeniyle 11 il genelinde okullar bugün tatil, 19 ilde bazı ilçelerde eğitime ara verildi",
-      "manset": "Kar yüzünden \"11 ilde\" okullar tatil",
-      "ozet": "Ülke genelinde etkisini sürdüren kar yağışı ve tipi, 7 Aralık Pazartesi günü eğitimi de durdurdu. İçişleri Bakanlığının duyurusuna göre Bayburt, Düzce, Erzurum, Gümüşhane, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğde ve Sivas'ta il genelinde eğitime bir gün ara verildi. Adana, Adıyaman, Afyonkarahisar, Bitlis, Bolu, Elazığ, Giresun, Kahramanmaraş, Kastamonu ve Kayseri'nin de aralarında bulunduğu 19 ilde ise belirli ilçelerde eğitim ya da taşımalı eğitim yapılmayacak. Niğde'de bazı il yolları da kar ve tipi nedeniyle trafiğe kapatıldı.",
-      "neYapmali": "Yola çıkmadan önce valilik ve Karayolları duyurularını takip edin; kırsalda ahır çatılarındaki kar yükünü kontrol edip hayvanlar için yem ve su stoğunu önceden hazırlayın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ankara-haberleri/11-il-genelinde-ve-19-ilin-bazi-ilcelerinde-egitime-1-gun-sureyle-ara-verildi-527496500"
-        },
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-kar-ve-tipi-nedeniyle-nigde-ciftlik-ve-ciftlik-altunhisar-il-yollarinin-bazi-kesimleri-trafige-kapatildi-527447226"
-        },
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/duzce-haberleri/duzce-zonguldak-yolunda-kar-kalinligi-30-santimetreyi-asti-527441689"
-        }
-      ],
-      "gorsel": "assets/iha/kar-ve-tipi-11-ilde-egitime-1-gun-ara-2026.jpg",
-      "gorselKucuk": "assets/iha/kar-ve-tipi-11-ilde-egitime-1-gun-ara-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mersin-tarsus-paketleme-tesisi-yangini-50-ton-nar-narenciye-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-07T08:10:00+03:00",
-      "motif": "narenciye",
-      "baslik": "Mersin'de narenciye paketleme tesisinde yangın: Soğuk hava depolarındaki 50 ton ürün zarar gördü",
-      "manset": "Depodaki \"50 ton\" meyve yandı",
-      "ozet": "Mersin-Tarsus D-400 kara yolu üzerindeki Bağlarbaşı mevkisinde bulunan bir narenciye paketleme tesisinde gece saatlerinde yangın çıktı. Yangının nedeni henüz bilinmiyor. Tesisin iki soğuk hava deposunda bekletilen toplam 50 ton nar ve narenciye alevlerden zarar gördü. Mersin Büyükşehir Belediyesi itfaiyesi, Tarsus Belediyesine ait sulama aracının da desteğiyle yangını kontrol altına aldı; ekipler soğutma çalışmasını sürdürdü.",
-      "neYapmali": "Ürününü soğuk hava deposunda bekleten üreticiler, depo sahibinin yangın sigortası ve ürün teslim belgelerini kontrol etmeli; kendi ürünleri için de TARSİM ya da işyeri sigortası kapsamını sorgulamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/tarsusta-paketleme-tesisi-yangini-50-ton-nar-ve-narenciye-yandi-527479697"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-tarsus-paketleme-tesisi-yangini-50-ton-nar-narenciye-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-tarsus-paketleme-tesisi-yangini-50-ton-nar-narenciye-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
