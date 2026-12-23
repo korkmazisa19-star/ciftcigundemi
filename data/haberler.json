@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/kilis-haberleri/jandarma-kaybolan-30-kucukbas-hayvani-dron-ile-buldu-1000018018"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/kilis-musabeyli-kaybolan-30-kucukbas-jandarma-dron-buldu-2026.jpg",
+      "gorselKucuk": "assets/ajans/kilis-musabeyli-kaybolan-30-kucukbas-jandarma-dron-buldu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/kilis-musabeyli-kaybolan-30-kucukbas-jandarma-dron-buldu-2026.mp4"
     },
     {
       "id": "bursa-iznik-zeytin-fabrikalarinda-yogunluk-3-gun-hasat-molasi-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/bursa-haberleri/iznikte-zeytin-fabrikalarinda-yogunluk-ureticilere-3-gunluk-hasat-molasi-cagrisi-1000018244"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/bursa-iznik-zeytin-fabrikalarinda-yogunluk-3-gun-hasat-molasi-2026.jpg",
+      "gorselKucuk": "assets/ajans/bursa-iznik-zeytin-fabrikalarinda-yogunluk-3-gun-hasat-molasi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "asgari-ucret-2027-net-36-bin-521-lira-2026",
