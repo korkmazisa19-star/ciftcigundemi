@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-23T23:16:00+03:00",
+  "guncelleme": "2026-12-24T08:15:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "hububat-tohum-miktari-dane-agirligina-gore-her-yil-yeniden-belirlenmeli-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-23",
+      "eklenme": "2026-12-24T08:15:00+03:00",
+      "motif": "bugday",
+      "baslik": "Prof. Dr. Başer uyardı: Buğday ve arpada tohum miktarı her yıl dane ağırlığına göre yeniden hesaplanmalı",
+      "manset": "Her yıl aynı tohum miktarı \"yanlış\"",
+      "ozet": "Tekirdağ Namık Kemal Üniversitesi Ziraat Fakültesi Tarla Bitkileri Bölüm Başkanı Prof. Dr. İsmet Başer, hububat ekiminde dekara atılacak tohum miktarının alışkanlıkla değil, tohumun dane ağırlığına göre belirlenmesi gerektiğini söyledi. Başer'e göre bin dane ağırlığı 35 gram olan bir çeşitle 45 gram olan başka bir çeşidi aynı kiloda ekmek, tarladaki bitki sıklığını bozuyor. Kurak ya da yağışlı geçen yıllardan sonra elde edilen tohumun iriliği değişebildiği için aynı çeşitte bile miktarın her sezon yeniden hesaplanması gerekiyor. Başer, ekim planlamasında kuraklığın yanında soğuk, hastalık, zararlı ve verim etkenlerinin de birlikte değerlendirilmesini önerdi. Açıklamalar 23 Aralık'ta AA'ya yapıldı.",
+      "neYapmali": "Ekimden önce elinizdeki tohum partisinin bin dane ağırlığını öğrenin (tohum firmasının etiketinden ya da il/ilçe tarım müdürlüğünden) ve dekara atacağınız miktarı buna göre ayarlayın; geçen yılın miktarını olduğu gibi tekrarlamayın.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-baser-dane-agirligi-degisen-hububat-tohumunda-20552755/"
+        }
+      ]
+    },
+    {
+      "id": "duzce-kestane-kabagi-uretiminde-turkiye-birincisi-9-bin-682-ton-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-23",
+      "eklenme": "2026-12-24T08:14:00+03:00",
+      "motif": "sera",
+      "baslik": "Düzce, 9 bin 682 tonluk kestane kabağı üretimiyle Türkiye'de ilk sırada",
+      "manset": "Kestane kabağında Türkiye \"birincisi\"",
+      "ozet": "Düzce İl Tarım ve Orman Müdürü Esra Uzun, Düzce Üniversitesi Ziraat Fakültesi'nin konferans serisinde öğrencilere kentin tarım verilerini anlattı. Uzun'un aktardığına göre Düzce, yılda 9 bin 682 ton kestane kabağı üretimiyle Türkiye birincisi; 2 bin 565 ton kara yaprak lahanayla da yedinci sırada. 74 bin hektar tarım alanına sahip kentte yılda 102 bin 71 ton fındık üretiliyor, il 17 coğrafi işaretli ürünüyle 55 ülkeye ihracat yapıyor. Uzun, parçalı arazi yapısı, sınırlı sulanabilir alan, iklim kaynaklı afetler ve istilacı zararlıları kentin başlıca tarımsal sorunları olarak sıraladı.",
+      "neYapmali": "Düzce'de kestane kabağı ya da kara lahana üreten çiftçiler, sulama, hibe ve istilacı zararlılarla mücadele destekleri için il/ilçe tarım ve orman müdürlüğüyle görüşebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-duzce-nin-kestane-kabaginda-turkiye-birincisi-20553916/"
+        }
+      ]
+    },
     {
       "id": "istanbul-market-etiket-denetimi-1-milyar-lira-idari-yaptirim-2026",
       "kategori": "Piyasa",
@@ -3521,26 +3555,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "kocaeli-yuzde-50-hibeli-gubre-destegi-son-basvuru-9-aralik-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-07T18:57:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kocaeli'de yüzde 50 hibeli gübre desteğine başvurular 9 Aralık'ta sona eriyor",
-      "manset": "Gübrenin yarısı belediyeden, son \"9 Aralık\"",
-      "ozet": "Kocaeli Büyükşehir Belediyesinin üreticilerin girdi maliyetini düşürmeye yönelik yüzde 50 hibeli gübre desteği için başvuru noktalarında yoğunluk yaşanıyor. Program kapsamında meyve ve sebze yetiştiricilerine 15-15-15 kompoze gübre, fındık üreticilerine ise \"Süper Çotanak\" gübresi veriliyor. Çiftçiler ödeme dekontlarını başvuru noktalarına teslim ederek kaydını yaptırıyor; sıra karmaşası yaşanmaması için numaratör uygulanıyor. İlçe takvimine göre başvurular 9 Aralık'a kadar sürecek.",
-      "neYapmali": "Kocaeli'deki üreticiler ödeme dekontu ve güncel Çiftçi Kayıt Sistemi (ÇKS) belgesiyle 9 Aralık'a kadar ilçelerindeki başvuru noktasına gitmeli. 2027 ÇKS güncellemesini henüz yapmayanların 2026 belgesi de kabul ediliyor, ancak ÇKS güncellemesi için son gün 31 Aralık.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kocaeli-haberleri/ciftcilere-yuzde-50-hibeli-gubre-destegine-yogun-ilgi-527744241"
-        }
-      ],
-      "gorsel": "assets/iha/kocaeli-yuzde-50-hibeli-gubre-destegi-son-basvuru-9-aralik-2026.jpg",
-      "gorselKucuk": "assets/iha/kocaeli-yuzde-50-hibeli-gubre-destegi-son-basvuru-9-aralik-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-07",
@@ -3584,26 +3598,6 @@
       "gorselKucuk": "assets/iha/van-ercis-ahir-catisi-coktu-25-buyukbas-kurtarildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/van-ercis-ahir-catisi-coktu-25-buyukbas-kurtarildi-2026.mp4"
-    },
-    {
-      "id": "kutahya-324-ariciya-yuzde-50-hibeli-28-ton-ari-yemi-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-07T12:09:00+03:00",
-      "motif": "kovan",
-      "baslik": "Kütahya'da 324 arıcıya yüzde 50 hibeyle 28 bin 750 kilo arı yemi dağıtıldı",
-      "manset": "Arıcıya yarı fiyatına \"28 ton\" yem",
-      "ozet": "Kütahya İl Tarım ve Orman Müdürlüğü, \"Arıya Can Arıcıya Nefes\" projesiyle il merkezi ve 12 ilçedeki 324 arıcıya toplam 28 bin 750 kilogram arı yemi ulaştırdı. Yemler yüzde 50 hibeyle verildi, projenin kaynağı İl Özel İdaresi'nden sağlandı. Destekle kışı geçiren kolonilerin beslenmesine katkı sunulması ve üreticinin girdi maliyetinin düşürülmesi amaçlanıyor. Müdürlük, 2026 boyunca farklı üretim kollarında benzer hibeli destekler yürüttü.",
-      "neYapmali": "Kütahya'daki arıcılar sonraki hibeli dağıtımlar için bağlı oldukları ilçe tarım ve orman müdürlüğünü takip edebilir. Kış beslemesinde kovan içi nemi ve yem stokunu düzenli kontrol edin, kovanı gereksiz yere açmayın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-324-ariciya-yuzde-50-hibeli-destek-527660729"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-324-ariciya-yuzde-50-hibeli-28-ton-ari-yemi-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-324-ariciya-yuzde-50-hibeli-28-ton-ari-yemi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "karabuk-ac-kalan-kurtlar-yerlesim-yerine-indi-kopek-telef-2026",
