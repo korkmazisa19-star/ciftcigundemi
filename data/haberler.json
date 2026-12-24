@@ -69,7 +69,11 @@
           "ad": "AA (sondakika.com)",
           "url": "https://www.sondakika.com/ekonomi/haber-aksu-daki-tigem-boztepe-isletmesinde-narenciye-20557040/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/antalya-aksu-tigem-boztepe-2653-dekar-sertifikali-narenciye-2026.jpg",
+      "gorselKucuk": "assets/ajans/antalya-aksu-tigem-boztepe-2653-dekar-sertifikali-narenciye-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/antalya-aksu-tigem-boztepe-2653-dekar-sertifikali-narenciye-2026.mp4"
     },
     {
       "id": "erzincan-sut-toplama-merkezi-21-5-milyon-lira-14-5-milyon-hibe-2026",
@@ -90,7 +94,10 @@
           "ad": "AA (sondakika.com)",
           "url": "https://www.sondakika.com/guncel/haber-tarim-ve-orman-bakanligi-erzincan-daki-sut-20559072/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/erzincan-sut-toplama-merkezi-21-5-milyon-lira-14-5-milyon-hibe-2026.jpg",
+      "gorselKucuk": "assets/ajans/erzincan-sut-toplama-merkezi-21-5-milyon-lira-14-5-milyon-hibe-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "trabzon-yerli-hamsi-tezgahta-kilosu-200-lira-ihracat-geliri-yuzde-36-dustu-2026",
