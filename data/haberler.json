@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T15:10:00+03:00",
+  "guncelleme": "2026-12-24T20:15:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "antalya-aksu-tigem-boztepe-2653-dekar-sertifikali-narenciye-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-24",
+      "eklenme": "2026-12-24T20:15:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Aksu'daki TİGEM Boztepe İşletmesi 2 bin 653 dekarda sertifikalı narenciye yetiştiriyor: Portakalda ağaç başına 200 kilo",
+      "manset": "Ağaç başına \"200 kilo\" portakal",
+      "ozet": "Antalya'nın Aksu ilçesindeki TİGEM Boztepe Tarım İşletmesi Müdürlüğü, 2 bin 653 dekarlık alanda limon, portakal ve mandalina üretimini GlobalGAP ile İyi Tarım Uygulamaları sertifikalarıyla sürdürüyor. İşletme Müdürü Haluk Ramazan Aydoğan, iki limon çeşidinin yanında Washington ve Valencia portakalı ile Murcott ve Fremont mandalinası yetiştirdiklerini anlattı. Aydoğan, meyvelerin düzenli olarak laboratuvar analizinden geçtiğini, sertifikalar olmadan ihracat yapılamayacağını ve portakal ağaçlarından ağaç başına 200 kilonun üzerinde ürün alınabildiğini söyledi. 1942'de Anadolu sığırını ıslah etmek için kurulan işletme, 1984'ten bu yana TİGEM bünyesinde sertifikalı tohum ve materyal üretiyor; avokado fidanı ve meyvesi de yetiştiriliyor.",
+      "neYapmali": "İhracata ürün vermek isteyen narenciye üreticileri İyi Tarım Uygulamaları ve GlobalGAP sertifikası için il/ilçe tarım ve orman müdürlüğüne ya da yetkili sertifikasyon kuruluşlarına başvurabilir; hasattan önce ilaçlama kayıtlarını ve bekleme sürelerini eksiksiz tutmak analizlerde sorun yaşamamak için önemlidir.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-aksu-daki-tigem-boztepe-isletmesinde-narenciye-20557040/"
+        }
+      ]
+    },
+    {
+      "id": "erzincan-sut-toplama-merkezi-21-5-milyon-lira-14-5-milyon-hibe-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-24",
+      "eklenme": "2026-12-24T20:14:00+03:00",
+      "motif": "sut",
+      "baslik": "Erzincan'da süt toplama altyapısına 21,5 milyon liralık yatırım: Bakanlık 14,5 milyon lirasını hibe olarak karşıladı",
+      "manset": "Süt toplamaya \"14,5 milyon\" hibe",
+      "ozet": "Tarım ve Orman Bakanlığının Kırsal Kalkınma Yatırım Programı kapsamında Erzincan İli Damızlık Sığır Yetiştiricileri Birliğinin süt toplama merkezi modernize edildi. Yaklaşık 21,7 milyon liralık projenin 14 milyon 553 bin lirası Bakanlık hibesiyle karşılandı. Proje kapsamında 13 bin 200 litrelik frigofrik bir kamyon, 3 bin litrelik frigofrik bir kamyonet, farklı kapasitelerde 18 süt soğutma tankı ve 15 mobil süt analiz cihazı alındı. Araç ve ekipmanlar 24 Aralık'ta düzenlenen törenle birliğe teslim edildi; Vali Yardımcısı Hüseyin Aydın yatırımın üreticinin emeğini korumaya yönelik olduğunu söyledi.",
+      "neYapmali": "Erzincan'daki süt üreticileri, sütlerinin soğutma tanklarına teslimi ve analiz süreçleri için Erzincan İli Damızlık Sığır Yetiştiricileri Birliğiyle görüşebilir; benzer yatırımlar için Kırsal Kalkınma Yatırım Programı çağrılarını il tarım ve orman müdürlüğünden takip etmek yararlı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-erzincan-da-sut-toplama-ve-sogutma-altyapisi-21-5-20558996/"
+        },
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-tarim-ve-orman-bakanligi-erzincan-daki-sut-20559072/"
+        }
+      ]
+    },
     {
       "id": "trabzon-yerli-hamsi-tezgahta-kilosu-200-lira-ihracat-geliri-yuzde-36-dustu-2026",
       "kategori": "Piyasa",
@@ -3474,26 +3512,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "bursa-ari-isletme-belgesi-usulsuzlugu-24-sertifika-iptal-3-veteriner-aciga-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-08",
-      "eklenme": "2026-12-08T12:10:00+03:00",
-      "motif": "sut",
-      "baslik": "Bursa'da \"hastalıktan ari\" belgesi usulsüzlüğü: 24 işletmenin sertifikası iptal edildi",
-      "manset": "24 işletmenin \"ari\" belgesi iptal",
-      "ozet": "Tarım ve Orman Bakanlığı müfettişlerinin hazırladığı 227 sayfalık rapora göre Bursa'da bazı büyükbaş işletmelerine, tüberkülin (verem) testi gibi zorunlu kontroller yapılmadan \"hastalıktan ari işletme\" sertifikası verildiği belirlendi. Raporda aynı kulak küpesinin birden fazla hayvanda kullanıldığı da tespit edildi. Tarım İl Müdürlüğü'nde görevli üç veteriner açığa alındı; hesaplarına işletmelerden para yatırıldığı belirlenen veteriner hekimler bu paraların borç-alacak ilişkisinden kaynaklandığını savundu. Üç veterinerin de aralarında bulunduğu 17 kişi hakkında Bursa Cumhuriyet Başsavcılığı'na suç duyurusunda bulunuldu ve soruşturma sürüyor. Hayvancılık Genel Müdürlüğü verilerine göre 2026'da 36 ilde 104 işletme denetlendi; ülke genelinde sertifikası iptal edilen 34 işletmenin 24'ü Bursa'da.",
-      "neYapmali": "Ari işletme statüsündeki ya da bu statüye başvurmaya hazırlanan yetiştiriciler, tüberkülin ve bruselloz testlerinin eksiksiz yapılıp kayda geçtiğini il veya ilçe tarım müdürlüğünden teyit etmeli. Damızlık ya da sağmal hayvan alırken satıcının sertifika ve test kayıtlarını mutlaka kontrol edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bursa-haberleri/binlerce-hayvana-verem-tuberkulin-testi-yapmadan-temiz-raporu-vermisler-528210111"
-        }
-      ],
-      "gorsel": "assets/iha/bursa-ari-isletme-belgesi-usulsuzlugu-24-sertifika-iptal-3-veteriner-aciga-2026.jpg",
-      "gorselKucuk": "assets/iha/bursa-ari-isletme-belgesi-usulsuzlugu-24-sertifika-iptal-3-veteriner-aciga-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "antalya-serik-seracilar-zirai-don-nobetinde-sabaha-kadar-soba-2026",
       "kategori": "Zirai Don",
       "tarih": "2026-12-08",
@@ -3513,26 +3531,6 @@
       "gorselKucuk": "assets/iha/antalya-serik-seracilar-zirai-don-nobetinde-sabaha-kadar-soba-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/antalya-serik-seracilar-zirai-don-nobetinde-sabaha-kadar-soba-2026.mp4"
-    },
-    {
-      "id": "nigde-ciftlik-yaylada-mahsur-kalan-coban-ve-surusu-kurtarildi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-08T08:11:00+03:00",
-      "motif": "koyun",
-      "baslik": "Niğde'de yoğun karda yaylada kalan çoban ve koyun sürüsü kurtarıldı",
-      "manset": "Karda mahsur kalan \"sürü\" kurtarıldı",
-      "ozet": "Niğde'nin Çiftlik ilçesinde etkisini artıran yoğun kar yağışı, dağlık bölgedeki yaylada bir çobanı ve koyun sürüsünü mahsur bıraktı. Belediyeye gelen ihbar üzerine belediye ekipleri ile Karayolları ekipleri harekete geçti; güzergâhtaki yol açma çalışmasının ardından çoban ve sürü güvenli bölgeye indirildi. Çalışmaya katılan Çiftlik Belediye Başkanı Arif Çakıl, ağır kış şartlarında vatandaşların yanında olmayı sürdüreceklerini söyledi. Kar yağışı bölgede ulaşımı da zorlaştırıyor.",
-      "neYapmali": "Kar ve tipi uyarısı süren bölgelerde sürüyü yayla ve meralardan erkenden ağıla indirin; mahsur kalma durumunda vakit kaybetmeden 112 Acil Çağrı Merkezi'ne ve belediyeye haber verin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/nigde-haberleri/nigdede-mahsur-kalan-coban-ve-koyun-surusu-kurtarildi-527754671"
-        }
-      ],
-      "gorsel": "assets/iha/nigde-ciftlik-yaylada-mahsur-kalan-coban-ve-surusu-kurtarildi-2026.jpg",
-      "gorselKucuk": "assets/iha/nigde-ciftlik-yaylada-mahsur-kalan-coban-ve-surusu-kurtarildi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bartin-amasra-maden-ocaginda-patlama-14-yarali-46-isci-tahliye-2026",
