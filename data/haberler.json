@@ -4643,13 +4643,13 @@
     {
       "grup": "Girdi",
       "urun": "Motorin (İzmir)",
-      "deger": "90,50",
+      "deger": "90,60",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Ege",
-      "kaynak": "Petrol Ofisi · 22 Aralık 2026",
-      "onceki": "11 Aralık: 87,30",
+      "kaynak": "Petrol Ofisi · 24 Aralık 2026",
+      "onceki": "22 Aralık: 90,50",
       "yon": "yukari",
-      "degisim": "+%3,7"
+      "degisim": "+%0,1"
     },
     {
       "grup": "Girdi",
@@ -4676,13 +4676,13 @@
     {
       "grup": "Girdi",
       "urun": "Motorin (Erzurum)",
-      "deger": "91,30",
+      "deger": "91,40",
       "birim": "TL/lt",
       "not": "Pompa fiyatı · Doğu Anadolu",
-      "kaynak": "Petrol Ofisi · 22 Aralık 2026",
-      "onceki": "11 Aralık: 88,10",
+      "kaynak": "Petrol Ofisi · 24 Aralık 2026",
+      "onceki": "22 Aralık: 91,30",
       "yon": "yukari",
-      "degisim": "+%3,6"
+      "degisim": "+%0,1"
     },
     {
       "grup": "Girdi",
