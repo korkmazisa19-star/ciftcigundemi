@@ -69,7 +69,11 @@
           "ad": "AA (sondakika.com)",
           "url": "https://www.sondakika.com/guncel/haber-baser-dane-agirligi-degisen-hububat-tohumunda-20552755/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/hububat-tohum-miktari-dane-agirligina-gore-her-yil-yeniden-belirlenmeli-2026.jpg",
+      "gorselKucuk": "assets/ajans/hububat-tohum-miktari-dane-agirligina-gore-her-yil-yeniden-belirlenmeli-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/hububat-tohum-miktari-dane-agirligina-gore-her-yil-yeniden-belirlenmeli-2026.mp4"
     },
     {
       "id": "duzce-kestane-kabagi-uretiminde-turkiye-birincisi-9-bin-682-ton-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA (sondakika.com)",
           "url": "https://www.sondakika.com/yerel/haber-duzce-nin-kestane-kabaginda-turkiye-birincisi-20553916/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/duzce-kestane-kabagi-uretiminde-turkiye-birincisi-9-bin-682-ton-2026.jpg",
+      "gorselKucuk": "assets/ajans/duzce-kestane-kabagi-uretiminde-turkiye-birincisi-9-bin-682-ton-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "istanbul-market-etiket-denetimi-1-milyar-lira-idari-yaptirim-2026",
