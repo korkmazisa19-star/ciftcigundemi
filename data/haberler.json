@@ -4703,51 +4703,51 @@
     }
   ],
   "hava": {
-    "donem": "24-28 Aralık",
-    "genel": "MGM'nin 24-28 Aralık tahmininde, izlenen 36 ilin 12 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il merkezleri −16°C ile Kars ve Ardahan olurken Erzurum'da −12°C, Van, Sivas ve Erzincan'da −5°C, Kayseri'de −3°C öngörülüyor.",
+    "donem": "25-29 Aralık",
+    "genel": "MGM'nin 25-29 Aralık tahmininde, izlenen 36 ilin 10 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il merkezi −18°C ile Kars olurken Ardahan'da −17°C, Erzurum'da −10°C, Van'da −5°C, Erzincan'da −4°C, Malatya'da −3°C öngörülüyor.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -12,
-        "not": "en soğuk 24 Aralık, −12°C"
+        "min": -10,
+        "not": "en soğuk 25 Aralık, −10°C"
       },
       {
         "il": "Kars",
-        "min": -16,
-        "not": "en soğuk 24 Aralık, −16°C"
+        "min": -18,
+        "not": "en soğuk 25 Aralık, −18°C"
       },
       {
         "il": "Ardahan",
-        "min": -16,
-        "not": "en soğuk 24 Aralık, −16°C"
+        "min": -17,
+        "not": "en soğuk 25 Aralık, −17°C"
       },
       {
         "il": "Van",
         "min": -5,
-        "not": "en soğuk 24 Aralık, −5°C"
+        "not": "en soğuk 25 Aralık, −5°C"
       },
       {
         "il": "Sivas",
-        "min": -5,
-        "not": "en soğuk 24 Aralık, −5°C"
+        "min": -2,
+        "not": "en soğuk 26 Aralık, −2°C"
       },
       {
         "il": "Erzincan",
-        "min": -5,
-        "not": "en soğuk 24 Aralık, −5°C"
+        "min": -4,
+        "not": "en soğuk 25 Aralık, −4°C"
       },
       {
         "il": "Kayseri",
-        "min": -3,
-        "not": "en soğuk 24 Aralık, −3°C"
+        "min": 0
       },
       {
         "il": "Konya",
-        "min": 0
+        "min": 1
       },
       {
         "il": "Ankara",
-        "min": 0
+        "min": -1,
+        "not": "en soğuk 29 Aralık, −1°C"
       },
       {
         "il": "Afyonkarahisar",
@@ -4755,11 +4755,11 @@
       },
       {
         "il": "Eskişehir",
-        "min": 2
+        "min": 1
       },
       {
         "il": "Kütahya",
-        "min": 2
+        "min": 1
       },
       {
         "il": "Uşak",
@@ -4776,8 +4776,7 @@
       },
       {
         "il": "Yozgat",
-        "min": -2,
-        "not": "en soğuk 24 Aralık, −2°C"
+        "min": 0
       },
       {
         "il": "Çorum",
@@ -4785,7 +4784,7 @@
       },
       {
         "il": "Bolu",
-        "min": 0
+        "min": 1
       },
       {
         "il": "Edirne",
@@ -4801,7 +4800,7 @@
       },
       {
         "il": "Çanakkale",
-        "min": 7
+        "min": 5
       },
       {
         "il": "Balıkesir",
@@ -4813,23 +4812,23 @@
       },
       {
         "il": "Manisa",
-        "min": 6
+        "min": 5
       },
       {
         "il": "İzmir",
-        "min": 7
+        "min": 6
       },
       {
         "il": "Aydın",
-        "min": 7
+        "min": 6
       },
       {
         "il": "Denizli",
-        "min": 7
+        "min": 6
       },
       {
         "il": "Kocaeli",
-        "min": 7
+        "min": 6
       },
       {
         "il": "Sakarya",
@@ -4841,15 +4840,15 @@
       },
       {
         "il": "Trabzon",
-        "min": 9
-      },
-      {
-        "il": "Antalya",
         "min": 10
       },
       {
+        "il": "Antalya",
+        "min": 11
+      },
+      {
         "il": "Adana",
-        "min": 5
+        "min": 7
       },
       {
         "il": "Şanlıurfa",
@@ -4860,7 +4859,7 @@
         "min": 5
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (23 Aralık 2026 20:26 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (24 Aralık 2026 20:40 itibarıyla)",
     "haber": "bursa-karacabey-serayi-su-basti-10-bin-marulun-5-bini-telef-2026"
   },
   "fotograflar": {
