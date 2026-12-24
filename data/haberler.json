@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T08:15:00+03:00",
+  "guncelleme": "2026-12-24T12:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "samsun-manda-eti-dana-eti-adiyla-satiliyor-150-ton-omu-arastirma-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-24",
+      "eklenme": "2026-12-24T12:23:00+03:00",
+      "motif": "sut",
+      "baslik": "Samsun'da manda eti tezgâhta kimlik değiştiriyor: Mezbahadan manda çıkan et sofraya dana diye geliyor",
+      "manset": "Mezbahada manda, sofrada \"dana\"!",
+      "ozet": "Ondokuz Mayıs Üniversitesi Ziraat Fakültesinden Doç. Dr. Bakiye Kılıç Topuz, Samsun'da yürüttükleri araştırmada mezbahadan manda olarak çıkan etin tüketiciye dana eti adıyla ulaştığını saptadıklarını açıkladı. Mezbaha kayıtlarına göre 2026'da kent piyasasına 150 ton manda karkası girdi; bu, günde yaklaşık 410 kiloya denk geliyor. Buna karşın görüşülen hanelerin yüzde 90'ı manda eti yemediğini söyledi. Topuz, manda etinin sığır etine göre daha az kalorili, daha çok protein ve B12 içerdiğini belirterek et zincirinde izlenebilirliğin artırılmasını ve etin kendi adıyla satılmasını önerdi.",
+      "neYapmali": "Manda yetiştiricileri, ürünlerinin kendi adıyla ve daha iyi fiyatla satılabilmesi için bağlı oldukları damızlık manda yetiştiricileri birliğiyle iletişimde kalabilir; tüketiciler et alırken türü ve menşei kasaptan sorabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-samsun-da-manda-etinin-dana-eti-adiyla-tuketiciye-20556278/"
+        }
+      ]
+    },
+    {
+      "id": "aydin-17-ilcede-cuma-bulusmalari-cks-2027-destek-25-aralik-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-24",
+      "eklenme": "2026-12-24T12:22:00+03:00",
+      "motif": "para",
+      "baslik": "Aydın'da tarım ekipleri yarın 17 ilçede çiftçiyle buluşuyor: 2027 ÇKS ve destekler anlatılacak",
+      "manset": "Yarın 17 ilçede \"çiftçi buluşması\"",
+      "ozet": "Aydın İl Tarım ve Orman Müdürlüğü, Cuma Buluşmaları adıyla yürüttüğü saha programının yeni ayağını 25 Aralık Cuma günü saat 14.00'te düzenliyor. Toplantılar Bozdoğan Ziyaretli, Nazilli Kızıldere, Söke Yenicami ve Kuşadası Caferli dahil 17 ilçede aynı saatte yapılacak. Ekipler, Bakanlığın tarımsal destekleri ile 2027 yılı Çiftçi Kayıt Sistemi (ÇKS) işlemleri hakkında bilgi verecek; bitkisel ve hayvansal üretimdeki güncel konular da konuşulacak. Müdürlük, üreticilerin taleplerinin ve sorunlarının dinleneceğini belirterek bütün çiftçileri davet etti.",
+      "neYapmali": "Aydınlı üreticiler, ilçelerindeki buluşma noktasını ilçe tarım ve orman müdürlüğünden öğrenip 2027 ÇKS kaydı ve destek başvurularıyla ilgili sorularını yanlarında belgeleriyle götürebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-aydin-da-ureticiler-17-ilcede-duzenlenecek-20556297/"
+        }
+      ]
+    },
     {
       "id": "hububat-tohum-miktari-dane-agirligina-gore-her-yil-yeniden-belirlenmeli-2026",
       "kategori": "Bitkisel Üretim",
@@ -3522,46 +3556,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "sirnak-idil-zeytin-hasadi-643-ton-rekolte-110-ton-yag-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-07T20:10:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Şırnak'ta zeytin hasadı başladı: 643 ton dane rekolte bekleniyor",
-      "manset": "Zeytin olmaz denen yerde \"643 ton\"!",
-      "ozet": "Şırnak'ın İdil ilçesinde 2026 sezonu zeytin hasadı, kaymakam, il tarım müdürü ve ziraat odası başkanının katılımıyla başladı. Şırnak Tarım ve Orman İl Müdürü Oktay Sezgin, kentte 90 binden fazla zeytin ağacı bulunduğunu, bu yıl 643 ton dane zeytin ve yaklaşık 110 ton zeytinyağı beklendiğini açıkladı. Müdürlük her yıl çiftçilere bölgeye uygun çeşitlerde zeytin fidanı dağıtıyor. İdil'de 2010'da yüzde 70 devlet hibesiyle 150 dönümü aşkın alanda kurulan bahçe, bölgede zeytinin yetişebildiğini gösteren örneklerden biri oldu; üreticiler yeni yatırımlar için daha fazla destek istiyor.",
-      "neYapmali": "Bölgede zeytin bahçesi kurmayı düşünen üreticiler, uygun çeşit ve fidan dağıtımı hakkında bilgi almak için Şırnak Tarım ve Orman İl Müdürlüğüne ya da ilçe müdürlüğüne başvurabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sirnak-haberleri/sirnakta-zeytin-bereketi-90-bin-agacin-bereketi-ekonomiye-donusuyor-527690628"
-        }
-      ],
-      "gorsel": "assets/iha/sirnak-idil-zeytin-hasadi-643-ton-rekolte-110-ton-yag-2026.jpg",
-      "gorselKucuk": "assets/iha/sirnak-idil-zeytin-hasadi-643-ton-rekolte-110-ton-yag-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bolu-gerede-200-hektar-mera-islahi-tamamlandi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-07T20:09:00+03:00",
-      "motif": "koyun",
-      "baslik": "Bolu Gerede'de 200 hektarlık yayla merası ıslah edildi, 5 bin metre su hattı çekildi",
-      "manset": "Yaylaya \"5 bin metre\" su hattı",
-      "ozet": "Bolu'nun Gerede ilçesindeki Demircizopran, Kayızopran ve Şükürler Yaylası'nda toplam 200 hektarlık merada ıslah çalışmaları bitti. Gerede Orman İşletme Müdürlüğüne bağlı Haşat Orman İşletme Şefliğinin yürüttüğü proje kapsamında alana 3 hayvan gölgeliği, 3 tuzluk ve 3 kaşınma kazığı kondu. Hayvanların su ihtiyacı için bir hayvan suluğu (sıvat) yapıldı ve 5 bin metrelik su hattı döşendi. Çalışmayla yem veriminin ve kalitesinin artırılması, yaylayı kullanan köylerdeki hayvancıların faydalanması amaçlanıyor.",
-      "neYapmali": "Yaylayı kullanan yetiştiriciler meraya kapasitesine uygun sayıda hayvan çıkarmalı ve otlatma dönemine uymalı; kullanım kuralları için Gerede Orman İşletme Şefliği ya da ilçe tarım müdürlüğüyle görüşülebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bolu-haberleri/boluda-200-hektarlik-alanda-mera-islah-calismalari-tamamlandi-527701219"
-        }
-      ],
-      "gorsel": "assets/iha/bolu-gerede-200-hektar-mera-islahi-tamamlandi-2026.jpg",
-      "gorselKucuk": "assets/iha/bolu-gerede-200-hektar-mera-islahi-tamamlandi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-07",
@@ -4417,6 +4411,12 @@
       "baslik": "Gaziantep Akıllı Meyve Sebze Hali dükkân ön başvurusu son gün",
       "kapsam": "Gaziantep",
       "haber": "gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026"
+    },
+    {
+      "tarih": "2026-12-25",
+      "baslik": "Aydın'da 17 ilçede Cuma Buluşmaları (saat 14.00)",
+      "kapsam": "Aydın",
+      "haber": "aydin-17-ilcede-cuma-bulusmalari-cks-2027-destek-25-aralik-2026"
     },
     {
       "tarih": "2026-12-31",
