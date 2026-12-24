@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T20:15:00+03:00",
+  "guncelleme": "2026-12-24T23:16:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "amasya-gumushacikoy-ahir-yangini-55-kuzu-telef-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-24",
+      "eklenme": "2026-12-24T23:16:00+03:00",
+      "motif": "koyun",
+      "baslik": "Amasya Gümüşhacıköy'de ahırda başlayan yangın eve sıçradı: 55 kuzu telef oldu",
+      "manset": "Ahır yandı, \"55 kuzu\" telef oldu",
+      "ozet": "Amasya'nın Gümüşhacıköy ilçesine bağlı Konuktepe köyünde Aykut Sarıtaş'a ait ahırda geç saatlerde yangın çıktı. Samanların tutuşmasıyla büyüyen alevler bitişikteki eve de ulaştı. İtfaiye, jandarma ve AFAD ekiplerinin müdahalesiyle söndürülen yangında ahırda kalan 55 kuzu telef oldu; ev ve ahır kullanılamaz hale geldi. Yaralanan ahır sahibi hastaneye kaldırıldı, yangının çıkış nedeniyle ilgili inceleme başlatıldı.",
+      "neYapmali": "Kışın ahır ve samanlıklarda elektrik tesisatını, sobaları ve ısıtıcıları düzenli kontrol edin; samanı ısı kaynaklarından uzak depolayın ve ahıra yangın söndürücü bulundurun. Hayvanlarınızın TARSİM hayvan hayat sigortası ile ahırınızın yangın sigortasını yaptırmanız olası zararı karşılamaya yardımcı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/amasya-haberleri/amasyada-ahir-ve-ev-yandi-55-kuzu-telef-oldu-1000019686"
+        }
+      ],
+      "gorsel": "assets/ajans/amasya-gumushacikoy-ahir-yangini-55-kuzu-telef-2026.jpg",
+      "gorselKucuk": "assets/ajans/amasya-gumushacikoy-ahir-yangini-55-kuzu-telef-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/amasya-gumushacikoy-ahir-yangini-55-kuzu-telef-2026.mp4"
+    },
+    {
+      "id": "bagis-19-metre-balikci-gemisi-takip-cihazi-ucretsiz-yenileme-yil-sonu-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-24",
+      "eklenme": "2026-12-24T23:15:00+03:00",
+      "motif": "balik",
+      "baslik": "Balıkçı gemilerinde ücretsiz takip cihazı yenilemesi yıl sonunda bitiyor: Montaj yaptırmayan masrafı kendisi karşılayacak",
+      "manset": "Ücretsiz cihaza son gün \"31 Aralık\"",
+      "ozet": "Tarım ve Orman Bakanlığı, 19 metre ve üzeri balıkçı gemilerindeki Balıkçı Gemilerini İzleme Sistemi (BAGİS) cihazlarını ücretsiz olarak yeniliyor ve çalışmanın yıl sonunda tamamlanması hedefleniyor. Bakanlık ile FAO işbirliğinde yaklaşık 1 milyon dolar bütçeyle 858 yeni cihaz temin edildi ve bu boydaki gemilerin büyük bölümüne takıldı. İkame, ıskarta, cins değişikliği ya da yurt dışında çalışma gibi nedenlerle cihaz takılamayan gemiler bulunuyor. Yıl sonuna kadar montaj yaptırmayan gemilerde yenileme masrafı daha sonra gemi yetkilisine ait olacak. Tebliğe göre ruhsatlı 12 metre ve üzeri tüm balıkçı gemilerinde çalışır takip cihazı bulunması zorunlu.",
+      "neYapmali": "Gemisine henüz yeni BAGİS cihazı takılmamış 19 metre ve üzeri tekne sahipleri, 31 Aralık'a kadar montaj için bağlı oldukları il ya da ilçe tarım ve orman müdürlüğünün su ürünleri birimiyle görüşmeli.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-bagis-yenilemesi-19-metre-ve-uzeri-balikci-20556716/"
+        }
+      ]
+    },
     {
       "id": "antalya-aksu-tigem-boztepe-2653-dekar-sertifikali-narenciye-2026",
       "kategori": "Bitkisel Üretim",
@@ -3479,46 +3517,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "mugla-sahil-kesimleri-zirai-don-uyarisi-10-aralik-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-12-08",
-      "eklenme": "2026-12-08T15:10:00+03:00",
-      "motif": "don",
-      "baslik": "Meteoroloji'den Muğla sahiline zirai don uyarısı: Perşembe sabahına kadar sürecek",
-      "manset": "Muğla sahilinde \"zirai don\" alarmı!",
-      "ozet": "Meteoroloji 4. Bölge Müdürlüğü, Muğla'nın sahil kesimleri için zirai don uyarısı yayımladı. Uyarıya göre 8 Aralık Salı akşamından 10 Aralık Perşembe sabahına kadar sahil kesimlerinde yer yer hafif zirai don bekleniyor. Bölge müdürlüğü, tarımla uğraşan vatandaşların il ve ilçeler için yayımlanan sıcaklık tahminlerini yakından izlemesini ve dona karşı önlem almasını istedi. Uyarı, narenciye ve örtü altı üretiminin yoğun olduğu kıyı ilçelerindeki üreticileri doğrudan ilgilendiriyor.",
-      "neYapmali": "Narenciye ve sera üreticileri gece ile sabaha karşı saatlerde ısıtma, sisleme ya da örtüyle koruma önlemlerini hazır tutmalı; ilçe bazlı güncel sıcaklık tahminleri için mgm.gov.tr'yi takip etmelidir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mugla-haberleri/meteorolojiden-zirai-don-uyarisi-528275412"
-        }
-      ],
-      "gorsel": "assets/iha/mugla-sahil-kesimleri-zirai-don-uyarisi-10-aralik-2026.jpg",
-      "gorselKucuk": "assets/iha/mugla-sahil-kesimleri-zirai-don-uyarisi-10-aralik-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "izmir-odemis-karaburun-menemen-3-bin-mavi-yemis-fidani-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-08",
-      "eklenme": "2026-12-08T15:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "İzmir Büyükşehir'den çiftçiye 3 bin mavi yemiş fidanı: İlk dikim Ödemiş Bozdağ'da yapıldı",
-      "manset": "Bozdağ'da toprağa \"mavi yemiş\" düştü",
-      "ozet": "İzmir Büyükşehir Belediyesi, yaban mersini olarak da bilinen mavi yemişin ilde yaygınlaşması için Ödemiş, Karaburun ve Menemen'deki üreticilere toplam 3 bin fidan veriyor. Projenin ilk uygulaması Ödemiş'in Bozdağ Mahallesi'nde yapıldı; belediyenin ziraat mühendisleri ve Uludağ Blueberry Derneği Başkanı Erkan Ateş, üreticilere dikimden hasada ve pazarlamaya kadar eğitim verdi. İzmir İl Tarım ve Orman Müdürlüğünün bölgede daha önce yaptırdığı toprak analizlerinde pH değerinin 4,48 çıktığı, bunun mavi yemiş için uygun asidik toprağa işaret ettiği belirtildi. Projeyle bölgedeki üreticilere katma değeri yüksek yeni bir gelir kapısı açılması amaçlanıyor.",
-      "neYapmali": "Mavi yemiş dikmeyi düşünen üreticiler önce toprak analizi yaptırıp pH değerini öğrenmeli; asidik toprak ve düzenli sulama şart olduğu için ilçe tarım müdürlüğü ya da İzmir Büyükşehir Tarımsal Hizmetler Dairesi'nden teknik destek istemelidir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/izmir-haberleri/ciftciye-yeni-kazanc-kapisi-izmire-3-bin-blueberry-fidani-528188265"
-        }
-      ],
-      "gorsel": "assets/iha/izmir-odemis-karaburun-menemen-3-bin-mavi-yemis-fidani-2026.jpg",
-      "gorselKucuk": "assets/iha/izmir-odemis-karaburun-menemen-3-bin-mavi-yemis-fidani-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "antalya-serik-seracilar-zirai-don-nobetinde-sabaha-kadar-soba-2026",
       "kategori": "Zirai Don",
       "tarih": "2026-12-08",
@@ -4454,6 +4452,12 @@
       "baslik": "Yumurta etiketlerinde \"köy\", \"doğal\" ifadeleri için uyum süresi sonu",
       "kapsam": "Türkiye geneli",
       "haber": "yumurta-etiketinde-koy-dogal-gezen-tavuk-ifadesi-1-ocak-2027de-bitiyor"
+    },
+    {
+      "tarih": "2026-12-31",
+      "baslik": "19 metre ve üzeri balıkçı gemilerinde ücretsiz BAGİS cihazı montajı son gün",
+      "kapsam": "Türkiye geneli",
+      "haber": "bagis-19-metre-balikci-gemisi-takip-cihazi-ucretsiz-yenileme-yil-sonu-2026"
     },
     {
       "tarih": "2027-01-05",
