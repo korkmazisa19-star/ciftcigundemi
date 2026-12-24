@@ -69,7 +69,11 @@
           "ad": "İHA (sondakika.com)",
           "url": "https://www.sondakika.com/ekonomi/haber-samsun-da-manda-etinin-dana-eti-adiyla-tuketiciye-20556278/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/samsun-manda-eti-dana-eti-adiyla-satiliyor-150-ton-omu-arastirma-2026.jpg",
+      "gorselKucuk": "assets/ajans/samsun-manda-eti-dana-eti-adiyla-satiliyor-150-ton-omu-arastirma-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/samsun-manda-eti-dana-eti-adiyla-satiliyor-150-ton-omu-arastirma-2026.mp4"
     },
     {
       "id": "aydin-17-ilcede-cuma-bulusmalari-cks-2027-destek-25-aralik-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA (sondakika.com)",
           "url": "https://www.sondakika.com/yerel/haber-aydin-da-ureticiler-17-ilcede-duzenlenecek-20556297/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/aydin-17-ilcede-cuma-bulusmalari-cks-2027-destek-25-aralik-2026.jpg",
+      "gorselKucuk": "assets/ajans/aydin-17-ilcede-cuma-bulusmalari-cks-2027-destek-25-aralik-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: Aydın İl Tarım ve Orman Müdürlüğü"
     },
     {
       "id": "hububat-tohum-miktari-dane-agirligina-gore-her-yil-yeniden-belirlenmeli-2026",
