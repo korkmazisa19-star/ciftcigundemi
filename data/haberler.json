@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T12:09:00+03:00",
+  "guncelleme": "2026-12-24T15:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "trabzon-yerli-hamsi-tezgahta-kilosu-200-lira-ihracat-geliri-yuzde-36-dustu-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-24",
+      "eklenme": "2026-12-24T15:10:00+03:00",
+      "motif": "balik",
+      "baslik": "Trabzon'da palamut bitti, yerli hamsi tezgâha döndü: Kilosu 200 lira, ihracat geliri ise yüzde 36 geriledi",
+      "manset": "Yerli hamsi tezgâhta, kilosu \"200 lira\"",
+      "ozet": "Trabzon'da palamut sezonunun sona ermesiyle son iki üç gündür yerli hamsi balıkçı tezgâhlarında yeniden görülmeye başladı. Balıkçı esnafı, yerli hamsinin kilosunun 200 liradan, istavritin 100 liradan satıldığını, somon ve levreğin 300-400 lira arasında olduğunu aktardı; bazı esnaf bu yılki palamut bolluğu nedeniyle hamsinin az çıkabileceğini düşünüyor. Kentin eylül-kasım döneminde hamsi ihracatı 106 bin 764 kiloyla geçen yılki 107 bin 647 kiloya yakın kalırken, ihracat geliri 377 bin 614 dolardan 243 bin 501 dolara düşerek yüzde 36 azaldı. Almanya'ya satış yarıya inerken Ukrayna'ya gönderilen hamsi 20 tondan 60 tona çıktı.",
+      "neYapmali": "Hamsi alacak tüketiciler fiyatın bolluğa göre günden güne değiştiğini dikkate alıp tezgâhları karşılaştırabilir; balıkçılar av ve satışta Su Ürünleri Avcılığını Düzenleyen Tebliğ'deki boy ve av yasağı kurallarına uymayı sürdürmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/trabzon-haberleri/trabzonda-yerli-hamsi-tezgahlarda-boy-gostermeye-basladi-1000019412"
+        }
+      ]
+    },
+    {
+      "id": "atakum-catalcam-45-edremit-zeytin-fidani-toprega-deger-projesi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-24",
+      "eklenme": "2026-12-24T15:09:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Atakum'da zeytin bahçesi dönemi: Belediye ile kent konseyi ilk 45 fidanı çiftçinin tarlasına dikti",
+      "manset": "Samsun'da ilk adım \"45 zeytin fidanı\"",
+      "ozet": "Samsun'un Atakum ilçesinde belediye ile kent konseyinin birlikte yürüttüğü 'Toprağa Değer Geleceğe Nefes' projesinde ilk zeytin bahçesi kuruldu. Çatalçam Mahallesi'nde protokol imzalanan üretici Erol Türk'ün yaklaşık bir buçuk dönümlük arazisine bölgeye uygun Edremit çeşidi 45 zeytin fidanı dikildi. Proje, zeytin yetiştiriciliğine elverişli olan 250 metre rakıma kadar olan alanlarda yeni bahçeler kurulmasını hedefliyor. Fidanların bakımında teknik desteği belediye ve kent konseyi verecek; Kırsal Hizmetler Müdürlüğü uygulamanın daha çok çiftçiye yaygınlaştırılacağını açıkladı.",
+      "neYapmali": "Atakum'da 250 metre rakımın altında arazisi olup projeye katılmak isteyen üreticiler mahalle muhtarı ya da Atakum Belediyesi Kırsal Hizmetler Müdürlüğü ile görüşebilir; fidan dikmeden önce toprak ve çeşit uygunluğu için ilçe tarım müdürlüğünden görüş almak faydalı olur.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/atakumda-zeytin-bahceleri-kuruluyor-1000019605"
+        }
+      ]
+    },
     {
       "id": "samsun-manda-eti-dana-eti-adiyla-satiliyor-150-ton-omu-arastirma-2026",
       "kategori": "Hayvancılık",
@@ -3494,26 +3528,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "hakkari-yuksekova-safran-hasadi-4-uretici-250-gram-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-08T08:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Yüksekova'da safran hasadı bitti: 4 üretici yaklaşık 250 gram ürün aldı",
-      "manset": "Kilosu \"1,4 milyon liraya\" kadar çıktı",
-      "ozet": "Hakkari'nin Yüksekova ilçesinde alternatif ürün olarak safran yetiştiren 4 üretici bu sezonun hasadını tamamladı ve farklı tarlalardan toplam 250-270 gram civarında safran elde etti. Üretimin öncüsü Kerim Erişmiş, işe ilk başladığında bölgede safran yetişeceğine kimsenin inanmadığını, zamanla katılan üreticilerle sayının 4'e çıktığını anlattı. Erişmiş'e göre geçen yıl kilosu 950 bin lira civarında olan safran bu yıl 1 milyon 300 bin ile 1 milyon 400 bin lira arasında alıcı buluyor; üreticiler ürünü kendi internet sayfaları üzerinden satmayı planlıyor. Gelecek yıl yaklaşık 1 ton safran soğanı dikip 1 ila 1,5 kilogram ürün almayı hedefliyorlar.",
-      "neYapmali": "Safranla ilgilenen üreticiler, soğan temini, dikim zamanı ve bölgeye uygunluk konusunda il ya da ilçe tarım ve orman müdürlüğünden bilgi alarak küçük bir deneme alanıyla başlayabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/hakkari-haberleri/yuksekovada-4-ureticiyle-250-gramlik-kirmizi-altin-hasadi-527648489"
-        }
-      ],
-      "gorsel": "assets/iha/hakkari-yuksekova-safran-hasadi-4-uretici-250-gram-2026.jpg",
-      "gorselKucuk": "assets/iha/hakkari-yuksekova-safran-hasadi-4-uretici-250-gram-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "bartin-amasra-maden-ocaginda-patlama-14-yarali-46-isci-tahliye-2026",
       "kategori": "Gündem",
       "tarih": "2026-12-07",
@@ -3541,26 +3555,6 @@
       "gorselKucuk": "assets/iha/bartin-amasra-maden-ocaginda-patlama-14-yarali-46-isci-tahliye-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/bartin-amasra-maden-ocaginda-patlama-14-yarali-46-isci-tahliye-2026.mp4"
-    },
-    {
-      "id": "manisa-selendi-tutun-sezonu-bitti-kolileme-basladi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-07T23:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Selendi'de 10 aylık tütün mesaisi bitti: Üretici kolileri alıcı firmaya hazırlıyor",
-      "manset": "Üretici kilosuna \"400 lira\" bekliyor",
-      "ozet": "Manisa'nın Selendi ilçesinde şubatta fide dikimiyle başlayan yaklaşık 10 aylık tütün sezonu sona erdi. Yaz boyunca çapa, bakım ve kırım yapan üreticiler, kuruttukları yaprakları şimdi tek tek kolilere yerleştiriyor. Çanşa Mahallesi'nden üretici Adem Yuca, tütünün bölgenin başlıca geçim kaynağı olduğunu belirterek kilogram fiyatının 400 lira olmasını beklediklerini söyledi. Hazırlanan koliler önümüzdeki günlerde üreticilerin sözleşmeli çalıştığı firmalara teslim edilecek.",
-      "neYapmali": "Sözleşmeli üreticiler teslimattan önce kolilerin nem ve sınıf durumunu kontrol etmeli, teslim tarihi ve fiyat bilgisini sözleşme yaptıkları firmadan yazılı olarak teyit etmelidir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/manisa-haberleri/tutunde-hasat-bitti-527912567"
-        }
-      ],
-      "gorsel": "assets/iha/manisa-selendi-tutun-sezonu-bitti-kolileme-basladi-2026.jpg",
-      "gorselKucuk": "assets/iha/manisa-selendi-tutun-sezonu-bitti-kolileme-basladi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026",
