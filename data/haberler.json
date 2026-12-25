@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/giresun-haberleri/findik-piyasasinda-yilsonu-durgunlugu-1000020692"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/findik-piyasasinda-yilsonu-durgunlugu-serbest-piyasa-175-200-lira-2026.jpg",
+      "gorselKucuk": "assets/ajans/findik-piyasasinda-yilsonu-durgunlugu-serbest-piyasa-175-200-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/findik-piyasasinda-yilsonu-durgunlugu-serbest-piyasa-175-200-lira-2026.mp4"
     },
     {
       "id": "aksaray-eskil-26-ton-sahte-gubre-3-milyon-250-bin-lira-ele-gecirildi-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/aksaray-haberleri/uc-milyonluk-sahte-gubreyi-satarken-yakalandi-1000020597"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/aksaray-eskil-26-ton-sahte-gubre-3-milyon-250-bin-lira-ele-gecirildi-2026.jpg",
+      "gorselKucuk": "assets/ajans/aksaray-eskil-26-ton-sahte-gubre-3-milyon-250-bin-lira-ele-gecirildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "yozgat-cekerek-sureyya-bey-baraji-somon-adayi-alabalik-avrupa-ihracat-2026",
