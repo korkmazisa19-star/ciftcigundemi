@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-25T08:10:00+03:00",
+  "guncelleme": "2026-12-25T12:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "samsun-havza-canli-hayvan-pazari-sap-sonrasi-yeniden-acildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-25",
+      "eklenme": "2026-12-25T12:09:00+03:00",
+      "motif": "sut",
+      "baslik": "Şap nedeniyle iki buçuk ay kapalı kalan Havza Canlı Hayvan Pazarı yeniden açıldı",
+      "manset": "Hayvan pazarı \"şap\" sonrası açıldı",
+      "ozet": "Samsun'da şap hastalığına karşı 13 Ekim 2026'da kapatılan Havza Canlı Hayvan Pazarı, 25 Aralık Cuma günü yeniden alım satıma başladı. Samsun İl Hayvan Sağlık Zabıtası Komisyonu, il genelindeki ruhsatlı canlı hayvan satış yerlerinin 23 Aralık'tan itibaren açılmasına izin vermişti. Pazara getirilen hayvanlar, Havza İlçe Tarım ve Orman Müdürlüğü ekiplerinin sağlık kontrolünden geçirildi; yalnızca sağlık ve sevk şartlarını taşıyanlar içeri alındı. Ekipler üreticileri biyogüvenlik kurallarına uymaları konusunda da uyardı.",
+      "neYapmali": "Pazara hayvan götürecek üreticiler, kulak küpesi, aşı kaydı ve veteriner sağlık raporu gibi sevk belgelerini önceden hazırlamalı. Satın alınan hayvanları bir süre sürüden ayrı tutmak ve hastalık belirtisi görüldüğünde ilçe tarım müdürlüğüne haber vermek bulaş riskini azaltır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/havza-canli-hayvan-pazari-yeniden-acildi-1000020295"
+        }
+      ]
+    },
+    {
+      "id": "antalya-aksu-kaliforniya-biberi-biyolojik-mucadele-ihracat-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-25",
+      "eklenme": "2026-12-25T12:08:00+03:00",
+      "motif": "sera",
+      "baslik": "Antalya Aksu'da Kaliforniya biberi ilaçsız yetişiyor: ihracattan hiç ürün dönmedi",
+      "manset": "Seradan Rusya'ya \"ilaçsız\" biber",
+      "ozet": "Antalya'nın Aksu ilçesinde 2020'den bu yana çiftçilik yapan Ali Akcan, 45 dönümlük kapalı alanda sarı ve kırmızı Kaliforniya biberi üretiyor. Akcan, faydalı böcekler ve bitkisel ürünlerle biyolojik mücadele yaptığını, kimyasal ilaç kullanmadığını ve bu sayede ihracata giden ürünlerinin kalıntı nedeniyle hiç geri dönmediğini anlattı. Seradaki kontrolleri bir tarım danışmanının sezon boyunca haftada iki kez yaptığını belirtti. Birinci kalite ürünün büyük bölümü Rusya ve Ukrayna başta olmak üzere yurt dışına gidiyor. Akcan, kilo başına satış fiyatının 100 lira civarında, üretim maliyetinin ise 80-100 lira arasında olduğunu söyleyerek gümrük geçişlerinin kolaylaştırılmasını ve girdi fiyatlarına çözüm istedi.",
+      "neYapmali": "Örtü altında biyolojik mücadeleye geçmek isteyen üreticiler, faydalı böcek kullanımı ve uyumlu ilaç seçimi için il/ilçe tarım ve orman müdürlüğüne ya da bir tarım danışmanına başvurabilir. İhracata ürün verenler, kalıntı riskine karşı ilaçlama kayıtlarını eksiksiz tutmalıdır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/antalya-haberleri/antalyada-kaliforniya-biberi-uretiminde-biyolojik-mucadeleyle-ihracat-basarisi-1000020216"
+        }
+      ]
+    },
     {
       "id": "ankara-kahramankazan-17-ton-kacak-bal-ele-gecirildi-2026",
       "kategori": "Hayvancılık",
@@ -3475,46 +3509,6 @@
       ],
       "gorsel": "assets/iha/balikesir-gonen-tarlaya-ekotoksik-atik-105-milyon-lira-ceza-2026.jpg",
       "gorselKucuk": "assets/iha/balikesir-gonen-tarlaya-ekotoksik-atik-105-milyon-lira-ceza-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "igdir-sahte-veteriner-iddiasi-11-buyukbas-telef-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-08",
-      "eklenme": "2026-12-08T23:10:00+03:00",
-      "motif": "sut",
-      "baslik": "Iğdır'da aşı sonrası 11 büyükbaş telef oldu: Uygulamayı yapanın veteriner olmadığı iddiası",
-      "manset": "Aşıdan sonra \"11 hayvan\" telef oldu",
-      "ozet": "Iğdır'da kredi çekerek büyükbaş yetiştiriciliği yapan Yusuf Akbaş, hayvanlarını aşılatmak için veteriner hekim sandığı bir kişiyle anlaştığını, uygulamaların ardından hayvanlarının tek tek telef olmaya başladığını anlattı. Akbaş'a göre ölen hayvan sayısı 11'e çıktı ve durumu ağır olan başka hayvanlar da var. Iğdır Veteriner Hekimler Odası Başkanı Serhat Sağlam, işlemi yapan kişinin veteriner hekim değil kanatlı hayvan teknikeri olduğunu açıkladı ve oda olarak soruşturma başlattıklarını söyledi. Sağlam, aynı kişiyle ilgili daha önce açılmış ve karar aşamasına gelen bir dosya bulunduğunu da belirtti. Uygulamayı yapan kişinin iddialara ilişkin bir açıklaması haberde yer almıyor.",
-      "neYapmali": "Aşı ve tedavi yaptırmadan önce hekimin adını ilinizdeki Veteriner Hekimler Odası'na ya da il/ilçe tarım müdürlüğüne sorarak doğrulayın; kullanılan ilacın kutusunu ve faturasını saklayın, şüpheli bir ölümde hemen il tarım müdürlüğüne bildirin.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/igdir-haberleri/igdirda-sahte-veteriner-iddiasi-11-buyukbas-hayvan-telef-oldu-528327254"
-        }
-      ],
-      "gorsel": "assets/iha/igdir-sahte-veteriner-iddiasi-11-buyukbas-telef-2026.jpg",
-      "gorselKucuk": "assets/iha/igdir-sahte-veteriner-iddiasi-11-buyukbas-telef-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "karabuk-kkyp-7-hayvancilik-projesine-89-5-milyon-hibe-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-08",
-      "eklenme": "2026-12-08T23:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Karabük'te 7 hayvancılık projesine 89,5 milyon lira hibe: Sözleşmeler imzalandı",
-      "manset": "7 projeye \"89,5 milyon lira\" hibe",
-      "ozet": "Karabük İl Tarım ve Orman Müdürlüğü, Kırsal Kalkınma Yatırım Programı'nın 2026 yılı 17. etabında destek almaya hak kazanan yatırımcılarla hibe sözleşmelerini imzaladı. Kapsamda 4'ü besi, 1'i süt sığırcılığı olmak üzere 5 büyükbaş ahırı ile 2 makine-ekipman projesi yer alıyor. Projelerin toplam tutarı yaklaşık 149,7 milyon lira; bunun 89 milyon 526 bin lirası hibe olarak karşılanacak. İl Müdürü Yasin Önder'in imzaladığı sözleşmelerle ilde süt ve kırmızı et üretim kapasitesinin artırılması hedefleniyor.",
-      "neYapmali": "Sonraki KKYP etaplarına başvurmayı düşünen üreticiler proje çağrılarını il tarım ve orman müdürlüğünden takip etmeli; başvuru öncesi ahır projesi, arazi ve ruhsat belgelerini hazır tutmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/karabuk-haberleri/karabukte-hayvancilik-yatirimlarina-89-5-milyon-liralik-hibe-destegi-528432975"
-        }
-      ],
-      "gorsel": "assets/iha/karabuk-kkyp-7-hayvancilik-projesine-89-5-milyon-hibe-2026.jpg",
-      "gorselKucuk": "assets/iha/karabuk-kkyp-7-hayvancilik-projesine-89-5-milyon-hibe-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
