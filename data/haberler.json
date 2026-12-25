@@ -69,7 +69,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/samsun-haberleri/havza-canli-hayvan-pazari-yeniden-acildi-1000020295"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/samsun-havza-canli-hayvan-pazari-sap-sonrasi-yeniden-acildi-2026.jpg",
+      "gorselKucuk": "assets/ajans/samsun-havza-canli-hayvan-pazari-sap-sonrasi-yeniden-acildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "antalya-aksu-kaliforniya-biberi-biyolojik-mucadele-ihracat-2026",
@@ -86,7 +89,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/antalya-haberleri/antalyada-kaliforniya-biberi-uretiminde-biyolojik-mucadeleyle-ihracat-basarisi-1000020216"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/antalya-aksu-kaliforniya-biberi-biyolojik-mucadele-ihracat-2026.jpg",
+      "gorselKucuk": "assets/ajans/antalya-aksu-kaliforniya-biberi-biyolojik-mucadele-ihracat-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/antalya-aksu-kaliforniya-biberi-biyolojik-mucadele-ihracat-2026.mp4"
     },
     {
       "id": "ankara-kahramankazan-17-ton-kacak-bal-ele-gecirildi-2026",
