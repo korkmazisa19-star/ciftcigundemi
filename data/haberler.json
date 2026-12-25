@@ -4712,152 +4712,163 @@
     }
   ],
   "hava": {
-    "donem": "25-29 Aralık",
-    "genel": "MGM'nin 25-29 Aralık tahmininde, izlenen 36 ilin 10 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il merkezi −18°C ile Kars olurken Ardahan'da −17°C, Erzurum'da −10°C, Van'da −5°C, Erzincan'da −4°C, Malatya'da −3°C öngörülüyor.",
+    "donem": "26-30 Aralık",
+    "genel": "MGM'nin 26-30 Aralık tahmininde, izlenen 36 ilin 22 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il merkezleri −13°C ile Kars ve Ardahan olurken Erzurum'da −10°C, Van'da −9°C öngörülüyor.",
     "iller": [
       {
         "il": "Erzurum",
         "min": -10,
-        "not": "en soğuk 25 Aralık, −10°C"
+        "not": "en soğuk 30 Aralık, −10°C"
       },
       {
         "il": "Kars",
-        "min": -18,
-        "not": "en soğuk 25 Aralık, −18°C"
+        "min": -13,
+        "not": "en soğuk 26 Aralık, −13°C"
       },
       {
         "il": "Ardahan",
-        "min": -17,
-        "not": "en soğuk 25 Aralık, −17°C"
+        "min": -13,
+        "not": "en soğuk 26 Aralık, −13°C"
       },
       {
         "il": "Van",
-        "min": -5,
-        "not": "en soğuk 25 Aralık, −5°C"
+        "min": -9,
+        "not": "en soğuk 30 Aralık, −9°C"
       },
       {
         "il": "Sivas",
-        "min": -2,
-        "not": "en soğuk 26 Aralık, −2°C"
+        "min": -4,
+        "not": "en soğuk 30 Aralık, −4°C"
       },
       {
         "il": "Erzincan",
         "min": -4,
-        "not": "en soğuk 25 Aralık, −4°C"
+        "not": "en soğuk 30 Aralık, −4°C"
       },
       {
         "il": "Kayseri",
-        "min": 0
+        "min": -3,
+        "not": "en soğuk 30 Aralık, −3°C"
       },
       {
         "il": "Konya",
-        "min": 1
+        "min": -2,
+        "not": "en soğuk 30 Aralık, −2°C"
       },
       {
         "il": "Ankara",
+        "min": -2,
+        "not": "en soğuk 30 Aralık, −2°C"
+      },
+      {
+        "il": "Afyonkarahisar",
+        "min": -2,
+        "not": "en soğuk 30 Aralık, −2°C"
+      },
+      {
+        "il": "Eskişehir",
+        "min": -2,
+        "not": "en soğuk 30 Aralık, −2°C"
+      },
+      {
+        "il": "Kütahya",
+        "min": -2,
+        "not": "en soğuk 30 Aralık, −2°C"
+      },
+      {
+        "il": "Uşak",
         "min": -1,
         "not": "en soğuk 29 Aralık, −1°C"
       },
       {
-        "il": "Afyonkarahisar",
-        "min": 1
-      },
-      {
-        "il": "Eskişehir",
-        "min": 1
-      },
-      {
-        "il": "Kütahya",
-        "min": 1
-      },
-      {
-        "il": "Uşak",
-        "min": 1
-      },
-      {
         "il": "Isparta",
-        "min": 2
+        "min": -2,
+        "not": "en soğuk 29 Aralık, −2°C"
       },
       {
         "il": "Malatya",
         "min": -3,
-        "not": "en soğuk 25 Aralık, −3°C"
+        "not": "en soğuk 30 Aralık, −3°C"
       },
       {
         "il": "Yozgat",
-        "min": 0
+        "min": -2,
+        "not": "en soğuk 30 Aralık, −2°C"
       },
       {
         "il": "Çorum",
-        "min": 1
+        "min": -2,
+        "not": "en soğuk 30 Aralık, −2°C"
       },
       {
         "il": "Bolu",
-        "min": 1
+        "min": -4,
+        "not": "en soğuk 29 Aralık, −4°C"
       },
       {
         "il": "Edirne",
-        "min": 4
+        "min": -1,
+        "not": "en soğuk 29 Aralık, −1°C"
       },
       {
         "il": "Kırklareli",
-        "min": 4
+        "min": 0
       },
       {
         "il": "Tekirdağ",
-        "min": 5
+        "min": 2
       },
       {
         "il": "Çanakkale",
-        "min": 5
+        "min": 1
       },
       {
         "il": "Balıkesir",
-        "min": 4
+        "min": 0
       },
       {
         "il": "Bursa",
-        "min": 5
+        "min": 1
       },
       {
         "il": "Manisa",
-        "min": 5
+        "min": 1
       },
       {
         "il": "İzmir",
-        "min": 6
+        "min": 3
       },
       {
         "il": "Aydın",
-        "min": 6
+        "min": 2
       },
       {
         "il": "Denizli",
-        "min": 6
+        "min": 0
       },
       {
         "il": "Kocaeli",
-        "min": 6
+        "min": 2
       },
       {
         "il": "Sakarya",
-        "min": 7
+        "min": 1
       },
       {
         "il": "Samsun",
-        "min": 9
+        "min": 2
       },
       {
         "il": "Trabzon",
-        "min": 10
+        "min": 7
       },
       {
         "il": "Antalya",
-        "min": 11
+        "min": 6
       },
       {
         "il": "Adana",
-        "min": 7
+        "min": 5
       },
       {
         "il": "Şanlıurfa",
@@ -4865,10 +4876,10 @@
       },
       {
         "il": "İstanbul",
-        "min": 5
+        "min": 2
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (24 Aralık 2026 20:40 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (25 Aralık 2026 20:15 itibarıyla)",
     "haber": "bursa-karacabey-serayi-su-basti-10-bin-marulun-5-bini-telef-2026"
   },
   "fotograflar": {
