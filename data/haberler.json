@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/yozgat-haberleri/denize-kiyisi-olmayan-yozgatta-yetisen-baliklar-avrupaya-gonderiliyor-1000020214"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/yozgat-cekerek-sureyya-bey-baraji-somon-adayi-alabalik-avrupa-ihracat-2026.jpg",
+      "gorselKucuk": "assets/ajans/yozgat-cekerek-sureyya-bey-baraji-somon-adayi-alabalik-avrupa-ihracat-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/yozgat-cekerek-sureyya-bey-baraji-somon-adayi-alabalik-avrupa-ihracat-2026.mp4"
     },
     {
       "id": "mugla-kavaklidere-seydikemer-tasarruflu-sulama-5-uretici-7-4-milyon-hibe-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/mugla-haberleri/muglada-modern-sulama-projelerine-7-4-milyon-tl-hibe-destegi-1000020528"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/mugla-kavaklidere-seydikemer-tasarruflu-sulama-5-uretici-7-4-milyon-hibe-2026.jpg",
+      "gorselKucuk": "assets/ajans/mugla-kavaklidere-seydikemer-tasarruflu-sulama-5-uretici-7-4-milyon-hibe-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "samsun-havza-canli-hayvan-pazari-sap-sonrasi-yeniden-acildi-2026",
