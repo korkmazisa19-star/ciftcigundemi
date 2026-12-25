@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T23:16:00+03:00",
+  "guncelleme": "2026-12-25T08:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "ankara-kahramankazan-17-ton-kacak-bal-ele-gecirildi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-25",
+      "eklenme": "2026-12-25T08:16:00+03:00",
+      "motif": "kovan",
+      "baslik": "Ankara Kahramankazan'da depoda 17 ton menşei belirsiz bal ele geçirildi",
+      "manset": "Depodan \"17 ton\" kaçak bal çıktı!",
+      "ozet": "Ankara Emniyet Müdürlüğüne bağlı kaçakçılık ve güvenlik şube ekipleri, Kahramankazan ilçesinde kayıt dışı gıdaya yönelik denetim yaptı. Denetimde, uygun olmayan koşullarda saklandığı belirlenen ve nereden geldiği bilinmeyen 17 ton 423 kilogram bal bulunarak el konuldu. Operasyonun halk sağlığını korumak ve kayıt dışı ürünlerin piyasaya girmesini önlemek amacıyla yapıldığı bildirildi. Olayla ilgili 1 şüpheli hakkında adli işlem başlatıldı.",
+      "neYapmali": "Balı etiketli, üretici ve parti bilgisi belli kaynaklardan alın; şüpheli ürünleri ALO 174 Gıda Hattı'na bildirin. Arıcılar, ürünlerini kayıtlı işletme ve analiz belgesiyle satarak haksız rekabete karşı korunabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/ankarada-yapilan-denetimde-17-ton-kacak-bal-ele-gecirildi-1000019991"
+        }
+      ]
+    },
+    {
+      "id": "manisa-salihli-zeytin-dal-kanseri-uyarisi-yuzde-2-bordo-bulamaci-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-24",
+      "eklenme": "2026-12-25T08:15:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Salihli'de zeytin üreticilerine uyarı: Hasat yaraları dal kanserine kapı açıyor",
+      "manset": "Hasattan sonra \"bordo bulamacı\" şart",
+      "ozet": "Manisa'nın Salihli İlçe Tarım ve Orman Müdürlüğü, hasadı biten zeytin bahçelerinde zeytin dal kanseri riskine karşı üreticileri yazılı açıklamayla uyardı. Hasat makineleri, çırpıcı ve sırıkların dallarda açtığı yara ve kabuk çatlaklarının hastalığın girişine zemin hazırladığı vurgulandı. Müdürlük, hasadı tamamlanan bahçelerin kontrol edilmesini ve yüzde 2'lik bordo bulamacıyla ilaçlama yapılmasını tavsiye etti.",
+      "neYapmali": "Hasadı biten bahçenizde dalları yara ve çatlak açısından kontrol edin, ilaçlama zamanı ve dozu için ilçe tarım müdürlüğünüzün bitki koruma birimine danışın. Budama ve hasat aletlerini bahçeler arasında dezenfekte etmek hastalığın yayılmasını azaltır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/manisa-haberleri/zeytinde-hastalik-uyarisi-1000019623"
+        }
+      ]
+    },
     {
       "id": "amasya-gumushacikoy-ahir-yangini-55-kuzu-telef-2026",
       "kategori": "Hayvancılık",
@@ -3477,46 +3511,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "aksaray-eskil-kaybolan-26-koyun-termal-dronla-bulundu-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-08",
-      "eklenme": "2026-12-08T20:11:00+03:00",
-      "motif": "koyun",
-      "baslik": "Aksaray Eskil'de ağıldan kaçan 26 koyunu jandarmanın termal dronu buldu",
-      "manset": "Kayıp 26 koyunu \"termal dron\" buldu",
-      "ozet": "Aksaray'ın Eskil ilçesine bağlı Setik köyünde, yaklaşık bin 500 hayvanlık bir ağıldan 26 toklu gece saatlerinde çıkıp kayboldu. Sabah sayım sırasında eksikliği fark eden yetiştirici Rıfat Uz, ayak izlerini görünce 112 Acil Çağrı Merkezi'nden yardım istedi. Eskil İlçe Jandarma Komutanlığı ekipleri arazide termal kameralı dronla arama başlattı. Yaklaşık iki saat süren çalışmanın ardından hayvanların yeri belirlendi ve 26 toklu zarar görmeden sahibine teslim edildi.",
-      "neYapmali": "Sürüsünden hayvan kaybolan yetiştiriciler vakit kaybetmeden 112'yi arayarak jandarmadan destek isteyebilir; kış gecelerinde ağıl kapı ve çitlerinin sağlam kapandığını düzenli kontrol etmek kayıpları önler.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aksaray-haberleri/aksarayda-kaybolan-26-koyun-termal-dron-ile-bulundu-528342097"
-        }
-      ],
-      "gorsel": "assets/iha/aksaray-eskil-kaybolan-26-koyun-termal-dronla-bulundu-2026.jpg",
-      "gorselKucuk": "assets/iha/aksaray-eskil-kaybolan-26-koyun-termal-dronla-bulundu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mugla-todes-2026-19-birinci-derece-tarimsal-orgutle-turkiye-ucuncusu",
-      "kategori": "Destek",
-      "tarih": "2026-12-08",
-      "eklenme": "2026-12-08T20:10:00+03:00",
-      "motif": "para",
-      "baslik": "TODES 2026 sonuçları açıklandı: Muğla 19 birinci derece tarımsal örgütle Türkiye üçüncüsü",
-      "manset": "Muğla örgütlenmede Türkiye \"üçüncüsü\"",
-      "ozet": "Tarım ve Orman Bakanlığı'nın yürüttüğü Tarımsal Amaçlı Örgütlerin Derecelendirilmesi (TODES) 2026 sonuçları açıklandı. Muğla'dan yapılan 20 başvurunun 19'u Birinci Derece Tarımsal Örgüt Belgesi almaya hak kazandı. Türkiye genelinde 268 örgütün birinci derece sınıfına girdiği değerlendirmede Konya 26, İzmir 21 örgütle ilk iki sırayı aldı, Muğla ise 19 örgütle üçüncü oldu. Muğla böylece geçen yılki derecesini de korumuş oldu. Sistem, örgütleri kurumsal yeterlilik, üreticiye katkı ve sürdürülebilirlik ölçütleriyle değerlendiriyor.",
-      "neYapmali": "Üyesi olduğunuz kooperatif ya da üretici birliğinin TODES derecesini ve bir sonraki dönemin başvuru koşullarını il tarım ve orman müdürlüğünden öğrenebilirsiniz.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mugla-haberleri/mugla-tarimsal-orgutlenmede-turkiye-ucuncusu-oldu-528361889"
-        }
-      ],
-      "gorsel": "assets/iha/mugla-todes-2026-19-birinci-derece-tarimsal-orgutle-turkiye-ucuncusu.jpg",
-      "gorselKucuk": "assets/iha/mugla-todes-2026-19-birinci-derece-tarimsal-orgutle-turkiye-ucuncusu-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "antalya-serik-seracilar-zirai-don-nobetinde-sabaha-kadar-soba-2026",
       "kategori": "Zirai Don",
       "tarih": "2026-12-08",
@@ -4411,12 +4405,6 @@
     }
   ],
   "takvim": [
-    {
-      "tarih": "2026-12-24",
-      "baslik": "Kocaeli'de yüzde 50 hibeli arı yemi başvurusu son gün",
-      "kapsam": "Kocaeli",
-      "haber": "kocaeli-aricilara-yuzde-50-hibeli-ari-yemi-son-basvuru-24-aralik-2026"
-    },
     {
       "tarih": "2026-12-25",
       "baslik": "Gaziantep Akıllı Meyve Sebze Hali dükkân ön başvurusu son gün",
