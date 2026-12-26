@@ -69,7 +69,11 @@
           "ad": "AA (sondakika.com)",
           "url": "https://www.sondakika.com/ekonomi/haber-yozgat-ta-kurulan-erken-uyari-sistemi-ciftciye-20563292/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/yozgat-21-istasyonlu-tarim-erken-uyari-sistemi-sune-pas-antraknoz-2026.jpg",
+      "gorselKucuk": "assets/ajans/yozgat-21-istasyonlu-tarim-erken-uyari-sistemi-sune-pas-antraknoz-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/yozgat-21-istasyonlu-tarim-erken-uyari-sistemi-sune-pas-antraknoz-2026.mp4"
     },
     {
       "id": "denizli-tavas-belediyesi-mahalle-mahalle-toprak-analizi-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/denizli-haberleri/tavas-belediyesi-ureticilerin-ayagina-giderek-toprak-analizi-hizmeti-veriyor-1000020794"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/denizli-tavas-belediyesi-mahalle-mahalle-toprak-analizi-2026.jpg",
+      "gorselKucuk": "assets/ajans/denizli-tavas-belediyesi-mahalle-mahalle-toprak-analizi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bursa-uludag-telesiyej-arizasi-64-kisi-kurtarildi-2026",
