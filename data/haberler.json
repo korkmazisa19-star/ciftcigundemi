@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-26T15:09:00+03:00",
+  "guncelleme": "2026-12-26T20:13:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "yozgat-21-istasyonlu-tarim-erken-uyari-sistemi-sune-pas-antraknoz-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-26",
+      "eklenme": "2026-12-26T20:13:00+03:00",
+      "motif": "bugday",
+      "baslik": "Yozgat'ta 21 istasyonlu erken uyarı sistemi kuruldu: Süne ve pas riski çiftçinin telefonuna bildirim olarak gelecek",
+      "manset": "Hastalık gelmeden \"telefon\" uyaracak",
+      "ozet": "Yozgat'ta KOP Bölge Kalkınma İdaresi Başkanlığı ile Sorgun İlçe Tarım ve Orman Müdürlüğünün yürüttüğü proje kapsamında Merkez, Sorgun, Yerköy, Kadışehri ve Sarıkaya ilçelerindeki tarım arazilerine 21 erken uyarı istasyonu kuruldu. Güneş enerjisiyle çalışan istasyonlar sıcaklık, nem, yağış ve yaprak ıslaklığı verilerini anlık olarak topluyor. Sorgun İlçe Tarım ve Orman Müdürü Yusuf Canbolat'ın geliştirdiği \"Tarım EUS\" adlı ücretsiz mobil uygulama, hastalık ve zararlıya elverişli hava oluştuğunda çiftçinin telefonuna bildirim gönderiyor. Uygulamayla arpa ve buğdayda süne ile pas, nohut ve mercimekte antraknoz riski takip edilebiliyor. Amaç, hastalıklarla zamanında mücadele edilmesi ve gereksiz ilaç kullanımının azaltılması.",
+      "neYapmali": "Yozgatlı üreticiler \"Tarım EUS\" uygulamasını telefonlarına kurup ilaçlama kararını bildirimlere göre verebilir. Kurulum ve kullanım için ilçe tarım ve orman müdürlüklerinden destek alınabilir.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-yozgat-ta-kurulan-erken-uyari-sistemi-ciftciye-20563292/"
+        }
+      ]
+    },
+    {
+      "id": "denizli-tavas-belediyesi-mahalle-mahalle-toprak-analizi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-26",
+      "eklenme": "2026-12-26T20:12:00+03:00",
+      "motif": "tohum",
+      "baslik": "Tavas'ta toprak analizi cihazı mahalle mahalle dolaşıyor: Üretici gübresini bilerek atacak",
+      "manset": "Toprağını tanıyan \"doğru gübreyi\" atar",
+      "ozet": "Denizli'nin Tavas ilçesinde belediye ekipleri, toprak analiz cihazıyla ilçedeki mahalleleri tek tek gezerek üreticilere hizmet veriyor. Son durak Yahşiler Mahallesi oldu; üreticiler tarlalarından aldıkları numuneleri analiz noktasına getirerek topraklarının besin durumu, fiziksel ve kimyasal yapısı ile olası kirlilik hakkında bilgi aldı. Çalışmayla gübrenin ihtiyaca göre seçilmesi ve verimin artırılması amaçlanıyor. Belediye Başkanı Kadir Tatık, üreticilerin toprak yapısını yakından tanıyarak doğru gübrelemeyle daha yüksek verim almasını hedeflediklerini söyledi.",
+      "neYapmali": "Tavaslı üreticiler, analiz ekibinin mahallelerine geleceği günü belediyeden öğrenip numunelerini hazırlayabilir. Numuneyi tarlanın birkaç farklı noktasından aynı derinlikten alıp karıştırmak, sonucun tarlayı daha doğru yansıtmasını sağlar.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/denizli-haberleri/tavas-belediyesi-ureticilerin-ayagina-giderek-toprak-analizi-hizmeti-veriyor-1000020794"
+        }
+      ]
+    },
     {
       "id": "bursa-uludag-telesiyej-arizasi-64-kisi-kurtarildi-2026",
       "kategori": "Gündem",
@@ -3452,46 +3486,6 @@
       ],
       "gorsel": "assets/iha/gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026.jpg",
       "gorselKucuk": "assets/iha/gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mus-gumusali-besiciler-kar-altinda-gunde-dort-ogun-yemleme-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-10",
-      "eklenme": "2026-12-10T15:10:00+03:00",
-      "motif": "koyun",
-      "baslik": "Muş'un Gümüşali köyünde besiciler karda günde dört kez yem taşıyor: \"Geçimimizin yüzde 90'ı hayvancılık\"",
-      "manset": "Geçimin \"yüzde 90\"ı hayvancılıktan",
-      "ozet": "Muş'ta kar yağışının ardından Gümüşali köyündeki besiciler, sabahın erken saatlerinde başlayıp akşama kadar süren yoğun bir kış mesaisi yürütüyor. Hayvancılık yapan köy muhtarı Abdulrakip Gülmez, saman ve yemi torbalarla teknelere taşıyıp hayvanları günde dört kez yemlediklerini, akşam saatlerinde de ahıra kapattıklarını anlattı. Gülmez, köy halkının geçiminin büyük bölümünü hayvancılığın sağladığını, ancak pek çok kişinin bu işi bıraktığını söyledi. Muhtar, gençlerin yeniden hayvancılığa yönlendirilmesi için devlete çağrıda bulundu.",
-      "neYapmali": "Kış boyunca saman ve yem stokunu hayvan sayısına göre önceden hesaplamak, ahırlarda havalandırma ve su donmasına karşı önlem almak gerekir; hayvancılığa başlamak isteyen gençler genç çiftçi ve kırsal kalkınma destekleri için ilçe tarım ve orman müdürlüğüne danışabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mus-haberleri/musta-besicilerin-kar-altinda-zorlu-mesaisi-suruyor-529111658"
-        }
-      ],
-      "gorsel": "assets/iha/mus-gumusali-besiciler-kar-altinda-gunde-dort-ogun-yemleme-2026.jpg",
-      "gorselKucuk": "assets/iha/mus-gumusali-besiciler-kar-altinda-gunde-dort-ogun-yemleme-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "aydin-sultanhisar-cilek-uretiminin-yuzde-52si-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-10",
-      "eklenme": "2026-12-10T12:09:00+03:00",
-      "motif": "tohum",
-      "baslik": "Sultanhisar, Aydın'daki çilek üretiminin yarısından fazlasını tek başına karşılıyor",
-      "manset": "Aydın'ın çileğinin \"yüzde 52\"si buradan",
-      "ozet": "TÜİK'in 2025 verilerine göre Aydın, 27 bin 6 dekarda 113 bin 990 ton çilek üretimiyle Türkiye'de ikinci sırada yer aldı ve ülke üretiminin yaklaşık yüzde 19'unu sağladı. Kentteki üretimin merkezi Sultanhisar oldu: İlçede 14 bin 85 dekarda 58 bin 975 ton çilek elde edildi, bu da il toplamının yaklaşık yüzde 52'sine denk geliyor. Sultanhisar'ı 25 bin 913 tonla Köşk ve 17 bin 838 tonla Efeler izledi. İlçede 25 dekarlık kapalı alanda topraksız yöntemle yetiştirilen çileklerde hasat sürüyor; Sultanhisar çileği 2020'den beri coğrafi işaretli.",
-      "neYapmali": "Topraksız ya da örtü altı çilek yetiştiriciliğine geçmeyi düşünen üreticiler, yatırım öncesi ilçe tarım ve orman müdürlüğünden kırsal kalkınma hibeleri ve uygun çeşitler hakkında bilgi alabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/sultanhisar-aydin-cilek-uretiminin-yuzde-52sini-karsiliyor-529045774"
-        }
-      ],
-      "gorsel": "assets/iha/aydin-sultanhisar-cilek-uretiminin-yuzde-52si-2026.jpg",
-      "gorselKucuk": "assets/iha/aydin-sultanhisar-cilek-uretiminin-yuzde-52si-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
