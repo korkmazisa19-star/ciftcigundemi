@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-26T08:15:00+03:00",
+  "guncelleme": "2026-12-26T12:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "tuik-genel-tarim-sayimi-sonuclari-29-aralikta-aciklanacak-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-26",
+      "eklenme": "2026-12-26T12:16:00+03:00",
+      "motif": "para",
+      "baslik": "Cumhuriyet tarihinin en kapsamlı tarım sayımında sona gelindi: Sonuçlar 29 Aralık'ta açıklanacak",
+      "manset": "4,2 milyon çiftçinin \"yüzde 96\"sı sayıldı",
+      "ozet": "TÜİK ile Tarım ve Orman Bakanlığının birlikte yürüttüğü Genel Tarım Sayımının temel sonuçlarının 29 Aralık Salı günü kamuoyuyla paylaşılması planlanıyor. Temmuz 2025'te başlayan sayımda hedef kitledeki yaklaşık 4,2 milyon üretici ve çiftçinin yüzde 96'sına ulaşılarak anket yapıldı; görüşülemeyenlerin büyük kısmı ulaşılamayan ya da vefat etmiş kişilerden oluşuyor. Sahadaki sayım bürolarının işi 30 Ocak'ta bitti, kalan az sayıdaki anket TÜİK bölge müdürlüklerindeki yaklaşık 300 proje personeli tarafından telefonla tamamlandı. Sayımda işletmelerin yasal statüsü, arazi kullanımı, tasarruf şekli, sulama durumu ve tarım dışı gelir getirici faaliyetler gibi pek çok yapısal bilgi toplandı. Elde edilen envanterin tarım politikalarına ve desteklerin planlanmasına temel oluşturması bekleniyor.",
+      "neYapmali": "Sonuçlar 29 Aralık'ta TÜİK'in resmî sitesi (tuik.gov.tr) üzerinden duyurulacak; il ve ürün bazındaki verileri buradan takip edebilirsiniz. Sayım verileri ileride destek planlamasında kullanılabileceği için ÇKS ve diğer kayıtlarınızın güncel olduğundan emin olun.",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-genel-tarim-sayimi-sonuclarinin-29-aralik-ta-20563476/"
+        }
+      ]
+    },
+    {
+      "id": "ktae-mikroalg-biyogubre-celtikte-verimi-artirdi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-26",
+      "eklenme": "2026-12-26T12:15:00+03:00",
+      "motif": "tohum",
+      "baslik": "Çeltik tarlasından alınan mikroalglerle yerli biyogübre üretildi: Arazi denemesinde verim arttı",
+      "manset": "Gözle görülmeyen canlıdan \"yerli gübre\"",
+      "ozet": "Karadeniz Tarımsal Araştırma Enstitüsü (KTAE), TAGEM destekli projesinde bölgedeki çeltik tarlalarından topladığı su örneklerinden mikroalg türlerini ayırarak çevre dostu bir biyogübre geliştirdi. Enstitü Müdürü İlyas Deligöz, kullanılan türlerin dışarıdan getirilmediğini, bölgenin toprağına ve iklimine alışık yerli türler olduğunu belirtti. Deligöz'e göre bazı mikroalgler ve siyanobakteriler havadaki azotu bitkinin kullanabileceği hale getiriyor; azaltılmış kimyasal gübreyle birlikte kullanıldığında verimin korunduğu, hatta arttığı görüldü. Bu yıl çeltik tarlalarında yapılan arazi denemelerinde kayda değer verim artışı tespit edildi, ancak denemelerin birkaç yıl daha sürmesi gerekiyor. Enstitü, çalışmanın kimyasal gübre bağımlılığını ve drenaj yoluyla denize karışan gübre kirliliğini azaltmasını hedefliyor.",
+      "neYapmali": "Ürün henüz deneme aşamasında, piyasada satılan bir biyogübre değil; çeltik üreticileri gelişmeleri KTAE ve il tarım ve orman müdürlüklerinden takip edebilir. Kimyasal gübre kullanımında toprak analizine göre doz belirlemek hem maliyeti hem toprak tuzlanmasını azaltır.",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-ktae-nin-mikroalglerden-gelistirdigi-biyogubre-20563437/"
+        }
+      ]
+    },
     {
       "id": "manisa-gordes-24-ureticiye-504-damizlik-kucukbas-yuzde-75-hibe-2026",
       "kategori": "Hayvancılık",
@@ -3477,46 +3511,6 @@
       ],
       "gorsel": "assets/iha/erzincan-seker-pancari-bir-aydir-sevkiyat-bekliyor-fire-yuzde-45-2026.jpg",
       "gorselKucuk": "assets/iha/erzincan-seker-pancari-bir-aydir-sevkiyat-bekliyor-fire-yuzde-45-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "samsun-ilkadim-atakum-ureticilere-5-bin-seftali-fidani-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-09",
-      "eklenme": "2026-12-09T23:08:00+03:00",
-      "motif": "tohum",
-      "baslik": "Samsun'da İlkadım ve Atakum üreticilerine 5 bin şeftali fidanı dağıtıldı",
-      "manset": "Yüzde 25 katkıyla \"5 bin\" fidan",
-      "ozet": "Samsun Büyükşehir Belediyesi, İlkadım ve Atakum ilçelerinde şeftali bahçelerinin kurulması ve yenilenmesi için başlattığı projede üreticilere toplam 5 bin şeftali fidanı verdi. Fidanlar yüzde 25 çiftçi katkı payıyla dağıtıldı. Projeyle iki ilçede yeni bahçeler kurulması, mevcut bahçelerin rehabilite edilerek daha verimli hale getirilmesi ve bölgedeki meyve çeşitliliğinin artırılması amaçlanıyor.",
-      "neYapmali": "Projeden yararlanmak isteyen Samsun'daki meyve üreticileri, sonraki dağıtımlar ve katkı payı şartları için Büyükşehir Belediyesi'nin tarım hizmetleri birimine başvurabilir; fidanları dikerken sulama ve aşı noktası toprak üstünde kalacak şekilde dikime dikkat etmeleri önerilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/samsunda-yeni-seftali-bahceleri-kuruluyor-ureticilere-5-bin-fidani-destegi-528670644"
-        }
-      ],
-      "gorsel": "assets/iha/samsun-ilkadim-atakum-ureticilere-5-bin-seftali-fidani-2026.jpg",
-      "gorselKucuk": "assets/iha/samsun-ilkadim-atakum-ureticilere-5-bin-seftali-fidani-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "diyarbakir-60-kadin-tibbi-aromatik-bitki-yetistiriciligi-kursu-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-09",
-      "eklenme": "2026-12-09T23:07:00+03:00",
-      "motif": "tohum",
-      "baslik": "Diyarbakır'da 60 kadın tıbbi ve aromatik bitki yetiştiriciliğini öğreniyor",
-      "manset": "\"60 kadın\" şifalı bitki üreticisi oluyor",
-      "ozet": "Diyarbakır Büyükşehir Belediyesi Kadın Politikaları Dairesi Başkanlığı'nın tıbbi ve aromatik bitki yetiştiriciliği kursunun ikinci dönemi başladı. Benusen ve Yeniköy kadın yaşam merkezlerinde 60 kadın, bitkileri tanımayı, yetiştirmeyi ve bakımını tohumdan hasada uygulamalı olarak öğreniyor. Sertifikalı kursta bitkilerin krem, merhem, tentür ve sirke gibi ürünlere dönüştürülmesi de çalışılıyor. Kurum uzmanı, ekonomik değeri yüksek bu alanı kadınlar için gelir kapısına dönüştürmeyi hedeflediklerini söyledi.",
-      "neYapmali": "Kursa katılmak isteyen Diyarbakırlı kadınlar sonraki dönemler için Büyükşehir Belediyesi'nin kadın yaşam merkezlerine başvurabilir; ürün satmayı düşünenler, kozmetik ve gıda ürünlerinde gerekli izin ve kayıt şartlarını önceden öğrenmelidir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/diyarbakir-haberleri/diyarbakir-60-kadin-tibbi-ve-aromatik-bitki-yetistiriciligini-ogreniyor-528662982"
-        }
-      ],
-      "gorsel": "assets/iha/diyarbakir-60-kadin-tibbi-aromatik-bitki-yetistiriciligi-kursu-2026.jpg",
-      "gorselKucuk": "assets/iha/diyarbakir-60-kadin-tibbi-aromatik-bitki-yetistiriciligi-kursu-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
