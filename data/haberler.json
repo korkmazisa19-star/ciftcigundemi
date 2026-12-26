@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/van-haberleri/depremden-etkilenen-2-bin-600-hayvan-saglik-taramasindan-gecirildi-1000021326"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/van-muradiye-depremi-2600-hayvan-gonullu-veteriner-saglik-taramasi-2026.jpg",
+      "gorselKucuk": "assets/ajans/van-muradiye-depremi-2600-hayvan-gonullu-veteriner-saglik-taramasi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/van-muradiye-depremi-2600-hayvan-gonullu-veteriner-saglik-taramasi-2026.mp4"
     },
     {
       "id": "sirnak-silopi-cardakli-550-dekar-mera-gubreleme-10-bin-600-hayvan-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/sirnak-haberleri/sirnakta-10-bin-600-hayvan-icin-550-donumluk-alan-gubreyle-bulusturuldu-1000021035"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/sirnak-silopi-cardakli-550-dekar-mera-gubreleme-10-bin-600-hayvan-2026.jpg",
+      "gorselKucuk": "assets/ajans/sirnak-silopi-cardakli-550-dekar-mera-gubreleme-10-bin-600-hayvan-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "yozgat-21-istasyonlu-tarim-erken-uyari-sistemi-sune-pas-antraknoz-2026",
