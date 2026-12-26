@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-26T20:13:00+03:00",
+  "guncelleme": "2026-12-26T23:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "van-muradiye-depremi-2600-hayvan-gonullu-veteriner-saglik-taramasi-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-26",
+      "eklenme": "2026-12-26T23:11:00+03:00",
+      "motif": "sut",
+      "baslik": "Muradiye'de depremzede hayvanlar muayeneden geçti: 12 gönüllü veteriner 2 bin 600 hayvanı kontrol etti",
+      "manset": "Depremzede ahırlara \"2 bin 600\" muayene",
+      "ozet": "Van'ın Muradiye ilçesindeki depremlerin ardından etkilenen köylerde gönüllü 12 veteriner hekim yaklaşık 2 bin 600 hayvanı sağlık kontrolünden geçirdi. Çalışma, Van-Hakkari Bölgesi Veteriner Hekimler Odası ile Yerel Yönetimler Kriz Masası'nın koordinasyonunda yürütüldü. Hekimler depremde yaralanan, soğuktan etkilenen ya da başka sağlık sorunu yaşayan hayvanları muayene edip tedavi etti. Yıkılan ahır ve ağıllar nedeniyle barınma koşulları bozulduğu için gebe hayvanlarda stres kaynaklı yavru atma riskine karşı da kontrol yapıldı. Oda adına konuşan veteriner hekim Mahmut Ekinci, amacın hayvan sağlığını korumak ve yetiştiricinin ekonomik kaybını en aza indirmek olduğunu söyledi.",
+      "neYapmali": "Depremden etkilenen yetiştiriciler, hasta, yaralı ya da gebe hayvanlarını Muradiye İlçe Tarım ve Orman Müdürlüğü'ne ve Veteriner Hekimler Odası ekiplerine bildirerek kontrol isteyebilir. Ahırı hasar gören üreticiler hayvanlarını soğuk ve rüzgârdan korunaklı geçici barınaklarda tutmalıdır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/van-haberleri/depremden-etkilenen-2-bin-600-hayvan-saglik-taramasindan-gecirildi-1000021326"
+        }
+      ]
+    },
+    {
+      "id": "sirnak-silopi-cardakli-550-dekar-mera-gubreleme-10-bin-600-hayvan-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-26",
+      "eklenme": "2026-12-26T23:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Irak sınırındaki Çardaklı köyünde 550 dekar mera gübrelendi: 10 bin 600 hayvan için gölgelik ve su sıvatı da yapıldı",
+      "manset": "Sınırdaki meraya \"550 dekar\" gübre",
+      "ozet": "Şırnak'ın Silopi ilçesine bağlı, Irak sınırının sıfır noktasındaki Çardaklı köyünde 550 dekarlık mera alanı gübrelendi. Çalışma, Tarım ve Orman Bakanlığı Bitkisel Üretim Genel Müdürlüğü'nün finanse ettiği Mera Islah ve Amenajman Projesi kapsamında İl Tarım ve Orman Müdürlüğü tarafından yürütüldü. Yaklaşık 10 bin 600 büyükbaş ve küçükbaş hayvanın bulunduğu köyde, hayvanların otlatma döneminde güneşten korunması ve su içebilmesi için meraya gölgelik ve su sıvatları da kuruldu. Silopi Kaymakamı Çağlar Partal, önümüzdeki yağışlarla birlikte meranın önceki yıllara göre daha verimli olmasını beklediklerini söyledi.",
+      "neYapmali": "Köy merasının ıslahını isteyen üreticiler muhtarlık aracılığıyla il ya da ilçe tarım ve orman müdürlüğüne başvurarak Mera Islah ve Amenajman Projesi kapsamına alınma koşullarını öğrenebilir. Islah edilen merada otlatma planına ve dinlendirme sürelerine uymak verimin kalıcı olması için önemlidir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sirnak-haberleri/sirnakta-10-bin-600-hayvan-icin-550-donumluk-alan-gubreyle-bulusturuldu-1000021035"
+        }
+      ]
+    },
     {
       "id": "yozgat-21-istasyonlu-tarim-erken-uyari-sistemi-sune-pas-antraknoz-2026",
       "kategori": "Bitkisel Üretim",
@@ -3453,46 +3487,6 @@
       ],
       "gorsel": "assets/iha/mugla-marmaris-350-ariciya-orman-yangini-egitimi-konaklama-izni-2026.jpg",
       "gorselKucuk": "assets/iha/mugla-marmaris-350-ariciya-orman-yangini-egitimi-konaklama-izni-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "manisa-17-ilcede-tarsim-tarim-sigortasi-bilgilendirme-toplantilari-2026",
-      "kategori": "Destek",
-      "tarih": "2026-12-10",
-      "eklenme": "2026-12-10T20:10:00+03:00",
-      "motif": "para",
-      "baslik": "Manisa'da çiftçilere köy köy tarım sigortası anlatılıyor: TARSİM toplantıları 17 ilçeyi gezecek",
-      "manset": "Poliçe öncesi \"bunlara\" dikkat",
-      "ozet": "Manisa İl Tarım ve Orman Müdürlüğü ile TARSİM Bölge Müdürlüğü, 2026-2027 dönemi tarım sigortaları bilgilendirme toplantılarına başladı. İlk buluşmalar Gördes ilçesine bağlı Oğulduruk ve Börez mahallelerinde yapıldı. TARSİM uzmanları üreticilere sigorta türlerini, poliçe yaptırırken dikkat edilecek noktaları, teminat kapsamlarını ve hasar tespit sürecini anlattı. Toplantıların program dahilinde Manisa'nın 17 ilçesinde sürdürüleceği bildirildi.",
-      "neYapmali": "Manisa'daki üreticiler mahallelerine gelecek toplantının tarihini ilçe tarım müdürlüğünden öğrenebilir. Poliçe yaptırmadan önce ürününüzün hangi risklere karşı teminat altında olduğunu ve hasar bildirim süresini sigorta acentesine sorun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/manisa-haberleri/manisada-ciftciler-icin-tarsim-seferberligi-baslatildi-529125063"
-        }
-      ],
-      "gorsel": "assets/iha/manisa-17-ilcede-tarsim-tarim-sigortasi-bilgilendirme-toplantilari-2026.jpg",
-      "gorselKucuk": "assets/iha/manisa-17-ilcede-tarsim-tarim-sigortasi-bilgilendirme-toplantilari-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-10",
-      "eklenme": "2026-12-10T15:11:00+03:00",
-      "motif": "para",
-      "baslik": "Gaziantep'e soğuk hava depolu akıllı meyve sebze hali: temel ocakta atılıyor, ön başvurular 14 Aralık'ta başlıyor",
-      "manset": "Yeni hal için başvuru \"14 Aralık\"ta",
-      "ozet": "Gaziantep Büyükşehir Belediyesi'nin şirketi Gazi Konut, BÜSEM'in yanında yeni nesil bir Akıllı Meyve Sebze Hali kuracak. Projenin temeli Ocak 2027'de atılacak ve inşaatın bir yıl içinde bitirilmesi planlanıyor. Dükkânlar için ön başvurular 14-25 Aralık 2026 arasında Gazi Konut Satış Ofisi'nde alınacak. Satış ve sergi alanlarının ayrıldığı halde soğuk hava depoları ve akıllı teknolojilerle tarladan tezgâha geçen sürede ürün kaybının azaltılması hedefleniyor. Hal, şehir merkezine 15, Oğuzeli'ne 20, Nizip'e 48 kilometre mesafede olacak ve çevre illere de hizmet verebilecek.",
-      "neYapmali": "Yeni halde yer almak isteyen komisyoncu ve tüccarlar 14-25 Aralık arasında Gazi Konut Satış Ofisi'ne başvurabilir; bölge üreticileri de ürünlerini satacakları yeni hal düzenini ve soğuk depo imkânlarını takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/gaziantep-haberleri/akilli-meyve-sebze-halinin-temeli-ocak-ayinda-atilacak-529152842"
-        }
-      ],
-      "gorsel": "assets/iha/gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026.jpg",
-      "gorselKucuk": "assets/iha/gaziantep-akilli-meyve-sebze-hali-temeli-ocak-2027-on-basvuru-14-25-aralik-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
