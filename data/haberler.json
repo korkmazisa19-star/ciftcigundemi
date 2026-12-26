@@ -4700,33 +4700,33 @@
     }
   ],
   "hava": {
-    "donem": "26-30 Aralık",
-    "genel": "MGM'nin 26-30 Aralık tahmininde, izlenen 36 ilin 22 tanesinde il merkezinde sıcaklığın 0°C ve altına düşmesi bekleniyor; en soğuk il merkezleri −13°C ile Kars ve Ardahan olurken Erzurum'da −10°C, Van'da −9°C öngörülüyor.",
+    "donem": "27-31 Aralık",
+    "genel": "MGM'nin 27-31 Aralık tahmininde izlenen 36 ilin 21 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −10°C ile Erzurum, Kars ve Van'da öngörülürken Ardahan'da −9°C, Sivas'ta −5°C, Bolu'da −4°C bekleniyor.",
     "iller": [
       {
         "il": "Erzurum",
         "min": -10,
-        "not": "en soğuk 30 Aralık, −10°C"
+        "not": "en soğuk 31 Aralık, −10°C"
       },
       {
         "il": "Kars",
-        "min": -13,
-        "not": "en soğuk 26 Aralık, −13°C"
+        "min": -10,
+        "not": "en soğuk 27 Aralık, −10°C"
       },
       {
         "il": "Ardahan",
-        "min": -13,
-        "not": "en soğuk 26 Aralık, −13°C"
-      },
-      {
-        "il": "Van",
         "min": -9,
         "not": "en soğuk 30 Aralık, −9°C"
       },
       {
+        "il": "Van",
+        "min": -10,
+        "not": "en soğuk 31 Aralık, −10°C"
+      },
+      {
         "il": "Sivas",
-        "min": -4,
-        "not": "en soğuk 30 Aralık, −4°C"
+        "min": -5,
+        "not": "en soğuk 31 Aralık, −5°C"
       },
       {
         "il": "Erzincan",
@@ -4736,7 +4736,7 @@
       {
         "il": "Kayseri",
         "min": -3,
-        "not": "en soğuk 30 Aralık, −3°C"
+        "not": "en soğuk 31 Aralık, −3°C"
       },
       {
         "il": "Konya",
@@ -4746,7 +4746,7 @@
       {
         "il": "Ankara",
         "min": -2,
-        "not": "en soğuk 30 Aralık, −2°C"
+        "not": "en soğuk 31 Aralık, −2°C"
       },
       {
         "il": "Afyonkarahisar",
@@ -4755,18 +4755,18 @@
       },
       {
         "il": "Eskişehir",
-        "min": -2,
-        "not": "en soğuk 30 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 31 Aralık, −3°C"
       },
       {
         "il": "Kütahya",
-        "min": -2,
-        "not": "en soğuk 30 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 31 Aralık, −3°C"
       },
       {
         "il": "Uşak",
-        "min": -1,
-        "not": "en soğuk 29 Aralık, −1°C"
+        "min": -2,
+        "not": "en soğuk 30 Aralık, −2°C"
       },
       {
         "il": "Isparta",
@@ -4795,8 +4795,7 @@
       },
       {
         "il": "Edirne",
-        "min": -1,
-        "not": "en soğuk 29 Aralık, −1°C"
+        "min": 0
       },
       {
         "il": "Kırklareli",
@@ -4808,7 +4807,7 @@
       },
       {
         "il": "Çanakkale",
-        "min": 1
+        "min": 2
       },
       {
         "il": "Balıkesir",
@@ -4816,7 +4815,7 @@
       },
       {
         "il": "Bursa",
-        "min": 1
+        "min": 4
       },
       {
         "il": "Manisa",
@@ -4824,7 +4823,7 @@
       },
       {
         "il": "İzmir",
-        "min": 3
+        "min": 5
       },
       {
         "il": "Aydın",
@@ -4832,7 +4831,7 @@
       },
       {
         "il": "Denizli",
-        "min": 0
+        "min": 2
       },
       {
         "il": "Kocaeli",
@@ -4840,11 +4839,11 @@
       },
       {
         "il": "Sakarya",
-        "min": 1
+        "min": 2
       },
       {
         "il": "Samsun",
-        "min": 2
+        "min": 3
       },
       {
         "il": "Trabzon",
@@ -4856,18 +4855,18 @@
       },
       {
         "il": "Adana",
-        "min": 5
+        "min": 6
       },
       {
         "il": "Şanlıurfa",
-        "min": 5
+        "min": 2
       },
       {
         "il": "İstanbul",
-        "min": 2
+        "min": 5
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (25 Aralık 2026 20:15 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (26 Aralık 2026 20:18 itibarıyla)",
     "haber": "bursa-karacabey-serayi-su-basti-10-bin-marulun-5-bini-telef-2026"
   },
   "fotograflar": {
