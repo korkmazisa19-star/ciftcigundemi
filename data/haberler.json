@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/bursa-haberleri/uludagda-telesiyejde-mahsur-kalan-64-kisi-kurtarildi-1000021136"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/bursa-uludag-telesiyej-arizasi-64-kisi-kurtarildi-2026.jpg",
+      "gorselKucuk": "assets/ajans/bursa-uludag-telesiyej-arizasi-64-kisi-kurtarildi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/bursa-uludag-telesiyej-arizasi-64-kisi-kurtarildi-2026.mp4"
     },
     {
       "id": "samsun-bafra-karnabahar-tanesi-35-40-lira-uretici-memnun-2026",
@@ -86,7 +90,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/samsun-haberleri/karnabahar-ureticisinin-yuzu-guluyor-1000020857"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/samsun-bafra-karnabahar-tanesi-35-40-lira-uretici-memnun-2026.jpg",
+      "gorselKucuk": "assets/ajans/samsun-bafra-karnabahar-tanesi-35-40-lira-uretici-memnun-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/samsun-bafra-karnabahar-tanesi-35-40-lira-uretici-memnun-2026.mp4"
     },
     {
       "id": "tuik-genel-tarim-sayimi-sonuclari-29-aralikta-aciklanacak-2026",
