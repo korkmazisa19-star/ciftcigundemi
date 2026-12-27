@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-26T23:11:00+03:00",
+  "guncelleme": "2026-12-27T08:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "aydin-kusadasi-akdeniz-foku-girgir-agina-takildi-denize-dondu-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-26",
+      "eklenme": "2026-12-27T08:10:00+03:00",
+      "motif": "balik",
+      "baslik": "Kuşadası'nda gırgır ağına takılan Akdeniz foku balıkçıların yardımıyla denize döndü",
+      "manset": "Ağdan \"Akdeniz foku\" çıktı!",
+      "ozet": "Aydın'ın Kuşadası Körfezi'nde gece avlanan bir gırgır teknesinin ağından, balıkların arasında genç bir Akdeniz foku çıktı. Balıkçılar hayvanı \"Hoş geldin\" diye karşılayıp tahtayla yönlendirerek zarar görmeden denize dönmesine yardım etti; fok sonunda küpeşteden kendisi atlayarak uzaklaştı ve o anlar cep telefonuyla kaydedildi. EKODOSD Başkanı Bahattin Sürücü, dünyada yalnızca 800-900 civarında Akdeniz foku kaldığının tahmin edildiğini, balıkçılıkta özellikle uzatma ağlarına kazara takılmanın tür için önemli bir tehdit olduğunu belirtti. Sürücü, fokların dinlenme ve yavrulama için kullandığı kıyı mağaralarının yapılaşma ve insan baskısından korunması gerektiğini vurguladı.",
+      "neYapmali": "Ağa fok, yunus ya da deniz kaplumbağası takılan balıkçılar hayvanı yaralamadan serbest bırakmalı, ağdan kendisi çıkamıyorsa 112'ye ya da Sahil Güvenlik'e (158) haber vermelidir; korunan türleri ele geçirmek ve zarar vermek yasaktır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/aydin-haberleri/aglardan-akdeniz-foku-cikti-balikcilar-hos-geldin-tonbisim-diye-karsiladi-1000021300"
+        }
+      ]
+    },
+    {
+      "id": "gaziantep-sahinbey-mandalina-tarladan-4-tezgahta-10-lira-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-26",
+      "eklenme": "2026-12-27T08:09:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Şahinbey Belediyesi mandalinayı tarladan 4 liraya alıp 10 liradan satıyor",
+      "manset": "Tarlada 4, tezgâhta \"10 lira\"",
+      "ozet": "Gaziantep'te Şahinbey Belediyesi, üretici ile tüketici fiyatı arasındaki açığı daraltmak için mandalinayı üreticiden kilosu 4 liraya alıp kendi satış noktasında 10 liraya satmaya başladı. Belediye aynı yöntemle et ve zeytinyağını da doğrudan üreticiden temin ederek uygun fiyatla vatandaşa sunuyor. Belediye Başkanı Mehmet Tahmazoğlu, aracı maliyetlerini azaltarak hem üreticinin emeğinin karşılığını almasını hem de tüketicinin ucuza ulaşmasını hedeflediklerini söyledi. Belediye ayrıca fahiş fiyatlara karşı denetimlerini sürdürdüğünü bildirdi.",
+      "neYapmali": "Mandalina ve narenciye üreticileri, belediyelerin doğrudan alım ve satış noktaları ile üretici pazarları için ilçe tarım müdürlüğü ya da belediyeyle görüşerek ürünlerini aracısız satma imkânlarını araştırabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/gaziantep-haberleri/sahinbey-belediyesi-fiyat-farkina-karsi-harekete-gecti-mandalina-10-tlden-satisa-sunuldu-1000021112"
+        }
+      ]
+    },
     {
       "id": "van-muradiye-depremi-2600-hayvan-gonullu-veteriner-saglik-taramasi-2026",
       "kategori": "Hayvancılık",
@@ -3455,46 +3489,6 @@
       "gorselKucuk": "assets/iha/artvin-arhavi-hamsi-kilosu-500-lira-istavrit-150-lira-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/artvin-arhavi-hamsi-kilosu-500-lira-istavrit-150-lira-2026.mp4"
-    },
-    {
-      "id": "batman-kozluk-karda-kaybolan-58-buyukbas-dronla-bulundu-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-10",
-      "eklenme": "2026-12-10T23:11:00+03:00",
-      "motif": "sut",
-      "baslik": "Batman Kozluk'ta karda kaybolan 58 büyükbaş, jandarmanın dron taramasıyla sağ bulundu",
-      "manset": "Karda kaybolan \"58 büyükbaş\" kurtarıldı",
-      "ozet": "Batman'da yaklaşık üç gündür süren kar yağışı köy yollarını kapatırken besicileri de zor durumda bıraktı. Kozluk ilçesine bağlı Bölükkonak köyünden bir vatandaş, hayvanlarının kaybolduğunu 112 Acil Çağrı Merkezi'ne bildirdi. Jandarma ekipleri dron destekli ve yaya arama başlattı; önce 13 hayvan boş bir ahırda, ardından 45 hayvan köy çevresindeki arazide bulundu. Sağ kurtarılan 58 büyükbaş sahiplerine teslim edildi. İl genelinde kapanan yerleşim yollarından 70'i özel idare ekiplerince yeniden açıldı.",
-      "neYapmali": "Kar ve tipi uyarısı olan bölgelerde besiciler hayvanları ahırda tutmalı, kayıp hayvan durumunda vakit kaybetmeden 112'yi arayarak jandarmadan destek istemeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/batman-haberleri/batmanda-kar-esareti-mahsur-kalan-58-buyukbas-hayvan-kurtarildi-529058423"
-        }
-      ],
-      "gorsel": "assets/iha/batman-kozluk-karda-kaybolan-58-buyukbas-dronla-bulundu-2026.jpg",
-      "gorselKucuk": "assets/iha/batman-kozluk-karda-kaybolan-58-buyukbas-dronla-bulundu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mugla-marmaris-350-ariciya-orman-yangini-egitimi-konaklama-izni-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-10",
-      "eklenme": "2026-12-10T20:11:00+03:00",
-      "motif": "kovan",
-      "baslik": "Yangın eğitimi almayan arıcıya ormanda konaklama izni yok: Marmaris'te 350 arıcı eğitimden geçti",
-      "manset": "Belgesi yoksa ormana \"kovan yok\"!",
-      "ozet": "Muğla'nın Marmaris ilçesinde devlet ormanlarında arı konaklatmak isteyen 350 arıcıya Orman Bölge Müdürlüğü eğitimcileri tarafından orman yangınlarıyla mücadele eğitimi verildi. Eğitim, 18 Haziran 2026 tarihli tebliğle bal ormanları ve arı konaklama noktalarına getirilen yeni kurallar kapsamında düzenlendi. Düzenlemeye göre eğitime katılan her arıcıya katılım belgesi veriliyor. Yangına birinci ve ikinci derece hassas orman işletmelerinin alanlarında bu eğitimi almayan arıcılara yangın sezonu boyunca konaklama izni verilmeyecek.",
-      "neYapmali": "Gelecek sezon çam ormanlarında kovan konaklatmayı planlayan arıcılar, bağlı oldukları orman işletme müdürlüğüne başvurup yangın eğitimi programını sormalı ve katılım belgesini saklamalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mugla-haberleri/yangin-egitimi-almayan-aricilara-ormanda-konaklama-izni-verilmeyecek-529193539"
-        }
-      ],
-      "gorsel": "assets/iha/mugla-marmaris-350-ariciya-orman-yangini-egitimi-konaklama-izni-2026.jpg",
-      "gorselKucuk": "assets/iha/mugla-marmaris-350-ariciya-orman-yangini-egitimi-konaklama-izni-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "adana-kozan-portakal-ureticileri-gece-boyu-zirai-don-nobeti-2026",
