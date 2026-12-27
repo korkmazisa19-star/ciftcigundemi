@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/manisa-haberleri/gordese-300-bin-bitkilik-bal-ormani-kuruluyor-1000021406"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/manisa-gordes-baraji-bal-ormani-300-bin-bitki-52-bin-800-fidan-2026.jpg",
+      "gorselKucuk": "assets/ajans/manisa-gordes-baraji-bal-ormani-300-bin-bitki-52-bin-800-fidan-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/manisa-gordes-baraji-bal-ormani-300-bin-bitki-52-bin-800-fidan-2026.mp4"
     },
     {
       "id": "aydin-dort-ilcede-seracilik-toplantisi-tkdk-hibe-ziraat-kredi-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/aydin-haberleri/aydinda-seraciligin-onu-desteklerle-acilacak-1000021381"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/aydin-dort-ilcede-seracilik-toplantisi-tkdk-hibe-ziraat-kredi-2026.jpg",
+      "gorselKucuk": "assets/ajans/aydin-dort-ilcede-seracilik-toplantisi-tkdk-hibe-ziraat-kredi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "aydin-kusadasi-akdeniz-foku-girgir-agina-takildi-denize-dondu-2026",
