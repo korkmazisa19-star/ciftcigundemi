@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-27T20:08:42+03:00",
+  "guncelleme": "2026-12-27T23:11:05+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "bakan-yumakli-van-muradiye-depremzedeler-hayvan-cadiri-konteyner-sali-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-27",
+      "eklenme": "2026-12-27T23:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Bakan Yumaklı Muradiye'de: Hayvan çadırları ve konteynerler salıya kadar tamamlanacak",
+      "manset": "Hayvan çadırları \"salıya kadar\" bitecek",
+      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 20 ve 21 Aralık'taki 5,7 ve 5,4 büyüklüğündeki depremlerin etkilediği Van'ın Muradiye ilçesinde Afet Koordinasyon Merkezindeki toplantının ardından Köşk Mahallesi'nde depremzedeleri ziyaret etti. Ahırı hasar gören bir üreticinin 70 küçükbaş hayvanı için kurulan 50 metrekarelik çadırı inceleyen Yumaklı, hayvan çadırlarıyla konteynerlerin en geç salı gününe kadar tamamlanacağını söyledi. Bakan, ardından AFAD'ın Valilikle birlikte ahırlar için bir çalışma başlatacağını ve bunun eylül sonuna kadar biteceğini; ağır hasarlı yapılarla Çevre, Şehircilik ve İklim Değişikliği Bakanlığının ilgileneceğini aktardı. Ailelere ilk etapta nakit destek verildiği de belirtildi.",
+      "neYapmali": "Muradiye ve çevresinde ahırı ya da hayvanı zarar gören üreticiler, hayvan çadırı ve barınak talepleri için ilçe tarım ve orman müdürlüğüne ve AFAD koordinasyon merkezine başvurmalı; hasar tespitinin kayda geçtiğinden emin olmalı.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-bakan-yumakli-van-muradiye-de-depremzedeleri-20566275/"
+        }
+      ]
+    },
+    {
+      "id": "manisa-cig-sut-sektoru-toplantisi-yeni-tip-uretim-sozlesmeleri-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-27",
+      "eklenme": "2026-12-27T23:09:00+03:00",
+      "motif": "sut",
+      "baslik": "Manisa'da süt birlikleri ve kooperatiflere yeni tip çiğ süt sözleşmeleri anlatıldı",
+      "manset": "Süt üreticisine \"yeni sözleşme\" dönemi",
+      "ozet": "Manisa İl Tarım ve Orman Müdürlüğü, ildeki süt üretici birlikleri, kooperatifler ve sektör temsilcilerini çiğ süt sektörünü değerlendirmek için bir araya getirdi. Toplantının ana gündemi, Tarım ve Orman Bakanlığının yayımladığı yeni tip çiğ süt üretim sözleşmeleriydi; katılımcılara sözleşmelerin nasıl uygulanacağı anlatıldı. Manisa'daki süt sektörünün mevcut durumu ve üreticinin kalkınmasına yönelik adımlar da masaya yatırıldı. Müdürlük, sektör temsilcileriyle ortak çalışmaların süreceğini açıkladı.",
+      "neYapmali": "Süt satışı yapan üreticiler, yeni tip sözleşmenin şartlarını bağlı oldukları süt birliği, kooperatif ya da ilçe tarım ve orman müdürlüğünden öğrenip imzalamadan önce fiyat, süre ve ödeme maddelerini dikkatle incelemeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/manisa-haberleri/manisada-cig-sut-sektorunun-gelecegi-masaya-yatirildi-1000021398"
+        }
+      ]
+    },
     {
       "id": "antalya-serik-sel-seralarda-mahsur-kalan-22-tarim-iscisi-afad-kurtardi-2026",
       "kategori": "Zirai Don",
@@ -3377,26 +3411,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "kayseri-tomarza-kabak-cekirdegi-ab-cografi-isaret-yolunda-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-12",
-      "eklenme": "2026-12-12T12:08:00+03:00",
-      "motif": "tohum",
-      "baslik": "Tomarza kabak çekirdeği Avrupa Birliği tescili için ilk adımı attı",
-      "manset": "Tomarza çekirdeği \"Avrupa\" yolunda",
-      "ozet": "Türkiye'de coğrafi işaretle korunan Tomarza Kabak Çekirdeği için Avrupa Birliği tescil süreci başlatılıyor. Kayseri'nin Tomarza ilçesinde yapılan ön değerlendirme toplantısında, başvurunun nasıl hazırlanacağı ve hangi adımların izleneceği konuşuldu. Toplantıya ilçe tarım ve orman müdürlüğü yöneticileri, Bakanlığın Tarım Reformu Genel Müdürlüğüne bağlı tarımsal pazarlama uzmanları, Tomarza Ziraat Odası ve Tomarza Kabak Çekirdeği Üreticileri Birliği temsilcileri ile üreticiler katıldı. AB tescilinin ürünün yurt dışında tanınmasını kolaylaştırması ve ilçe ekonomisine katkı sunması bekleniyor.",
-      "neYapmali": "Tomarza'da kabak çekirdeği üreten çiftçiler, tescil sürecindeki üretim ve kayıt şartlarını öğrenmek için Tomarza Kabak Çekirdeği Üreticileri Birliği'ne ya da Tomarza İlçe Tarım ve Orman Müdürlüğü'ne başvurabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kayseri-haberleri/tomarza-kabak-cekirdegi-avrupa-birligi-cografi-isaret-tescil-yolunda-530105154"
-        }
-      ],
-      "gorsel": "assets/iha/kayseri-tomarza-kabak-cekirdegi-ab-cografi-isaret-yolunda-2026.jpg",
-      "gorselKucuk": "assets/iha/kayseri-tomarza-kabak-cekirdegi-ab-cografi-isaret-yolunda-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-11",
@@ -3416,26 +3430,6 @@
       "gorselKucuk": "assets/iha/batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026.mp4"
-    },
-    {
-      "id": "balikesir-ayvalik-bagyuzu-yangindan-etkilenen-bag-ureticilerine-asma-fidani-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-11",
-      "eklenme": "2026-12-12T08:08:00+03:00",
-      "motif": "tohum",
-      "baslik": "Ayvalık'ta yangında bağı zarar gören üreticilere belediyeden asma fidanı",
-      "manset": "Yanan bağlara \"yeni asma\" fidanı",
-      "ozet": "Balıkesir Büyükşehir Belediyesi, Bağcılık Destekleme Programı kapsamında Ayvalık'ın Bağyüzü Mahallesi'ndeki üzüm üreticilerine asma fidanı dağıttı. Fidanlar, belediyenin kendi tesisi BAÇEM'de yılın başında üretildi. Belediye Başkanı Ahmet Akın, ağustos ayındaki yangınlarda bölgedeki bağların zarar gördüğünü, dağıtımın bu bağların yeniden kurulmasına katkı için yapıldığını söyledi. Belediye bir gün önce de yetiştiricilere damızlık koç dağıtmıştı.",
-      "neYapmali": "Yangından etkilenen bağ üreticileri, programdan yararlanma koşulları ve sonraki dağıtımlar için Balıkesir Büyükşehir Belediyesi'nin tarım birimine ve mahalle muhtarlığına başvurabilir; fidanları dikmeden önce toprak hazırlığı için il/ilçe tarım müdürlüğünden destek alın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/balikesir-buyuksehir-bagyuzunde-ureticilere-asma-fidani-dagitti-529777912"
-        }
-      ],
-      "gorsel": "assets/iha/balikesir-ayvalik-bagyuzu-yangindan-etkilenen-bag-ureticilerine-asma-fidani-2026.jpg",
-      "gorselKucuk": "assets/iha/balikesir-ayvalik-bagyuzu-yangindan-etkilenen-bag-ureticilerine-asma-fidani-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "karabuk-bulak-sevilmeyince-kusen-koyun-video-2026",
