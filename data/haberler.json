@@ -4705,28 +4705,28 @@
     }
   ],
   "hava": {
-    "donem": "27-31 Aralık",
-    "genel": "MGM'nin 27-31 Aralık tahmininde izlenen 36 ilin 21 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −10°C ile Erzurum, Kars ve Van'da öngörülürken Ardahan'da −9°C, Sivas'ta −5°C, Bolu'da −4°C bekleniyor.",
+    "donem": "28 Aralık-1 Ocak",
+    "genel": "MGM'nin 28 Aralık-1 Ocak tahmininde izlenen 36 ilin 21 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −11°C ile Erzurum, Kars ve Van'da öngörülürken Ardahan'da −10°C, Erzincan ve Sivas'ta −5°C, Bolu'da −4°C bekleniyor.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -10,
-        "not": "en soğuk 31 Aralık, −10°C"
+        "min": -11,
+        "not": "en soğuk 1 Ocak, −11°C"
       },
       {
         "il": "Kars",
-        "min": -10,
-        "not": "en soğuk 27 Aralık, −10°C"
+        "min": -11,
+        "not": "en soğuk 1 Ocak, −11°C"
       },
       {
         "il": "Ardahan",
-        "min": -9,
-        "not": "en soğuk 30 Aralık, −9°C"
+        "min": -10,
+        "not": "en soğuk 1 Ocak, −10°C"
       },
       {
         "il": "Van",
-        "min": -10,
-        "not": "en soğuk 31 Aralık, −10°C"
+        "min": -11,
+        "not": "en soğuk 1 Ocak, −11°C"
       },
       {
         "il": "Sivas",
@@ -4735,8 +4735,8 @@
       },
       {
         "il": "Erzincan",
-        "min": -4,
-        "not": "en soğuk 30 Aralık, −4°C"
+        "min": -5,
+        "not": "en soğuk 1 Ocak, −5°C"
       },
       {
         "il": "Kayseri",
@@ -4750,13 +4750,13 @@
       },
       {
         "il": "Ankara",
-        "min": -2,
-        "not": "en soğuk 31 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 1 Ocak, −3°C"
       },
       {
         "il": "Afyonkarahisar",
-        "min": -2,
-        "not": "en soğuk 30 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 1 Ocak, −3°C"
       },
       {
         "il": "Eskişehir",
@@ -4785,8 +4785,8 @@
       },
       {
         "il": "Yozgat",
-        "min": -2,
-        "not": "en soğuk 30 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 1 Ocak, −3°C"
       },
       {
         "il": "Çorum",
@@ -4840,7 +4840,7 @@
       },
       {
         "il": "Kocaeli",
-        "min": 2
+        "min": 1
       },
       {
         "il": "Sakarya",
@@ -4871,8 +4871,8 @@
         "min": 5
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (26 Aralık 2026 20:18 itibarıyla)",
-    "haber": "bursa-karacabey-serayi-su-basti-10-bin-marulun-5-bini-telef-2026"
+    "kaynak": "MGM 5 günlük il merkezi tahmini (27 Aralık 2026 20:14 itibarıyla)",
+    "haber": "antalya-serik-sel-seralarda-mahsur-kalan-22-tarim-iscisi-afad-kurtardi-2026"
   },
   "fotograflar": {
     "klasor": "assets/foto/",
