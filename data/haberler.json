@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-27T08:10:00+03:00",
+  "guncelleme": "2026-12-27T12:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "manisa-gordes-baraji-bal-ormani-300-bin-bitki-52-bin-800-fidan-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-27",
+      "eklenme": "2026-12-27T12:10:00+03:00",
+      "motif": "kovan",
+      "baslik": "Gördes Barajı çevresine arılar için 300 bin bitkilik bal ormanı kuruluyor",
+      "manset": "Arılar için \"300 bin\" bitki!",
+      "ozet": "Manisa Büyükşehir Belediyesi, Gördes Barajı çevresinde arıcılığı geliştirmek için bir bal ormanı oluşturuyor. Projenin ilk etabında 583 dekarlık alana 300 binden fazla fide ve fidan dikilmesi hedefleniyor; şimdiye kadar 52 bin 800 bitkinin dikimi tamamlandı. Lavanta, kekik, adaçayı, ıhlamur ve akasyanın da aralarında bulunduğu 34 türün yıl boyu arılara nektar ve polen sağlaması planlanıyor. İzmir Büyükşehir Belediyesi ile imzalanan protokole göre İZSU'nun kamulaştırdığı yaklaşık 2 bin dekarlık tampon bölge etaplar halinde yeşillendirilecek; dikim ve bakımı Manisa Büyükşehir, teknik denetimi İZSU üstleniyor. Projeyle özellikle kadınların ve genç üreticilerin arıcılığa yönlendirilmesi amaçlanıyor.",
+      "neYapmali": "Gördes ve çevresindeki arıcılar, kovan konumlandırma ve projeden yararlanma koşulları için Manisa Büyükşehir Belediyesi ile Gördes İlçe Tarım ve Orman Müdürlüğüne danışabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/manisa-haberleri/gordese-300-bin-bitkilik-bal-ormani-kuruluyor-1000021406"
+        }
+      ]
+    },
+    {
+      "id": "aydin-dort-ilcede-seracilik-toplantisi-tkdk-hibe-ziraat-kredi-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-27",
+      "eklenme": "2026-12-27T12:09:00+03:00",
+      "motif": "sera",
+      "baslik": "Aydın'da sera kurmak isteyen üreticilere hibe ve kredi yolları anlatıldı",
+      "manset": "Sera kuracaklara \"hibe\" yol haritası",
+      "ozet": "Aydın İl Tarım ve Orman Müdürlüğü, örtü altı üretimi yaygınlaştırmak için İncirliova, Germencik, Nazilli ve Söke'de üreticilerle bilgilendirme toplantıları yaptı. Toplantılarda sera kurulumu, yatırım ve işletme maliyetleri, örtü altı üretim teknikleri ile devlet destekleri ve hibe programları ele alındı. TKDK Aydın İl Koordinatörlüğü yatırım desteklerini, Ziraat Bankası temsilcileri ise kredi imkânlarını anlattı. İl müdürlüğü, üreticilerin sorularının yanıtlandığı toplantıların süreceğini bildirdi.",
+      "neYapmali": "Sera yatırımı düşünen üreticiler, güncel hibe çağrıları için TKDK Aydın İl Koordinatörlüğüne, kredi koşulları için Ziraat Bankası şubesine, teknik destek için ilçe tarım müdürlüğüne başvurabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/aydin-haberleri/aydinda-seraciligin-onu-desteklerle-acilacak-1000021381"
+        }
+      ]
+    },
     {
       "id": "aydin-kusadasi-akdeniz-foku-girgir-agina-takildi-denize-dondu-2026",
       "kategori": "Hayvancılık",
@@ -3413,46 +3447,6 @@
       ],
       "gorsel": "assets/iha/marmarabirlik-ikinci-odeme-651-milyon-tl-toplam-1-241-milyar-2026.jpg",
       "gorselKucuk": "assets/iha/marmarabirlik-ikinci-odeme-651-milyon-tl-toplam-1-241-milyar-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzincan-kemah-kurt-saldirisi-izdiham-90-koyun-telef-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-11",
-      "eklenme": "2026-12-11T12:09:00+03:00",
-      "motif": "koyun",
-      "baslik": "Erzincan Kemah'ta kurtlar hayvan çadırına girdi: panikteki sürüde 90 koyun ezilerek telef oldu",
-      "manset": "Çadıra kurt girdi, \"90 koyun\" telef",
-      "ozet": "Erzincan'ın Kemah ilçesine bağlı Mermerli köyünde kurt ya da kurtlar, köy muhtarı Hürriyet Karakoç'un sürüsünün bulunduğu hayvan çadırına girdi. Saldırıda korkuya kapılan koyunlar birbirini ezip sıkışınca 90 hayvan telef oldu. Kemah İlçe Tarım Müdürlüğü ekipleri olay yerinde tespit yaparak rapor hazırladı. Karakoç'un koyunları vadeli aldığı ve borcunun henüz kapanmadığı, hayvanların sigortasız olduğu ve zararın 2 milyon lirayı aştığı bildirildi.",
-      "neYapmali": "Kurt görülen bölgelerde ağıl ve çadırların kapılarını sağlamlaştırın, geceleri bekçi köpeği ve aydınlatma kullanın; kayıplarda hemen ilçe tarım müdürlüğüne tutanak tutturun. Sürünüzü TARSİM hayvan hayat sigortasıyla güvenceye almayı düşünün.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-kurt-saldirisi-ve-izdihamda-90-koyun-telef-oldu-529592649"
-        }
-      ],
-      "gorsel": "assets/iha/erzincan-kemah-kurt-saldirisi-izdiham-90-koyun-telef-2026.jpg",
-      "gorselKucuk": "assets/iha/erzincan-kemah-kurt-saldirisi-izdiham-90-koyun-telef-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "giresun-gorele-zamaninda-yagan-kar-findik-ureticisini-sevindirdi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-11",
-      "eklenme": "2026-12-11T09:27:00+03:00",
-      "motif": "findik",
-      "baslik": "Görele'de fındık üreticileri zamanında yağan kardan memnun: Toprak nemi ve kış soğuklanması için olumlu",
-      "manset": "Kar fındığa \"can suyu\" oldu!",
-      "ozet": "Giresun'un Görele ilçesinde aralık ayında yağan kar, fındık bahçesi sahiplerini umutlandırdı. Üreticiler, mevsiminde düşen karın hem toprağın nem ihtiyacını karşılayacağını hem de fındığın ihtiyaç duyduğu kış soğuklanmasına katkı vereceğini söylüyor. Hürriyet Mahallesi Muhtarı ve üretici Selim Aydın, dallarda çiçeklerin oluştuğunu, önümüzdeki dönemde tozlaşmanın başlayacağını belirterek çiftçilerin kışlık gübrelerini atması gerektiğini vurguladı. Üretici Nihat Öztürk ise geçen yıl karın mart-nisanda geç yağmasının zirai dona yol açtığını, yaz kuraklığının da iç dolgunluğu ve randımanı düşürdüğünü hatırlattı.",
-      "neYapmali": "Kışlık gübrelemeyi toprak tavda iken ve hava uygun olduğunda yapın; gübre miktarı için toprak analizi yaptırıp il ya da ilçe tarım ve orman müdürlüğünün önerilerine uyun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/giresun-haberleri/mevsiminde-yagan-kar-findik-ureticisini-sevindirdi-529533843"
-        }
-      ],
-      "gorsel": "assets/iha/giresun-gorele-zamaninda-yagan-kar-findik-ureticisini-sevindirdi-2026.jpg",
-      "gorselKucuk": "assets/iha/giresun-gorele-zamaninda-yagan-kar-findik-ureticisini-sevindirdi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
