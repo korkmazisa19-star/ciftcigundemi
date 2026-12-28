@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-28T20:16:00+03:00",
+  "guncelleme": "2026-12-28T23:12:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "siirt-tarim-girisimcilik-merkezi-50-aday-20-girisimciye-yuzde-100-hibe-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-28",
+      "eklenme": "2026-12-28T23:12:00+03:00",
+      "motif": "para",
+      "baslik": "Siirt'te Tarım Girişimcilik Merkezi'nin 3. dönemi başladı: 50 aday eğitim alıyor, 20 girişimciye hibe verilecek",
+      "manset": "20 girişimciye \"yüzde 100\" hibe",
+      "ozet": "Siirt'te Dicle Kalkınma Ajansı (DİKA) koordinasyonunda, İl Tarım ve Orman Müdürlüğü ile GAP Bölge Kalkınma İdaresi'nin desteğiyle Tarım Girişimcilik Merkezi'nin üçüncü dönem eğitim programı 28 Aralık'ta Tarım Müzesi'nde başladı. Üç gün sürecek programa 50 girişimci adayı katılıyor. Eğitim sonunda iş planı bir komite tarafından uygun bulunan 20 girişimciye kademeli hibe verilecek: 250 bin liraya kadar olan projelerde yüzde 100, 250-500 bin lira arasında yüzde 90, 500-750 bin lira arasında ise yüzde 75 destek sağlanacak. Açılışta konuşan İl Müdürü Mustafa Şanverdi, Siirt'in 2025 TÜİK verilerine göre 3 bin 174 ton bal üretimiyle Türkiye'de 5'inci sırada olduğunu hatırlattı.",
+      "neYapmali": "Programa katılan adaylar iş planlarını eğitim boyunca hazırlayıp komite değerlendirmesine sunmalı; sonraki dönemlere katılmak isteyen Siirtli üreticiler başvuru duyuruları için DİKA ve Siirt İl Tarım ve Orman Müdürlüğü'nün resmî kanallarını takip etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-siirt-te-50-girisimci-adayina-tarim-egitimi-20570034/"
+        }
+      ]
+    },
+    {
+      "id": "manisa-muradiye-izmir-torbali-fidanlik-14-milyon-240-bin-fidan-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-28",
+      "eklenme": "2026-12-28T23:11:00+03:00",
+      "motif": "tohum",
+      "baslik": "Manisa Muradiye ve İzmir Torbalı fidanlıklarında 2026'da 14 milyon 240 bin fidan yetiştirildi",
+      "manset": "İki fidanlıktan \"14 milyon\" fidan",
+      "ozet": "İzmir Orman Bölge Müdürlüğü'ne bağlı Manisa Muradiye ve İzmir Torbalı fidanlıkları 2026 üretim programını eksiksiz tamamladı. Yıl boyunca iki fidanlıkta toplam 14 milyon 240 bin fidan yetiştirildi. Bunun 6 milyon 100 bini Muradiye'de, 8 milyon 140 bini Torbalı'da üretildi. Fidanların ağaçlandırma ve orman geliştirme çalışmalarında kullanılması amaçlanıyor.",
+      "neYapmali": "Arazisinde ağaçlandırma ya da rüzgâr perdesi düşünen üreticiler, fidan temini ve dağıtım dönemleri için bölgelerindeki orman işletme şefliklerine ve İzmir Orman Bölge Müdürlüğü'ne danışabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/manisa-haberleri/iki-fidanlikta-14-milyon-240-bin-fidan-uretildi-1000022367"
+        }
+      ]
+    },
     {
       "id": "manisa-zeytinyagi-92-bin-668-ton-uc-kat-artis-2026",
       "kategori": "Bitkisel Üretim",
@@ -270,12 +304,16 @@
       "motif": "sera",
       "baslik": "Serik'te sağanak seraları su altında bıraktı: Mahsur kalan 22 tarım işçisi AFAD eşliğinde kurtarıldı",
       "manset": "Seralar sular altında, \"22 işçi\" mahsur",
-      "ozet": "Antalya'da 27 Aralık sabahı başlayan ve gün içinde şiddetini artıran sağanak, Serik ilçesindeki sera bölgesinde ve tarım arazilerinde su baskınlarına yol açtı. Kocayatak Mahallesi'nde seralarda çalışan, aralarında kadınların da bulunduğu 22 tarım işçisi yükselen su nedeniyle bölgeden çıkamadı. İhbarla bölgeye gelen AFAD ekipleri, işçileri yine kendi servis minibüsleriyle ve ekip eskortunda güvenli bir alana ulaştırdı. Seralardaki ürünlerde oluşan zarara ilişkin bir tespit henüz açıklanmadı.",
+      "ozet": "Antalya'da 27 Aralık sabahı başlayan ve gün içinde şiddetini artıran sağanak, Serik ilçesindeki sera bölgesinde ve tarım arazilerinde su baskınlarına yol açtı. Kocayatak Mahallesi'nde seralarda çalışan, aralarında kadınların da bulunduğu 22 tarım işçisi yükselen su nedeniyle bölgeden çıkamadı. İhbarla bölgeye gelen AFAD ekipleri, işçileri yine kendi servis minibüsleriyle ve ekip eskortunda güvenli bir alana ulaştırdı. Antalya Büyükşehir Belediyesi ekiplerinin 28 Aralık'ta Aksu Güzelyurt ve Serik Aşağıkocayatak mahallelerinde yaptığı hasar tespitinde, yaklaşık 30 üreticiye ait toplam 100 dekar sera ve açık tarım alanında zarar kayda geçirildi.",
       "neYapmali": "Sağanak süren bölgelerde üreticilerin su biriken seralara ve dere yataklarına girmemesi, mahsur kalma durumunda 112'yi araması gerekir. Sel zararı gören TARSİM poliçesi sahipleri hasarı, ürün sigortalı değilse durumu ilçe tarım müdürlüğüne bildirmelidir.",
       "kaynaklar": [
         {
           "ad": "İHA",
           "url": "https://www.iha.com.tr/antalya-haberleri/selde-mahsur-kalan-tarim-iscileri-afad-tarafindan-kurtarildi-1000021766"
+        },
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/antalya-haberleri/antalyadaki-selde-30-ureticiye-ait-100-dekar-tarim-alaninda-1000022401"
         }
       ],
       "gorsel": "assets/ajans/antalya-serik-sel-seralarda-mahsur-kalan-22-tarim-iscisi-afad-kurtardi-2026.jpg",
@@ -3319,46 +3357,6 @@
       ],
       "gorsel": "assets/iha/gaziantep-balik-fiyatlari-geriledi-barbun-500-lira-2026.jpg",
       "gorselKucuk": "assets/iha/gaziantep-balik-fiyatlari-geriledi-barbun-500-lira-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "balikesir-ayvalik-altinova-zeytin-hasadi-dualarla-kapandi-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-13",
-      "eklenme": "2026-12-13T15:09:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Ayvalık'ta zeytin hasadı dualarla kapandı: Üretici \"randıman yüksek, fiyat yetersiz\" dedi",
-      "manset": "Hasat bitti, sıra \"markalaşmada\"",
-      "ozet": "Balıkesir'in Ayvalık ilçesine bağlı Altınova'da, dualar ve hayır yemeğiyle açılan zeytin hasadı yaklaşık iki ay sonra yine dualarla sona erdi. Babasından devraldığı bahçelerde üretim yapan Nuriye Hatice Yeşilkaya, sezon sonunda işçilerle helalleşip pilav ve tatlı ikram etti; törene Ayvalık Müftüsü ve İlçe Meteoroloji Müdürü de katıldı. Yeşilkaya, bu yıl hasatta beklenen yoğunluğun yaşanmadığını ama randımanın yüksek olduğunu, bölgeye göre 5-6 ile 10 kilo zeytinden bir kilo yağ alındığını anlattı. Artan maliyetlere karşın zeytin ve zeytinyağının hak ettiği değeri bulamadığını belirten üretici, tüccara bağımlı kalmamak için üreticilerin kendi markalarını oluşturması gerektiğini söyledi.",
-      "neYapmali": "Zeytinyağını kendi adıyla satmak isteyen üreticiler, etiketleme ve işletme kaydı için il/ilçe tarım ve orman müdürlüğüne, ortak markalaşma için de bölgedeki tarımsal kalkınma kooperatiflerine danışabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/ayvalikta-zeytin-hasadi-dualarla-basladi-dualarla-sona-erdi-530625430"
-        }
-      ],
-      "gorsel": "assets/iha/balikesir-ayvalik-altinova-zeytin-hasadi-dualarla-kapandi-2026.jpg",
-      "gorselKucuk": "assets/iha/balikesir-ayvalik-altinova-zeytin-hasadi-dualarla-kapandi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mugla-ortaca-arili-kovan-tespiti-aks-kayitlari-guncellendi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-13",
-      "eklenme": "2026-12-13T15:08:00+03:00",
-      "motif": "kovan",
-      "baslik": "Ortaca'da arılı kovanlar yerinde sayıldı, AKS kayıtları güncellendi",
-      "manset": "Kovanlar tek tek \"yerinde\" sayıldı",
-      "ozet": "Muğla'nın Ortaca ilçesinde 2026 yılı arılı kovan tespit ve güncelleme çalışması kapsamında mahallelerde saha denetimleri yapıldı. Ortaca İlçe Tarım ve Orman Müdürlüğü Hayvan Sağlığı Birimi ekipleri, üreticilerin başvurusu üzerine kovanları yerinde inceleyip saydı. Sahada toplanan verilerle Arıcılık Kayıt Sistemi'ndeki (AKS) bilgiler güncellendi. Müdürlük, çalışmanın kovan sayılarına dair güvenilir veri oluşturmak ve arıcılığı daha sağlıklı takip etmek için ilçe genelinde sürdüğünü bildirdi.",
-      "neYapmali": "Kovan sayısı değişen arıcılar, AKS kayıtlarını güncellettirmek için bağlı oldukları ilçe tarım ve orman müdürlüğüne başvurabilir; destek ödemelerinde kayıttaki sayının esas alındığını unutmayın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mugla-haberleri/ortacada-ari-kovan-sayilari-guncelleniyor-530654796"
-        }
-      ],
-      "gorsel": "assets/iha/mugla-ortaca-arili-kovan-tespiti-aks-kayitlari-guncellendi-2026.jpg",
-      "gorselKucuk": "assets/iha/mugla-ortaca-arili-kovan-tespiti-aks-kayitlari-guncellendi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
