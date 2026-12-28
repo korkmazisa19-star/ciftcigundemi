@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-28T15:09:00+03:00",
+  "guncelleme": "2026-12-28T20:16:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,47 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "manisa-zeytinyagi-92-bin-668-ton-uc-kat-artis-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-28",
+      "eklenme": "2026-12-28T20:16:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Manisa'da zeytinyağı üretimi bu sezon 92 bin 668 tona çıkıyor: Geçen yılın üç katından fazla",
+      "manset": "Zeytinyağında \"üç kat\" rekolte!",
+      "ozet": "Manisa İl Tarım ve Orman Müdürlüğü verilerine göre, geçen sezon 30 bin ton civarında kalan zeytinyağı üretiminin bu sezon 92 bin 668 tona ulaşması bekleniyor. Zeytin rekoltesinin 314 bin 741 tondan 858 bin 768 tona çıkacağı, bunun 330 bin 450 tonunun sofralık, 528 bin 318 tonunun yağlık olacağı öngörülüyor. Kentte zeytin alanı 2026'da 1 milyon 365 bin 137 dekara yükseldi; ağaç başına ortalama verimin 28,18 kilo, 1 kilo yağ için gereken zeytinin yaklaşık 5,7 kilo olacağı hesaplanıyor. İl Müdürü Mehmet Karayılan, bu sezonki yağın yüzde 99'unun natürel sızma kalitesinde olduğunu belirterek tüketicilere etiketli ve markalı ürün almalarını tavsiye etti.",
+      "neYapmali": "Yüksek rekolte döneminde yağını satacak üreticiler fabrika ve kooperatif alım fiyatlarını karşılaştırmalı, asit ve kalite analizini yaptırıp belgesini saklamalı; tüketiciler ise etiketsiz, kaynağı belirsiz yağdan uzak durmalı.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-manisa-da-bu-sezon-92-bin-668-ton-zeytinyagi-20568909/"
+        }
+      ],
+      "gorsel": "assets/ajans/manisa-zeytinyagi-92-bin-668-ton-uc-kat-artis-2026.jpg",
+      "gorselKucuk": "assets/ajans/manisa-zeytinyagi-92-bin-668-ton-uc-kat-artis-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/manisa-zeytinyagi-92-bin-668-ton-uc-kat-artis-2026.mp4"
+    },
+    {
+      "id": "usak-invert-ari-yemi-tesisi-1-kilo-sekere-1-2-kilo-yem-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-28",
+      "eklenme": "2026-12-28T20:15:00+03:00",
+      "motif": "kovan",
+      "baslik": "Uşak'ta arıcılara invert yem tesisi: Getirilen her 1 kilo şekere 1,2 kilo arı yemi verilecek",
+      "manset": "Şekeri getir, \"1,2 kilo\" yem al",
+      "ozet": "Uşak İl Tarım ve Orman Müdürlüğü, arı kolonilerinin kışı sağlıklı geçirmesi ve kış kayıplarının azaltılması için invert arı yemi üretim projesini başlattı. Bakanlık bütçesinden ayrılan 403 bin 920 liralık kaynakla 1 ton kapasiteli çift cidarlı şurup hazırlama makinesi, ısı transfer yağı ve invertaz enzimi alındı. Makine, il müdürlüğü ile Uşak Arı Yetiştiricileri Birliği ve Uşak Bal Üreticileri Birliği arasında imzalanan 5 yıllık protokolle birlik yerleşkesine kuruldu. Arıcılık Kayıt Sistemi'ne kayıtlı iki birliğin üyeleri, getirdikleri her 1 kilo toz şeker karşılığında 1,2 kilo invert yem alabilecek. İlde 305 arıcılık işletmesi ve 17 bin 500 koloni bulunuyor.",
+      "neYapmali": "Uşak'taki arıcılar Arıcılık Kayıt Sistemi kaydının güncel olduğunu kontrol etmeli ve şekerle başvuru günleri için üyesi oldukları birliğe danışmalı; kış beslemesinde yemi kovan içi ihtiyaca göre azar azar vermeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-usak-tarim-mudurlugu-invert-ari-yemi-projesini-20569977/"
+        }
+      ],
+      "gorsel": "assets/ajans/usak-invert-ari-yemi-tesisi-1-kilo-sekere-1-2-kilo-yem-2026.jpg",
+      "gorselKucuk": "assets/ajans/usak-invert-ari-yemi-tesisi-1-kilo-sekere-1-2-kilo-yem-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "gaziantep-sahinbey-7-bin-ton-yem-destegi-toplam-64-bin-425-ton-2026",
       "kategori": "Destek",
@@ -3361,46 +3402,6 @@
       "gorselKucuk": "assets/iha/sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/sirnak-aricilar-kovan-onlerinde-bes-ay-kar-mesaisinde-2026.mp4"
-    },
-    {
-      "id": "karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-12",
-      "eklenme": "2026-12-13T08:10:00+03:00",
-      "motif": "elma",
-      "baslik": "Karaman'da rekor rekolte sonrası elmalar dalında kaldı: Tüccar kaporayı yakıp gelmedi",
-      "manset": "Sanayi elması \"2 liraya\" düştü",
-      "ozet": "Bu yıl 800 bin tonu aşan rekolteyle üretim rekoru kırılan Karaman'da, fiyatların düşmesiyle bazı bahçelerde elmalar toplanmadan dalında kaldı. Karaman Ziraat Odası Başkanı Mehmet Bayram, bazı tüccarların üreticiyle anlaşıp kapora verdiğini, ancak piyasa oluşmayınca kaporayı gözden çıkarıp ürünü almaya gelmediğini anlattı. Bayram'ın aktardığına göre meyve suyu fabrikalarına giden sanayilik elmanın kilosu zaman zaman 3 liradan 2 liraya kadar geriledi. Bayram, görüştüğü 15-20 üreticinin benzer sorunu yaşadığını, sıkıntının hem merkezde hem Akçaşehir bölgesinde görüldüğünü belirtti. Geçen yıl dondan dolayı üretimin neredeyse hiç olmadığı kentte bu yıl tablo tersine döndü.",
-      "neYapmali": "Tüccarla yapılan alım anlaşmalarını yazılı sözleşmeye bağlayın ve teslim tarihini belirtin; satılamayan ürün için ziraat odası ve soğuk hava depolarıyla görüşerek depolama ya da meyve suyu fabrikasına toplu satış seçeneklerini değerlendirin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/karaman-haberleri/karamanda-elma-dalinda-kaldi-530096113"
-        }
-      ],
-      "gorsel": "assets/iha/karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026.jpg",
-      "gorselKucuk": "assets/iha/karaman-elmalar-dalinda-kaldi-tuccar-kaporayi-yakti-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bilecik-bozuyuk-kuzu-kokoreci-cografi-isaret-tescili-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-12",
-      "eklenme": "2026-12-13T08:09:00+03:00",
-      "motif": "koyun",
-      "baslik": "Bozüyük Kuzu Kokoreci coğrafi işaret tescili aldı, belgesi törenle teslim edildi",
-      "manset": "Bozüyük'ün kokoreci artık \"tescilli\"",
-      "ozet": "Bilecik'in Bozüyük ilçesine özgü Kuzu Kokoreci, coğrafi işaretle tescillendi. Tescil belgesi, Bozüyük'te düzenlenen törende Bilecik Valisi Faik Oktay Sözer ve Türk Patent ve Marka Kurumu Başkanı Prof. Dr. Muhammed Zeki Durak'ın katılımıyla takdim edildi. Törenin ardından yöresel ürünlerin sergilendiği stantlar gezildi. Vali Sözer, tescilin ilçenin gastronomi kültürüne ve tanıtımına katkı sunmasını dilediğini söyledi. Tescil, yöredeki kuzu yetiştiriciliği ve yerel üretici için de tanıtım fırsatı anlamına geliyor.",
-      "neYapmali": "Bölgedeki kuzu yetiştiricileri ve işletmeler, coğrafi işaretli ürünün üretim şartlarını ve denetim kurallarını Türk Patent ve Marka Kurumu ile il tarım ve orman müdürlüğünden öğrenerek tescil logosunu kullanma koşullarını takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bilecik-haberleri/bozuyukun-meshur-kuzu-kokoreci-cografi-isaretle-tescillendi-530087842"
-        }
-      ],
-      "gorsel": "assets/iha/bilecik-bozuyuk-kuzu-kokoreci-cografi-isaret-tescili-2026.jpg",
-      "gorselKucuk": "assets/iha/bilecik-bozuyuk-kuzu-kokoreci-cografi-isaret-tescili-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "erzincan-yaylada-karda-mahsur-1300-koyun-3-coban-kurtarildi-2026",
