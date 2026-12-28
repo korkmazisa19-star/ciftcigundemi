@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/gaziantep-haberleri/sahinbeyden-hayvan-yetistiricilerine-7-bin-ton-yem-destegi-1000022262"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/gaziantep-sahinbey-7-bin-ton-yem-destegi-toplam-64-bin-425-ton-2026.jpg",
+      "gorselKucuk": "assets/ajans/gaziantep-sahinbey-7-bin-ton-yem-destegi-toplam-64-bin-425-ton-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/gaziantep-sahinbey-7-bin-ton-yem-destegi-toplam-64-bin-425-ton-2026.mp4"
     },
     {
       "id": "samsun-bafra-ovasi-kislik-sebze-12-milyar-tl-lahana-yuzde-29-2026",
@@ -86,7 +90,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/samsun-haberleri/bafra-ovasindan-turkiyenin-sofralarina-kislik-sebze-1000022015"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/samsun-bafra-ovasi-kislik-sebze-12-milyar-tl-lahana-yuzde-29-2026.jpg",
+      "gorselKucuk": "assets/ajans/samsun-bafra-ovasi-kislik-sebze-12-milyar-tl-lahana-yuzde-29-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/samsun-bafra-ovasi-kislik-sebze-12-milyar-tl-lahana-yuzde-29-2026.mp4"
     },
     {
       "id": "adana-kozan-kadin-uretici-100-damizlik-sari-bas-koyun-kirsalda-bereket-2026",
