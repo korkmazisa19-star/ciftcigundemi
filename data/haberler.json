@@ -59,7 +59,7 @@
       "kategori": "Destek",
       "tarih": "2026-12-27",
       "eklenme": "2026-12-28T08:14:00+03:00",
-      "motif": "pancar",
+      "motif": "para",
       "baslik": "Türkşeker 16 fabrikasına 259 sürekli işçi alacak: başvurular İŞKUR'da 4 Ocak'a kadar",
       "manset": "Şeker fabrikalarına \"259 kadro\"",
       "ozet": "Türkiye Şeker Fabrikaları AŞ (Türkşeker), 14 şeker fabrikası ile Ankara ve Turhal makine fabrikalarında çalışacak 259 sürekli işçiyi işe alacak. Tarım ve Orman Bakanı İbrahim Yumaklı ilanı sosyal medya hesabından duyurdu. Şeker fabrikaları için 200 daimi işçi ile engelli ve eski hükümlü statüsünde 50 işçi alınacak; makine fabrikalarına ise Ankara'da 2, Turhal'da 7 kişi istihdam edilecek. En büyük kontenjan 26 kişiyle Ereğli Şeker Fabrikası'nda; onu Erciş (25), Susurluk (24), Ağrı ve Ilgın (22'şer) izliyor. Başvurular 28 Aralık 2026'da başlıyor ve 4 Ocak 2027'ye kadar İŞKUR üzerinden alınıyor.",
@@ -90,7 +90,11 @@
           "ad": "İHA (sondakika.com)",
           "url": "https://www.sondakika.com/yerel/haber-kocerlerin-yilki-atlari-silopi-ovasi-nda-gun-20566965/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/silopi-kocerlerin-yilki-atlari-gun-batiminda-cudi-dagi-yonunde-2026.jpg",
+      "gorselKucuk": "assets/ajans/silopi-kocerlerin-yilki-atlari-gun-batiminda-cudi-dagi-yonunde-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/silopi-kocerlerin-yilki-atlari-gun-batiminda-cudi-dagi-yonunde-2026.mp4"
     },
     {
       "id": "bakan-yumakli-van-muradiye-depremzedeler-hayvan-cadiri-konteyner-sali-2026",
