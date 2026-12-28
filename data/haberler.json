@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-28T08:14:30+03:00",
+  "guncelleme": "2026-12-28T12:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "adana-kozan-kadin-uretici-100-damizlik-sari-bas-koyun-kirsalda-bereket-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-28",
+      "eklenme": "2026-12-28T12:11:00+03:00",
+      "motif": "koyun",
+      "baslik": "Kozan'da 40 yaşındaki Meliha Cömert, \"Kırsalda Bereket\" projesiyle 100 koyunluk sürüsünü kurdu",
+      "manset": "40 yaşında \"100 koyunluk\" sürü",
+      "ozet": "Adana'nın Kozan ilçesine bağlı Akdam Mahallesi'nin Gökgöz mevkisinde yaşayan 40 yaşındaki Meliha Cömert, Tarım ve Orman Bakanlığının \"Kırsalda Bereket, Küçükbaş Hayvancılığa Destek\" projesinden yararlanarak kendi sürüsünü kurdu. Kozan İlçe Tarım ve Orman Müdürlüğünün yönlendirmesiyle başvuran Cömert, 95'i dişi 5'i erkek 100 damızlık Sarıbaş koyunu temmuz sonunda teslim aldı ve Adana'da projeden yararlanan ilk üretici olduğunu söyledi. 1200 rakımda hayvancılık yapan üretici, 2,5 milyon liralık faizsiz kredinin geri ödemesine iki yıl sonra başlayıp dokuz yılda tamamlayacağını anlattı. Gebe koyunların doğumuyla sürüyü 200-250 başa çıkarmayı, annesiyle birlikte süt ve peynir üretimini de büyütmeyi planlıyor.",
+      "neYapmali": "\"Kırsalda Bereket\" küçükbaş projesine katılım şartlarını ve başvuru dönemlerini öğrenmek isteyen üreticiler il ya da ilçe tarım ve orman müdürlüğüne başvurabilir. Faizsiz kredinin geri ödeme takvimini sözleşmeden önce ayrıntılı incelemek gerekir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adana-haberleri/devlet-destegiyle-40-yasinda-kendi-surusunun-sahibi-oldu-1000022024"
+        }
+      ]
+    },
+    {
+      "id": "manisa-koprubasi-cilegi-aralikta-hasat-kilosu-300-lira-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-28",
+      "eklenme": "2026-12-28T12:10:00+03:00",
+      "motif": "sera",
+      "baslik": "Köprübaşı'nda coğrafi işaretli çilek aralıkta da toplanıyor: Toptan kilosu 300 liradan başlıyor",
+      "manset": "Aralıkta çilek, kilosu \"300 lira\"",
+      "ozet": "Manisa'nın Köprübaşı ilçesinde coğrafi işaretli çileğin hasadı yılın son günlerinde de sürüyor. İlçede yaklaşık 500 üretici 3 bin dekarlık alanda çilek yetiştiriyor; kış sezonunda toptan fiyat kilogram başına 300 liradan başlıyor ve ürün Manisa, Uşak ve İzmir pazarlarına gönderiliyor. Üretici Baki Gültekin, toptancıların ilgisinin yoğun olduğunu, bazı alıcıların ürünü tarlaya girip kendilerinin topladığını anlattı. Köprübaşı İlçe Tarım ve Orman Müdürü Ömer Çelik ise kış üretimini artırmak için tünel sera çalışmalarını genişlettiklerini açıkladı.",
+      "neYapmali": "Kış döneminde çilek üretmek isteyen üreticiler tünel sera kurulumu ve teknik destek için Köprübaşı İlçe Tarım ve Orman Müdürlüğüne danışabilir. Coğrafi işaretli ürünü satarken etiket ve menşe bilgisinin doğru kullanılmasına dikkat edilmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/manisa-haberleri/koprubasi-cilegi-kisin-da-kazandiriyor-1000022067"
+        }
+      ]
+    },
     {
       "id": "turkseker-16-fabrikaya-259-surekli-isci-alimi-iskur-4-ocak-2027",
       "kategori": "Destek",
@@ -3378,46 +3412,6 @@
       "gorselKucuk": "assets/iha/erzincan-yaylada-karda-mahsur-1300-koyun-3-coban-kurtarildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/erzincan-yaylada-karda-mahsur-1300-koyun-3-coban-kurtarildi-2026.mp4"
-    },
-    {
-      "id": "sanliurfa-buyuksehir-25-bin-fistik-fidani-yuzde-85-hibe-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-12",
-      "eklenme": "2026-12-12T20:10:00+03:00",
-      "motif": "tohum",
-      "baslik": "Şanlıurfa Büyükşehir, Urfa fıstığı için çiftçilere yüzde 85 hibeli 25 bin fidan dağıttı",
-      "manset": "Fıstık fidanında \"yüzde 85\" hibe",
-      "ozet": "Şanlıurfa Büyükşehir Belediyesi, Urfa fıstığının üretim alanını genişletmek ve girdi maliyetini düşürmek için yüzde 85 hibeli fidan dağıtım projesi yürütüyor. Bu kapsamda belediyenin Akçakale İşletmesi'nde bıttım ve menengiç tohumundan yetiştirilen bir yaşındaki 25 bin tüplü fıstık fidanı, Eyyübiye İşletmesi'nde çiftçilere teslim edildi. Üreticiler, artan girdi maliyetleri karşısında desteğin üretime katkı sağlayacağını söyledi. Belediye, destek projelerini sürdüreceğini açıkladı.",
-      "neYapmali": "Şanlıurfa'daki üreticiler sonraki dağıtım dönemleri için Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi Başkanlığı'na başvuru koşullarını sorabilir; tüplü fidanları dikimden önce sulama ve toprak hazırlığını yapın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sanliurfa-haberleri/sanliurfada-ciftcilere-25-bin-fistik-fidani-destegi-530212786"
-        }
-      ],
-      "gorsel": "assets/iha/sanliurfa-buyuksehir-25-bin-fistik-fidani-yuzde-85-hibe-2026.jpg",
-      "gorselKucuk": "assets/iha/sanliurfa-buyuksehir-25-bin-fistik-fidani-yuzde-85-hibe-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mus-catbasi-camurlu-tarlada-pancar-elle-sokuluyor-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-12",
-      "eklenme": "2026-12-12T15:11:00+03:00",
-      "motif": "pancar",
-      "baslik": "Muş'ta çamura dönen tarlalara makine giremiyor, şeker pancarı soğukta imece usulü sökülüyor",
-      "manset": "Çamurda \"iki aydır\" pancar söküyorlar",
-      "ozet": "Muş merkeze bağlı Çatbaşı köyünde yağmur ve kar yağışı tarlaları balçığa çevirdi, iş makineleri araziye giremeyince şeker pancarı hasadı insan gücüne kaldı. Üreticiler yaklaşık 20-30 kişilik ekipler halinde, traktör ve kepçe desteğiyle imece usulü söküm yapıyor. Tarlada 70-80 ton civarında pancarı bulunan üretici Vedat Koçlardan, kampanyanın geç açılması nedeniyle iki aydır yağmur ve çamurla uğraştıklarını, hasadı yaklaşık üç günde bitirmeyi umduklarını anlattı. İşçiler molalarda tarla kenarında yaktıkları ateşle ısınıyor.",
-      "neYapmali": "Hasadı geciken pancar üreticileri, sevkiyat ve kabul takvimi için bağlı oldukları şeker fabrikasının bölge şefliğiyle görüşebilir; ürünün tarlada donmaması için söküm sonrası yığınları örtmek ve bekleme süresini kısa tutmak fireyi azaltabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mus-haberleri/musta-pancar-ureticisinin-kar-ve-camurla-imtihani-530081708"
-        }
-      ],
-      "gorsel": "assets/iha/mus-catbasi-camurlu-tarlada-pancar-elle-sokuluyor-2026.jpg",
-      "gorselKucuk": "assets/iha/mus-catbasi-camurlu-tarlada-pancar-elle-sokuluyor-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026",
