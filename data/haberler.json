@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-27T23:11:05+03:00",
+  "guncelleme": "2026-12-28T08:14:30+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "turkseker-16-fabrikaya-259-surekli-isci-alimi-iskur-4-ocak-2027",
+      "kategori": "Destek",
+      "tarih": "2026-12-27",
+      "eklenme": "2026-12-28T08:14:00+03:00",
+      "motif": "pancar",
+      "baslik": "Türkşeker 16 fabrikasına 259 sürekli işçi alacak: başvurular İŞKUR'da 4 Ocak'a kadar",
+      "manset": "Şeker fabrikalarına \"259 kadro\"",
+      "ozet": "Türkiye Şeker Fabrikaları AŞ (Türkşeker), 14 şeker fabrikası ile Ankara ve Turhal makine fabrikalarında çalışacak 259 sürekli işçiyi işe alacak. Tarım ve Orman Bakanı İbrahim Yumaklı ilanı sosyal medya hesabından duyurdu. Şeker fabrikaları için 200 daimi işçi ile engelli ve eski hükümlü statüsünde 50 işçi alınacak; makine fabrikalarına ise Ankara'da 2, Turhal'da 7 kişi istihdam edilecek. En büyük kontenjan 26 kişiyle Ereğli Şeker Fabrikası'nda; onu Erciş (25), Susurluk (24), Ağrı ve Ilgın (22'şer) izliyor. Başvurular 28 Aralık 2026'da başlıyor ve 4 Ocak 2027'ye kadar İŞKUR üzerinden alınıyor.",
+      "neYapmali": "Başvurmak isteyenler İŞKUR e-Şube'deki Türkşeker ilanını açıp fabrikaya göre aranan şartları kontrol etmeli ve 4 Ocak 2027 bitmeden başvurusunu tamamlamalı. Pancar bölgelerinde oturanlar bulunduğu ildeki fabrikanın kontenjanına bakabilir.",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-turkseker-bakan-yumakli-nin-duyurusuyla-14-ilde-20566840/"
+        }
+      ]
+    },
+    {
+      "id": "silopi-kocerlerin-yilki-atlari-gun-batiminda-cudi-dagi-yonunde-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-27",
+      "eklenme": "2026-12-28T08:13:00+03:00",
+      "motif": "traktor",
+      "baslik": "Silopi Ovası'nda koçerlerin yılkı atları gün batımında Cudi Dağı'na yürüdü",
+      "manset": "Ovada gün batımında \"yılkı\" sürüsü",
+      "ozet": "Şırnak'ın Silopi ilçesinde, yaylalardan ovaya inen koçerlere ait yılkı atları akşam saatlerinde sürü halinde Cudi Dağı yönüne ilerlerken görüntülendi. Güneşin batışıyla ovayı saran kızıl tonlar, serbest dolaşan atların hareketiyle birleşerek dikkat çekici bir manzara oluşturdu. Koçerler, yaz aylarını yaylalarda geçirip kışa doğru hayvanlarıyla Silopi Ovası'na iniyor. İHA'nın görüntülediği sürü, bölgede göçer hayvancılığın sürdüğünü bir kez daha gösterdi.",
+      "neYapmali": "Ova yollarında akşam saatlerinde serbest dolaşan at ve sürülere karşı sürücülerin hızını düşürmesi gerekir. Hayvan sahipleri de hayvanlarının küpe ve kayıt işlemlerini il veya ilçe tarım müdürlüğünde güncel tutmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sirnak-haberleri/silopide-gun-batimiyla-butunlesen-yaban-atlari-mest-etti-1000021799"
+        },
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-kocerlerin-yilki-atlari-silopi-ovasi-nda-gun-20566965/"
+        }
+      ]
+    },
     {
       "id": "bakan-yumakli-van-muradiye-depremzedeler-hayvan-cadiri-konteyner-sali-2026",
       "kategori": "Hayvancılık",
@@ -3378,46 +3416,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "canakkale-bayramic-ciftci-400-kilo-ayvayi-bedava-dagitti-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-12",
-      "eklenme": "2026-12-12T15:10:00+03:00",
-      "motif": "ayva",
-      "baslik": "Bayramiçli çiftçi bahçesinden topladığı 400 kilo ayvayı köylülere ücretsiz dağıttı",
-      "manset": "400 kilo ayva \"bedava\"!",
-      "ozet": "Çanakkale'nin Bayramiç ilçesine bağlı Yahşieli köyünde yaşayan çiftçi Necati Özden, 12 dönümlük bahçesinden topladığı yaklaşık 400 kilogram ayvayı köy meydanında karşılıksız dağıttı. Özden, bahçesine de ürünün parasız olduğunu ve isteyenin gönül rahatlığıyla yiyebileceğini anlatan esprili bir yazı astı. Aynı bahçedeki 60 zeytin ağacının meyvesini de isteyenlerin toplayabileceğini söyleyen çiftçi, kendisi için paranın önemli olmadığını dile getirdi. Ayvalardan payını alan köylüler ise Özden'e teşekkür etti.",
-      "neYapmali": "Satılamayan ya da elde kalan ürünü olan üreticiler, belediyelerin ve gıda bankalarının ihtiyaç sahiplerine yönelik bağış kanallarını da değerlendirebilir; bağış yapılacak ürünün sağlıklı ve hasarsız olmasına dikkat edilmeli.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/canakkale-haberleri/bayramicli-ciftci-400-kilo-ayvayi-bedava-dagitti-530146605"
-        }
-      ],
-      "gorsel": "assets/iha/canakkale-bayramic-ciftci-400-kilo-ayvayi-bedava-dagitti-2026.jpg",
-      "gorselKucuk": "assets/iha/canakkale-bayramic-ciftci-400-kilo-ayvayi-bedava-dagitti-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "duzce-3-aricilik-projesine-3-3-milyon-tl-kkyp-hibesi-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-12",
-      "eklenme": "2026-12-12T12:09:00+03:00",
-      "motif": "kovan",
-      "baslik": "Düzce'de üç arıcıya kırsal kalkınma programından 3,3 milyon liralık hibe",
-      "manset": "Genç arıcıya \"yüzde 70\" hibe",
-      "ozet": "Düzce'de Kırsal Kalkınma Yatırım Programı'nın 17. etabında üç arıcılık projesi için hibe sözleşmeleri imzalandı. Toplam yatırım bedeli 5 milyon 119 bin lira olan projelere yaklaşık 3,3 milyon lira hibe verilecek. Akbıyıklar köyündeki genç arıcı modernizasyon projesi, eğitimli genç yatırımcı kapsamında yüzde 70 oranla 1 milyon 857 bin 23 lira destek alacak. Hocaoğlu köyündeki modernizasyon projesine 972 bin 209 lira, Hacıahmetler köyündeki bal ve arı üretimi projesine 507 bin 605 lira hibe ayrıldı. İl Tarım ve Orman Müdürü Esra Uzun, desteklerle genç ve kadın üreticilerin arıcılık yatırımlarının güçlendirildiğini söyledi.",
-      "neYapmali": "Arıcılık yatırımı planlayan üreticiler, Kırsal Kalkınma Yatırım Programı'nın yeni etap duyurularını ve genç ya da kadın yatırımcılara tanınan yüksek hibe oranlarını il tarım ve orman müdürlüğünden takip edebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/duzce-haberleri/duzcede-3-aricilik-yatirimina-3-3-milyon-tl-hibe-destegi-530077021"
-        }
-      ],
-      "gorsel": "assets/iha/duzce-3-aricilik-projesine-3-3-milyon-tl-kkyp-hibesi-2026.jpg",
-      "gorselKucuk": "assets/iha/duzce-3-aricilik-projesine-3-3-milyon-tl-kkyp-hibesi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "batman-sason-karda-mahsur-besici-aile-120-kucukbas-kurtarildi-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-11",
@@ -4450,6 +4448,12 @@
       "baslik": "19 metre ve üzeri balıkçı gemilerinde ücretsiz BAGİS cihazı montajı son gün",
       "kapsam": "Türkiye geneli",
       "haber": "bagis-19-metre-balikci-gemisi-takip-cihazi-ucretsiz-yenileme-yil-sonu-2026"
+    },
+    {
+      "tarih": "2027-01-04",
+      "baslik": "Türkşeker 259 sürekli işçi alımı İŞKUR başvurusu son gün",
+      "kapsam": "Türkiye geneli (14 şeker, 2 makine fabrikası)",
+      "haber": "turkseker-16-fabrikaya-259-surekli-isci-alimi-iskur-4-ocak-2027"
     },
     {
       "tarih": "2027-01-05",
