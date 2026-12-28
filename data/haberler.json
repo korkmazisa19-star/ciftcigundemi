@@ -69,7 +69,11 @@
           "ad": "AA (sondakika.com)",
           "url": "https://www.sondakika.com/guncel/haber-siirt-te-50-girisimci-adayina-tarim-egitimi-20570034/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/siirt-tarim-girisimcilik-merkezi-50-aday-20-girisimciye-yuzde-100-hibe-2026.jpg",
+      "gorselKucuk": "assets/ajans/siirt-tarim-girisimcilik-merkezi-50-aday-20-girisimciye-yuzde-100-hibe-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/siirt-tarim-girisimcilik-merkezi-50-aday-20-girisimciye-yuzde-100-hibe-2026.mp4"
     },
     {
       "id": "manisa-muradiye-izmir-torbali-fidanlik-14-milyon-240-bin-fidan-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/manisa-haberleri/iki-fidanlikta-14-milyon-240-bin-fidan-uretildi-1000022367"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/manisa-muradiye-izmir-torbali-fidanlik-14-milyon-240-bin-fidan-2026.jpg",
+      "gorselKucuk": "assets/ajans/manisa-muradiye-izmir-torbali-fidanlik-14-milyon-240-bin-fidan-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "manisa-zeytinyagi-92-bin-668-ton-uc-kat-artis-2026",
