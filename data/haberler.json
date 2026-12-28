@@ -4719,38 +4719,38 @@
     }
   ],
   "hava": {
-    "donem": "28 Aralık-1 Ocak",
-    "genel": "MGM'nin 28 Aralık-1 Ocak tahmininde izlenen 36 ilin 21 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −11°C ile Erzurum, Kars ve Van'da öngörülürken Ardahan'da −10°C, Erzincan ve Sivas'ta −5°C, Bolu'da −4°C bekleniyor.",
+    "donem": "29 Aralık-2 Ocak",
+    "genel": "MGM'nin 29 Aralık-2 Ocak tahmininde izlenen 36 ilin 19 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −14°C ile Ardahan'da öngörülürken Kars'ta −12°C, Erzurum'da −12°C, Sivas'ta −7°C, Van'da −6°C bekleniyor, Doğu Anadolu'da soğuk yılbaşına doğru sertleşiyor.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -11,
-        "not": "en soğuk 1 Ocak, −11°C"
+        "min": -12,
+        "not": "en soğuk 2 Ocak, −12°C"
       },
       {
         "il": "Kars",
-        "min": -11,
-        "not": "en soğuk 1 Ocak, −11°C"
+        "min": -12,
+        "not": "en soğuk 1 Ocak, −12°C"
       },
       {
         "il": "Ardahan",
-        "min": -10,
-        "not": "en soğuk 1 Ocak, −10°C"
+        "min": -14,
+        "not": "en soğuk 2 Ocak, −14°C"
       },
       {
         "il": "Van",
-        "min": -11,
-        "not": "en soğuk 1 Ocak, −11°C"
+        "min": -6,
+        "not": "en soğuk 2 Ocak, −6°C"
       },
       {
         "il": "Sivas",
-        "min": -5,
-        "not": "en soğuk 31 Aralık, −5°C"
+        "min": -7,
+        "not": "en soğuk 2 Ocak, −7°C"
       },
       {
         "il": "Erzincan",
-        "min": -5,
-        "not": "en soğuk 1 Ocak, −5°C"
+        "min": -4,
+        "not": "en soğuk 2 Ocak, −4°C"
       },
       {
         "il": "Kayseri",
@@ -4760,7 +4760,7 @@
       {
         "il": "Konya",
         "min": -2,
-        "not": "en soğuk 30 Aralık, −2°C"
+        "not": "en soğuk 31 Aralık, −2°C"
       },
       {
         "il": "Ankara",
@@ -4769,52 +4769,52 @@
       },
       {
         "il": "Afyonkarahisar",
-        "min": -3,
-        "not": "en soğuk 1 Ocak, −3°C"
+        "min": -2,
+        "not": "en soğuk 31 Aralık, −2°C"
       },
       {
         "il": "Eskişehir",
-        "min": -3,
-        "not": "en soğuk 31 Aralık, −3°C"
+        "min": -2,
+        "not": "en soğuk 31 Aralık, −2°C"
       },
       {
         "il": "Kütahya",
-        "min": -3,
-        "not": "en soğuk 31 Aralık, −3°C"
+        "min": -2,
+        "not": "en soğuk 31 Aralık, −2°C"
       },
       {
         "il": "Uşak",
-        "min": -2,
-        "not": "en soğuk 30 Aralık, −2°C"
+        "min": -1,
+        "not": "en soğuk 31 Aralık, −1°C"
       },
       {
         "il": "Isparta",
         "min": -2,
-        "not": "en soğuk 29 Aralık, −2°C"
+        "not": "en soğuk 30 Aralık, −2°C"
       },
       {
         "il": "Malatya",
-        "min": -3,
-        "not": "en soğuk 30 Aralık, −3°C"
+        "min": -2,
+        "not": "en soğuk 1 Ocak, −2°C"
       },
       {
         "il": "Yozgat",
         "min": -3,
-        "not": "en soğuk 1 Ocak, −3°C"
+        "not": "en soğuk 30 Aralık, −3°C"
       },
       {
         "il": "Çorum",
         "min": -2,
-        "not": "en soğuk 30 Aralık, −2°C"
+        "not": "en soğuk 31 Aralık, −2°C"
       },
       {
         "il": "Bolu",
-        "min": -4,
-        "not": "en soğuk 29 Aralık, −4°C"
+        "min": -2,
+        "not": "en soğuk 31 Aralık, −2°C"
       },
       {
         "il": "Edirne",
-        "min": 0
+        "min": 1
       },
       {
         "il": "Kırklareli",
@@ -4822,27 +4822,27 @@
       },
       {
         "il": "Tekirdağ",
-        "min": 2
+        "min": 3
       },
       {
         "il": "Çanakkale",
-        "min": 2
+        "min": 3
       },
       {
         "il": "Balıkesir",
-        "min": 0
-      },
-      {
-        "il": "Bursa",
-        "min": 4
-      },
-      {
-        "il": "Manisa",
         "min": 1
       },
       {
+        "il": "Bursa",
+        "min": 3
+      },
+      {
+        "il": "Manisa",
+        "min": 2
+      },
+      {
         "il": "İzmir",
-        "min": 5
+        "min": 6
       },
       {
         "il": "Aydın",
@@ -4854,27 +4854,27 @@
       },
       {
         "il": "Kocaeli",
-        "min": 1
-      },
-      {
-        "il": "Sakarya",
         "min": 2
       },
       {
-        "il": "Samsun",
+        "il": "Sakarya",
         "min": 3
       },
       {
+        "il": "Samsun",
+        "min": 5
+      },
+      {
         "il": "Trabzon",
-        "min": 7
+        "min": 5
       },
       {
         "il": "Antalya",
-        "min": 6
+        "min": 7
       },
       {
         "il": "Adana",
-        "min": 6
+        "min": 5
       },
       {
         "il": "Şanlıurfa",
@@ -4882,10 +4882,10 @@
       },
       {
         "il": "İstanbul",
-        "min": 5
+        "min": 4
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (27 Aralık 2026 20:14 itibarıyla)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (28 Aralık 2026 20:18 itibarıyla)",
     "haber": "antalya-serik-sel-seralarda-mahsur-kalan-22-tarim-iscisi-afad-kurtardi-2026"
   },
   "fotograflar": {
