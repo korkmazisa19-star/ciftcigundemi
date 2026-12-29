@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-29T20:09:00+03:00",
+  "guncelleme": "2026-12-29T23:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "erzincan-kuzu-eti-ureticide-470-500-kasapta-1200-lira-yem-cuvali-1300-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-29",
+      "eklenme": "2026-12-29T23:11:00+03:00",
+      "motif": "koyun",
+      "baslik": "Erzincan'da kuzu eti üreticiden 470-500 liraya çıkıyor, kasapta bin 200 liraya kadar satılıyor",
+      "manset": "Üreticide 470, kasapta \"1.200 lira\"",
+      "ozet": "Erzincan'da besi yapan üreticiler, yem fiyatları yükselirken kuzu kesim fiyatlarının gerilediğini söylüyor. Üreticiler kuzunun kilosunu 470-500 lira civarında kesime verebildiklerini, aynı etin kasap tezgâhında 800 ile bin 200 lira arasında satıldığını aktarıyor. Üretici Cihat Çam, 50 kiloluk yem çuvalının bin 300 liraya çıktığını, günde 5-6 çuval yem tükettiklerini ve yaklaşık iki aydır kuzularını kestiremediklerini belirtti. Cihan Boz da mayısta 800 lira olan yem çuvalının bugün bin 300 liraya, aynı dönemde 600 lira olan kesim fiyatının 470 liraya düştüğünü anlatarak aracıların fiyat oluşumundaki rolünün sorgulanmasını istedi.",
+      "neYapmali": "Kesim fiyatı ve satış kanalları için ilçe tarım müdürlüğüne, Damızlık Koyun Keçi Yetiştiricileri Birliği'ne ve ESK'nin güncel alım fiyatlarına bakın; yem maliyetini düşürmek için kaba yem ve kooperatif alımı seçeneklerini değerlendirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-erzincan-da-kuzu-eti-ureticide-470-500-liraya-20573672/"
+        }
+      ]
+    },
+    {
+      "id": "bursa-karacabey-yagis-misir-hasat-edilemedi-hububat-ekilemedi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-29",
+      "eklenme": "2026-12-29T23:10:00+03:00",
+      "motif": "misir",
+      "baslik": "Karacabey'de üç aydır süren yağış: Mısır tarlada kaldı, arpa ve buğday ekilemedi",
+      "manset": "Mayısta ekti, mısırı hâlâ \"biçemedi\"",
+      "ozet": "Bursa'nın Karacabey ilçesinde ekimden bu yana mevsim normallerinin üzerinde süren yağışlar, mısır hasadını kış aylarına taşıdı ve kışlık hububat ekimini engelledi. Tarlalara makine giremediği için ekim ayında biçilmesi gereken mısırlar hâlâ tarlada duruyor; yüksek rutubetli ürünü yem fabrikalarının kabul etmediği belirtiliyor. İsmetpaşa Mahallesi Muhtarı Nuri Dinç, mayıs başında ektiği 60-70 dönüm mısırı hasat edemediğini, mahallede her yıl arpa ve buğday ekilen yaklaşık 2-3 bin dönümde ekim yapılamadığını anlattı. Kara lahana, karnabahar, pırasa ve marul gibi kışlık sebzelerin de su altında kaldığı, hayvancılıkla geçinen köyde yem maliyetinin arttığı ifade ediliyor.",
+      "neYapmali": "Ürünü zarar gören ya da ekim yapamayan üreticiler durumu ilçe tarım müdürlüğüne bildirip hasar tespiti istemeli; TARSİM poliçesi olanlar sigorta şirketine ihbarda bulunmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-karacabey-de-ciftci-yagislar-yuzunden-misirini-20573674/"
+        }
+      ]
+    },
     {
       "id": "samsun-bafra-bugday-ekimi-bir-ay-gecikti-yagis-2026",
       "kategori": "Bitkisel Üretim",
@@ -3301,46 +3335,6 @@
       ],
       "gorsel": "assets/iha/gaziantep-buyuksehir-yuzde-50-hibeli-fistik-nar-bag-incir-fidani-2027.jpg",
       "gorselKucuk": "assets/iha/gaziantep-buyuksehir-yuzde-50-hibeli-fistik-nar-bag-incir-fidani-2027-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mersin-camliyayla-10-ureticiye-750-kilo-ata-tohumu-yesil-mercimek-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-14",
-      "eklenme": "2026-12-14T20:08:00+03:00",
-      "motif": "tohum",
-      "baslik": "Çamlıyayla'da neslinin bitmesinden korkulan yeşil mercimek yeniden toprakla buluştu",
-      "manset": "Ata mercimeği \"750 kilo\" tohumla döndü",
-      "ozet": "Mersin Büyükşehir Belediyesi, yerel tohumları koruma projesi kapsamında Çamlıyayla'nın Darıpınarı Mahallesi'nde 10 üreticiye 75'er kilodan toplam 750 kilogram atalık yeşil mercimek tohumu verdi. Tohumlar 50 dekarlık alana ekildi; projede bu yıl ilk kez mercimek dağıtıldı. Mahalle muhtarı, yörede kuşaktan kuşağa aktarılan bu mercimeğin neredeyse kaybolmak üzere olduğunu söyledi. Üreticiler de desteğin ekim maliyetini azalttığını ve boş kalan tarlaların yeniden işlendiğini anlattı.",
-      "neYapmali": "Yerel tohum desteğinden yararlanmak isteyen Mersinli üreticiler Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi Başkanlığı'na başvurabilir; ata tohumundan elde edilen ürünün bir kısmını gelecek sezon için tohumluk ayırmak çeşidin sürmesine katkı sağlar.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/mersinde-ureticilere-750-kilogram-ata-tohumu-destegi-531100146"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-camliyayla-10-ureticiye-750-kilo-ata-tohumu-yesil-mercimek-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-camliyayla-10-ureticiye-750-kilo-ata-tohumu-yesil-mercimek-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "erzurum-dsi-4-golet-sulamasi-11-bin-dekar-sozlesme-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-14",
-      "eklenme": "2026-12-14T15:09:00+03:00",
-      "motif": "sera",
-      "baslik": "Erzurum'da dört gölet sulaması için sözleşme imzalandı: 11 bin dekar arazi suya kavuşacak",
-      "manset": "Dört ilçede \"11 bin dekar\" sulanacak",
-      "ozet": "DSİ 8. Bölge Müdürlüğü, Erzurum'da dört ilçedeki göletlerden sulama yapılmasını sağlayacak proje işinin sözleşmesini 8 Aralık'ta imzaladı. Proje tamamlandığında toplam 11 bin dekar ekilebilir arazinin sulanması hedefleniyor. En büyük pay 4 bin 450 dekarla Palandöken Güllü Göleti'nde; Horasan Gerek Göleti 4 bin 50, Tortum Doruklu Göleti bin 820 ve Pasinler Kavuşturan Göleti 680 dekar alanı kapsıyor. Çalışmayla kuru tarım yapılan arazilerin sulu tarıma açılması ve bölgedeki üretimin artırılması amaçlanıyor.",
-      "neYapmali": "Palandöken, Horasan, Tortum ve Pasinler'de arazisi bu göletlerin çevresinde olan çiftçiler, sulama alanına girip girmediklerini ve proje takvimini DSİ 8. Bölge Müdürlüğü ile ilçe tarım ve orman müdürlüklerinden öğrenebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/erzurum-haberleri/erzurumda-11-bin-dekar-tarim-arazisi-suya-kavusacak-531067626"
-        }
-      ],
-      "gorsel": "assets/iha/erzurum-dsi-4-golet-sulamasi-11-bin-dekar-sozlesme-2026.jpg",
-      "gorselKucuk": "assets/iha/erzurum-dsi-4-golet-sulamasi-11-bin-dekar-sozlesme-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
