@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-29T15:10:00+03:00",
+  "guncelleme": "2026-12-29T20:09:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "samsun-bafra-bugday-ekimi-bir-ay-gecikti-yagis-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-29",
+      "eklenme": "2026-12-29T20:09:00+03:00",
+      "motif": "bugday",
+      "baslik": "Bafra Ovası'nda buğday ekimi yağışlar yüzünden yıl sonuna kaldı",
+      "manset": "Buğday ekimi \"1 ay\" gecikti",
+      "ozet": "Samsun'da kasım ayında yapılması gereken buğday ekimi, yağmur, kar ve çamur nedeniyle yaklaşık bir ay gecikti. Bafra Ovası'ndaki çiftçiler havanın elvermesiyle tohumu ancak aralık sonunda toprağa atabildi. İlde yılda yaklaşık 1 milyon dekar alanda buğday ekiliyor. 100 dönüme ekim yapan genç üretici Muhammet Şimşek, hasadın temmuzda olmasını beklediklerini ve bu sezon fiyatın geçen yıldan yüksek olmasını umduklarını söyledi. Üreticiler artan girdi maliyetlerinden de yakınıyor.",
+      "neYapmali": "Geç ekimde ilçe tarım müdürlüğünden bölgeye uygun çeşit ve tohumluk miktarı önerisi alın; ekimi ÇKS kaydınıza zamanında işletin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/samsun-haberleri/bafrada-bugday-ekimi-hava-sartlari-nedeniyle-gec-basladi-1000022945"
+        }
+      ]
+    },
+    {
+      "id": "denizli-cameli-belediyesi-bin-ceviz-fidani-ucretsiz-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-29",
+      "eklenme": "2026-12-29T20:08:00+03:00",
+      "motif": "tohum",
+      "baslik": "Çameli Belediyesi üretici birliği üyelerine bin ceviz fidanını ücretsiz verdi",
+      "manset": "Üreticiye \"bin\" ceviz fidanı",
+      "ozet": "Denizli'nin Çameli ilçesinde belediye, Meyve Üretici Birliği'ne kayıtlı çiftçilere toplam bin adet ceviz fidanını bedelsiz dağıttı. Destekle ilçede ceviz üretiminin artırılması ve üreticinin gelirine katkı sağlanması amaçlanıyor. Dağıtıma katılan Belediye Başkanı Cengiz Arslan, Çameli cevizinin ülke genelindeki yerine vurgu yaptı ve tarımsal desteklerin önümüzdeki dönemde de süreceğini söyledi.",
+      "neYapmali": "Benzer fidan desteklerinden yararlanmak için ilçenizdeki üretici birliğine kaydınızı yaptırın, belediye ve tarım müdürlüğü duyurularını takip edin; fidanı dikmeden önce toprak ve su durumunu kontrol ettirin.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/denizli-haberleri/cameli-belediyesi-ureticiye-bin-adet-ceviz-fidani-destegi-sagladi-1000022973"
+        }
+      ]
+    },
     {
       "id": "erzincan-tercan-baraji-buz-kirarak-turk-somonu-alabalik-hasadi-eksi-20-2026",
       "kategori": "Hayvancılık",
@@ -3303,26 +3337,6 @@
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
-      "id": "sivas-altinyayla-eski-ahirda-eksi-20-derecede-istiridye-mantari-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-14",
-      "eklenme": "2026-12-14T15:08:00+03:00",
-      "motif": "sera",
-      "baslik": "Sivas'ta baba yadigârı ahırı mantar odasına çevirdi, eksi 20 derecede istiridye mantarı üretiyor",
-      "manset": "Ahırda kışın \"mantar\" yetiştiriyor",
-      "ozet": "Sivas'ın Altınyayla ilçesine bağlı Deliilyas beldesinde yaşayan Engin İnce, babasından kalan eski ahırı tadilattan geçirerek istiridye mantarı üretim alanına dönüştürdü. Yaklaşık 7-8 yıl önce 2 metrekarelik bir odada hobi olarak başlayan üretici, dışarıda sıcaklık sıfırın altında 20 dereceye inse de iki odada kimyasal kullanmadan üretimi sürdürüyor. Buğday balyası ve samanı kendisi kompostlaştıran İnce, ürünlerini Sivas'taki manavların yanı sıra Ankara ve Gümüşhane'ye gönderiyor. Yeşil küf ve kabarcık hastalığı nedeniyle başta zarar ettiğini anlatan üretici, yeni başlayacaklara hazır kompostla işe girmelerini öneriyor.",
-      "neYapmali": "Mantar üretimine başlamak isteyenler, hastalık riskini azaltmak için hazır kompostla küçük ölçekte başlayabilir ve odaların hijyenine dikkat etmelidir; kırsal kalkınma destekleri için il ve ilçe tarım ve orman müdürlüklerine danışılabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sivas-haberleri/ahiri-uretimhaneye-cevirdi-eksi-20-derecede-mantar-yetistiriyor-531102640"
-        }
-      ],
-      "gorsel": "assets/iha/sivas-altinyayla-eski-ahirda-eksi-20-derecede-istiridye-mantari-2026.jpg",
-      "gorselKucuk": "assets/iha/sivas-altinyayla-eski-ahirda-eksi-20-derecede-istiridye-mantari-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "mugla-fethiye-saganak-dere-taskini-mahsur-kalanlar-tahliye-edildi-2026",
       "kategori": "Gündem",
       "tarih": "2026-12-14",
@@ -3346,26 +3360,6 @@
       "gorselKucuk": "assets/iha/mugla-fethiye-saganak-dere-taskini-mahsur-kalanlar-tahliye-edildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/mugla-fethiye-saganak-dere-taskini-mahsur-kalanlar-tahliye-edildi-2026.mp4"
-    },
-    {
-      "id": "kayseri-ithal-besilik-sigir-teslimatina-birlik-gozlemcisi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-14",
-      "eklenme": "2026-12-14T12:10:00+03:00",
-      "motif": "sut",
-      "baslik": "İthal besilik sığır şikâyetlerine birlikten yanıt: Limandaki yüklemelere üretici gözlemci katılacak",
-      "manset": "Limandaki yüklemeye \"gözlemci\" geliyor",
-      "ozet": "Kayseri Kırmızı Et Üreticileri Birliği Başkanı Ercan Aras, bazı besicilere hasta, sakat ya da aşırı zayıf ithal besilik sığır teslim edildiği yönündeki iddialarla ilgili açıklama yaptı. Aras'a göre sorun bildiren besicilerin işletmeleri, Et ve Süt Kurumu görevlilerinin de yer alacağı bir komisyon tarafından ziyaret edilecek, hayvanlar yerinde incelenip tespitler tutanağa geçirilecek. Menşeden kaynaklanan sorunlar sözleşme gereği ESK'ya bildirilecek, nakliye kaynaklı sorunlarda ise birlik besicinin hakkını arayacak. Limandaki hayvan yüklemelerine de birliğin yetkilendirdiği bir üretici nezaret edecek. Aras, ahır kapasitesi 200 başın altındaki işletmelere 2026'da 108 bin, 2027 için ise 100 bin baş kontenjan ayrıldığını hatırlattı.",
-      "neYapmali": "ESK'dan teslim aldığınız hayvanlarda hastalık, sakatlık ya da aşırı zayıflık görürseniz fotoğraf ve veteriner raporuyla belgeleyip üyesi olduğunuz kırmızı et üreticileri birliğine ve ESK'ya bildirin. Teslim sırasında hayvanları tek tek kontrol edin.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/kayseri-haberleri/ithal-sigirlara-gozlemci-531125927"
-        }
-      ],
-      "gorsel": "assets/iha/kayseri-ithal-besilik-sigir-teslimatina-birlik-gozlemcisi-2026.jpg",
-      "gorselKucuk": "assets/iha/kayseri-ithal-besilik-sigir-teslimatina-birlik-gozlemcisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "bolu-telefonunu-satip-koyun-alan-genc-suru-sahibi-oldu-2026",
