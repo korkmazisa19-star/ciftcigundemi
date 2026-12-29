@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-29T12:09:35+03:00",
+  "guncelleme": "2026-12-29T15:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "erzincan-tercan-baraji-buz-kirarak-turk-somonu-alabalik-hasadi-eksi-20-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-28",
+      "eklenme": "2026-12-29T15:10:00+03:00",
+      "motif": "balik",
+      "baslik": "Erzincan'da buz tutan Tercan Barajı'nda balıkçılar kafeslere buzu kırarak ulaşıyor",
+      "manset": "Buzu kırıp \"Türk somonu\" çıkarıyorlar",
+      "ozet": "Erzincan'ın Tercan ilçesinde gece sıcaklığının eksi 20 dereceye kadar inmesiyle Tercan Baraj Gölü'nün yüzeyi buzla kaplandı. Kafeste balık yetiştiren üreticiler, teknelerle buz tabakasını kırarak kafeslere ulaşıyor ve 300 ile 600 gram arasındaki Türk somonu adayı alabalıkları ağlarla topluyor. Hasat edilen balıklar vinçle oksijen takviyeli nakil kamyonlarına yüklenip canlı olarak başta Trabzon ve Elazığ olmak üzere farklı illerdeki işleme ve yetiştirme tesislerine gönderiliyor. Balıkçı Şükrü Adam, bu yıl soğuğun üretimi zorlaştırdığını anlatarak \"Erzincan'da deniz yok ama iyi balık çıkarıyoruz\" dedi.",
+      "neYapmali": "Kafes balıkçılığı yapan üreticiler buzlanma döneminde tekne ve iş güvenliği önlemlerini artırmalı, canlı nakilde oksijen takviyesini ve nakil belgelerini eksiksiz tutmalı. Kış koşullarından kaynaklı zarar durumunda il tarım ve orman müdürlüğüne ve TARSİM su ürünleri sigortası varsa sigorta şirketine bildirim yapılmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzincan-haberleri/buzlari-kirarak-kafeslere-ulasip-balik-cikariyorlar-1000021861"
+        }
+      ]
+    },
+    {
+      "id": "tuik-genel-tarim-sayimi-sonuclari-ertelendi-yeni-tarih-aciklanmadi-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-29",
+      "eklenme": "2026-12-29T15:09:00+03:00",
+      "motif": "para",
+      "baslik": "Genel Tarım Sayımı sonuçlarının açıklanması ertelendi: Yeni tarih belli değil",
+      "manset": "Tarım sayımı sonuçlarına \"erteleme\"",
+      "ozet": "TÜİK, Tarım ve Orman Bakanlığı ile birlikte yürüttüğü Genel Tarım Sayımının temel sonuçlarını 29 Aralık'ta açıklamayı planlıyordu; ancak duyuru ertelendi. Kurumun açıklamasına göre 2025 verilerinin işlenmesi ve analizi sürdüğü için sonuçlar ileri bir tarihte yayımlanacak, yeni tarih ise henüz paylaşılmadı. Temmuz 2025'te başlayan sayımda yaklaşık 4,2 milyon üretici ve çiftçiden oluşan hedef kitlenin yüzde 96'sıyla görüşülmüştü. Sayımın, Cumhuriyet tarihinin en kapsamlı tarım envanteri olması ve destek politikalarına temel oluşturması bekleniyor.",
+      "neYapmali": "Yeni yayım tarihi TÜİK'in resmî sitesindeki (tuik.gov.tr) bülten takviminden takip edilebilir. Sayım verileri ileride destek planlamasında kullanılabileceği için ÇKS kayıtlarınızı 31 Aralık'a kadar güncel tutmayı ihmal etmeyin.",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı (haberler.com)",
+          "url": "https://www.haberler.com/guncel/4-2-milyon-uretici-ve-ciftciyi-hedefleyen-genel-20571325-haberi/"
+        },
+        {
+          "ad": "Ekonomi Gazetesi",
+          "url": "https://ekonomigazetesi.com/sektor-haberleri/genel-tarim-sayimi-sonuclari-baska-bir-tarihte-aciklanacak-95556"
+        }
+      ]
+    },
     {
       "id": "antalya-manavgat-hortum-seralar-15-ton-domates-zarar-2026",
       "kategori": "Zirai Don",
@@ -3323,50 +3361,6 @@
       ],
       "gorsel": "assets/iha/kayseri-ithal-besilik-sigir-teslimatina-birlik-gozlemcisi-2026.jpg",
       "gorselKucuk": "assets/iha/kayseri-ithal-besilik-sigir-teslimatina-birlik-gozlemcisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "sakarya-palamut-sezonu-bitti-cinekop-350-liraya-indi-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-13",
-      "eklenme": "2026-12-14T08:10:00+03:00",
-      "motif": "balik",
-      "baslik": "Sakarya'da palamut sezonu kapanıyor, çinekop fiyatı yarı yarıya düştü",
-      "manset": "Çinekop yarı fiyatına: \"350 lira\"",
-      "ozet": "Sakarya'nın Adapazarı ilçesindeki Katlı Pazar'da balık tezgâhlarında palamutun yerini çinekop ve istavrit aldı. Tezgâh sahibi Ramazan İbiş, bu sezon denizlerde geçen yıla göre belirgin bir bolluk yaşandığını, palamut döneminin ise sona yaklaştığını anlattı. İbiş'in verdiği bilgiye göre çinekopun kilosu 600-700 liradan 350 liraya kadar geriledi, istavrit 150 liradan satılıyor. Hamside ise fiyatlar avlanan miktara göre inip çıkıyor.",
-      "neYapmali": "Balıkçılar ve perakendeciler sezon değişimine göre stok ve tezgâh planını yeniden yapabilir; tüketiciler fiyatı tezgâhtan tezgâha karşılaştırarak alım yapmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sakarya-haberleri/palamut-sezonu-bitti-tezgahlar-cinekop-ve-istavritle-senlendi-530656201"
-        }
-      ],
-      "gorsel": "assets/iha/sakarya-palamut-sezonu-bitti-cinekop-350-liraya-indi-2026.jpg",
-      "gorselKucuk": "assets/iha/sakarya-palamut-sezonu-bitti-cinekop-350-liraya-indi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "bursa-karacabey-sut-ureticileri-seminer-buzagi-cekilisi-15-aralik-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-13",
-      "eklenme": "2026-12-14T08:09:00+03:00",
-      "motif": "sut",
-      "baslik": "Karacabey'de süt üreticileri seminerde buluştu, çekilişte buzağı Hotanlı Mahallesi'ne gitti",
-      "manset": "Seminere katılana \"buzağı\" şansı",
-      "ozet": "Karacabey ve Mustafakemalpaşa Süt Üreticileri Birliği'nin duyurduğu seminer Karacabey Ticaret Borsası'nda yapıldı. Çok sayıda süt üreticisinin katıldığı programda mastitisten korunma, sağım hijyeni ve hayvancılık işletmeciliği akademisyenler tarafından anlatıldı. Seminerin sonundaki çekilişte mısır tohumu, süt yemi ve buzağı maması dağıtıldı; buzağı ise Hotanlı Mahallesi'nden bir üreticiye çıktı.",
-      "neYapmali": "Seminere katılamayan üreticiler mastitis ve sağım hijyeni konusunda birlikten ya da ilçe tarım ve orman müdürlüğünden bilgi isteyebilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bursa-haberleri/hem-egitim-alacaklar-hem-buzagi-kazanacaklar-530623352"
-        },
-        {
-          "ad": "İHA (seminer sonrası)",
-          "url": "https://www.iha.com.tr/bursa-haberleri/ureticilerin-bulusmasinda-buzagi-surprizi-532088521"
-        }
-      ],
-      "gorsel": "assets/iha/bursa-karacabey-sut-ureticileri-seminer-buzagi-cekilisi-15-aralik-2026.jpg",
-      "gorselKucuk": "assets/iha/bursa-karacabey-sut-ureticileri-seminer-buzagi-cekilisi-15-aralik-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
