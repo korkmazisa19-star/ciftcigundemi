@@ -4726,8 +4726,8 @@
     }
   ],
   "hava": {
-    "donem": "29 Aralık-2 Ocak",
-    "genel": "MGM'nin 29 Aralık-2 Ocak tahmininde izlenen 36 ilin 19 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −14°C ile Ardahan'da öngörülürken Kars'ta −12°C, Erzurum'da −12°C, Sivas'ta −7°C, Van'da −6°C bekleniyor, Doğu Anadolu'da soğuk yılbaşına doğru sertleşiyor.",
+    "donem": "30 Aralık-3 Ocak",
+    "genel": "MGM'nin 30 Aralık-3 Ocak tahmininde izlenen 36 ilin 17 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −14°C ile Ardahan'da öngörülürken Kars'ta −12°C, Erzurum'da −12°C, Sivas'ta −9°C, Van'da −7°C bekleniyor; MGM bazı bölgelerde yoğun kar ve buzlanmaya karşı da uyarıyor.",
     "iller": [
       {
         "il": "Erzurum",
@@ -4746,13 +4746,13 @@
       },
       {
         "il": "Van",
-        "min": -6,
-        "not": "en soğuk 2 Ocak, −6°C"
+        "min": -7,
+        "not": "en soğuk 3 Ocak, −7°C"
       },
       {
         "il": "Sivas",
-        "min": -7,
-        "not": "en soğuk 2 Ocak, −7°C"
+        "min": -9,
+        "not": "en soğuk 2 Ocak, −9°C"
       },
       {
         "il": "Erzincan",
@@ -4771,8 +4771,8 @@
       },
       {
         "il": "Ankara",
-        "min": -3,
-        "not": "en soğuk 1 Ocak, −3°C"
+        "min": -2,
+        "not": "en soğuk 1 Ocak, −2°C"
       },
       {
         "il": "Afyonkarahisar",
@@ -4792,60 +4792,58 @@
       {
         "il": "Uşak",
         "min": -1,
-        "not": "en soğuk 31 Aralık, −1°C"
+        "not": "en soğuk 30 Aralık, −1°C"
       },
       {
         "il": "Isparta",
+        "min": 0
+      },
+      {
+        "il": "Malatya",
+        "min": -3,
+        "not": "en soğuk 3 Ocak, −3°C"
+      },
+      {
+        "il": "Yozgat",
         "min": -2,
         "not": "en soğuk 30 Aralık, −2°C"
       },
       {
-        "il": "Malatya",
-        "min": -2,
-        "not": "en soğuk 1 Ocak, −2°C"
-      },
-      {
-        "il": "Yozgat",
-        "min": -3,
-        "not": "en soğuk 30 Aralık, −3°C"
-      },
-      {
         "il": "Çorum",
-        "min": -2,
-        "not": "en soğuk 31 Aralık, −2°C"
+        "min": 1
       },
       {
         "il": "Bolu",
-        "min": -2,
-        "not": "en soğuk 31 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 1 Ocak, −3°C"
       },
       {
         "il": "Edirne",
-        "min": 1
+        "min": 2
       },
       {
         "il": "Kırklareli",
-        "min": 0
+        "min": 2
       },
       {
         "il": "Tekirdağ",
-        "min": 3
+        "min": 4
       },
       {
         "il": "Çanakkale",
-        "min": 3
+        "min": 5
       },
       {
         "il": "Balıkesir",
-        "min": 1
-      },
-      {
-        "il": "Bursa",
         "min": 3
       },
       {
+        "il": "Bursa",
+        "min": 4
+      },
+      {
         "il": "Manisa",
-        "min": 2
+        "min": 4
       },
       {
         "il": "İzmir",
@@ -4853,15 +4851,15 @@
       },
       {
         "il": "Aydın",
-        "min": 2
+        "min": 3
       },
       {
         "il": "Denizli",
-        "min": 2
+        "min": 3
       },
       {
         "il": "Kocaeli",
-        "min": 2
+        "min": 5
       },
       {
         "il": "Sakarya",
@@ -4877,11 +4875,11 @@
       },
       {
         "il": "Antalya",
-        "min": 7
+        "min": 8
       },
       {
         "il": "Adana",
-        "min": 5
+        "min": 4
       },
       {
         "il": "Şanlıurfa",
@@ -4889,11 +4887,11 @@
       },
       {
         "il": "İstanbul",
-        "min": 4
+        "min": 5
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (28 Aralık 2026 20:18 itibarıyla)",
-    "haber": "antalya-serik-sel-seralarda-mahsur-kalan-22-tarim-iscisi-afad-kurtardi-2026"
+    "kaynak": "MGM 5 günlük il merkezi tahmini (29 Aralık 2026 20:17 itibarıyla); MGM meteorolojik uyarı (29 Aralık 2026)",
+    "haber": "antalya-manavgat-hortum-seralar-15-ton-domates-zarar-2026"
   },
   "fotograflar": {
     "klasor": "assets/foto/",
