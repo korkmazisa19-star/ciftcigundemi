@@ -69,7 +69,11 @@
           "ad": "İHA (sondakika.com)",
           "url": "https://www.sondakika.com/yerel/haber-erzincan-da-kuzu-eti-ureticide-470-500-liraya-20573672/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/erzincan-kuzu-eti-ureticide-470-500-kasapta-1200-lira-yem-cuvali-1300-2026.jpg",
+      "gorselKucuk": "assets/ajans/erzincan-kuzu-eti-ureticide-470-500-kasapta-1200-lira-yem-cuvali-1300-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/erzincan-kuzu-eti-ureticide-470-500-kasapta-1200-lira-yem-cuvali-1300-2026.mp4"
     },
     {
       "id": "bursa-karacabey-yagis-misir-hasat-edilemedi-hububat-ekilemedi-2026",
@@ -86,7 +90,11 @@
           "ad": "İHA (sondakika.com)",
           "url": "https://www.sondakika.com/ekonomi/haber-karacabey-de-ciftci-yagislar-yuzunden-misirini-20573674/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/bursa-karacabey-yagis-misir-hasat-edilemedi-hububat-ekilemedi-2026.jpg",
+      "gorselKucuk": "assets/ajans/bursa-karacabey-yagis-misir-hasat-edilemedi-hububat-ekilemedi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/bursa-karacabey-yagis-misir-hasat-edilemedi-hububat-ekilemedi-2026.mp4"
     },
     {
       "id": "samsun-bafra-bugday-ekimi-bir-ay-gecikti-yagis-2026",
