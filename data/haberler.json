@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/antalya-haberleri/hortumun-vurdugu-seradaki-uretici-15-ton-domatesten-cok-esimin-1-saatlik-gozyasina-yanarim-1000022800"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/antalya-manavgat-hortum-seralar-15-ton-domates-zarar-2026.jpg",
+      "gorselKucuk": "assets/ajans/antalya-manavgat-hortum-seralar-15-ton-domates-zarar-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/antalya-manavgat-hortum-seralar-15-ton-domates-zarar-2026.mp4"
     },
     {
       "id": "bakan-yumakli-gida-etiketi-1-ocak-2027-yaniltici-ifadeler-raflardan-kalkiyor",
@@ -90,7 +94,10 @@
           "ad": "Tarım ve Orman Bakanlığı - Türk Gıda Kodeksi",
           "url": "https://www.tarimorman.gov.tr/Konular/Gida-Ve-Yem-Hizmetleri/Gida-Hizmetleri/Kodeks"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/bakan-yumakli-gida-etiketi-1-ocak-2027-yaniltici-ifadeler-raflardan-kalkiyor.jpg",
+      "gorselKucuk": "assets/ajans/bakan-yumakli-gida-etiketi-1-ocak-2027-yaniltici-ifadeler-raflardan-kalkiyor-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "ordu-kahverengi-kokarca-kislak-ilaclamasi-19-ilce-170-personel-2026",
