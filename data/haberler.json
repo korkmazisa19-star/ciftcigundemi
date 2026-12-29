@@ -69,7 +69,11 @@
           "ad": "AA (sondakika.com)",
           "url": "https://www.sondakika.com/guncel/haber-ordu-da-170-personelle-kahverengi-kokarca-kislak-20569228/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/ordu-kahverengi-kokarca-kislak-ilaclamasi-19-ilce-170-personel-2026.jpg",
+      "gorselKucuk": "assets/ajans/ordu-kahverengi-kokarca-kislak-ilaclamasi-19-ilce-170-personel-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/ordu-kahverengi-kokarca-kislak-ilaclamasi-19-ilce-170-personel-2026.mp4"
     },
     {
       "id": "antalya-aksu-serik-sel-30-uretici-100-dekar-hasar-tespiti-2026",
@@ -86,7 +90,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/antalya-haberleri/antalyadaki-selde-30-ureticiye-ait-100-dekar-tarim-alaninda-hasar-tespit-edildi-1000022401"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/antalya-aksu-serik-sel-30-uretici-100-dekar-hasar-tespiti-2026.jpg",
+      "gorselKucuk": "assets/ajans/antalya-aksu-serik-sel-30-uretici-100-dekar-hasar-tespiti-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/antalya-aksu-serik-sel-30-uretici-100-dekar-hasar-tespiti-2026.mp4"
     },
     {
       "id": "siirt-tarim-girisimcilik-merkezi-50-aday-20-girisimciye-yuzde-100-hibe-2026",
