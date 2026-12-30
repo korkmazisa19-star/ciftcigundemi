@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/tekirdag-haberleri/tekirdagda-250-ureticiye-yuzde-50-hibeli-otomatik-kuzu-yemligi-ve-suluk-dagitildi-1000023570"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/tekirdag-250-ureticiye-yuzde-50-hibeli-otomatik-kuzu-yemligi-suluk-2026.jpg",
+      "gorselKucuk": "assets/ajans/tekirdag-250-ureticiye-yuzde-50-hibeli-otomatik-kuzu-yemligi-suluk-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/tekirdag-250-ureticiye-yuzde-50-hibeli-otomatik-kuzu-yemligi-suluk-2026.mp4"
     },
     {
       "id": "eskisehir-sakarya-vadisi-zeytin-fidani-60-bin-mihalgazi-saricakaya-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/eskisehir-haberleri/eskisehir-buyuksehir-belediyesinden-topraga-bereket-ureticiye-umut-1000023439"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/eskisehir-sakarya-vadisi-zeytin-fidani-60-bin-mihalgazi-saricakaya-2026.jpg",
+      "gorselKucuk": "assets/ajans/eskisehir-sakarya-vadisi-zeytin-fidani-60-bin-mihalgazi-saricakaya-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "manisa-kirkagac-1665-yillik-anit-zeytin-agaci-200-kilo-urun-2026",
