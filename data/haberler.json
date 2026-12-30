@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T12:10:00+03:00",
+  "guncelleme": "2026-12-30T15:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "sanliurfa-tigem-ceylanpinar-dane-misir-hasadi-87-bin-ton-hedef-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-30",
+      "eklenme": "2026-12-30T15:11:00+03:00",
+      "motif": "misir",
+      "baslik": "TİGEM Ceylanpınar'da 35 biçerdöverle dane mısır hasadı: Bu yıl 87 bin ton ürün bekleniyor",
+      "manset": "35 biçerdöver, hedef \"87 bin ton\"",
+      "ozet": "Şanlıurfa'daki TİGEM Ceylanpınar Tarım İşletmesi Müdürlüğü'nde 75 bin dekarlık alanda ikinci ürün dane mısır hasadı sürüyor. 20 Kasım'da başlayan hasatta 35 biçerdöver ve 39 kamyon çalışıyor. Bitkisel Üretim Müdür Yardımcısı Volkan Baran, 25 Aralık itibarıyla 30 bin dekarın hasat edildiğini ve 37 bin ton ürün alındığını açıkladı. Hasadın önümüzdeki ay bitirilmesi ve toplamda 87 bin ton mısır elde edilmesi planlanıyor. Mısırlar kurutma tesislerinde yüzde 13 neme düşürülüp silolarda saklanıyor.",
+      "neYapmali": "İkinci ürün mısır hasadı yapan üreticiler, ürünü depolamadan önce nemini yüzde 13-14 seviyesine indirerek küflenme ve kayıp riskini azaltabilir. Sulama planlaması için il tarım ve orman müdürlüklerinin basınçlı sulama desteklerini sorabilirsiniz.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/sanliurfa-haberleri/tigemde-hummali-misir-hasadi-bu-yilki-hedef-87-bin-ton-dane-misir-1000023722"
+        },
+        {
+          "ad": "TİGEM",
+          "url": "https://www.tigem.gov.tr/"
+        }
+      ]
+    },
+    {
+      "id": "adana-yuregir-ziraat-odasi-cifti-kredi-borclarina-faizsiz-erteleme-cagrisi-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-30",
+      "eklenme": "2026-12-30T15:10:00+03:00",
+      "motif": "para",
+      "baslik": "Yüreğir Ziraat Odası: Çiftçinin kredi borcu faizsiz ertelensin, yeni kredi için borç kapatma şartı kalksın",
+      "manset": "Kredi borcuna \"faizsiz erteleme\" çağrısı",
+      "ozet": "Adana'daki Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan, çiftçilerin kredi borçlarının faizsiz olarak ertelenmesini istedi. Doğan, yeni kredi kullanabilmek için mevcut borcun kapatılması şartının da kaldırılması gerektiğini söyledi. Girdi maliyetlerindeki artış nedeniyle üreticinin gelir-gider dengesinin bozulduğunu ve yılı borç yüküyle kapattığını savunan Doğan, Nefes Kredisi ve Kredi Garanti Fonu destekli seçenekleri içeren tarıma özel bir destek paketi önerdi. Talepler hakkında resmî kurumlardan henüz bir açıklama yapılmadı.",
+      "neYapmali": "Kredi borcu ödemekte zorlanan üreticiler, vade ya da yapılandırma imkânlarını öğrenmek için borçlu oldukları Ziraat Bankası şubesi veya Tarım Kredi Kooperatifi ile görüşebilir. Yeni bir erteleme kararı açıklanırsa resmî duyurular Ziraat Bankası ve Tarım ve Orman Bakanlığı kanallarından takip edilmelidir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adana-haberleri/yuregir-ziraat-odasi-baskani-dogandan-ciftcilerin-kredi-borclarina-faizsiz-erteleme-cagrisi-1000023623"
+        }
+      ]
+    },
     {
       "id": "tekirdag-250-ureticiye-yuzde-50-hibeli-otomatik-kuzu-yemligi-suluk-2026",
       "kategori": "Hayvancılık",
@@ -3239,54 +3277,6 @@
       ],
       "gorsel": "assets/iha/van-lisansli-depoda-5-bin-100-ton-bugday-acigi-firma-yetkilisi-tutuklandi-2026.jpg",
       "gorselKucuk": "assets/iha/van-lisansli-depoda-5-bin-100-ton-bugday-acigi-firma-yetkilisi-tutuklandi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA (temsili)"
-    },
-    {
-      "id": "sivas-60-bin-ton-seker-pancari-kar-altinda-sokum-30-aralik-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-15",
-      "eklenme": "2026-12-15T15:09:00+03:00",
-      "motif": "pancar",
-      "baslik": "Sivas'ta 60 bin ton şeker pancarı arazide bekliyor: Söküm için hedef 30 Aralık",
-      "manset": "\"60 bin ton\" pancar karda bekliyor!",
-      "ozet": "Sivas'ta yağış ve don yüzünden makineler tarlaya giremeyince şeker pancarı hasadı yarım kaldı. Ziraat Odası Başkanı Hacı Çetindağ'ın verdiği bilgiye göre yaklaşık 7 bin 500 dekarda 40 bin ton pancar hâlâ toprağın altında, sökülmüş 20 bin ton ürün de fabrikaya taşınmayı bekliyor. Pancarın yüzde 77'si ise sökülüp teslim edildi. Gecikmenin başında geç ekim var: normalde 20 Mayıs'a kadar bitmesi gereken ekimin yüzde 51'i haziranda yapıldı. Çetindağ, fabrika yönetiminin sökümün 30 Aralık'a kadar tamamlanacağını ilettiğini söyledi.",
-      "neYapmali": "Pancarı tarlada kalan üreticiler söküm ve sevkiyat sırası için şeker fabrikasının bölge birimiyle ve Sivas Ziraat Odası ile görüşmeli; sökülüp bekleyen ürünün kabul şartlarını da önceden sormalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sivas-haberleri/sivasta-60-bin-ton-seker-toprak-altinda-kaldi-531640142"
-        },
-        {
-          "ad": "Habertürk Yerel (İHA)",
-          "url": "https://yerel-haberler.haberturk.com/sivas-haberleri/sivasta-60-bin-ton-seker-toprak-altinda-kaldi-ziraat-odasi-baskani-haci-cetindag-endiseye-119552501"
-        }
-      ],
-      "gorsel": "assets/iha/sivas-60-bin-ton-seker-pancari-kar-altinda-sokum-30-aralik-2026.jpg",
-      "gorselKucuk": "assets/iha/sivas-60-bin-ton-seker-pancari-kar-altinda-sokum-30-aralik-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kutahya-canli-hayvan-pazari-sap-15-aralik-kapatildi-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-15",
-      "eklenme": "2026-12-15T12:12:00+03:00",
-      "motif": "sut",
-      "baslik": "Kütahya'da hayvan pazarı şap tedbiriyle kapandı, açılış için tarih verilmedi",
-      "manset": "Hayvan pazarına \"şap\" kilidi!",
-      "ozet": "Kütahya Belediyesi Canlı Hayvan Pazarı, şap hastalığının yayılmasını önlemek için 15 Aralık'tan itibaren alım satıma kapatıldı. Belediyenin duyurusuna göre kararı İl Hayvan Sağlığı Zabıtası Komisyonu aldı. Kapanış ikinci bir emre kadar sürecek; pazarın hangi tarihte yeniden açılacağı henüz duyurulmadı.",
-      "neYapmali": "Kütahya'da hayvan satmayı ya da almayı planlayanlar yola çıkmadan önce belediyeden veya İl Tarım ve Orman Müdürlüğü'nden pazarın durumunu sorsun. Ağızda yara, salya ya da topallık gören yetiştirici hayvanı ayırıp hemen ilçe tarım müdürlüğüne haber versin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/kutahyada-canli-hayvan-pazari-sap-hastaligi-nedeniyle-kapatildi-531582515"
-        },
-        {
-          "ad": "Dumlupınar Gazetesi (Kütahya Belediyesi duyurusu)",
-          "url": "https://dumlupinargazetesi.com/kutahya-canli-hayvan-pazari-kapaniyor-tarih-belli-oldu"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-canli-hayvan-pazari-sap-15-aralik-kapatildi-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-canli-hayvan-pazari-sap-15-aralik-kapatildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA (temsili)"
     },
     {
