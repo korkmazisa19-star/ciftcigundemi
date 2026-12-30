@@ -4713,8 +4713,8 @@
     }
   ],
   "hava": {
-    "donem": "30 Aralık-3 Ocak",
-    "genel": "MGM'nin 30 Aralık-3 Ocak tahmininde izlenen 36 ilin 17 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −14°C ile Ardahan'da öngörülürken Kars'ta −12°C, Erzurum'da −12°C, Sivas'ta −9°C, Van'da −7°C bekleniyor; MGM bazı bölgelerde yoğun kar ve buzlanmaya karşı da uyarıyor.",
+    "donem": "31 Aralık-4 Ocak",
+    "genel": "MGM'nin 31 Aralık-4 Ocak tahmininde izlenen 36 ilin 17 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −14°C ile Ardahan'da öngörülürken Kars'ta −13°C, Erzurum'da −12°C, Sivas'ta −9°C, Van'da −7°C bekleniyor; MGM bazı bölgelerde kuvvetli kar, buzlanma ve don olaylarına karşı da uyarıyor.",
     "iller": [
       {
         "il": "Erzurum",
@@ -4723,8 +4723,8 @@
       },
       {
         "il": "Kars",
-        "min": -12,
-        "not": "en soğuk 1 Ocak, −12°C"
+        "min": -13,
+        "not": "en soğuk 4 Ocak, −13°C"
       },
       {
         "il": "Ardahan",
@@ -4743,8 +4743,8 @@
       },
       {
         "il": "Erzincan",
-        "min": -4,
-        "not": "en soğuk 2 Ocak, −4°C"
+        "min": -5,
+        "not": "en soğuk 4 Ocak, −5°C"
       },
       {
         "il": "Kayseri",
@@ -4753,8 +4753,8 @@
       },
       {
         "il": "Konya",
-        "min": -2,
-        "not": "en soğuk 31 Aralık, −2°C"
+        "min": -1,
+        "not": "en soğuk 31 Aralık, −1°C"
       },
       {
         "il": "Ankara",
@@ -4778,8 +4778,7 @@
       },
       {
         "il": "Uşak",
-        "min": -1,
-        "not": "en soğuk 30 Aralık, −1°C"
+        "min": 0
       },
       {
         "il": "Isparta",
@@ -4787,13 +4786,13 @@
       },
       {
         "il": "Malatya",
-        "min": -3,
-        "not": "en soğuk 3 Ocak, −3°C"
+        "min": -4,
+        "not": "en soğuk 4 Ocak, −4°C"
       },
       {
         "il": "Yozgat",
-        "min": -2,
-        "not": "en soğuk 30 Aralık, −2°C"
+        "min": -3,
+        "not": "en soğuk 31 Aralık, −3°C"
       },
       {
         "il": "Çorum",
@@ -4806,7 +4805,7 @@
       },
       {
         "il": "Edirne",
-        "min": 2
+        "min": 4
       },
       {
         "il": "Kırklareli",
@@ -4814,11 +4813,11 @@
       },
       {
         "il": "Tekirdağ",
-        "min": 4
+        "min": 5
       },
       {
         "il": "Çanakkale",
-        "min": 5
+        "min": 6
       },
       {
         "il": "Balıkesir",
@@ -4830,7 +4829,7 @@
       },
       {
         "il": "Manisa",
-        "min": 4
+        "min": 2
       },
       {
         "il": "İzmir",
@@ -4866,18 +4865,18 @@
       },
       {
         "il": "Adana",
-        "min": 4
+        "min": 6
       },
       {
         "il": "Şanlıurfa",
-        "min": 2
+        "min": 1
       },
       {
         "il": "İstanbul",
-        "min": 5
+        "min": 6
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (29 Aralık 2026 20:17 itibarıyla); MGM meteorolojik uyarı (29 Aralık 2026)",
+    "kaynak": "MGM 5 günlük il merkezi tahmini (30 Aralık 2026 20:25 itibarıyla); MGM meteorolojik uyarı (30 Aralık 2026)",
     "haber": "antalya-manavgat-hortum-seralar-15-ton-domates-zarar-2026"
   },
   "fotograflar": {
