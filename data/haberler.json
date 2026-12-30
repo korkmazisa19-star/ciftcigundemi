@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/istanbul-haberleri/istanbul-il-tarim-ve-orman-muduru-bu-sene-uygunsuzluk-tespit-ettigimiz-10-bin-800u-askin-isletmeye-794-milyon-tlyi-askin-1000024102"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/istanbul-yilbasi-gida-denetimi-10-bin-800-isletmeye-794-milyon-lira-ceza-2026.jpg",
+      "gorselKucuk": "assets/ajans/istanbul-yilbasi-gida-denetimi-10-bin-800-isletmeye-794-milyon-lira-ceza-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/istanbul-yilbasi-gida-denetimi-10-bin-800-isletmeye-794-milyon-lira-ceza-2026.mp4"
     },
     {
       "id": "eskisehir-ziraat-odalari-c-kotasi-pancar-fiyatina-itiraz-ton-2750-lira-2026",
@@ -86,7 +90,11 @@
           "ad": "ANKA (sondakika.com)",
           "url": "https://www.sondakika.com/yerel/haber-ziraat-odalari-eskisehir-de-c-kotasi-pancar-fiyati-20576380/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/eskisehir-ziraat-odalari-c-kotasi-pancar-fiyatina-itiraz-ton-2750-lira-2026.jpg",
+      "gorselKucuk": "assets/ajans/eskisehir-ziraat-odalari-c-kotasi-pancar-fiyatina-itiraz-ton-2750-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: ANKA",
+      "video": "assets/video/eskisehir-ziraat-odalari-c-kotasi-pancar-fiyatina-itiraz-ton-2750-lira-2026.mp4"
     },
     {
       "id": "erzurum-askale-seker-pancari-sokumu-aralik-sonuna-kaldi-2026",
