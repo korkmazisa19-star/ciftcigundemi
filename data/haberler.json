@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-29T23:11:00+03:00",
+  "guncelleme": "2026-12-30T08:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "manisa-kirkagac-1665-yillik-anit-zeytin-agaci-200-kilo-urun-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-29",
+      "eklenme": "2026-12-30T08:31:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Kırkağaç'taki 1665 yaşındaki anıt zeytin ağacı bu yıl 200 kilo ürün verdi",
+      "manset": "1665 yaşında, \"200 kilo\" verdi!",
+      "ozet": "Manisa'nın Kırkağaç ilçesine bağlı Bakır Mahallesi'nde, Mehmet Adıgüzel'in arazisindeki 1665 yaşındaki anıt zeytin ağacında bu sezonun hasadı yapıldı. Geçen yıl 150 kilogram zeytin alınan ağaçtan bu yıl 200 kilogram ürün elde edildi. 2013'te anıt ağaç olarak tescillenen ağaç, gövdesine yapılan aşılar sayesinde Edremit, Gemlik, Uslu ve Aydın Memecik olmak üzere dört çeşit meyve veriyor. Manisa Tarım ve Orman Müdürü Mehmet Karayılan, ağacın Türkiye'de meyve veren en yaşlı zeytin ağacı olduğunu söyledi ve ağaçtan alınan aşı kalemlerinin başka bahçelerde de kullanıldığını aktardı.",
+      "neYapmali": "Yaşlı zeytinliklerde verimi korumak için budama ve aşılama konusunda il ya da ilçe tarım müdürlüğünden teknik destek isteyin; aşı kalemini sertifikalı ve sağlıklı ağaçlardan alın.",
+      "kaynaklar": [
+        {
+          "ad": "AA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-kirkagac-ta-1665-yasindaki-zeytin-agacinin-bu-20571278/"
+        }
+      ]
+    },
+    {
+      "id": "elazig-ana-ari-yetistiriciligi-yuzde-75-hibe-1-milyon-836-bin-lira-ekipman-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-29",
+      "eklenme": "2026-12-30T08:30:00+03:00",
+      "motif": "kovan",
+      "baslik": "Elazığ'da ana arı yetiştiricilerine yüzde 75 hibeli ekipman: Bin çiftleştirme kutusu ve 500 kovan dağıtıldı",
+      "manset": "Arıcıya \"yüzde 75\" hibeli ekipman",
+      "ozet": "Elazığ'da ana arı yetiştiriciliğini yaygınlaştırmak amacıyla arıcılara toplam 1 milyon 836 bin lira değerinde ekipman verildi. Tarım ve Orman Bakanlığı Hayvancılık Genel Müdürlüğü desteğiyle yürütülen programda her hak sahibine 10 çiftleştirme kutusu ve 5 kovan teslim edildi; toplamda bin çiftleştirme kutusu ve 500 kovan dağıtıldı. Ekipman bedelinin yüzde 75'ini Bakanlık karşıladı. Dağıtım İl Tarım ve Orman Müdürlüğü'nde yapıldı; amaç ildeki ana arı üretim kapasitesini artırmak.",
+      "neYapmali": "Ana arı ve ekipman destekleriyle ilgili yeni dönem başvuruları için il ya da ilçe tarım ve orman müdürlüğüne ve bağlı olduğunuz arı yetiştiricileri birliğine danışın; arıcılık kayıt sistemindeki bilgilerinizin güncel olduğundan emin olun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-aricilara-1-milyon-836-bin-liralik-destek-1000023187"
+        }
+      ]
+    },
     {
       "id": "erzincan-kuzu-eti-ureticide-470-500-kasapta-1200-lira-yem-cuvali-1300-2026",
       "kategori": "Hayvancılık",
@@ -3285,26 +3319,6 @@
       "video": "assets/video/rize-findikli-narenciye-yuklu-ro-ro-gemisi-lider-ilyas-suruklendi-2026.mp4"
     },
     {
-      "id": "kutahya-saphane-kucukbasa-yuzde-75-hibeli-kilitli-yemlik-2026",
-      "kategori": "Hibe",
-      "tarih": "2026-12-14",
-      "eklenme": "2026-12-14T23:10:00+03:00",
-      "motif": "koyun",
-      "baslik": "Şaphane'de küçükbaş yetiştiricilerine yüzde 75 hibeyle 45 kilitli yemlik verildi",
-      "manset": "Yemliğin \"yüzde 75\"i devletten",
-      "ozet": "Kütahya'nın Şaphane ilçesinde koyun ve keçi yetiştiren üreticilere, maliyetin yüzde 75'i hibe olarak karşılanan 45 adet kilitli yemlik teslim edildi. Projeyi Şaphane İlçe Tarım ve Orman Müdürlüğü yürüttü. Kilitli yemliklerle yemin yere dökülüp çiğnenerek israf olmasının önüne geçilmesi, hayvanların yemden daha verimli ve temiz koşullarda yararlanması amaçlanıyor. Müdürlük, işletmelerin modernleşmesine yönelik desteklerin süreceğini açıkladı.",
-      "neYapmali": "Küçükbaş işletmenize yönelik hibeli ekipman projelerini kaçırmamak için ilçe tarım ve orman müdürlüğüne kaydınızın güncel olduğundan emin olun ve yeni çağrıları müdürlükten sorun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/saphanede-kucukbas-hayvan-yetistiricilerine-yuzde-75-hibeli-yemlik-destegi-531110460"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-saphane-kucukbasa-yuzde-75-hibeli-kilitli-yemlik-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-saphane-kucukbasa-yuzde-75-hibeli-kilitli-yemlik-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "adiyaman-sincik-karla-kurtlar-koye-indi-kamerada-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-14",
@@ -3324,26 +3338,6 @@
       "gorselKucuk": "assets/iha/adiyaman-sincik-karla-kurtlar-koye-indi-kamerada-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/adiyaman-sincik-karla-kurtlar-koye-indi-kamerada-2026.mp4"
-    },
-    {
-      "id": "gaziantep-buyuksehir-yuzde-50-hibeli-fistik-nar-bag-incir-fidani-2027",
-      "kategori": "Hibe",
-      "tarih": "2026-12-14",
-      "eklenme": "2026-12-14T20:09:00+03:00",
-      "motif": "para",
-      "baslik": "Gaziantep'te çiftçiye yüzde 50 hibeyle 4 çeşit sertifikalı fidan verilecek",
-      "manset": "Fidanın yarısı \"belediyeden\"",
-      "ozet": "Gaziantep Büyükşehir Belediyesi'nin aralık ayı meclis toplantısında tarımsal destekler öne çıktı. Belediyenin Gastronomi ve Tarımsal Eğitim Merkezi'nde 2026'da üretimi tamamlanan Antep fıstığı, nar, bağ ve incir fidanları, 2027'de çiftçilere yüzde 50 hibeyle dağıtılacak. Narda Nuz Ekşi, Deve Dişi ve Hicaz, incirde Lohan (Sultani) ve Mevsime çeşitleri yer alırken bağda yörenin geleneksel üzüm çeşitleri verilecek. Aynı toplantıda deprem bölgesi ortak makine parkı kapsamındaki tarım makineleri Nurdağı ve İslahiye belediyelerine bedelsiz devredildi.",
-      "neYapmali": "Gaziantepli üreticiler, dağıtım takvimi ve başvuru şartları için Büyükşehir Belediyesi Sürdürülebilir Tarım ve Kırsal Kalkınma Dairesi'nin duyurularını takip edebilir; dikim planını sertifikalı çeşitlere göre şimdiden yapmak faydalı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/gaziantep-haberleri/gaziantep-buyuksehirden-ciftcilere-yuzde-50-hibeli-fidan-destegi-531229485"
-        }
-      ],
-      "gorsel": "assets/iha/gaziantep-buyuksehir-yuzde-50-hibeli-fistik-nar-bag-incir-fidani-2027.jpg",
-      "gorselKucuk": "assets/iha/gaziantep-buyuksehir-yuzde-50-hibeli-fistik-nar-bag-incir-fidani-2027-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "mugla-fethiye-saganak-dere-taskini-mahsur-kalanlar-tahliye-edildi-2026",
