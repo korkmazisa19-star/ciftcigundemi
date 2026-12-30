@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T15:11:00+03:00",
+  "guncelleme": "2026-12-30T20:21:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,48 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "erzurum-askale-seker-pancari-sokumu-aralik-sonuna-kaldi-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-30",
+      "eklenme": "2026-12-30T20:21:00+03:00",
+      "motif": "pancar",
+      "baslik": "Aşkale'de eylülde sökülmesi gereken şeker pancarı yağış ve erken kar yüzünden aralık sonuna kaldı",
+      "manset": "Pancar sökümü \"zemheriye\" kaldı",
+      "ozet": "Erzurum'un Aşkale ilçesine bağlı Kandilli-Karabıyık köyünde şeker pancarı sökümü ancak yılın son günlerinde yapılabildi. Mayıs başında ekilen pancarlar, normalde 15 Eylül'den sonra sökülmeye başlanıyordu; ancak çok yağışlı geçen mevsim ve erken bastıran kar nedeniyle tarlada kaldı. Üretici İlhami Özyurt, kar yağışından sonra kendi imkânlarıyla sökümün imkânsız hâle geldiğini anlattı. Şeker fabrikası yetkilileri kendi makinelerini çiftçinin hizmetine sunarak sökümü karlı tarlada tamamladı.",
+      "neYapmali": "Hasadı hava nedeniyle gecikmiş pancar üreticileri, söküm ve teslim için bağlı oldukları şeker fabrikasının bölge şefliğiyle görüşerek makine ve kantar programı isteyebilir. Ürün zararı varsa TARSİM poliçesi ve il/ilçe tarım müdürlüğü üzerinden hasar bildirimini zamanında yapın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzurum-haberleri/zemheride-seker-pancari-sokumu-askalede-hasat-yilin-son-gunlerine-kaldi-1000023881"
+        },
+        {
+          "ad": "İHA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-erzurum-askale-de-pancar-sokumu-kar-ve-yagis-20575923/"
+        }
+      ]
+    },
+    {
+      "id": "bitlis-guroymak-80-sut-sagim-makinesi-6-sogutma-tanki-yuzde-75-hibe-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-30",
+      "eklenme": "2026-12-30T20:20:00+03:00",
+      "motif": "sut",
+      "baslik": "Güroymak'ta hayvancılara yüzde 75 hibeyle 80 süt sağım makinesi ve 6 soğutma tankı verildi",
+      "manset": "80 sağım makinesi \"yüzde 75\" hibeli",
+      "ozet": "Bitlis'in Güroymak ilçesinde Hayvancılığı Geliştirme Projesi kapsamında 80 üreticiye çift başlıklı süt sağım makinesi, 6 üreticiye de 200 litrelik süt soğutma tankı teslim edildi. Ekipmanlar yüzde 75 hibeyle, Tarım ve Orman Bakanlığı desteğinde Bitlis İl Tarım ve Orman Müdürlüğü ile Güroymak Belediyesi iş birliğinde dağıtıldı. Bitlis Valisi Ahmet Dilsiz, ilde 77 bin 596 büyükbaş ve 944 bin 670 küçükbaş hayvan bulunduğunu, kentin manda varlığında Türkiye'de 5'inci sırada olduğunu ve bu mandaların yaklaşık yüzde 93'ünün Güroymak'ta yetiştirildiğini söyledi. Dağıtımla süt üretiminde hijyenin ve ürün kalitesinin artırılması hedefleniyor.",
+      "neYapmali": "Benzer hibeli ekipman projelerinden yararlanmak isteyen hayvancılar, ilçe tarım ve orman müdürlüğüne ve belediyeye başvuru dönemlerini sorabilir. Sağım makinesi kullananlar, başlık ve hortumları her sağımdan sonra temizleyerek sütün bakteri yükünü düşük tutmalı.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bitlis-haberleri/guroymakta-ureticilere-80-sut-sagim-makinesi-ve-6-sogutma-tanki-dagitildi-1000023939"
+        },
+        {
+          "ad": "Bitlis İl Tarım ve Orman Müdürlüğü",
+          "url": "https://bitlis.tarimorman.gov.tr/"
+        }
+      ]
+    },
     {
       "id": "sanliurfa-tigem-ceylanpinar-dane-misir-hasadi-87-bin-ton-hedef-2026",
       "kategori": "Bitkisel Üretim",
@@ -3241,50 +3283,6 @@
       "gorsel": "assets/iha/sakarya-kaynarca-lahana-yagis-suluk-rekolte-kaybi-kilosu-30-lira-2026.jpg",
       "gorselKucuk": "assets/iha/sakarya-kaynarca-lahana-yagis-suluk-rekolte-kaybi-kilosu-30-lira-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adana-baraj-doluluk-orani-yuzde-73-ciftci-su-sikintisi-beklemiyor-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-15",
-      "eklenme": "2026-12-15T20:24:00+03:00",
-      "motif": "sera",
-      "baslik": "Adana'da baraj doluluğu yüzde 73: İki kurak yılın ardından çiftçi su sıkıntısı beklemiyor",
-      "manset": "Barajlarda doluluk \"yüzde 73\"!",
-      "ozet": "Devlet Su İşleri 6. Bölge Müdürlüğü verilerine göre Adana'daki barajların doluluk oranı yüzde 73 olarak ölçüldü. Kentte 2024 ve 2025'teki kuraklıkta sulama suyu kısıtlanmış, 2024 yazında Seyhan Sol Sahil Sulama Birliği güzlük ekim yapılmamasını istemişti. Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan, o dönemde suyun ancak üçte biriyle sulama yapabildiklerini, bu yıl ise Yedigöze, Çatalan ve Seyhan barajlarında yeterli su bulunduğunu söyledi. Ovada soğan, patates, buğday ve kışlık sebze ekimi yapılıyor. Doğan, açık kanalla sulamanın su kaybettirdiğini belirterek kapalı basınçlı sisteme geçilmesi çağrısında bulundu.",
-      "neYapmali": "Yazlık ekim planını yapmadan önce bağlı olduğunuz sulama birliğinden su dağıtım programını öğrenin. Damla ve yağmurlama yatırımı düşünenler destek koşullarını il veya ilçe tarım ve orman müdürlüğüne sorabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/adanada-barajlar-doldu-ciftcinin-yuzu-guldu-531587965"
-        }
-      ],
-      "gorsel": "assets/iha/adana-baraj-doluluk-orani-yuzde-73-ciftci-su-sikintisi-beklemiyor-2026.jpg",
-      "gorselKucuk": "assets/iha/adana-baraj-doluluk-orani-yuzde-73-ciftci-su-sikintisi-beklemiyor-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "van-lisansli-depoda-5-bin-100-ton-bugday-acigi-firma-yetkilisi-tutuklandi-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-15",
-      "eklenme": "2026-12-15T15:10:00+03:00",
-      "motif": "bugday",
-      "baslik": "Buğday açığı Van'a da sıçradı: Aynı firmanın deposunda 5 bin 100 ton eksik çıktı, 2 tutuklama",
-      "manset": "\"5.100 ton\" buğday daha yok!",
-      "ozet": "Muş Bulanık'taki lisanslı hububat deposunda 13 bin 100 ton buğday eksik çıkınca aynı firmanın Van'daki deposu da incelemeye alındı. Van Cumhuriyet Başsavcılığı'nın yürüttüğü soruşturmada burada da 5 bin 100 ton buğdayın bulunmadığı belirlendi. Gözaltına alınan firma yetkilisi ile adı açıklanmayan bir kişi, sevk edildikleri adli makamlarca tutuklandı. Böylece firmanın iki deposundaki toplam eksik 18 bin 200 tona çıktı. Soruşturma sürüyor; şüpheliler hakkında kesinleşmiş bir mahkeme kararı bulunmuyor.",
-      "neYapmali": "Lisanslı depoda ürünü bulunan üreticiler elektronik ürün senedi (ELÜS) bakiyelerini kontrol etmeli, teslim ve tartım belgelerini saklamalı; uyuşmazlık görürse Ticaret Bakanlığı'na başvurmalı.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/van-haberleri/mustan-sonra-vandaki-depoda-da-eksik-bugday-tespit-edildi-firma-yetkilisi-tutuklandi-531692602"
-        },
-        {
-          "ad": "Star (İHA)",
-          "url": "https://star.com.tr/guncel/firmanin-van-deposunda-da-eksik-urun-cikti-13-bin-tonluk-bugday-kaybinda-tutuklama-haber-2060099"
-        }
-      ],
-      "gorsel": "assets/iha/van-lisansli-depoda-5-bin-100-ton-bugday-acigi-firma-yetkilisi-tutuklandi-2026.jpg",
-      "gorselKucuk": "assets/iha/van-lisansli-depoda-5-bin-100-ton-bugday-acigi-firma-yetkilisi-tutuklandi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA (temsili)"
     },
     {
       "id": "rize-findikli-narenciye-yuklu-ro-ro-gemisi-lider-ilyas-suruklendi-2026",
