@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T08:11:00+03:00",
+  "guncelleme": "2026-12-30T12:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "tekirdag-250-ureticiye-yuzde-50-hibeli-otomatik-kuzu-yemligi-suluk-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-30",
+      "eklenme": "2026-12-30T12:10:00+03:00",
+      "motif": "koyun",
+      "baslik": "Tekirdağ'da 250 küçükbaş üreticisine yarı fiyatına otomatik kuzu yemliği ve suluk verildi",
+      "manset": "250 üreticiye \"yarı fiyatına\" kuzu yemliği",
+      "ozet": "Tekirdağ Tarım ve Orman İl Müdürlüğü'nün yürüttüğü Hayvancılığı Geliştirme Projesi kapsamında 250 üreticiye yüzde 50 hibeli otomatik kuzu yemliği ve suluk dağıtıldı. Tırlarla getirilen ekipmanlar, Vali Mustafa Masatlı ve İl Müdürü Mehmet Aksoy'un katıldığı programda üreticilere teslim edildi. Otomatik yemlik ve suluklarla kuzu besleme işinin kolaylaşması, iş gücü ihtiyacının azalması ve verimin artması bekleniyor. İl müdürlüğü küçükbaş hayvancılığa yönelik desteklerin süreceğini açıkladı.",
+      "neYapmali": "Benzer hibeli ekipman desteklerinden yararlanmak isteyen Tekirdağlı küçükbaş üreticileri yeni dönem duyuruları için il ve ilçe tarım ve orman müdürlüklerini takip edebilir. Otomatik yemlik kullanırken yemin nemden korunması ve sulukların günlük temizlenmesi kuzu sağlığı için önemlidir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/tekirdag-haberleri/tekirdagda-250-ureticiye-yuzde-50-hibeli-otomatik-kuzu-yemligi-ve-suluk-dagitildi-1000023570"
+        }
+      ]
+    },
+    {
+      "id": "eskisehir-sakarya-vadisi-zeytin-fidani-60-bin-mihalgazi-saricakaya-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-30",
+      "eklenme": "2026-12-30T12:09:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Eskişehir'in Sakarya Vadisi'nde dağıtılan zeytin fidanı sayısı 60 bine yaklaştı",
+      "manset": "Vadide zeytin fidanı \"60 bine\" ulaştı",
+      "ozet": "Eskişehir Büyükşehir Belediyesi, Orta Sakarya Vadisi'nde zeytinciliği yaygınlaştırmak için üreticilere fidan vermeye devam ediyor. 2022'de başlayan projede bugüne kadar yaklaşık 42 bin fidan dağıtılmıştı; Mihalgazi ve Sarıcakaya'da 30 Aralık'ta yapılan yeni dağıtımlarla toplam 60 bin seviyesine çıktı. Bölgenin mikroklima özelliği zeytin için uygun görülüyor ve önceki yıllarda dikilen fidanlar ürün vermeye başladı. Vadide üretilen zeytinler belediye ile Eskişehir Osmangazi Üniversitesi iş birliğinde işlenip Dorlion markasıyla zeytinyağı olarak satışa sunuluyor.",
+      "neYapmali": "Mihalgazi, Sarıcakaya ve vadideki diğer köylerde zeytin dikmek isteyen üreticiler sonraki dağıtım dönemleri için Eskişehir Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi'ne başvurabilir. Dikimden önce toprağın drenajını ve don riskini değerlendirmek fidanın tutmasını kolaylaştırır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/eskisehir-haberleri/eskisehir-buyuksehir-belediyesinden-topraga-bereket-ureticiye-umut-1000023439"
+        }
+      ]
+    },
     {
       "id": "manisa-kirkagac-1665-yillik-anit-zeytin-agaci-200-kilo-urun-2026",
       "kategori": "Bitkisel Üretim",
@@ -3247,58 +3281,6 @@
       "gorsel": "assets/iha/kutahya-canli-hayvan-pazari-sap-15-aralik-kapatildi-2026.jpg",
       "gorselKucuk": "assets/iha/kutahya-canli-hayvan-pazari-sap-15-aralik-kapatildi-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA (temsili)"
-    },
-    {
-      "id": "mersin-420-yetistiriciye-10-bin-500-kucukbas-hadi-gel-koyumuze-2026",
-      "kategori": "Destek",
-      "tarih": "2026-12-15",
-      "eklenme": "2026-12-15T12:11:00+03:00",
-      "motif": "koyun",
-      "baslik": "Mersin'de köyde kalan yetiştiriciye 25 küçükbaş: Projeden yararlanan işletme sayısı 420'ye çıktı",
-      "manset": "Köyünde kalana \"25 küçükbaş\" desteği!",
-      "ozet": "Mersin Büyükşehir Belediyesi'nin yedinci yılına giren \"Hadi Gel Köyümüze Destek Verelim\" projesinde bugüne kadar 420 işletmeye 10 bin 500 küçükbaş hayvan ve 1.680 ton yem verildi. Yalnızca 2026'da 60 işletme 1.500 hayvan ile 240 ton yem aldı. Her yararlanıcıya 25 küçükbaşın yanında 4 ton yem ve aşı desteği sağlanıyor. Belediye, son üç yılda dağıtılan hayvanları satın almadığını, önceki yıllarda destek verdiği üreticilerden geri alıp yeni yetiştiricilere aktardığını belirtiyor. Mezitli'nin Akarca Mahallesi'nden Saadet Bayram da 2024'te yaptığı başvuruyla 24 dişi ve 1 erkek koyun sahibi oldu.",
-      "neYapmali": "Projede kırsal mahallede oturma, 25-45 yaş aralığında olma, hayvancılık deneyimi ve en az 25 hayvan alacak ağıl ya da arazi şartı aranıyor. Yeni başvuru tarihi açıklanmadı; ilgilenenler Mersin Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi'ne sorabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/mersinde-420-yetistiriciye-10-bin-500-kucukbas-hayvan-destegi-531596850"
-        },
-        {
-          "ad": "ANKA Haber Ajansı",
-          "url": "https://ankahaber.net/haber/mersin-buyuksehir-belediyesi-hayvan-ureticilerine-yonelik-desteklerini-surduruyor-aa311a68"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-420-yetistiriciye-10-bin-500-kucukbas-hadi-gel-koyumuze-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-420-yetistiriciye-10-bin-500-kucukbas-hadi-gel-koyumuze-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "tarim-bakanligi-2027-butcesi-760-6-milyar-kredi-faiz-destegi-325-milyar",
-      "kategori": "Destek",
-      "tarih": "2026-12-14",
-      "eklenme": "2026-12-15T08:14:00+03:00",
-      "motif": "para",
-      "baslik": "Tarım Bakanlığı'nın 2027 bütçesi Meclis'ten geçti: Kredi faiz desteğine 325 milyar lira ayrıldı",
-      "manset": "Faiz desteğine \"325 milyar lira\"!",
-      "ozet": "Tarım ve Orman Bakanlığı'nın 760 milyar 597 milyon liralık 2027 bütçesi, 14 Aralık gecesi TBMM Genel Kurulu'nda kabul edildi. Bakan İbrahim Yumaklı, çiftçinin düşük faizli kredi kullanabilmesi için ayrılan sübvansiyon kaynağının 2026'daki 270 milyar liradan 2027'de 325 milyar liraya çıkarıldığını söyledi; bu yıl 917 bin 364 üretici toplam 764 milyar lira sübvansiyonlu kredi kullandı. 2027 üretim yılında temel destek katsayısı dekara 442 lira olarak uygulanacak. Kırsal Kalkınma Yatırım Programı gelecek yıl beş kategoriye ayrılacak; bütçenin yüzde 30'u aile işletmelerine, yüzde 20'si genç girişimcilere verilecek. TARSİM'in 9 meyveyi içeren temel paketine 16 ürün daha eklenecek, parsel bazlı verim sigortası da 2027'de Kayseri ve Şanlıurfa'da başlayacak.",
-      "neYapmali": "Desteklerden yararlanmak için ÇKS kaydınızı 31 Aralık'a kadar güncelleyin. Sübvansiyonlu kredi şartlarını Ziraat Bankası ya da Tarım Kredi Kooperatifinden, 2027 kırsal kalkınma başvuru takvimini il/ilçe tarım müdürlüğünden öğrenin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ankara-haberleri/tarim-ve-orman-ile-cevre-sehircilik-ve-iklim-degisikligi-bakanliklarinin-2027-yili-butcesi-kabul-edildi-531372644"
-        },
-        {
-          "ad": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/gundem/bakan-yumakli-bugune-kadar-102-bin-projeye-2714-milyar-lira-destek-verdik-966542.html"
-        },
-        {
-          "ad": "Akşam",
-          "url": "https://www.aksam.com.tr/guncel/bakani-yumaklidan-ciftciye-mujde-kredi-destegi-325-milyar-liraya-cikarildi-sigorta-kapsami/haber-1722450"
-        }
-      ],
-      "gorsel": "assets/envato/tarim-bakanligi-2027-butcesi-760-6-milyar-kredi-faiz-destegi-325-milyar.jpg",
-      "gorselKucuk": "assets/envato/tarim-bakanligi-2027-butcesi-760-6-milyar-kredi-faiz-destegi-325-milyar-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf: Envato"
     },
     {
       "id": "rize-findikli-narenciye-yuklu-ro-ro-gemisi-lider-ilyas-suruklendi-2026",
