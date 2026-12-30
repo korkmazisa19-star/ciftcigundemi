@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T20:21:00+03:00",
+  "guncelleme": "2026-12-30T23:14:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "istanbul-yilbasi-gida-denetimi-10-bin-800-isletmeye-794-milyon-lira-ceza-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-30",
+      "eklenme": "2026-12-30T23:14:00+03:00",
+      "motif": "para",
+      "baslik": "İstanbul'da yılbaşı öncesi gıda denetimi: Bu yıl 10 bin 800'ü aşkın işletmeye 794 milyon liralık ceza",
+      "manset": "Bir yılda \"794 milyon lira\" ceza!",
+      "ozet": "İstanbul İl Tarım ve Orman Müdürlüğü, yılbaşı öncesinde 39 ilçede 812 resmi kontrol görevlisiyle denetim yaptı; et, hindi, kuruyemiş, pastacılık ürünleri ile alkollü içki satılan işletmeler, restoran ve kafeler öne çıkarıldı. İl Müdürü Suat Parıldar, kentte 137 bin 529 gıda işletmesi bulunduğunu ve bugüne kadar 232 bin 500 denetim yapıldığını açıkladı. Parıldar'a göre bu yıl uygunsuzluk görülen 10 bin 800'ü aşkın işletmeye toplam 794 milyon lirayı aşan idari para cezası verildi, halk sağlığını tehdit eden ürün sattığı belirlenen 126 işletme hakkında da savcılığa suç duyurusunda bulunuldu. Müdür, bandrolsüz açık içkilerde metil alkol tehlikesine karşı vatandaşları uyardı.",
+      "neYapmali": "Yılbaşı alışverişinde bandrolsüz, etiketsiz ve kaynağı belirsiz ürünlerden uzak durun. Şüphelendiğiniz bir ürünü Bakanlığın Gıda Güvenilirliği uygulaması ya da ALO 174 Gıda Hattı üzerinden bildirebilirsiniz.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/istanbul-haberleri/istanbul-il-tarim-ve-orman-muduru-bu-sene-uygunsuzluk-tespit-ettigimiz-10-bin-800u-askin-isletmeye-794-milyon-tlyi-askin-1000024102"
+        }
+      ]
+    },
+    {
+      "id": "eskisehir-ziraat-odalari-c-kotasi-pancar-fiyatina-itiraz-ton-2750-lira-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-30",
+      "eklenme": "2026-12-30T23:13:00+03:00",
+      "motif": "pancar",
+      "baslik": "Eskişehir ziraat odaları C kotası pancar fiyatına itiraz etti: Ton başına 2 bin 750 lira istiyorlar",
+      "manset": "Pancarda \"2 bin 750 lira\" talebi",
+      "ozet": "Eskişehir'deki ilçe ziraat odalarının temsilcileri Odunpazarı Ziraat Odası'nda toplanarak Türkşeker'in açıkladığı C kotası şeker pancarı alım fiyatlarına itiraz etti. İl Koordinasyon Kurulu Başkanı Necat Yatır, C kotasının yüzde 10'luk kısmı için ton başına 2 bin 150 lira, bunu aşan kısım için ise 1.650 lira belirlendiğini hatırlattı. Yatır, A kotasına verilen yüzde 20'lik artışın da mazot, gübre, ilaç, elektrik ve işçilik maliyetleri karşısında yetersiz kaldığını savundu. Odalar, C kotası fiyatının ton başına 2 bin 750 liraya çıkarılmasını ve konunun Bakanlık ile Türkşeker tarafından yeniden ele alınmasını istedi.",
+      "neYapmali": "Pancar teslimatı yapan üreticiler A ve C kotası miktarlarını gösteren alındı belgelerini saklamalı, fiyatla ilgili gelişmeleri bağlı oldukları ziraat odası ve pancar kooperatifinden takip etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "ANKA (sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-ziraat-odalari-eskisehir-de-c-kotasi-pancar-fiyati-20576380/"
+        }
+      ]
+    },
     {
       "id": "erzurum-askale-seker-pancari-sokumu-aralik-sonuna-kaldi-2026",
       "kategori": "Bitkisel Üretim",
@@ -3250,46 +3284,6 @@
       ],
       "gorsel": "assets/iha/bursa-karacabey-akhisar-drenaj-kanali-tasti-ahir-yem-tarla-su-altinda-2026.jpg",
       "gorselKucuk": "assets/iha/bursa-karacabey-akhisar-drenaj-kanali-tasti-ahir-yem-tarla-su-altinda-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "mersin-akdeniz-3-bin-600-sert-cekirdekli-meyve-fidani-imha-plmvd-ppv-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-15",
-      "eklenme": "2026-12-15T23:14:22+03:00",
-      "motif": "tohum",
-      "baslik": "Mersin'de fidanlık denetiminde hastalık çıktı: 3 bin 600 sert çekirdekli meyve fidanı yakıldı",
-      "manset": "Hastalıklı \"3.600 fidan\" yakıldı!",
-      "ozet": "Mersin'in Akdeniz ilçesindeki fidanlıklarda yapılan bitki sağlığı taramasında, sert çekirdekli meyve fidanlarında iki ayrı hastalık etmeni arandı. İlçe Tarım ve Orman Müdürlüğü ekiplerinin topladığı numuneler Adana Biyolojik Mücadele Araştırma Enstitüsü'nde incelendi. Analizde PLMVd (şeftali latent mozaik viroidi) ve PPV (şarka virüsü) yönünden bulaşık bulunan 3 bin 600 fidan, hastalık yayılmasın diye teknik personelce yakılarak yok edildi. İlçe Müdürü Hasan Hatipoğlu denetimlerin süreceğini bildirdi. Çalışma, Bakanlığın 2026 Yılı Bitki Sağlığı Uygulama Programı çerçevesinde yürütüldü.",
-      "neYapmali": "Şeftali, kayısı, erik gibi fidanları sertifikalı ve etiketli olarak, kayıtlı fidanlıktan alıp faturasını saklayın. Bahçenizde yaprakta halka ya da mozaik lekeler, meyvede şekil bozukluğu görürseniz ilçe tarım ve orman müdürlüğüne haber verin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/mersin-haberleri/mersinde-hastalik-tespit-edilen-3-bin-600-fidan-yakilarak-imha-edildi-531620802"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-akdeniz-3-bin-600-sert-cekirdekli-meyve-fidani-imha-plmvd-ppv-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-akdeniz-3-bin-600-sert-cekirdekli-meyve-fidani-imha-plmvd-ppv-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "sakarya-kaynarca-lahana-yagis-suluk-rekolte-kaybi-kilosu-30-lira-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-15",
-      "eklenme": "2026-12-15T20:25:00+03:00",
-      "motif": "lahana",
-      "baslik": "Kaynarca lahanasını yağmur ve sülük vurdu: İstanbul'dan gelen toptancı tarlada ürün bulamıyor",
-      "manset": "Alıcı var, lahana \"yok\"!",
-      "ozet": "Sakarya'nın Kaynarca ilçesinde lahana üreticileri, aşırı yağış ve \"sülük\" dedikleri zararlı yüzünden bu sezon ciddi ürün kaybı yaşıyor. Önceki yıllarda İstanbul, Yalova, Düzce ve Zonguldak'a tırlarla lahana gönderilen ilçede, pazara gelen toptancılar aradığı miktarı bulamadan dönüyor. Üreticiler düz arazideki lahanaların su içinde kaldığını, 3-4 kez ilaçlama yapmalarına rağmen zararlıyı durduramadıklarını anlatıyor. Ekimin de az olduğu bu sezon kalite geriledi; kilosu 30 liradan satılan ürünün dolmalık değil, çorbalık ve turşuluk olduğu belirtiliyor.",
-      "neYapmali": "Su tutan tarlalarda tahliye kanallarını açık tutup yabancı otları temizleyin, zararlıya karşı ilaç seçmeden önce ilçe tarım ve orman müdürlüğüne danışın. Poliçesi olan üreticiler zararı bekletmeden TARSİM'e bildirip kapsamı sorsun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/sakarya-haberleri/yagis-ve-suluk-tarlalari-yuttu-toptancilar-eli-bos-dondu-531688511"
-        }
-      ],
-      "gorsel": "assets/iha/sakarya-kaynarca-lahana-yagis-suluk-rekolte-kaybi-kilosu-30-lira-2026.jpg",
-      "gorselKucuk": "assets/iha/sakarya-kaynarca-lahana-yagis-suluk-rekolte-kaybi-kilosu-30-lira-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
