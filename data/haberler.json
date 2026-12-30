@@ -73,7 +73,11 @@
           "ad": "İHA (sondakika.com)",
           "url": "https://www.sondakika.com/yerel/haber-erzurum-askale-de-pancar-sokumu-kar-ve-yagis-20575923/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/erzurum-askale-seker-pancari-sokumu-aralik-sonuna-kaldi-2026.jpg",
+      "gorselKucuk": "assets/ajans/erzurum-askale-seker-pancari-sokumu-aralik-sonuna-kaldi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/erzurum-askale-seker-pancari-sokumu-aralik-sonuna-kaldi-2026.mp4"
     },
     {
       "id": "bitlis-guroymak-80-sut-sagim-makinesi-6-sogutma-tanki-yuzde-75-hibe-2026",
@@ -94,7 +98,11 @@
           "ad": "Bitlis İl Tarım ve Orman Müdürlüğü",
           "url": "https://bitlis.tarimorman.gov.tr/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/bitlis-guroymak-80-sut-sagim-makinesi-6-sogutma-tanki-yuzde-75-hibe-2026.jpg",
+      "gorselKucuk": "assets/ajans/bitlis-guroymak-80-sut-sagim-makinesi-6-sogutma-tanki-yuzde-75-hibe-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA",
+      "video": null
     },
     {
       "id": "sanliurfa-tigem-ceylanpinar-dane-misir-hasadi-87-bin-ton-hedef-2026",
