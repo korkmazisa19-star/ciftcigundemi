@@ -69,7 +69,11 @@
           "ad": "AA (sondakika.com)",
           "url": "https://www.sondakika.com/guncel/haber-kirkagac-ta-1665-yasindaki-zeytin-agacinin-bu-20571278/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/manisa-kirkagac-1665-yillik-anit-zeytin-agaci-200-kilo-urun-2026.jpg",
+      "gorselKucuk": "assets/ajans/manisa-kirkagac-1665-yillik-anit-zeytin-agaci-200-kilo-urun-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: AA",
+      "video": "assets/video/manisa-kirkagac-1665-yillik-anit-zeytin-agaci-200-kilo-urun-2026.mp4"
     },
     {
       "id": "elazig-ana-ari-yetistiriciligi-yuzde-75-hibe-1-milyon-836-bin-lira-ekipman-2026",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-aricilara-1-milyon-836-bin-liralik-destek-1000023187"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/elazig-ana-ari-yetistiriciligi-yuzde-75-hibe-1-milyon-836-bin-lira-ekipman-2026.jpg",
+      "gorselKucuk": "assets/ajans/elazig-ana-ari-yetistiriciligi-yuzde-75-hibe-1-milyon-836-bin-lira-ekipman-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "erzincan-kuzu-eti-ureticide-470-500-kasapta-1200-lira-yem-cuvali-1300-2026",
