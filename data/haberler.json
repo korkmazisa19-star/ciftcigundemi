@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T20:11:00+03:00",
+  "guncelleme": "2026-12-31T23:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,51 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "bitlis-adilcevaz-kar-ve-don-seker-pancari-tarlada-kaldi-2026",
+      "kategori": "Zirai Don",
+      "tarih": "2026-12-31",
+      "eklenme": "2026-12-31T23:11:00+03:00",
+      "motif": "pancar",
+      "baslik": "Adilcevaz'da kar ve don bastırdı, şeker pancarının bir kısmı tarlada kaldı",
+      "manset": "Pancar tarlada \"dondu\" kaldı",
+      "ozet": "Bitlis'in Adilcevaz ilçesinde yılın son günlerinde etkili olan kar yağışı ve dondurucu soğuk, şeker pancarı söküm ve taşıma işlerini zora soktu. İlçede önemli geçim kaynaklarından biri olan pancarda üreticiler, karla kaplanan tarlalarda makinelerle hasadı tamamlamaya çalışıyor. Çiftçilerden Mehmet Halil İşler, önce yağmurun yarattığı çamur nedeniyle tarlaya giremediklerini, şimdi de kar ve donun işi durdurduğunu dile getirdi. Yaklaşık 450 dekar pancar ektiğini söyleyen İşler, 200 dekara yakın alanın hâlâ toprağın altında olduğunu, söktükleri tarlalarda verimin dekar başına 8 tondan 4 tona indiğini anlattı. İşler'e göre dondan dolayı pancarın önemli bölümü tarlada kalıyor ve üreticiler havaların bir an önce düzelmesini bekliyor.",
+      "neYapmali": "Söküm yapamayan ya da dondan zarar gören pancar üreticilerinin durumu bağlı oldukları şeker fabrikasının bölge şefliğine ve ilçe tarım ve orman müdürlüğüne bildirmesi, TARSİM poliçesi varsa hasarı vakit kaybetmeden ihbar etmesi önerilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/bitlis-haberleri/adilcevazda-kar-ve-don-seker-pancari-ureticilerini-vurdu-1000024963"
+        },
+        {
+          "ad": "İHA (Sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-bitlis-adilcevaz-da-seker-pancari-ureticileri-kar-20580659/"
+        }
+      ],
+      "gorsel": "assets/ajans/bitlis-adilcevaz-kar-ve-don-seker-pancari-tarlada-kaldi-2026.jpg",
+      "gorselKucuk": "assets/ajans/bitlis-adilcevaz-kar-ve-don-seker-pancari-tarlada-kaldi-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/bitlis-adilcevaz-kar-ve-don-seker-pancari-tarlada-kaldi-2026.mp4"
+    },
+    {
+      "id": "canakkale-ayvacik-yilbasi-hindisi-2-bin-5-bin-lira-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-31",
+      "eklenme": "2026-12-31T23:10:00+03:00",
+      "motif": "para",
+      "baslik": "Ayvacık pazarında yılbaşı hindisi 2 bin ile 5 bin lira arasında alıcı buluyor",
+      "manset": "Köy hindisi \"5 bin liraya\" kadar",
+      "ozet": "Çanakkale'nin Ayvacık ilçesinde yılbaşı öncesi ilçe pazarında hindi satışları sürüyor. Satışa çıkan hindiler, ilçeye bağlı köylerde açık alanda yetiştirilen hayvanlardan oluşuyor. Fiyatlar hindinin büyüklüğüne ve ağırlığına göre değişiyor; en uygun hindi 2 bin liradan başlarken iri olanlar 5 bin liraya kadar çıkıyor.",
+      "neYapmali": "Hindi yetiştiren üreticilerin satışlarını belediyenin belirlediği pazar alanlarında yapması, alıcıların ise kesim ve satışın hijyen kurallarına uygun yapıldığına dikkat etmesi önerilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/canakkale-haberleri/ayvacikta-yilbasi-hindisinin-fiyati-2-bin-tlden-basliyor-1000025020"
+        }
+      ],
+      "gorsel": "assets/ajans/canakkale-ayvacik-yilbasi-hindisi-2-bin-5-bin-lira-2026.jpg",
+      "gorselKucuk": "assets/ajans/canakkale-ayvacik-yilbasi-hindisi-2-bin-5-bin-lira-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "yumakli-286-milyon-lira-tarimsal-destek-odemesi-sulama-kirsal-kalkinma-2026",
       "kategori": "Destek",
@@ -3045,30 +3090,6 @@
       "video": "assets/video/diyarbakir-silvan-kumgolu-toprak-ahir-coktu-6-buyukbas-telef-2026.mp4"
     },
     {
-      "id": "aydin-soke-saricay-baraji-su-tutmaya-basladi-dalaman-cayi-aktarim-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-17",
-      "eklenme": "2026-12-17T15:13:42+03:00",
-      "motif": "sera",
-      "baslik": "Aydın'da Sarıçay Barajı su tutmaya başladı: Söke ve Kuşadası'na içme suyu, sırada Dalaman Çayı aktarımı var",
-      "manset": "Söke ve Kuşadası'na \"13 milyarlık\" baraj!",
-      "ozet": "Aydın'ın Söke ilçesinde 2019'da yapımına başlanan Sarıçay Barajı'nda kapaklar 17 Aralık'ta indirildi ve su tutma aşamasına geçildi. Baraj, Söke ve Kuşadası'nın içme suyu için kullanılacak; Tarım ve Orman Bakanı İbrahim Yumaklı suyun iki yıl içinde hizmete sunulmasını hedeflediklerini söyledi. İletim hattı ve arıtma tesisiyle birlikte projenin toplam maliyeti yaklaşık 13 milyar lira. Yumaklı, Dalaman Çayı'ndan Aydın'a yılda 200 milyon metreküp su aktarılmasını öngören projede de son aşamaya gelindiğini bildirdi. Bakan, 2025'in son 52 yılın en kurak su yılı olduğunu hatırlatıp kuraklık riskinin ortadan kalkmadığını vurguladı.",
-      "neYapmali": "Sarıçay Barajı içme suyu amaçlı, bu yüzden 2027 sulama planınızı bu suya göre yapmayın. Söke ve çevresinde sulama dönemi ve su dağıtımı için sulama birliğinizin ve DSİ'nin duyurularını izleyin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/aydin-haberleri/aydina-13-milyar-liralik-su-yatirimi-saricay-baraji-su-tutmaya-basladi-532675598"
-        },
-        {
-          "ad": "Haberler.com",
-          "url": "https://www.haberler.com/politika/aydin-da-saricay-baraji-su-tutmaya-basladi-300-20534893-haberi/"
-        }
-      ],
-      "gorsel": "assets/iha/aydin-soke-saricay-baraji-su-tutmaya-basladi-dalaman-cayi-aktarim-2026.jpg",
-      "gorselKucuk": "assets/iha/aydin-soke-saricay-baraji-su-tutmaya-basladi-dalaman-cayi-aktarim-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "erzurum-aziziye-sogutlu-atli-kizakla-yaban-hayvanlarina-yem-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-17",
@@ -3117,26 +3138,6 @@
       "gorselKucuk": "assets/iha/istanbul-arnavutkoy-imrahor-yilbasi-hindisi-2-bin-500-liradan-basliyor-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/istanbul-arnavutkoy-imrahor-yilbasi-hindisi-2-bin-500-liradan-basliyor-2026.mp4"
-    },
-    {
-      "id": "samsun-carsamba-11-ureticiye-50-dekar-kivi-bahcesi-yuzde-75-destek-2026",
-      "kategori": "Destek",
-      "tarih": "2026-12-17",
-      "eklenme": "2026-12-17T12:08:45+03:00",
-      "motif": "tohum",
-      "baslik": "Samsun Çarşamba'da 11 üreticiye 50 dekar kivi bahçesi kuruluyor, bütçenin yüzde 75'i belediyeden",
-      "manset": "Kivi bahçesinin \"yüzde 75'i\" belediyeden",
-      "ozet": "Samsun Büyükşehir Belediyesi, Çarşamba ilçesinde 11 üreticinin toplam 50 dekar arazisine kapama kivi bahçesi kurduruyor. Bütçesi 4 milyon 691 bin 435 lira olan projenin yüzde 75'ini belediye, yüzde 25'ini üreticiler karşılıyor. Sulama boruları, sulama başlıkları ve gübre tankları çiftçilere verildi; sırada beton direk, galvanizli tel ve bağlantı malzemeleri var. Son aşamada 3 bin 900 kivi fidanı ile 2 bin 500 kilo 15-15-15 gübre dağıtılacak. Fidanların 3 bin 550'si Hayward dişi, 350'si Tomuri erkek çeşidinden oluşacak.",
-      "neYapmali": "Kivi bahçesi kuracaksanız dişi fidanların yanına tozlayıcı erkek fidan eklemeyi, telli terbiye sistemini ve sulamayı baştan planlayın. Samsun'daki üreticiler benzer destekleri büyükşehir belediyesinin kırsal hizmetler biriminden ve ilçe tarım müdürlüğünden sorabilir.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/samsunda-kivi-uretimine-destek-yeni-bahceler-kuruluyor-532576497"
-        }
-      ],
-      "gorsel": "assets/iha/samsun-carsamba-11-ureticiye-50-dekar-kivi-bahcesi-yuzde-75-destek-2026.jpg",
-      "gorselKucuk": "assets/iha/samsun-carsamba-11-ureticiye-50-dekar-kivi-bahcesi-yuzde-75-destek-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "kirikkale-akcakavak-yanginda-evi-yanan-cifte-yeni-ev-2026",
