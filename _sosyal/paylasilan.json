@@ -6455,7 +6455,12 @@
       "facebook_hikaye": "ok",
       "deneme": 0,
       "zaman": "2026-12-31T20:22:03+03:00",
-      "linkler": {}
+      "linkler": {
+        "facebook": "https://www.facebook.com/reel/1702368548335100/",
+        "instagram": "https://www.instagram.com/ciftcigundemi0/reel/DhnwesxuaAZ/"
+      },
+      "instagram": "ok",
+      "instagram_hikaye": "desteklenmiyor"
     }
   }
 }
