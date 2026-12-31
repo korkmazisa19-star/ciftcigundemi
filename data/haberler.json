@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T15:31:00+03:00",
+  "guncelleme": "2026-12-31T20:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "yumakli-286-milyon-lira-tarimsal-destek-odemesi-sulama-kirsal-kalkinma-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-31",
+      "eklenme": "2026-12-31T20:11:00+03:00",
+      "motif": "para",
+      "baslik": "Bakan Yumaklı duyurdu: Çiftçilerin hesaplarına 286 milyon liralık destek ödemesi aktarılıyor",
+      "manset": "Yılın son gününde \"286 milyon\" destek",
+      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 31 Aralık'ta sosyal medya hesabından yaptığı paylaşımla üreticilere toplam 286 milyon 259 bin 677 liralık tarımsal destekleme ödemesi yapılacağını açıkladı. Ödemenin en büyük kalemi 189 milyon 238 bin 932 lirayla kırsal kalkınma yatırımlarına ayrıldı. Tasarruflu tarımsal sulama sistemleri için 48 milyon 606 bin 448 lira, biyolojik ve biyoteknik mücadele için de 48 milyon 414 bin 297 lira ödenecek. Bakan, paylaşımında ödemenin hayırlı olmasını diledi.",
+      "neYapmali": "Sulama, kırsal kalkınma ya da biyolojik mücadele desteğine başvurmuş üreticiler hesaplarını kontrol etmeli; ödeme görünmüyorsa il veya ilçe tarım ve orman müdürlüğüne başvurarak dosyalarının durumunu sorabilir.",
+      "kaynaklar": [
+        {
+          "ad": "AA (Sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-ciftcilere-286-milyon-lira-destek-odemesi-20580366/"
+        }
+      ]
+    },
+    {
+      "id": "kutahya-domanic-ciftci-gunes-enerjili-bina-isitma-sistemi-patent-2026",
+      "kategori": "Makine",
+      "tarih": "2026-12-31",
+      "eklenme": "2026-12-31T20:10:00+03:00",
+      "motif": "sera",
+      "baslik": "Domaniçli çiftçi 10 yıllık emeğiyle güneş enerjisiyle çalışan bina ısıtma sistemi geliştirip patent aldı",
+      "manset": "Güneşle ısıtma için \"10 yıl\" emek",
+      "ozet": "Kütahya'nın Domaniç ilçesinde marangozluk ve çiftçilikle geçimini sağlayan Selamettin Yılmaz, yaklaşık 10 yıl süren çalışmanın sonunda güneş enerjisiyle bina ısıtan bir sistem tasarladı. Yılmaz, Türk Patent ve Marka Kurumundan bir patent ve bir faydalı model belgesi aldı; dört farklı model arasından en kapsamlısı olan D4'ün prototipini üretti. Sistem güneş yeterli olduğunda kazanları otomatik devre dışı bırakabiliyor, yazın aşırı ısınmaya karşı soğutma da yapıyor. Yılmaz, sistemin konutların yanı sıra tarımsal seralarda da kullanılabileceğini, kalorifer tesisatı olmayan köy evleri için düşük maliyetli modeller de tasarladığını söyledi.",
+      "neYapmali": "Serasında ya da evinde güneş enerjili ısıtmaya geçmek isteyen üreticiler, il tarım ve orman müdürlüklerinden yenilenebilir enerji ve kırsal kalkınma hibelerinin güncel çağrılarını sorabilir; kurulumdan önce tesisatı yetkili bir ustaya kontrol ettirmek önemlidir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kutahya-haberleri/domanicli-ciftci-evleri-gunes-enerjisiyle-isitacak-sistem-gelistirdi-1000024875"
+        }
+      ]
+    },
     {
       "id": "resmi-gazete-hazine-faiz-destekli-tarim-kredisi-2027-2029-mikro-yuzde-100-indirim-2026",
       "kategori": "Destek",
@@ -3124,54 +3158,6 @@
       "gorselKucuk": "assets/iha/kirikkale-akcakavak-yanginda-evi-yanan-cifte-yeni-ev-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/kirikkale-akcakavak-yanginda-evi-yanan-cifte-yeni-ev-2026.mp4"
-    },
-    {
-      "id": "tuik-tarim-ufe-kasim-2026-aylik-yuzde-2-46-yillik-yuzde-14-16",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-16",
-      "eklenme": "2026-12-17T08:24:09+03:00",
-      "motif": "para",
-      "baslik": "Tarımda üretici fiyatları kasımda yüzde 2,46 arttı, sebze grubunda yıllık artış yüzde 75'i geçti",
-      "manset": "Sebzede yıllık artış \"yüzde 75\"",
-      "ozet": "TÜİK'in 16 Aralık'ta duyurduğu verilere göre tarım ürünlerinde üretici fiyatları kasımda bir önceki aya kıyasla yüzde 2,46, geçen yılın kasımına kıyasla yüzde 14,16 yükseldi. Ay içinde tek yıllık bitkisel ürünler yüzde 9,67, canlı hayvan ve hayvansal ürünler yüzde 1,96 pahalandı. Çok yıllık bitkisel ürünlerde ise fiyatlar yüzde 11,68 geriledi. Sebze, kavun-karpuz, kök ve yumru grubu yıllık yüzde 75,41 ile en çok artan grup oldu; tropikal ve subtropikal meyveler aylık yüzde 24,85 ile en sert düşüşü yaşadı.",
-      "neYapmali": "Bu oranlar ülke ortalamasıdır; ürününüzü satmadan önce bölgenizdeki hal ve ticaret borsası fiyatlarına bakın. Sözleşme ya da kira görüşmelerinde hangi endeksin esas alındığını yazılı olarak netleştirin.",
-      "kaynaklar": [
-        {
-          "ad": "DHA",
-          "url": "https://www.dha.com.tr/yerel-haberler/ankara/tarimda-uretici-fiyatlari-kasimda-artti-3001581"
-        },
-        {
-          "ad": "Sabah",
-          "url": "https://www.sabah.com.tr/ekonomi/tarimda-uretici-fiyat-artisi-yavasladi-tarim-ufe-kasimda-yuzde-1416-artti-7723121"
-        }
-      ],
-      "gorsel": "assets/envato/tuik-tarim-ufe-kasim-2026-aylik-yuzde-2-46-yillik-yuzde-14-16.jpg",
-      "gorselKucuk": "assets/envato/tuik-tarim-ufe-kasim-2026-aylik-yuzde-2-46-yillik-yuzde-14-16-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf: Envato"
-    },
-    {
-      "id": "izmir-cesme-cakal-saldirilari-10-koyun-telef-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-16",
-      "eklenme": "2026-12-16T23:15:29+03:00",
-      "motif": "koyun",
-      "baslik": "Çeşme'de çakallar iki haftada 10 koyunu telef etti, bir saldırıyı güvenlik kamerası kaydetti",
-      "manset": "Çakallar \"10 koyunu\" telef etti",
-      "ozet": "İzmir'in Çeşme ilçesinde koyunlar çakalların hedefi oldu. Musalla Mahallesi'nin Kuşyeri mevkiinde 30 Kasım'la 13 Aralık arasında ayrı günlerde yaşanan saldırılarda kaybedilen koyun sayısı 10'a ulaştı. Saldırılardan biri güvenlik kamerasına takıldı; gece çekilen görüntüde çakalın koyunun başında olduğu görülüyor. Koyunların kaç üreticiye ait olduğu ve bölgede bir önlem alınıp alınmadığı haberlerde belirtilmiyor.",
-      "neYapmali": "Sürünüzü gece çevresi kapalı ve aydınlatılmış ağılda tutun, tel örgünün altında boşluk bırakmayın. Saldırı olursa telef olan hayvanı kaldırmadan fotoğraflayın, ilçe tarım müdürlüğüne ve Doğa Koruma ve Milli Parklar birimine bildirin; sigortanız varsa poliçenizin yabani hayvan saldırısını kapsayıp kapsamadığını sorun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/izmir-haberleri/izmirde-cakal-koyuna-saldirdi-o-anlar-kameraya-yansidi-532308877"
-        },
-        {
-          "ad": "Yeni Asır (İHA)",
-          "url": "https://www.yeniasir.com.tr/izmir/2026/12/16/izmirde-cakal-panigi-koyunlari-telef-etti-o-anlar-kamerada"
-        }
-      ],
-      "gorsel": "assets/iha/izmir-cesme-cakal-saldirilari-10-koyun-telef-2026.jpg",
-      "gorselKucuk": "assets/iha/izmir-cesme-cakal-saldirilari-10-koyun-telef-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "hatay-kumlu-kirsal-uydu-kent-777-koy-evi-sebze-bahcesi-2026",
