@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T23:14:00+03:00",
+  "guncelleme": "2026-12-31T08:16:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,52 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "erzurum-tortum-tur-otobusu-ucuruma-yuvarlandi-23-olu-25-yarali-2026",
+      "kategori": "Gündem",
+      "tarih": "2026-12-31",
+      "eklenme": "2026-12-31T08:17:00+03:00",
+      "motif": "para",
+      "baslik": "Erzurum Tortum'da buzlanan yolda tur otobüsü uçuruma yuvarlandı: 23 kişi hayatını kaybetti, 25 kişi yaralandı",
+      "manset": "Tortum'daki kazada \"23\" can kaybı",
+      "ozet": "Diyarbakır'dan yılbaşı için Gürcistan'ın Tiflis kentine giden tur otobüsü, 31 Aralık gecesi saat 02.30 sıralarında Erzurum-Artvin kara yolunun 52. kilometresinde, Tortum ilçesindeki Aktaş mevkisinde yaklaşık 50 metrelik uçuruma yuvarlandı. Otobüste 45 yolcu ve 3 personel bulunuyordu; yoğun kar yağışı ve buzlanma nedeniyle kayganlaşan yolda sürücünün aracın kontrolünü kaybettiği bildirildi. İçişleri Bakanı Mustafa Çiftçi'nin açıklamasına göre 23 kişi hayatını kaybetti, 25 kişi yaralandı; yaralılar Erzurum Şehir Hastanesi ile Atatürk Üniversitesi Araştırma Hastanesi'nde tedavi ediliyor. Erzurum Valisi Aydın Baruş kazanın buzlanma kaynaklı olduğunu belirterek soruşturma başlatıldığını açıkladı. Rakamlar 31 Aralık 2026 sabahı itibarıyla resmî açıklamalara dayanıyor.",
+      "neYapmali": "Doğu Anadolu'da kar ve buzlanma sürüyor; zorunlu olmadıkça gece yolculuğundan kaçının, yola çıkmadan önce KGM'nin yol durumu duyurularını ve MGM uyarılarını kontrol edin, araçta kış lastiği ve zincir bulundurun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzurum-haberleri/erzurumda-yilbasi-turu-faciasi-ucuruma-yuvarlanan-otobuste-23-olu-25-yarali-1000024160"
+        },
+        {
+          "ad": "İHA (İçişleri Bakanı açıklaması)",
+          "url": "https://www.iha.com.tr/ankara-haberleri/icisleri-bakani-ciftci-erzurumda-meydana-gelen-kazada-23-vatandasimiz-vefat-etti-25-vatandasimiz-yaralandi-1000024156"
+        },
+        {
+          "ad": "Sondakika.com (Vali Baruş açıklaması)",
+          "url": "https://www.sondakika.com/haber/haber-vali-barus-acikladi-tur-otobusu-kazasi-buzlanma-20577388/"
+        }
+      ]
+    },
+    {
+      "id": "zonguldak-devrek-56-gundur-kayip-keciler-dronla-bulundu-2026",
+      "kategori": "Hayvancılık",
+      "tarih": "2026-12-30",
+      "eklenme": "2026-12-31T08:16:00+03:00",
+      "motif": "koyun",
+      "baslik": "Devrek'te 56 gündür kayıp olan keçiler orman ekiplerinin dron taramasıyla kayalıklarda bulundu",
+      "manset": "Kayıp keçiler \"56 gün\" sonra bulundu!",
+      "ozet": "Zonguldak'ın Devrek ilçesine bağlı Yazıcık köyünde yaşayan Yaraş ailesinin keçileri yaklaşık iki ay önce ormanlık alanda kayboldu. Ailenin kendi aramalarından sonuç çıkmayınca durum Dirgine Orman İşletme Müdürlüğüne bildirildi. Orman ekipleri bölgeyi dronla havadan taradı ve keçileri 56. günde kayalık bir arazide mahsur kalmış halde buldu. Hayvanlar ekipler ve köylülerin yardımıyla bulundukları yerden indirilerek sahiplerine teslim edildi.",
+      "neYapmali": "Ormanlık ve kayalık arazide kaybolan hayvanlarınız için köy muhtarlığı ve bölgedeki orman işletme şefliğine haber verin; küpe numaralarını kayıt altında tutmak ve sürüye çan ya da tasma takmak aramayı kolaylaştırır.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/zonguldak-haberleri/56-gundur-kayip-kecileri-dron-ile-buldular-1000024136"
+        },
+        {
+          "ad": "AA (Sondakika.com, Zonguldak Orman Bölge Müdürlüğü açıklaması)",
+          "url": "https://www.sondakika.com/guncel/haber-zonguldak-devrek-te-56-gun-once-kaybolan-keciler-20577129/"
+        }
+      ]
+    },
     {
       "id": "istanbul-yilbasi-gida-denetimi-10-bin-800-isletmeye-794-milyon-lira-ceza-2026",
       "kategori": "Piyasa",
@@ -3226,34 +3272,6 @@
       "video": "assets/video/usak-camyuva-koyden-cikmayan-traktore-kocaeli-9-hgs-cezasi-2026.mp4"
     },
     {
-      "id": "motorin-otv-16-0166-lira-16-aralik-pompa-fiyati-ayni-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-16",
-      "eklenme": "2026-12-16T08:16:31+03:00",
-      "motif": "traktor",
-      "baslik": "Motorinin ÖTV'si litrede 16,02 liraya çıktı: Pompa fiyatı artmıyor ama beklenen indirim de gelmiyor",
-      "manset": "Motorinde \"4,82 lira\" indirim vergiye gitti",
-      "ozet": "Akaryakıttaki özel tüketim vergisini yeniden belirleyen Cumhurbaşkanı Kararı 16 Aralık'ta Resmî Gazete'de yayımlanarak yürürlüğe girdi. Motorinde litre başına ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde 16,9937 lira oldu. Ağustosta açıklanan kademeli takvimde motorin için aralık ayı tutarı 12 liraydı; yani litredeki vergi yaklaşık 4 lira arttı. Hazine ve Maliye Bakanlığı, tutarların satış fiyatını değiştirmeyecek biçimde ayarlandığını bildirdi. Basına yansıyan bilgiye göre petrol fiyatındaki gerileme nedeniyle motorinde 4,82, benzinde 1,74 liralık indirim bekleniyordu; vergi artışı bu farkı karşıladığı için düşüş pompaya yansımayacak.",
-      "neYapmali": "Mazot alımını indirim beklentisine göre ertelemeden önce ilinizdeki güncel pompa fiyatını dağıtım şirketinin resmî sayfasından kontrol edin; sitemizdeki fiyat panosunda da yedi ilin motorin fiyatını izleyebilirsiniz. Mazot desteğinden yararlanmak için 2027 ÇKS kaydınızı 31 Aralık'a kadar güncelleyin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/ankara-haberleri/akaryakitta-otv-tutarlarinin-yeniden-belirlenmesi-hakkinda-karar-resmi-gazetede-531902472"
-        },
-        {
-          "ad": "Cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309"
-        },
-        {
-          "ad": "Capital (kademeli ÖTV takvimi)",
-          "url": "https://www.capital.com.tr/haberler/tum-haberler/enflasyonla-mucadelenin-desteklenmesi-icin-motorine-kademeli-otv-uygulanacak"
-        }
-      ],
-      "gorsel": "assets/envato/motorin-otv-16-0166-lira-16-aralik-pompa-fiyati-ayni-2026.jpg",
-      "gorselKucuk": "assets/envato/motorin-otv-16-0166-lira-16-aralik-pompa-fiyati-ayni-2026-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf: Envato"
-    },
-    {
       "id": "istanbul-omerli-baraji-kontrollu-su-tahliyesi-riva-deresi-seralar-2026",
       "kategori": "Zirai Don",
       "tarih": "2026-12-15",
@@ -3273,26 +3291,6 @@
       "gorselKucuk": "assets/iha/istanbul-omerli-baraji-kontrollu-su-tahliyesi-riva-deresi-seralar-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/istanbul-omerli-baraji-kontrollu-su-tahliyesi-riva-deresi-seralar-2026.mp4"
-    },
-    {
-      "id": "bursa-karacabey-akhisar-drenaj-kanali-tasti-ahir-yem-tarla-su-altinda-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-12-15",
-      "eklenme": "2026-12-15T23:15:22+03:00",
-      "motif": "sera",
-      "baslik": "Karacabey Akhisar'da drenaj kanalı bu yıl üçüncü kez taştı: Ahırlar, yemler ve tarlalar su altında",
-      "manset": "Kanal bu yıl \"3 kez\" taştı!",
-      "ozet": "Bursa'nın Karacabey ilçesine bağlı Akhisar Mahallesi'nde yağışla kabaran drenaj kanalı taştı; su, ekili arazilerle hayvancılık yapılan alanlara yayıldı. Çiftçiler hayvan barınakları ile yem stoklarının zarar gördüğünü söylüyor. Mahalle sakinlerine göre aynı sıkıntı yaklaşık 18 yıldır sürüyor ve yalnızca bu yıl üç kez yaşandı. Üreticiler, kanaldaki sazlıklar temizlenmediği için suyun akmadığını, daha önce yapılan kapak ve klapenin de çözüm olmadığını savunuyor. Haberde kanaldan sorumlu kurumun açıklamasına yer verilmedi; mahalleli temizlik ve kalıcı altyapı çalışması istiyor.",
-      "neYapmali": "Su basan tarla, ahır ve yemi tarihli fotoğraflarla kayda geçirip ilçe tarım ve orman müdürlüğüne hasar tespiti için başvurun; poliçeniz varsa TARSİM'e gecikmeden ihbar edin. Islanan ve küflenen yemi hayvanlara vermeyin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/bursa-haberleri/karacabeyde-drenaj-kanali-tasti-tarim-arazileri-sular-altinda-kaldi-531813742"
-        }
-      ],
-      "gorsel": "assets/iha/bursa-karacabey-akhisar-drenaj-kanali-tasti-ahir-yem-tarla-su-altinda-2026.jpg",
-      "gorselKucuk": "assets/iha/bursa-karacabey-akhisar-drenaj-kanali-tasti-ahir-yem-tarla-su-altinda-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "rize-findikli-narenciye-yuklu-ro-ro-gemisi-lider-ilyas-suruklendi-2026",
