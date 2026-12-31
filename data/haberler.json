@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T08:16:00+03:00",
+  "guncelleme": "2026-12-31T12:21:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "adana-kozan-portakal-dalinda-3-4-lira-uretici-15-gun-ucretsiz-portakal-suyu-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-31",
+      "eklenme": "2026-12-31T12:21:00+03:00",
+      "motif": "narenciye",
+      "baslik": "Kozan'da portakal dalında 3-4 liraya alıcı bulunca üretici akaryakıt istasyonunda 15 gün ücretsiz portakal suyu dağıtmaya başladı",
+      "manset": "Dalında \"3-4 lira\", o bedava dağıtıyor!",
+      "ozet": "Adana'nın Kozan ilçesinde yaklaşık 250 dönüm narenciye bahçesi olan üretici Harun Abdullah Baysal, bu sezon bol rekolte nedeniyle düşük fiyata alıcı bulan portakala dikkat çekmek için bir akaryakıt istasyonunda ücretsiz portakal suyu ikramına başladı. Baysal, coğrafi işaretli Kozan portakalının dalında 3-4 lira civarında alıcı bulduğunu, bu fiyatın emeği karşılamadığını anlatıyor. Bahçelerde hasat sürerken taze sıkılan portakal suları istasyona gelen sürücülere yaklaşık 10-15 gün boyunca dağıtılacak. İkramdan yararlanan sürücüler uygulamadan memnun kaldıklarını söyledi.",
+      "neYapmali": "Dalında kalan ürün için ilçe tarım müdürlüğü ve ziraat odasıyla görüşüp kooperatif, birlik ya da hal üzerinden toplu satış ve meyve suyu fabrikalarına yönelme imkânlarını sorun; coğrafi işaretli ürünlerde etiket ve tescil bilgisini satışta öne çıkarın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/adana-haberleri/portakal-dalinda-kalmasin-diye-15-gun-ucretsiz-ikram-edecek-1000024225"
+        }
+      ]
+    },
+    {
+      "id": "kocaeli-tarim-akademisi-123-kursiyer-3-mezun-yuzde-75-hibeyle-mantarhane-kurdu-2026",
+      "kategori": "Hibe",
+      "tarih": "2026-12-31",
+      "eklenme": "2026-12-31T12:20:00+03:00",
+      "motif": "tohum",
+      "baslik": "Kocaeli Tarım Akademisi'nde 123 kişi eğitim aldı, üç mezun yüzde 75 hibeyle kendi mantarhanesini kurdu",
+      "manset": "Kurstan \"yüzde 75\" hibeli tesise geçtiler",
+      "ozet": "Kocaeli Büyükşehir Belediyesi'nin Tarım Akademisi'nde iki eğitim döneminde 5 branşta açılan 7 grupta 123 kişi eğitim gördü, bunlardan 97'si sertifika aldı. Eğitimler Kocaeli Üniversitesi Ziraat Fakültesi kampüsündeki mantarhane, 500 metrekarelik sera, tıbbi-aromatik bitki bahçesi ve arılıkta uygulamalı olarak yapıldı; arıcılık derslerini Düzce Üniversitesi DAGEM akademisyenleri verdi. Kursiyerlerin 73'ü kadın, 50'si erkekti ve dönem boyunca 28 teknik gezi düzenlendi. Mantar yetiştiriciliği eğitimini tamamlayan 3 kişi, belediyenin yüzde 75 hibeli mantarhane desteğinden yararlanarak kendi üretim tesisini kurdu.",
+      "neYapmali": "Kocaeli'de tarıma başlamak isteyenler yeni eğitim dönemi ve hibe başvuruları için Kocaeli Büyükşehir Belediyesi Tarım ve Hayvancılık Dairesi'nin duyurularını takip edebilir; diğer illerde il tarım müdürlükleri ve belediyelerin benzer kurslarını sorun.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/kocaeli-haberleri/tarim-akademisi-mezunlari-kendi-tesislerini-kurdu-1000024387"
+        }
+      ]
+    },
     {
       "id": "erzurum-tortum-tur-otobusu-ucuruma-yuvarlandi-23-olu-25-yarali-2026",
       "kategori": "Gündem",
@@ -3211,46 +3245,6 @@
       ],
       "gorsel": "assets/iha/malatya-puturge-4-7-deprem-cevre-illerde-hissedildi-2026.jpg",
       "gorselKucuk": "assets/iha/malatya-puturge-4-7-deprem-cevre-illerde-hissedildi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "samsun-havza-almanyadan-donen-muhendis-kaz-yetistiriyor-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-16",
-      "eklenme": "2026-12-16T15:08:25+03:00",
-      "motif": "koyun",
-      "baslik": "Almanya'da mühendislik okudu, Havza'ya dönüp küçükbaş ve kaz yetiştirmeye başladı",
-      "manset": "Almanya'dan döndü, \"kaz\" yetiştiriyor!",
-      "ozet": "Almanya'da elektrik mühendisliği eğitimi alan 38 yaşındaki İlyas Tekkeşin, oradaki yaşamını bırakıp memleketi Samsun'un Havza ilçesine yerleşti. Taşkaracaören Mahallesi'ndeki çiftliğinde küçükbaş hayvan besleyen Tekkeşin, yavruyken aldığı kazları da büyütüp Havza Kapalı Halk Pazarı'nda kendisi satıyor. Canlı ağırlığı 5-6 kilo olan kazlar 2 bin 500 ile 3 bin liradan alıcı buluyor; temizlenmiş kazın kilosu ise 800 ile bin lira arasında. Tekkeşin, soğukta gün boyu tezgâh başında beklemenin zor olduğunu ama satış yapınca yorgunluğunu unuttuğunu söylüyor.",
-      "neYapmali": "Kaz yetiştirmeyi düşünüyorsanız palaz, yem ve kesim giderini pazar fiyatıyla karşılaştırarak hesap yapın. Canlı ya da kesilmiş kaz satmadan önce kayıt, sağlık belgesi ve satış yeri koşullarını ilçe tarım ve orman müdürlüğüne sorun.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/samsun-haberleri/almanyayi-birakip-memleketine-dondu-hayvan-yetistiriciligine-basladi-532108711"
-        }
-      ],
-      "gorsel": "assets/iha/samsun-havza-almanyadan-donen-muhendis-kaz-yetistiriyor-2026.jpg",
-      "gorselKucuk": "assets/iha/samsun-havza-almanyadan-donen-muhendis-kaz-yetistiriyor-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kutahya-hisarcik-seker-pancari-yuzde-37-fire-kesintisi-yikama-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-16",
-      "eklenme": "2026-12-16T12:14:26+03:00",
-      "motif": "pancar",
-      "baslik": "Hisarcık'ta çiftçi yüksek fire kesintisine karşı pancarı hortumla yıkayıp fabrikaya gönderiyor",
-      "manset": "Fireden kaçmak için pancara \"banyo\"!",
-      "ozet": "Kütahya'nın Hisarcık ilçesinde şeker pancarı üreticileri, söktükleri ürünü traktöre yüklemeden önce hortumla yıkıyor. Hisarcık Pancar Ekicileri Grup Başkanı Mehmet Özkan, Kütahya Şeker Fabrikası'na kamyonla giden pancarlardan bu yıl yüzde 17 ile yüzde 37 arasında fire düşüldüğünü söylüyor. Üreticiler kesintinin çamur gerekçesiyle yapıldığını, yıkamanın ise kendilerine fazladan iş ve zaman kaybı getirdiğini anlatıyor. Çiftçiler fabrikadaki uygulamanın denetlenmesini istiyor. 16 Aralık tarihli ajans haberinde fabrikanın konuya ilişkin bir açıklaması yer almıyor.",
-      "neYapmali": "Pancar teslim ederken kantar fişini ve fire oranını gösteren belgeyi mutlaka alıp saklayın; kesinti yüksekse fabrikanın ziraat servisine ve bağlı olduğunuz pancar ekicileri kuruluşuna yazılı başvurun. Yüklemeden önce pancarın toprağını ve yaprağını temizlemek fireyi azaltmaya yardımcı olur.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/hisarcikta-pancar-ureticilerinden-fire-tepkisi-fabrikaya-yikayarak-gonderiyorlar-532096179"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-hisarcik-seker-pancari-yuzde-37-fire-kesintisi-yikama-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-hisarcik-seker-pancari-yuzde-37-fire-kesintisi-yikama-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
