@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T12:21:00+03:00",
+  "guncelleme": "2026-12-31T15:31:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "resmi-gazete-hazine-faiz-destekli-tarim-kredisi-2027-2029-mikro-yuzde-100-indirim-2026",
+      "kategori": "Destek",
+      "tarih": "2026-12-31",
+      "eklenme": "2026-12-31T15:31:00+03:00",
+      "motif": "para",
+      "baslik": "Hazine destekli tarım kredisinde 2027-2029 kararı Resmî Gazete'de: Mikro üreticinin kredisinde faizin tamamı Hazine'den",
+      "manset": "Mikro krediye \"yüzde 100\" faiz indirimi",
+      "ozet": "Ziraat Bankası ile Tarım Kredi Kooperatiflerinin kullandıracağı Hazine faiz destekli yatırım ve işletme kredilerine ilişkin 12190 sayılı Cumhurbaşkanı Kararı, 31 Aralık 2026 tarihli Resmî Gazete'de yayımlandı. Karar 1 Ocak 2027'de yürürlüğe giriyor ve 31 Aralık 2029'a kadar verilecek kredileri kapsıyor. Üretim konusuna göre kredi üst limitleri 500 bin lira ile 200 milyon lira arasında değişiyor; mikro ölçekli üretimde 500 bin liraya kadar olan kredinin faizi tamamen indiriliyor. Traktör için üst limit 3 milyon, temel bitkisel üretim için 13 milyon, süt sığırcılığı için 90 milyon lira oldu. İndirim, bankanın o gün tarım kredilerine uyguladığı cari faiz üzerinden hesaplanıyor; kadın ve genç üretici, planlı ya da sözleşmeli üretim ve sertifikalı tohum kullanımı gibi durumlarda ek indirim puanı veriliyor. Aynı gün Ziraat Katılım Bankası'nın kâr payı destekli finansmanına ilişkin 12191 sayılı karar da yayımlandı.",
+      "neYapmali": "Yeni yılda kredi planlayan üreticiler Çiftçi Kayıt Sistemi ve ilgili kayıtlarını güncel tutmalı; güncel cari faiz oranını ve hangi ek indirim puanlarından yararlanabileceklerini Ziraat Bankası şubesinden ya da Tarım Kredi Kooperatifi'nden öğrenmeli.",
+      "kaynaklar": [
+        {
+          "ad": "Resmî Gazete (31 Aralık 2026, Karar Sayısı: 12190)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-8.pdf"
+        },
+        {
+          "ad": "Sondakika.com",
+          "url": "https://www.sondakika.com/haber/haber-tarimsal-kredi-ne-kadar-2027de-faiz-indirimi-20579356/"
+        }
+      ]
+    },
+    {
+      "id": "osmaniye-sumbas-zeytin-hasadi-dusuk-verim-ucuz-fiyat-masraf-karsilamiyor-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-31",
+      "eklenme": "2026-12-31T15:30:00+03:00",
+      "motif": "zeytin",
+      "baslik": "Sumbas'ta zeytin hasadı sürüyor: Yağmur verimi düşürdü, fiyat geçen yılın altında kaldı",
+      "manset": "Zeytin masrafı \"kurtarmıyor\"",
+      "ozet": "Osmaniye'nin Sumbas ilçesine bağlı Mehmetli beldesinde zeytin hasadı devam ediyor. Üretici Kemal Akkoca, ürünün toplanacağı dönemde yağan yoğun yağmurun verimi düşürdüğünü ve zeytinin geçen yıla göre daha ucuza alıcı bulduğunu anlattı. Akkoca, işçi ve sıkım masrafları da eklenince elde edilen gelirin maliyeti karşılamadığını söyledi. Hasatta yevmiyeyle çalışan tarım işçileri de kazançlarının evin temel ihtiyaçlarına ancak yettiğini dile getirdi.",
+      "neYapmali": "Toplanan zeytini bekletmeden sıkıma götürmek kaliteyi korur; TARSİM poliçesi bulunan üreticiler yağış kaynaklı hasarı sigorta şirketine bildirmeli, satış öncesinde ziraat odası ve kooperatiflerin güncel fiyat duyurularını takip etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "ANKA (Sondakika.com)",
+          "url": "https://www.sondakika.com/yerel/haber-sumbas-ta-zeytin-hasadinda-dusuk-verim-ve-fiyat-20578494/"
+        }
+      ]
+    },
     {
       "id": "adana-kozan-portakal-dalinda-3-4-lira-uretici-15-gun-ucretsiz-portakal-suyu-2026",
       "kategori": "Bitkisel Üretim",
@@ -3157,34 +3195,6 @@
       "video": "assets/video/hatay-kumlu-kirsal-uydu-kent-777-koy-evi-sebze-bahcesi-2026.mp4"
     },
     {
-      "id": "mersin-limani-2027-tarifesi-yuzde-84-zam-kuru-meyve-hububat-ihracatcisi-2026",
-      "kategori": "Piyasa",
-      "tarih": "2026-12-16",
-      "eklenme": "2026-12-16T20:13:48+03:00",
-      "motif": "para",
-      "baslik": "Mersin Limanı'nda yılbaşında yüzde 84'e varan zam planı: Kuru meyve ve hububat ihracatçısı geri çekilmesini istiyor",
-      "manset": "Limanda \"yüzde 84\" zam kapıda!",
-      "ozet": "Mersin Limanı'nda 1 Ocak 2027'de başlaması öngörülen yeni tarife, bazı hizmetlerin dolar bazındaki ücretini yüzde 84'e varan oranda artırıyor. Güneydoğu Anadolu Kuru Meyve ve Mamulleri İhracatçıları Birliği Başkanı Murat Bakır, artışın hem ürün sevkiyatını hem de ambalaj ve işlemede kullanılan ithal girdileri pahalılaştıracağını söylüyor. Hububat, bakliyat ve yağlı tohum ihracatçılarını temsil eden Celal Kadooğlu da düzenlemenin yürürlüğe girmeden yeniden ele alınmasını istedi. Mersin Ticaret Borsası Başkanı Münir Şen'in paylaştığı oranlara göre en yüksek artış ithalat konteynerinin ardiyesinde; soğutuculu konteynerin elektrik ve ardiye ücreti ise yüzde 50'ye varan oranda yükseliyor. Liman işletmecisinin itirazlara yanıtı, yararlandığımız haberlerde yer almıyor.",
-      "neYapmali": "Ürününüzü ihracatçıya veya tüccara veriyorsanız 2027 anlaşmalarında liman ve nakliye giderini kimin üstleneceğini yazılı olarak netleştirin. Soğutuculu konteynerle mal gönderiyorsanız yılbaşından sonraki sevkiyat için nakliyecinizden güncel liman ücretini isteyin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/gaziantep-haberleri/kuru-meyve-ihracatcilarindan-mersin-limani-tarife-zammina-tepki-532169244"
-        },
-        {
-          "ad": "Son Dakika (İHA)",
-          "url": "https://www.sondakika.com/ekonomi/haber-kadooglu-na-gore-mersin-limani-ndaki-yuzde-84-e-20530310/"
-        },
-        {
-          "ad": "Haber Denizde",
-          "url": "https://www.haberdenizde.com/denizde-gundem/mersin-limaninin-zamlari-belli-oldu/"
-        }
-      ],
-      "gorsel": "assets/iha/mersin-limani-2027-tarifesi-yuzde-84-zam-kuru-meyve-hububat-ihracatcisi-2026.jpg",
-      "gorselKucuk": "assets/iha/mersin-limani-2027-tarifesi-yuzde-84-zam-kuru-meyve-hububat-ihracatcisi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
       "id": "zonguldak-kozlu-istavrit-kilosu-50-lira-ihtiyac-sahibine-ucretsiz-2026",
       "kategori": "Piyasa",
       "tarih": "2026-12-16",
@@ -3225,34 +3235,6 @@
       "gorselKucuk": "assets/iha/osmaniye-kadirli-lahananin-icinden-altin-cikti-sahibi-araniyor-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/osmaniye-kadirli-lahananin-icinden-altin-cikti-sahibi-araniyor-2026.mp4"
-    },
-    {
-      "id": "malatya-puturge-4-7-deprem-cevre-illerde-hissedildi-2026",
-      "kategori": "Gündem",
-      "tarih": "2026-12-16",
-      "eklenme": "2026-12-16T15:09:25+03:00",
-      "motif": "para",
-      "baslik": "Malatya Pütürge'de 4,7 büyüklüğünde deprem: Çevre illerde de hissedildi, ilk belirlemelerde hasar yok",
-      "manset": "Pütürge'de \"4,7\" büyüklüğünde deprem",
-      "ozet": "Malatya'nın Pütürge ilçesinde 16 Aralık Çarşamba günü saat 13.45'te 4,7 büyüklüğünde deprem oldu. AFAD verilerine göre yerin 9,72 kilometre altında gerçekleşen sarsıntı Malatya'nın yanı sıra Adıyaman, Elazığ ve Şanlıurfa'da da hissedildi. AFAD, saat 14.00 itibarıyla olumsuz bir durumun bulunmadığını ve saha taramasının sürdüğünü bildirdi. Malatya Valisi Abdullah Erin de ilk belirlemelerde kurumlara ulaşan bir olumsuzluk olmadığını açıkladı.",
-      "neYapmali": "Evinizde, ahırınızda ya da ağılınızda çatlak veya hasar gördüyseniz içeri girmeyin, hayvanları güvenli bir yere alın ve durumu 112'ye bildirin. Artçı sarsıntılar için yalnızca AFAD ve Malatya Valiliği'nin duyurularını takip edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/malatya-haberleri/malatyada-47-buyuklugundeki-deprem-kamerada-532183831"
-        },
-        {
-          "ad": "İHA (AFAD açıklaması)",
-          "url": "https://www.iha.com.tr/ankara-haberleri/afad-malatyanin-puturge-ilcesinde-saat-1345te-47-buyuklugunde-deprem-meydana-geldi-532172549"
-        },
-        {
-          "ad": "NTV",
-          "url": "https://www.ntv.com.tr/turkiye/malatyada-47-buyuklugunde-deprem-1755825"
-        }
-      ],
-      "gorsel": "assets/iha/malatya-puturge-4-7-deprem-cevre-illerde-hissedildi-2026.jpg",
-      "gorselKucuk": "assets/iha/malatya-puturge-4-7-deprem-cevre-illerde-hissedildi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "usak-camyuva-koyden-cikmayan-traktore-kocaeli-9-hgs-cezasi-2026",
