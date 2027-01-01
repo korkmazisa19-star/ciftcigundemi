@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T08:11:00+03:00",
+  "guncelleme": "2027-01-01T12:19:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "kanatli-eti-ureticileri-1-ocak-uretimi-durdurdu-yuzde-70-katilim-2027",
+      "kategori": "Hayvancılık",
+      "tarih": "2027-01-01",
+      "eklenme": "2027-01-01T12:19:00+03:00",
+      "motif": "para",
+      "baslik": "Kanatlı eti üreticileri 1 Ocak itibarıyla üretimi durdurdu: Birlik katılımın yüzde 70'i aştığını açıkladı",
+      "manset": "Tavuk üreticisi \"üretimi durdurdu\"!",
+      "ozet": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği Başkanı Abdullah Koç, fason çalışan etlik piliç üreticilerinin yılın ilk gününden itibaren ülke genelinde üretime ara verdiğini duyurdu. Koç'a göre karar 26 Aralık'ta Bolu'da yaklaşık bin 500 üreticinin katıldığı toplantıda alındı ve uygulamaya katılım şu an yüzde 70'in üzerinde. Birlik, sektörde 7 bin 800 işletme ve 16 bin kümes bulunduğunu, üreticilerin Ocak 2025'ten bu yana fiyat artışı alamadığını ve altlık, işçilik ile elektrik giderlerini kendilerinin karşıladığını söylüyor. Üreticiler, alacakları ücretin önceden belirlenmesini, yazılı sözleşmeli üretime geçilmesini ve devlet gözetiminde bir uzlaşma masası kurulmasını istiyor; Koç, bu taleplerle Tarım ve Orman Bakanlığı, TBMM Tarım Komisyonu ve Cumhurbaşkanlığına başvurduklarını ancak yanıt alamadıklarını belirtti. Koç, sanayicilerin de para kazanmadıklarını dile getirdiğini aktardı; Bakanlık ya da entegre firmalardan konuya ilişkin bir açıklama haberde yer almıyor.",
+      "neYapmali": "Entegre firmalarla sözleşmeli çalışan üreticilerin, civciv alımını durdurmadan önce mevcut sözleşmedeki yükümlülükleri ve cezai şartları gözden geçirmesi, kümeste kalan hayvanların bakım ve teslim takvimini firmayla yazılı olarak netleştirmesi önerilir. Gelişmeleri Birlik ve Tarım ve Orman Bakanlığı duyurularından takip edin.",
+      "kaynaklar": [
+        {
+          "ad": "ANKA (sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-turkiye-genelinde-kanatli-eti-uretimi-1-ocak-ta-20582311/"
+        }
+      ]
+    },
+    {
+      "id": "elazig-guneycayiri-yeni-yilin-ilk-kuzulari-dogdu-2027",
+      "kategori": "Hayvancılık",
+      "tarih": "2027-01-01",
+      "eklenme": "2027-01-01T12:18:00+03:00",
+      "motif": "koyun",
+      "baslik": "Elazığ'ın Güneyçayırı köyünde yeni yılın ilk kuzuları doğdu, üretici zayıf yavruları mamayla destekliyor",
+      "manset": "Yeni yılın \"ilk kuzuları\" doğdu",
+      "ozet": "Elazığ merkeze bağlı Güneyçayırı köyünde koyun yetiştiren Nurettin Çelenk'in sürüsünde 2027'nin ilk kuzuları dünyaya geldi. Soğuk kış günlerinde doğan yavrular üreticiyi sevindirdi. Çelenk, annesinden yeterince süt emmeyen ya da aç kalan kuzulara mama takviyesi yaptığını, yavruları kendi imkânlarıyla beslemeye çalıştığını anlattı. Üretici, hayvancılığın zorluklarına rağmen kuzuların kışın bile ağıla neşe kattığını söyledi.",
+      "neYapmali": "Kış doğumlarında ağılın kuru ve cereyansız tutulması, kuzulara doğumdan sonraki ilk saatlerde ağız sütü içirilmesi önerilir. Annesinden yeterince emmeyen kuzular için süt ikame maması kullanmadan önce veteriner hekime danışın.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-yeni-yilin-ilk-kuzulari-ureticinin-yuzunu-guldurdu-1000025307"
+        }
+      ]
+    },
     {
       "id": "tokat-yilin-son-gunu-hindi-pazari-fiyatlar-yari-yariya-dustu-2026",
       "kategori": "Piyasa",
@@ -3086,30 +3120,6 @@
       "video": "assets/video/izmir-yilbasi-kokina-demeti-300-lira-satis-iki-uc-kat-2026.mp4"
     },
     {
-      "id": "adana-dogu-akdeniz-zirai-don-uyarisi-17-19-aralik-2026",
-      "kategori": "Zirai Don",
-      "tarih": "2026-12-17",
-      "eklenme": "2026-12-17T20:15:02+03:00",
-      "motif": "don",
-      "baslik": "Adana Valiliği'nden zirai don uyarısı: Soğuk cumartesi öğlene kadar sürecek, iç kesimler daha riskli",
-      "manset": "Adana'da don \"cumartesiye\" kadar sürecek!",
-      "ozet": "Adana Valiliği, Doğu Akdeniz'de 17 Aralık Perşembe gecesi başlayacak soğuk hava için üreticileri zirai dona karşı uyardı. Tahmine göre soğuk, 19 Aralık Cumartesi öğle saatlerine kadar etkili olacak. Donun kıyıda hafif, iç kesimlerde ise orta kuvvette görülmesi bekleniyor. Valilik, üretimin zarar görmemesi için tedbirlerin önceden alınmasını istedi; buzlanma ve ulaşımda aksama ihtimaline de dikkat çekti.",
-      "neYapmali": "Bahçe ve seranızda don önlemlerinizi (örtü, ısıtma, sulama hattı kontrolü) gece bastırmadan hazırlayın, sıcaklığı gece boyunca izleyin. Zarar görürseniz vakit kaybetmeden ilçe tarım müdürlüğüne, poliçeniz varsa TARSİM'e bildirin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/adana-haberleri/adanada-zirai-don-uyarisi-532726592"
-        },
-        {
-          "ad": "5 Ocak Gazetesi",
-          "url": "https://www.5ocakgazetesi.com/19-aralika-kadar-surecek-adana-valiliginden-zirai-don-ve-buzlanma-uyarisi"
-        }
-      ],
-      "gorsel": "assets/iha/adana-dogu-akdeniz-zirai-don-uyarisi-17-19-aralik-2026.jpg",
-      "gorselKucuk": "assets/iha/adana-dogu-akdeniz-zirai-don-uyarisi-17-19-aralik-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA (temsili)"
-    },
-    {
       "id": "diyarbakir-silvan-kumgolu-toprak-ahir-coktu-6-buyukbas-telef-2026",
       "kategori": "Hayvancılık",
       "tarih": "2026-12-17",
@@ -3614,30 +3624,6 @@
       "gorselKucuk": "assets/iha/bartin-amasra-maden-ocaginda-patlama-14-yarali-46-isci-tahliye-2026-k.jpg",
       "gorselKaynak": "Fotoğraf/Video: İHA",
       "video": "assets/video/bartin-amasra-maden-ocaginda-patlama-14-yarali-46-isci-tahliye-2026.mp4"
-    },
-    {
-      "id": "denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-07",
-      "eklenme": "2026-12-07T18:56:00+03:00",
-      "motif": "koyun",
-      "baslik": "Denizli'de 300 kadın üreticiye 900 damızlık Karya koyun ve koç verilecek",
-      "manset": "Her kadın üreticiye \"3 damızlık\" koyun",
-      "ozet": "Denizli Büyükşehir Belediyesi, kadınların kırsalda üretime katılımını artırmayı amaçlayan \"Bereketli Sürüler Projesi\"ni bu yıl da sürdürüyor. Şartları taşıyan 300 kadın üreticinin her birine 2 dişi ve 1 erkek olmak üzere bölgeye uyumlu Karya ırkı damızlık hayvan teslim edilecek, toplamda 900 koyun-koç dağıtılacak. Kırsal nitelikli yerleşim alanlarında yaşayan, 18-65 yaş arasındaki, 4B Tarım Bağ-Kur dışında aktif sigortası ve hanesinde hayvanı bulunmayan kadınlar başvurabiliyor. Hak sahipleri işletmelerini 3 yıl boyunca aktif tutacak; başvuru 300'ü aşarsa kura çekilecek.",
-      "neYapmali": "Şartları taşıyan Denizlili kadın üreticiler 7-31 Aralık 2026 arasında belediyenin internet sitesindeki \"Başvurular\" bölümünden ya da DESKİ ilçe hizmet birimlerinden başvurabilir. Gerekli belgeleri başvuru ekranından kontrol edin; şehit aileleri, gaziler ve yakınlarına öncelik tanınıyor.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/denizli-haberleri/denizli-buyuksehirden-kadin-ureticilere-900-damizlik-koyun-koc-destegi-527693180"
-        },
-        {
-          "ad": "Denizli Büyükşehir Belediyesi",
-          "url": "https://www.denizli.bel.tr"
-        }
-      ],
-      "gorsel": "assets/iha/denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026.jpg",
-      "gorselKucuk": "assets/iha/denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "van-ercis-ahir-catisi-coktu-25-buyukbas-kurtarildi-2026",
