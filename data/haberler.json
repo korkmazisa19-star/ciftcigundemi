@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T12:19:00+03:00",
+  "guncelleme": "2027-01-01T15:16:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,40 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "malatya-akcadag-koyun-surusu-yakininda-kurt-goruntulendi-2027",
+      "kategori": "Hayvancılık",
+      "tarih": "2027-01-01",
+      "eklenme": "2027-01-01T15:16:00+03:00",
+      "motif": "koyun",
+      "baslik": "Malatya Akçadağ'da otlayan koyun sürüsüne yaklaşan kurt çobanın kamerasına yansıdı",
+      "manset": "Sürünün dibine kadar geldi: \"Kurt\"",
+      "ozet": "Malatya'nın Akçadağ ilçesine bağlı Aktepe Mahallesi'nde, Kani Deresi mevkiinde otlatılan bir koyun sürüsünün çevresinde dolaşan kurt cep telefonu kamerasıyla görüntülendi. Hayvanlarını otlatan çoban, kurdun sürüye iyice yaklaştığını fark edince kameraya sarıldı. Görüntülerde kurdun bir süre ağaçların arasında sürünün etrafında gezindiği görülüyor. Bir süre bölgede kalan kurt daha sonra gözden kayboldu; sürüye bir zarar verildiğine dair bilgi yer almadı.",
+      "neYapmali": "Kış aylarında kurtların yerleşim ve mera alanlarına yaklaştığı dönemde sürüleri çoban köpekleriyle birlikte otlatmak, akşamları hayvanları kapalı ve sağlam ağıllara almak önerilir. Yaban hayatıyla ilgili durumlar için Doğa Koruma ve Milli Parklar il şube müdürlüğüne ya da 112'ye bilgi verilebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/malatya-haberleri/malatyada-koyun-surusunun-cevresinde-gezen-kurt-kamerada-1000025488"
+        }
+      ]
+    },
+    {
+      "id": "sivas-ulas-8-bin-274-buyukbas-sap-asisi-yapildi-2027",
+      "kategori": "Hayvancılık",
+      "tarih": "2027-01-01",
+      "eklenme": "2027-01-01T15:15:00+03:00",
+      "motif": "sut",
+      "baslik": "Sivas Ulaş'ta 8 bin 274 büyükbaş şap aşısıyla aşılandı: Aşı yaptırmayana idari para cezası uygulanıyor",
+      "manset": "8 bin 274 büyükbaşa \"şap\" aşısı",
+      "ozet": "Sivas'ın Ulaş ilçesinde İlçe Tarım ve Orman Müdürlüğü ekipleri, ilçe merkezi ile köylerdeki çiftlik ve ahırları dolaşarak 8 bin 274 büyükbaş hayvanı şap hastalığına karşı aşıladı. İlçe Tarım ve Orman Müdürü Burak Doğan, çalışma sırasında yetiştiricilere hastalık hakkında bilgi de verildiğini anlattı. Doğan, hayvancılığın ilçe halkının başlıca geçim kaynaklarından olduğunu hatırlatarak büyükbaşlara şap aşısı yaptırmanın yasal zorunluluk olduğunu vurguladı. Aşı yaptırmayan yetiştiricilere idari para cezası kesildiği de belirtildi.",
+      "neYapmali": "Büyükbaş yetiştiricileri şap aşılama takvimini ilçe tarım ve orman müdürlüğünden öğrenip hayvanlarını zamanında aşılatmalı, aşı kaydının sisteme işlendiğinden emin olmalı. Hayvanlarda ağızda yara, salya ve topallık görülürse vakit kaybetmeden veteriner hekime haber verilmeli.",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı (Sondakika.com)",
+          "url": "https://www.sondakika.com/guncel/haber-ulas-ta-8-bin-274-buyukbas-hayvana-ilce-tarim-ve-20582615/"
+        }
+      ]
+    },
     {
       "id": "kanatli-eti-ureticileri-1-ocak-uretimi-durdurdu-yuzde-70-katilim-2027",
       "kategori": "Hayvancılık",
@@ -3055,50 +3089,6 @@
       ],
       "gorsel": "assets/iha/bddk-kredi-karti-ihtiyac-kredisi-48-ay-yapilandirma-aralik-2026.jpg",
       "gorselKucuk": "assets/iha/bddk-kredi-karti-ihtiyac-kredisi-48-ay-yapilandirma-aralik-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "adiyaman-take-projesi-472-ciftciye-208-ton-sertifikali-nohut-tohumu-2026",
-      "kategori": "Destek",
-      "tarih": "2026-12-17",
-      "eklenme": "2026-12-18T08:11:21+03:00",
-      "motif": "tohum",
-      "baslik": "Adıyaman'da TAKE Projesiyle 472 çiftçiye 208 ton sertifikalı nohut tohumu verildi",
-      "manset": "Nohut tohumunun \"yüzde 60\"ı hibe",
-      "ozet": "Adıyaman'da Tarım Arazilerinin Kullanımının Etkinleştirilmesi (TAKE) Projesi kapsamında 472 üreticiye toplam 208 ton sertifikalı nohut tohumu teslim edildi. Tarım ve Orman Bakanlığı Bitkisel Üretim Genel Müdürlüğü'nün finanse ettiği projenin bütçesi 13 milyon 95 bin 660 lira; bunun yüzde 60'ı hibeyle karşılanırken yüzde 40'ını üreticiler ödedi. Bölgenin iklim ve toprağına uygun, hastalıklara dayanıklı dört sertifikalı çeşitle yaklaşık 10 bin 400 dekarda ekim yapılması planlanıyor. İl Müdürü Abdulkadir Akkan, amacın atıl arazileri üretime kazandırmak ve çiftçinin girdi maliyetini düşürmek olduğunu söyledi.",
-      "neYapmali": "TAKE kapsamındaki tohum ve benzeri girdi destekleri için ilçe tarım ve orman müdürlüğüne ÇKS kaydınızla başvurup yeni dönem dağıtım takvimini sorun; aldığınız sertifikalı tohumun etiket ve faturasını destek denetimleri için saklayın.",
-      "kaynaklar": [
-        {
-          "ad": "İhlas Haber Ajansı (İHA)",
-          "url": "https://www.iha.com.tr/adiyaman-haberleri/adiyamanda-472-ciftciye-208-ton-sertifikali-nohut-tohumu-dagitildi-532699268"
-        }
-      ],
-      "gorsel": "assets/iha/adiyaman-take-projesi-472-ciftciye-208-ton-sertifikali-nohut-tohumu-2026.jpg",
-      "gorselKucuk": "assets/iha/adiyaman-take-projesi-472-ciftciye-208-ton-sertifikali-nohut-tohumu-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "edirne-havsa-hayvan-pazari-19-aralik-bir-hafta-kapali-2026",
-      "kategori": "Hayvancılık",
-      "tarih": "2026-12-17",
-      "eklenme": "2026-12-17T23:14:59+03:00",
-      "motif": "sut",
-      "baslik": "Havsa Hayvan Pazarı 19 Aralık'tan itibaren bir hafta kapalı: Karar, personele saldırının ardından alındı",
-      "manset": "Havsa hayvan pazarı \"bir hafta\" kapalı",
-      "ozet": "Edirne'de Havsa Belediyesi, işlettiği hayvan pazarını 19 Aralık 2026'dan başlayarak bir hafta süreyle kapatma kararı aldı. Gerekçe, 12 Aralık'ta pazarda görev yapan belediye personelinin fiziki saldırıya uğraması. Belediye, olayla ilgili adli ve idari sürecin başladığını duyurdu. Kapalı kalınan sürede güvenlik önlemleri yeniden düzenlenecek, giriş ve kontrol sistemi güçlendirilecek. Düzeni bozduğu belirlenen kişiler ile araçları pazara alınmayacak.",
-      "neYapmali": "Bu hafta sonu ve sonraki günlerde Havsa'ya hayvan götürmeyi planlıyorsanız nakliyeyi erteleyin. Yola çıkmadan önce pazarın açılış gününü Havsa Belediyesi'nden, alternatif pazarların durumunu ilçe tarım müdürlüğünden teyit edin.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/edirne-haberleri/havsa-hayvan-pazarinda-personele-saldiri-sonrasi-1-haftalik-kapatma-karari-532752237"
-        },
-        {
-          "ad": "Son Dakika (İHA)",
-          "url": "https://www.sondakika.com/3-sayfa/haber-havsa-daki-hayvan-pazari-belediye-personeline-20536145/"
-        }
-      ],
-      "gorsel": "assets/iha/edirne-havsa-hayvan-pazari-19-aralik-bir-hafta-kapali-2026.jpg",
-      "gorselKucuk": "assets/iha/edirne-havsa-hayvan-pazari-19-aralik-bir-hafta-kapali-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
