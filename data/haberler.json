@@ -69,7 +69,11 @@
           "ad": "ANKA (sondakika.com)",
           "url": "https://www.sondakika.com/guncel/haber-turkiye-genelinde-kanatli-eti-uretimi-1-ocak-ta-20582311/"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/kanatli-eti-ureticileri-1-ocak-uretimi-durdurdu-yuzde-70-katilim-2027.jpg",
+      "gorselKucuk": "assets/ajans/kanatli-eti-ureticileri-1-ocak-uretimi-durdurdu-yuzde-70-katilim-2027-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: ANKA",
+      "video": "assets/video/kanatli-eti-ureticileri-1-ocak-uretimi-durdurdu-yuzde-70-katilim-2027.mp4"
     },
     {
       "id": "elazig-guneycayiri-yeni-yilin-ilk-kuzulari-dogdu-2027",
@@ -86,7 +90,10 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/elazig-haberleri/elazigda-yeni-yilin-ilk-kuzulari-ureticinin-yuzunu-guldurdu-1000025307"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/elazig-guneycayiri-yeni-yilin-ilk-kuzulari-dogdu-2027.jpg",
+      "gorselKucuk": "assets/ajans/elazig-guneycayiri-yeni-yilin-ilk-kuzulari-dogdu-2027-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "tokat-yilin-son-gunu-hindi-pazari-fiyatlar-yari-yariya-dustu-2026",
