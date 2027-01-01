@@ -4654,28 +4654,28 @@
     }
   ],
   "hava": {
-    "donem": "1-5 Ocak",
-    "genel": "MGM'nin 1-5 Ocak tahmininde izlenen 36 ilin 20 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −16°C ile Ardahan'da öngörülürken Kars'ta −15°C, Erzurum'da −14°C, Erzincan'da −9°C, Sivas'ta −7°C bekleniyor.",
+    "donem": "2-6 Ocak",
+    "genel": "MGM'nin 2-6 Ocak tahmininde izlenen 36 ilin 17 tanesinde il merkezinde sıcaklığın 0°C ve altına inmesi bekleniyor; en düşük değer −18°C ile Erzurum ve Kars'ta öngörülürken Ardahan'da −16°C, Van ve Sivas'ta −7°C, Erzincan'da −6°C bekleniyor.",
     "iller": [
       {
         "il": "Erzurum",
-        "min": -14,
-        "not": "en soğuk 1 Ocak, −14°C"
+        "min": -18,
+        "not": "en soğuk 2 Ocak, −18°C"
       },
       {
         "il": "Kars",
-        "min": -15,
-        "not": "en soğuk 1 Ocak, −15°C"
+        "min": -18,
+        "not": "en soğuk 2 Ocak, −18°C"
       },
       {
         "il": "Ardahan",
         "min": -16,
-        "not": "en soğuk 1 Ocak, −16°C"
+        "not": "en soğuk 2 Ocak, −16°C"
       },
       {
         "il": "Van",
-        "min": -5,
-        "not": "en soğuk 2 Ocak, −5°C"
+        "min": -7,
+        "not": "en soğuk 3 Ocak, −7°C"
       },
       {
         "il": "Sivas",
@@ -4684,13 +4684,13 @@
       },
       {
         "il": "Erzincan",
-        "min": -9,
-        "not": "en soğuk 1 Ocak, −9°C"
+        "min": -6,
+        "not": "en soğuk 2 Ocak, −6°C"
       },
       {
         "il": "Kayseri",
-        "min": -4,
-        "not": "en soğuk 1 Ocak, −4°C"
+        "min": -3,
+        "not": "en soğuk 2 Ocak, −3°C"
       },
       {
         "il": "Konya",
@@ -4699,85 +4699,81 @@
       },
       {
         "il": "Ankara",
-        "min": -2,
-        "not": "en soğuk 1 Ocak, −2°C"
+        "min": 0
       },
       {
         "il": "Afyonkarahisar",
-        "min": -3,
-        "not": "en soğuk 1 Ocak, −3°C"
+        "min": 0
       },
       {
         "il": "Eskişehir",
-        "min": -3,
-        "not": "en soğuk 1 Ocak, −3°C"
+        "min": 0
       },
       {
         "il": "Kütahya",
-        "min": -3,
-        "not": "en soğuk 1 Ocak, −3°C"
+        "min": -1,
+        "not": "en soğuk 3 Ocak, −1°C"
       },
       {
         "il": "Uşak",
-        "min": -1,
-        "not": "en soğuk 1 Ocak, −1°C"
+        "min": 1
       },
       {
         "il": "Isparta",
         "min": -1,
-        "not": "en soğuk 1 Ocak, −1°C"
+        "not": "en soğuk 6 Ocak, −1°C"
       },
       {
         "il": "Malatya",
-        "min": -5,
-        "not": "en soğuk 1 Ocak, −5°C"
+        "min": -2,
+        "not": "en soğuk 2 Ocak, −2°C"
       },
       {
         "il": "Yozgat",
-        "min": -5,
-        "not": "en soğuk 1 Ocak, −5°C"
+        "min": -2,
+        "not": "en soğuk 2 Ocak, −2°C"
       },
       {
         "il": "Çorum",
-        "min": -3,
-        "not": "en soğuk 1 Ocak, −3°C"
+        "min": -1,
+        "not": "en soğuk 2 Ocak, −1°C"
       },
       {
         "il": "Bolu",
-        "min": -2,
-        "not": "en soğuk 1 Ocak, −2°C"
+        "min": -1,
+        "not": "en soğuk 3 Ocak, −1°C"
       },
       {
         "il": "Edirne",
-        "min": 5
-      },
-      {
-        "il": "Kırklareli",
-        "min": 6
-      },
-      {
-        "il": "Tekirdağ",
-        "min": 5
-      },
-      {
-        "il": "Çanakkale",
         "min": 7
       },
       {
+        "il": "Kırklareli",
+        "min": 3
+      },
+      {
+        "il": "Tekirdağ",
+        "min": 6
+      },
+      {
+        "il": "Çanakkale",
+        "min": 5
+      },
+      {
         "il": "Balıkesir",
-        "min": 0
-      },
-      {
-        "il": "Bursa",
-        "min": 0
-      },
-      {
-        "il": "Manisa",
         "min": 2
       },
       {
-        "il": "İzmir",
+        "il": "Bursa",
         "min": 6
+      },
+      {
+        "il": "Manisa",
+        "min": 5
+      },
+      {
+        "il": "İzmir",
+        "min": 7
       },
       {
         "il": "Aydın",
@@ -4785,19 +4781,19 @@
       },
       {
         "il": "Denizli",
-        "min": 3
+        "min": 5
       },
       {
         "il": "Kocaeli",
-        "min": 5
+        "min": 6
       },
       {
         "il": "Sakarya",
-        "min": 4
+        "min": 7
       },
       {
         "il": "Samsun",
-        "min": 5
+        "min": 10
       },
       {
         "il": "Trabzon",
@@ -4809,19 +4805,19 @@
       },
       {
         "il": "Adana",
-        "min": 3
+        "min": 5
       },
       {
         "il": "Şanlıurfa",
-        "min": 1
+        "min": 3
       },
       {
         "il": "İstanbul",
-        "min": 4
+        "min": 7
       }
     ],
-    "kaynak": "MGM 5 günlük il merkezi tahmini (31 Aralık 2026 20:19 itibarıyla)",
-    "haber": "antalya-manavgat-hortum-seralar-15-ton-domates-zarar-2026"
+    "kaynak": "MGM 5 günlük il merkezi tahmini (1 Ocak 2027 20:12 itibarıyla)",
+    "haber": "bitlis-adilcevaz-kar-ve-don-seker-pancari-tarlada-kaldi-2026"
   },
   "fotograflar": {
     "klasor": "assets/foto/",
