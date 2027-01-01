@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T23:11:00+03:00",
+  "guncelleme": "2027-01-01T08:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,51 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "tokat-yilin-son-gunu-hindi-pazari-fiyatlar-yari-yariya-dustu-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-31",
+      "eklenme": "2027-01-01T08:11:00+03:00",
+      "motif": "para",
+      "baslik": "Tokat'ta yılın son günü hindi pazarında fiyatlar yarı yarıya indi, pazarlıklar el sıkışmayla bitti",
+      "manset": "Hindi fiyatı son gün \"yarıya\" indi",
+      "ozet": "Tokat merkezde belediyenin ayırdığı alanda hindi satan esnaf, yılın son gününde elinde kalan hayvanları satabilmek için fiyatları aşağı çekti. Satıcıların anlattığına göre hindi fiyatları yılın son gününde neredeyse yarı yarıya düştü ve hayvanlar ağırlığına göre 2 bin ile 7 bin lira arasında alıcı buldu. Kurban Bayramı pazarlarını andıran alanda alıcılarla satıcılar arasında uzun pazarlıklar yaşandı, anlaşanlar el sıkışarak alışverişi tamamladı. Esnaf, satışların zaman zaman durgun geçtiğini belirterek belediyenin sağladığı satış alanı için teşekkür etti.",
+      "neYapmali": "Yılbaşı dönemine hindi yetiştiren üreticilerin satış planını son güne bırakmaması, hayvanları tartıyla ve ağırlığa göre fiyatlandırması ve belediyelerin gösterdiği resmî satış alanlarını kullanması önerilir. Satın alanlar canlı hayvanı sağlıklı koşullarda taşımaya ve kesimi ruhsatlı yerlerde yaptırmaya dikkat etmeli.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/tokat-haberleri/yilin-son-pazarligi-hindiler-icin-yapildi-1000025070"
+        },
+        {
+          "ad": "İHA (Sondakika.com)",
+          "url": "https://www.sondakika.com/ekonomi/haber-tokat-ta-esnaf-elinde-kalan-hindileri-yilin-son-20581065/"
+        }
+      ],
+      "gorsel": "assets/ajans/tokat-yilin-son-gunu-hindi-pazari-fiyatlar-yari-yariya-dustu-2026.jpg",
+      "gorselKucuk": "assets/ajans/tokat-yilin-son-gunu-hindi-pazari-fiyatlar-yari-yariya-dustu-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/tokat-yilin-son-gunu-hindi-pazari-fiyatlar-yari-yariya-dustu-2026.mp4"
+    },
+    {
+      "id": "bayburt-kisa-sarkan-seker-pancari-hasadi-110-bin-ton-rekolte-2026",
+      "kategori": "Bitkisel Üretim",
+      "tarih": "2026-12-31",
+      "eklenme": "2027-01-01T08:10:00+03:00",
+      "motif": "pancar",
+      "baslik": "Bayburt'ta yağışların kışa sarkıttığı pancar hasadı bitmek üzere: 110 bin ton rekolte bekleniyor",
+      "manset": "Pancarda rekolte \"110 bin ton\"",
+      "ozet": "Bayburt'ta sonbaharda aralıksız süren yağışlar nedeniyle bazı bölgelerde kış aylarına kalan şeker pancarı hasadı sona yaklaştı. İlde bu yıl yaklaşık 110 bin ton pancar rekoltesi bekleniyor. Tarlada kalan ürünün toplanması için altı sıralı hasat makineleri, yükleme ekipleri ve nakliye araçlarıyla yoğun mesai harcanıyor. Bayburt İl Tarım ve Orman Müdürlüğü Bitkisel Üretim ve Bitki Sağlığı Şube Müdürü Muammer Araz ve teknik ekip hasat alanlarını gezerek üreticilerin taleplerini dinledi, sahadan hazırlanan raporlar doğrultusunda fabrikayla da görüşüldü. Müdürlük, ürün kaybını önlemek için çalışmaların hasat tamamlanana kadar süreceğini bildirdi.",
+      "neYapmali": "Pancarı hâlâ tarlada olan üreticilerin söküm ve teslim takvimini şeker fabrikasının bölge şefliğiyle netleştirmesi, dondan zarar gören parseller için il ya da ilçe tarım müdürlüğüne başvurması ve TARSİM poliçesi varsa hasarı gecikmeden bildirmesi önerilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA (Sondakika.com)",
+          "url": "https://www.sondakika.com/cevre/haber-bayburt-ta-yogun-yagislarin-geciktirdigi-pancar-20578127/"
+        }
+      ],
+      "gorsel": "assets/ajans/bayburt-kisa-sarkan-seker-pancari-hasadi-110-bin-ton-rekolte-2026.jpg",
+      "gorselKucuk": "assets/ajans/bayburt-kisa-sarkan-seker-pancari-hasadi-110-bin-ton-rekolte-2026-k.jpg",
+      "gorselKaynak": "Fotoğraf: İHA"
+    },
     {
       "id": "bitlis-adilcevaz-kar-ve-don-seker-pancari-tarlada-kaldi-2026",
       "kategori": "Zirai Don",
@@ -4050,30 +4095,6 @@
       "video": "assets/video/sinop-mertoglu-celtik-tarlalari-su-basti-2026.mp4"
     },
     {
-      "id": "tmo-findik-cks-tuccar-manav-2-yil-alim-yasagi",
-      "kategori": "Piyasa",
-      "tarih": "2026-11-06",
-      "eklenme": "2026-11-06T18:31:50+03:00",
-      "motif": "findik",
-      "baslik": "TMO'dan fındıkta ÇKS uyarısı: Belgesini tüccara kullandıran üretici iki yıl alım dışı kalacak",
-      "ozet": "TMO, tüccar ve manavların üreticilere ait ÇKS belgeleriyle kurumun alım noktalarına fındık satmaya çalıştığına dair bildirimler aldığını 6 Kasım'da açıkladı. Kurum, belgesini bilerek bu iş için veren üreticinin kabuklu fındık alımlarından iki yıl süreyle çıkarılacağını, satışa kalkışan ya da aracılık edenler hakkında idari ve hukuki işlem başlatılacağını bildirdi. Somut delil bulunması halinde dolandırıcılık ve belgede sahtecilik hükümleri kapsamında savcılığa suç duyurusunda bulunulacak. TMO, 24 Ağustos'tan bu yana yaklaşık 152 bin üreticiden 190 bin ton kabuklu fındık aldığını, en az 50 bin ton daha satış beklediğini belirtti. Alımların, ürün arzı sürdüğü müddetçe 31 Aralık 2026'ya kadar devam edeceği duyuruldu.",
-      "neYapmali": "ÇKS kaydınızı ve üretici belgelerinizi başkasına vermeyin, yalnızca kendi ürününüzle randevu alın. Teslimat tarihinizi ve randevu durumunuzu en yakın TMO alım noktasından teyit edin.",
-      "kaynaklar": [
-        {
-          "ad": "Medya Detay",
-          "url": "https://www.medyadetay.com/tuccara-satis-yapan-uretici-2-yil-alim-disi-kalacak"
-        },
-        {
-          "ad": "Haberlisin",
-          "url": "https://www.haberlisin.com/tmodan-findik-ureticilerine-uyari-2-yil-alim-yasagi"
-        }
-      ],
-      "gorsel": "assets/envato/tmo-findik-cks-tuccar-manav-2-yil-alim-yasagi.jpg",
-      "gorselKucuk": "assets/envato/tmo-findik-cks-tuccar-manav-2-yil-alim-yasagi-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf",
-      "manset": "Belgeni verirsen \"iki yıl\" yandın!"
-    },
-    {
       "id": "ciftci-destek-9-ay-115-5-milyar",
       "kategori": "Destek",
       "tarih": "2026-11-04",
@@ -4388,63 +4409,9 @@
       "gorselKucuk": "assets/iha/ordu-findik-serbest-piyasa-160-170-tl-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA (temsili)",
       "manset": "Ordu'da fındık \"160-170 liraya\" geriledi"
-    },
-    {
-      "id": "cks-2027-son-gun-31-aralik",
-      "kategori": "Destek",
-      "tarih": "2026-09-06",
-      "motif": "para",
-      "baslik": "ÇKS'de 2027 kaydı için son tarih 31 Aralık: güncellemeyen destek alamayabilir",
-      "ozet": "Tarım ve Orman Bakanlığı'nın 2027 üretim yılı Çiftçi Kayıt Sistemi (ÇKS) başvuruları 1 Eylül'de açıldı ve 31 Aralık 2026 mesai bitiminde kapanacak. Önceki yıllarda kaydı olan ve arazi bilgisi değişmeyen üreticiler işlemi e-Devlet üzerinden yapabiliyor. İlk kez kayıt olacaklar ya da arazisinde değişiklik olanlar il veya ilçe tarım müdürlüğüne, yetki devri yapılan illerde ziraat odasına gitmek zorunda. Temel destek başta olmak üzere tarımsal desteklerden yararlanmak için ÇKS kaydı şart.",
-      "neYapmali": "Kaydınızı e-Devlet'te 'Çiftçi Kayıt Sistemi' ekranından kontrol edin; kira sözleşmesi, tapu ya da ekim bilgisi değiştiyse belgelerinizle ilçe tarım müdürlüğüne gidin. Aralık sonundaki yoğunluğa kalmadan işlemi bitirin.",
-      "kaynaklar": [
-        {
-          "ad": "Yeni Şafak",
-          "url": "https://www.yenisafak.com/mazot-gubre-destekleme-basvurulari-basladi-mi-h-4852567"
-        },
-        {
-          "ad": "Milli Gazete",
-          "url": "https://www.milligazete.com.tr/2027-cks-basvurusu-nasil-yapilir-son-tarih-ne-zaman-e-devletten-yenileme-yapilir-mi-kimler-basvurabilir-tarimsal-destekler-icin-cks-sart-mi"
-        }
-      ],
-      "eklenme": "2026-11-03T12:00:00+03:00",
-      "gorsel": "assets/envato/cks-2027-son-gun-31-aralik.jpg",
-      "gorselKucuk": "assets/envato/cks-2027-son-gun-31-aralik-k.jpg",
-      "gorselKaynak": "Temsili fotoğraf: Envato",
-      "manset": "ÇKS'de \"son tarih 31 Aralık\""
     }
   ],
   "takvim": [
-    {
-      "tarih": "2026-12-31",
-      "baslik": "2027 ÇKS kaydı ve güncelleme",
-      "kapsam": "Türkiye geneli",
-      "haber": "cks-2027-son-gun-31-aralik"
-    },
-    {
-      "tarih": "2026-12-31",
-      "baslik": "TMO kabuklu fındık alımı (ürün arzı sürdükçe)",
-      "kapsam": "TMO alım noktaları",
-      "haber": "tmo-findik-cks-tuccar-manav-2-yil-alim-yasagi"
-    },
-    {
-      "tarih": "2026-12-31",
-      "baslik": "Bereketli Sürüler damızlık koyun-koç başvurusu son gün",
-      "kapsam": "Denizli",
-      "haber": "denizli-bereketli-suruler-300-kadina-900-damizlik-koyun-koc-2026"
-    },
-    {
-      "tarih": "2026-12-31",
-      "baslik": "Yumurta etiketlerinde \"köy\", \"doğal\" ifadeleri için uyum süresi sonu",
-      "kapsam": "Türkiye geneli",
-      "haber": "yumurta-etiketinde-koy-dogal-gezen-tavuk-ifadesi-1-ocak-2027de-bitiyor"
-    },
-    {
-      "tarih": "2026-12-31",
-      "baslik": "19 metre ve üzeri balıkçı gemilerinde ücretsiz BAGİS cihazı montajı son gün",
-      "kapsam": "Türkiye geneli",
-      "haber": "bagis-19-metre-balikci-gemisi-takip-cihazi-ucretsiz-yenileme-yil-sonu-2026"
-    },
     {
       "tarih": "2027-01-04",
       "baslik": "Türkşeker 259 sürekli işçi alımı İŞKUR başvurusu son gün",
