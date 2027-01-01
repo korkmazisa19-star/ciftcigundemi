@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T20:12:00+03:00",
+  "guncelleme": "2027-01-01T23:11:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "amasya-minibuste-uygunsuz-tasinan-400-kilo-et-ele-gecirildi-2027",
+      "kategori": "Hayvancılık",
+      "tarih": "2027-01-01",
+      "eklenme": "2027-01-01T23:11:00+03:00",
+      "motif": "sut",
+      "baslik": "Amasya'da minibüsün bagajından soğuk zincire uyulmadan taşınan 400 kilo et çıktı",
+      "manset": "Minibüs bagajından \"400 kilo\" et çıktı",
+      "ozet": "Amasya'da şehir girişindeki uygulama noktasında polis ekipleri, Sivas'tan İstanbul'a gittiği belirlenen bir minibüsü durdurdu. Aracın bagajında parçalanmış halde iki ineğe ait etler bulunması üzerine İl Tarım ve Orman Müdürlüğü ekipleri bölgeye çağrıldı. Yapılan incelemede yaklaşık 400 kilo olduğu değerlendirilen etlerin mevzuata aykırı biçimde, soğuk zincir sağlanmadan taşındığı belirlendi. Etler muhafaza altına alınırken sürücü ve araç sahibi hakkında idari işlem başlatıldı. Sivas'ta kesildiği belirtilen hayvanların etlerinin İstanbul'a götürülmek istendiği öğrenildi.",
+      "neYapmali": "Kesim ruhsatlı mezbahalarda yapılmalı, et ise soğutuculu ve izinli araçlarla, veteriner sağlık belgesiyle taşınmalıdır. Tüketiciler kaynağı belirsiz, soğuk zincir dışında satılan eti almamalı; şüpheli satışları ALO 174 Gıda Hattı'na bildirebilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/amasya-haberleri/amasyada-minibusten-uygunsuz-sartlarda-tasinan-yaklasik-400-kilo-et-cikti-1000025634"
+        }
+      ],
+      "gorsel": "assets/ajans/amasya-minibuste-uygunsuz-tasinan-400-kilo-et-ele-gecirildi-2027.jpg",
+      "gorselKucuk": "assets/ajans/amasya-minibuste-uygunsuz-tasinan-400-kilo-et-ele-gecirildi-2027-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/amasya-minibuste-uygunsuz-tasinan-400-kilo-et-ele-gecirildi-2027.mp4"
+    },
+    {
+      "id": "tzob-kilinc-ciftci-pazar-bulamiyor-hal-yasasi-anamur-muz-ithalat-2026",
+      "kategori": "Piyasa",
+      "tarih": "2026-12-31",
+      "eklenme": "2027-01-01T23:10:00+03:00",
+      "motif": "para",
+      "baslik": "Ziraat odalarından yıl sonu çağrısı: Hal Yasası çıksın, yerli muz ithalata karşı korunsun",
+      "manset": "Fındık 350'den \"160 liraya\" indi",
+      "ozet": "TZOB Yönetim Kurulu Üyesi ve Malatya Ziraat Odaları İl Koordinasyon Kurulu Başkanı Yunus Kılınç, 2026'nın çiftçi için zor bir yıl olduğunu, asıl sorunun pazarlamada yaşandığını söyledi. Kılınç'a göre kayısı geçen yılki 350-400 liradan 220 liraya, fındık 350 liradan 160 liraya geriledi; elma, narenciye, kavun ve karpuzun bir kısmı tarlada ya da dalda kaldı. Kılınç, Hal Yasası'nın bir an önce çıkarılmasını, sözleşmeli tarımın yaygınlaşmasını ve sebze-meyvede de planlı üretime geçilmesini istedi. Anamur-Bozyazı Ziraat Odası Başkanı Ahmet Şeref Gümüş ise muz üretiminin 2022'deki yaklaşık 997 bin tondan 2025'te 864 bin tona düştüğünü, aynı dönemde ithalatın 53 bin tondan 241 bin tona çıktığını belirterek ton başına gümrük vergisinin en az 1.350 dolara yükseltilmesini talep etti.",
+      "neYapmali": "Üreticiler ekim kararından önce ürün planlaması ve sözleşmeli üretim imkânlarını il/ilçe tarım müdürlüğü ve ziraat odasına danışabilir. Bakanlığın planlı üretim ve hal düzenlemesine ilişkin adımları resmî duyurulardan takip edilmelidir.",
+      "kaynaklar": [
+        {
+          "ad": "Aydınlık",
+          "url": "https://www.aydinlik.com.tr/haber/tzob-yonetim-kurulu-uyesi-yunus-kilinc-ciftci-pazar-bulamiyor-hal-yasasi-sart-606088"
+        }
+      ]
+    },
     {
       "id": "bakanlik-beyaz-et-arzinda-kesinti-yok-birlik-kapasitenin-yuzde-1-1-2027",
       "kategori": "Hayvancılık",
@@ -3048,46 +3086,6 @@
       "gorselKucuk": "assets/iha/kars-gece-eksi-23-gunduz-eksi-17-agaclar-kiragi-tuttu-2026-k.jpg",
       "video": "assets/video/kars-gece-eksi-23-gunduz-eksi-17-agaclar-kiragi-tuttu-2026.mp4",
       "gorselKaynak": "Fotoğraf/Video: İHA"
-    },
-    {
-      "id": "antalya-kas-demre-finike-kumluca-afetzede-280-ureticiye-sera-naylonu-kovan-fidan-2026",
-      "kategori": "Destek",
-      "tarih": "2026-12-18",
-      "eklenme": "2026-12-18T15:11:00+03:00",
-      "motif": "sera",
-      "baslik": "Antalya'da yangın ve selden zarar gören 280 üreticiye sera naylonu, arı kovanı ve fidan desteği",
-      "manset": "Afetzede üreticiye \"280\" destek paketi",
-      "ozet": "Antalya Büyükşehir Belediyesi, Kaş, Demre, Finike ve Kumluca'da orman yangını, sel ve fırtınadan zarar gören toplam 280 üreticiye tarımsal afet desteği verdi. Kaş'ta 29 Ağustos'taki yangında serası zarar gören 187 üreticiye 240 bin metrekare, Demre'deki selden etkilenen 28 üreticiye 38 bin metrekare, Kumluca ve Finike'de fırtına ile su baskınından etkilenen 30 üreticiye 30 bin metrekare sera naylonu teslim edildi. Dört ilçede ayrıca 193 bin sarı ve mavi yapışkan tuzak ile 3 bin 750 fidan dağıtıldı, kovanları yanan arıcılara 81 arı kovanı verildi. Belediye, destekten yararlananların hasar tespit çalışmalarıyla belirlendiğini açıkladı.",
-      "neYapmali": "Afetten zarar gördüyseniz önce hasar tespiti için ilçe tarım ve orman müdürlüğüne başvurun. Belediye desteklerinin ayrıntıları için Antalya Büyükşehir Belediyesi Tarımsal Hizmetler Dairesi'ne danışın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/antalya-haberleri/buyuksehirden-bati-ilcelerine-tarimsal-afet-destegi-533131261"
-        }
-      ],
-      "gorsel": "assets/iha/antalya-kas-demre-finike-kumluca-afetzede-280-ureticiye-sera-naylonu-kovan-fidan-2026.jpg",
-      "gorselKucuk": "assets/iha/antalya-kas-demre-finike-kumluca-afetzede-280-ureticiye-sera-naylonu-kovan-fidan-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "eskisehir-mihaliccik-ciftciler-bugdayi-kar-altinda-ekti-2026",
-      "kategori": "Bitkisel Üretim",
-      "tarih": "2026-12-18",
-      "eklenme": "2026-12-18T12:11:00+03:00",
-      "motif": "bugday",
-      "baslik": "Eskişehir'de yağış ekimi geciktirdi: Çiftçiler buğdayı aralıkta kar altında ekiyor",
-      "manset": "Buğday ekimi \"kar altında\" yapıldı",
-      "ozet": "Eskişehir'in Mihalıççık ilçesine bağlı Yunus Emre Mahallesi'nde çiftçiler, soğan ve pancar hasadından sonra başlayan yağışlar yüzünden tarlaya giremeyince buğday ekimini aralık ayına bırakmak zorunda kaldı. Normalde eylül ve ekimde yapılan ekim, eksi derecelerde ve kar altında sürüyor; üreticiler yeni kar yağışı gelmeden ekebildikleri kadar alanı tohumla buluşturmaya çalışıyor. Çiftçi Ekrem Ünal, gecikmenin buğdayın kardeşlenmesini azaltabileceğini ancak önceki üç kurak yılın ardından yağışlardan memnun olduklarını söyledi. Ünal, tohum çimlenmediği sürece karın zarar vermediğini, aksine örtü görevi gördüğünü belirtti.",
-      "neYapmali": "Geç ekimde kardeşlenme azalabileceği için tohum miktarı ve gübreleme planını ilçe tarım müdürlüğü teknik personeliyle gözden geçirin. Ekim yapılan parselleri ÇKS kaydınızda güncellemeyi ve TARSİM sigortasını ekim sonrası yaptırmayı unutmayın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/eskisehir-haberleri/eskisehirde-ciftciler-yagis-ve-hasat-gecikmesi-nedeniyle-bugdayi-kar-altinda-ekti-533105977"
-        }
-      ],
-      "gorsel": "assets/iha/eskisehir-mihaliccik-ciftciler-bugdayi-kar-altinda-ekti-2026.jpg",
-      "gorselKucuk": "assets/iha/eskisehir-mihaliccik-ciftciler-bugdayi-kar-altinda-ekti-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
     },
     {
       "id": "izmir-yilbasi-kokina-demeti-300-lira-satis-iki-uc-kat-2026",
