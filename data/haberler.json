@@ -69,7 +69,11 @@
           "ad": "İHA",
           "url": "https://www.iha.com.tr/malatya-haberleri/malatyada-koyun-surusunun-cevresinde-gezen-kurt-kamerada-1000025488"
         }
-      ]
+      ],
+      "gorsel": "assets/ajans/malatya-akcadag-koyun-surusu-yakininda-kurt-goruntulendi-2027.jpg",
+      "gorselKucuk": "assets/ajans/malatya-akcadag-koyun-surusu-yakininda-kurt-goruntulendi-2027-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/malatya-akcadag-koyun-surusu-yakininda-kurt-goruntulendi-2027.mp4"
     },
     {
       "id": "sivas-ulas-8-bin-274-buyukbas-sap-asisi-yapildi-2027",
