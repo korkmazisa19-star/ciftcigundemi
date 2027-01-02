@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-02T12:13:02+03:00",
+  "guncelleme": "2027-01-02T15:10:00+03:00",
   "kategoriler": [
     {
       "ad": "Hayvancılık",
@@ -54,6 +54,44 @@
   ],
   "surmanset": [],
   "haberler": [
+    {
+      "id": "tzob-2026-fiyat-raporu-portakal-markette-7-kat-mazot-yillik-yuzde-66-2027",
+      "kategori": "Piyasa",
+      "tarih": "2027-01-02",
+      "eklenme": "2027-01-02T15:10:00+03:00",
+      "motif": "para",
+      "baslik": "TZOB 2026 fiyat raporu: Portakal markette 7,2 kat pahalı, mazot bir yılda yüzde 66 arttı",
+      "manset": "Portakal markette \"7,2 kat\" pahalı!",
+      "ozet": "Türkiye Ziraat Odaları Birliği, 2026 yılı ve aralık ayına ait üretici, market ve girdi fiyatı raporunu açıkladı. Rapora göre aralıkta üretici ile market arasındaki en büyük fark portakalda görüldü: üreticide 5 lira 10 kuruş olan portakal markette 36 lira 64 kuruşa, 8 liralık mandalina 41 lira 96 kuruşa satıldı. 2026 genelinde markette izlenen 41 ürünün 35'inin fiyatı artarken en büyük yıllık artış yüzde 255,7 ile karnabaharda, üreticide ise yüzde 305,2 ile patateste yaşandı; limon hem markette hem üreticide en çok ucuzlayan ürün oldu. Girdi tarafında mazot aralıkta yüzde 5,4, son bir yılda yüzde 66,4 zamlandı; süt yemi yıllık yüzde 42,9, amonyum nitrat gübresi yüzde 52,8 arttı.",
+      "neYapmali": "Gübre, yem ve mazot alımlarını planlarken aylık fiyat değişimlerini ziraat odanızdan takip edin. Ürününüzü satmadan önce borsa ve hal fiyatlarını karşılaştırmak, aracı payını azaltan kooperatif ve üretici pazarlarını değerlendirmek işinize yarayabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/ankara-haberleri/tzob-2026-yili-ve-aralik-ayi-uretici-market-ile-girdi-fiyatlarinda-yasanan-degisim-raporunu-yayinladi-1000026037"
+        }
+      ]
+    },
+    {
+      "id": "erzincan-2027-ilk-kuzulari-dogdu-yetistiriciler-birligi-karakus-2027",
+      "kategori": "Hayvancılık",
+      "tarih": "2027-01-02",
+      "eklenme": "2027-01-02T15:09:00+03:00",
+      "motif": "koyun",
+      "baslik": "Erzincan'da 2027'nin ilk kuzuları doğdu: Yetiştiriciler ağıllarda gece gündüz nöbette",
+      "manset": "Yılın ilk kuzuları \"Erzincan'da\" doğdu",
+      "ozet": "Erzincan'da yeni yılın ilk kuzularının doğmasıyla küçükbaş yetiştiricileri için kuzulama sezonu başladı. Sert geçen kış nedeniyle üreticiler, yeni doğan kuzuları soğuktan korumak ve anneleriyle sağlıklı şekilde buluşturmak için ağıllarda gece gündüz çalışıyor. Erzincan Damızlık Koyun ve Keçi Yetiştiricileri Birliği Başkanı İbrahim Karakuş, küçükbaş hayvancılığın sabır ve emek isteyen bir iş olduğunu, bu dönemde yetiştiricilerin iş yükünün belirgin şekilde arttığını anlattı. Karakuş, zorluklara rağmen üretime devam ettiklerini ve her yeni kuzunun kendileri için ayrı bir sevinç olduğunu söyledi. Karakuş, 2026'nın kazanç açısından iyi geçmediğini, kuzuların sağlığında sorun olmasa da fiyatlar konusunda sıkıntı yaşadıklarını belirterek 2027'den beklentilerinin yüksek olduğunu dile getirdi.",
+      "neYapmali": "Kuzulama döneminde ağılı cereyansız ve kuru tutun; yeni doğan kuzunun ilk bir saat içinde ağız sütü emmesini sağlayın. Vitamin takviyesi ve aşı takvimi için il/ilçe tarım müdürlüğü veteriner hekimlerine ya da yetiştiriciler birliğine danışabilirsiniz.",
+      "kaynaklar": [
+        {
+          "ad": "İHA",
+          "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-2027nin-ilk-kuzulari-dunyaya-geldi-1000025872"
+        }
+      ],
+      "gorsel": "assets/ajans/erzincan-2027-ilk-kuzulari-dogdu-yetistiriciler-birligi-karakus-2027.jpg",
+      "gorselKucuk": "assets/ajans/erzincan-2027-ilk-kuzulari-dogdu-yetistiriciler-birligi-karakus-2027-k.jpg",
+      "gorselKaynak": "Fotoğraf/Video: İHA",
+      "video": "assets/video/erzincan-2027-ilk-kuzulari-dogdu-yetistiriciler-birligi-karakus-2027.mp4"
+    },
     {
       "id": "tkdk-ipard-hayvancilik-4529-proje-951-milyon-avro-odeme-2027",
       "kategori": "Destek",
@@ -2998,50 +3036,6 @@
       ],
       "gorsel": "assets/iha/denizli-buldan-tmo-kuru-uzum-alimi-tamamlandi-1500-uretici-2026.jpg",
       "gorselKucuk": "assets/iha/denizli-buldan-tmo-kuru-uzum-alimi-tamamlandi-1500-uretici-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "balikesir-havran-10-zirai-insansiz-hava-araci-zeytin-sinegi-2026",
-      "kategori": "Makine",
-      "tarih": "2026-12-18",
-      "eklenme": "2026-12-19T08:13:00+03:00",
-      "motif": "zeytin",
-      "baslik": "Havran'a 10 tarım dronu kazandırıldı: Zeytin sineğiyle mücadelede havadan ilaçlama yapılacak",
-      "manset": "Zeytin sineğine \"10 dron\" ile önlem",
-      "ozet": "Balıkesir'in Havran ilçesine 17. Etap Kırsal Kalkınma Yatırım Programı kapsamında 10 adet zirai insansız hava aracı (ZİHA) kazandırıldı. Araçlar 18 Aralık'ta Havran Belediyesi hizmet binası önünde düzenlenen programla üreticilerin incelemesine sunuldu. Yetkililere göre dronlar, bölgenin en önemli ürünü olan zeytinde en büyük zararlı sayılan zeytin sineğiyle mücadelede kullanılacak ve tarımsal ilaçlamayı hızlandıracak. Programa Havran Kaymakamı Muhammed Evlice ile Belediye Başkanı Emin Ersoy da katıldı.",
-      "neYapmali": "Zeytin sineği ilaçlamasında dron hizmetinden nasıl yararlanılacağını ve uygulama takvimini Havran İlçe Tarım ve Orman Müdürlüğü'nden öğrenin; ilaçlamayı yalnızca ruhsatlı ilaç ve önerilen dozla yaptırın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA",
-          "url": "https://www.iha.com.tr/balikesir-haberleri/havrana-kazandirilan-10-adet-zirai-insansiz-hava-araci-ziha-tanitildi-533124536"
-        }
-      ],
-      "gorsel": "assets/iha/balikesir-havran-10-zirai-insansiz-hava-araci-zeytin-sinegi-2026.jpg",
-      "gorselKucuk": "assets/iha/balikesir-havran-10-zirai-insansiz-hava-araci-zeytin-sinegi-2026-k.jpg",
-      "gorselKaynak": "Fotoğraf: İHA"
-    },
-    {
-      "id": "kutahya-emet-saphane-ureticilere-810-asili-kizilcik-fidani-2026",
-      "kategori": "Destek",
-      "tarih": "2026-12-18",
-      "eklenme": "2026-12-19T08:12:00+03:00",
-      "motif": "tohum",
-      "baslik": "Kütahya'da Emet ve Şaphane'de üreticilere yarı yarıya katkıyla 810 kızılcık fidanı dağıtıldı",
-      "manset": "Kızılcık fidanı \"yarı fiyatına\"",
-      "ozet": "Kütahya'nın Emet ve Şaphane ilçelerinde meyveciliği yaygınlaştırmak ve çiftçinin gelirini çeşitlendirmek amacıyla kızılcık fidanı dağıtımı yapıldı. Emet İlçe Tarım ve Orman Müdürlüğü 50 üreticiye 400 aşılı kızılcık fidanı, Şaphane İlçe Tarım ve Orman Müdürlüğü ise 410 kızılcık fidanı teslim etti. Her iki ilçede de fidanlar yüzde 50 çiftçi katkısıyla verildi. Yetkililer, ürün çeşitliliğini artırmaya yönelik destek çalışmalarının süreceğini belirtti.",
-      "neYapmali": "Benzer fidan dağıtımlarından yararlanmak için ilçe tarım ve orman müdürlüğünüzün duyurularını takip edin; kızılcık dikimi için arazinizin toprak ve sulama durumunu teknik personele danışın.",
-      "kaynaklar": [
-        {
-          "ad": "İHA (Emet)",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/emette-50-ureticiye-400-asili-kizilcik-fidani-dagitildi-533157986"
-        },
-        {
-          "ad": "İHA (Şaphane)",
-          "url": "https://www.iha.com.tr/kutahya-haberleri/saphanede-ureticilere-410-kizilcik-fidani-dagitildi-533109097"
-        }
-      ],
-      "gorsel": "assets/iha/kutahya-emet-saphane-ureticilere-810-asili-kizilcik-fidani-2026.jpg",
-      "gorselKucuk": "assets/iha/kutahya-emet-saphane-ureticilere-810-asili-kizilcik-fidani-2026-k.jpg",
       "gorselKaynak": "Fotoğraf: İHA"
     },
     {
